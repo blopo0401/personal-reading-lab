@@ -1,0 +1,3822 @@
+{
+  "schemaVersion": 2,
+  "id": "read15",
+  "revision": 1,
+  "title": "Why Repetition Can Be Fun in Games",
+  "titleZh": "為什麼有些遊戲讓人一玩再玩？",
+  "category": "遊戲",
+  "collection": "興趣閱讀",
+  "level": "B2",
+  "wordCount": 312,
+  "estimatedMinutes": 4,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "Microsoft Word - 2WS0404HunickeR.doc",
+      "url": "https://users.cs.northwestern.edu/~hunicke/MDA.pdf#page=2"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "In a game about a small island, you sail the same route every morning to deliver supplies. The boat is slow, the harbor is familiar, and the reward is always a handful of coins. Yet on the fifth trip you notice a gap between two rocks. Could you get through before the tide turns?",
+      "occurrences": [
+        {
+          "id": "read15-w1",
+          "word": "in",
+          "start": 0,
+          "end": 2,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read15-w2",
+          "word": "a",
+          "start": 3,
+          "end": 4,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w3",
+          "word": "game",
+          "start": 5,
+          "end": 9,
+          "lemma": "game",
+          "pos": "名詞",
+          "meaning": "遊戲",
+          "sense": "game.名詞.02"
+        },
+        {
+          "id": "read15-w4",
+          "word": "about",
+          "start": 10,
+          "end": 15,
+          "lemma": "about",
+          "pos": "介系詞",
+          "meaning": "關於",
+          "sense": "about.介系詞.02"
+        },
+        {
+          "id": "read15-w5",
+          "word": "a",
+          "start": 16,
+          "end": 17,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w6",
+          "word": "small",
+          "start": 18,
+          "end": 23,
+          "lemma": "small",
+          "pos": "形容詞",
+          "meaning": "小的",
+          "sense": "small.形容詞.02"
+        },
+        {
+          "id": "read15-w7",
+          "word": "island",
+          "start": 24,
+          "end": 30,
+          "lemma": "island",
+          "pos": "名詞",
+          "meaning": "島嶼",
+          "sense": "island.名詞.02"
+        },
+        {
+          "id": "read15-w8",
+          "word": "you",
+          "start": 32,
+          "end": 35,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read15-w9",
+          "word": "sail",
+          "start": 36,
+          "end": 40,
+          "lemma": "sail",
+          "pos": "動詞",
+          "meaning": "航行",
+          "sense": "sail.動詞.02"
+        },
+        {
+          "id": "read15-w10",
+          "word": "the",
+          "start": 41,
+          "end": 44,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w11",
+          "word": "same",
+          "start": 45,
+          "end": 49,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read15-w12",
+          "word": "route",
+          "start": 50,
+          "end": 55,
+          "lemma": "route",
+          "pos": "名詞",
+          "meaning": "路線",
+          "sense": "route.名詞.02"
+        },
+        {
+          "id": "read15-w13",
+          "word": "every",
+          "start": 56,
+          "end": 61,
+          "lemma": "every",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "every.限定詞.02"
+        },
+        {
+          "id": "read15-w14",
+          "word": "morning",
+          "start": 62,
+          "end": 69,
+          "lemma": "morning",
+          "pos": "名詞",
+          "meaning": "早上",
+          "sense": "morning.名詞.02"
+        },
+        {
+          "id": "read15-w15",
+          "word": "to",
+          "start": 70,
+          "end": 72,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read15-w16",
+          "word": "deliver",
+          "start": 73,
+          "end": 80,
+          "lemma": "deliver",
+          "pos": "動詞",
+          "meaning": "送達",
+          "sense": "deliver.動詞.02"
+        },
+        {
+          "id": "read15-w17",
+          "word": "supplies",
+          "start": 81,
+          "end": 89,
+          "lemma": "supply",
+          "pos": "名詞",
+          "meaning": "物資",
+          "sense": "supply.名詞.02"
+        },
+        {
+          "id": "read15-w18",
+          "word": "the",
+          "start": 91,
+          "end": 94,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w19",
+          "word": "boat",
+          "start": 95,
+          "end": 99,
+          "lemma": "boat",
+          "pos": "名詞",
+          "meaning": "船",
+          "sense": "boat.名詞.02"
+        },
+        {
+          "id": "read15-w20",
+          "word": "is",
+          "start": 100,
+          "end": 102,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read15-w21",
+          "word": "slow",
+          "start": 103,
+          "end": 107,
+          "lemma": "slow",
+          "pos": "形容詞",
+          "meaning": "緩慢的",
+          "sense": "slow.形容詞.02"
+        },
+        {
+          "id": "read15-w22",
+          "word": "the",
+          "start": 109,
+          "end": 112,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w23",
+          "word": "harbor",
+          "start": 113,
+          "end": 119,
+          "lemma": "harbor",
+          "pos": "名詞",
+          "meaning": "港口",
+          "sense": "harbor.名詞.02"
+        },
+        {
+          "id": "read15-w24",
+          "word": "is",
+          "start": 120,
+          "end": 122,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read15-w25",
+          "word": "familiar",
+          "start": 123,
+          "end": 131,
+          "lemma": "familiar",
+          "pos": "形容詞",
+          "meaning": "熟悉的",
+          "sense": "familiar.形容詞.02"
+        },
+        {
+          "id": "read15-w26",
+          "word": "and",
+          "start": 133,
+          "end": 136,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read15-w27",
+          "word": "the",
+          "start": 137,
+          "end": 140,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w28",
+          "word": "reward",
+          "start": 141,
+          "end": 147,
+          "lemma": "reward",
+          "pos": "名詞",
+          "meaning": "獎勵",
+          "sense": "reward.名詞.02"
+        },
+        {
+          "id": "read15-w29",
+          "word": "is",
+          "start": 148,
+          "end": 150,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read15-w30",
+          "word": "always",
+          "start": 151,
+          "end": 157,
+          "lemma": "always",
+          "pos": "副詞",
+          "meaning": "總是",
+          "sense": "always.副詞.02"
+        },
+        {
+          "id": "read15-w31",
+          "word": "a",
+          "start": 158,
+          "end": 159,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w32",
+          "word": "handful",
+          "start": 160,
+          "end": 167,
+          "lemma": "handful",
+          "pos": "名詞",
+          "meaning": "一把",
+          "sense": "handful.名詞.02"
+        },
+        {
+          "id": "read15-w33",
+          "word": "of",
+          "start": 168,
+          "end": 170,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read15-w34",
+          "word": "coins",
+          "start": 171,
+          "end": 176,
+          "lemma": "coin",
+          "pos": "名詞",
+          "meaning": "硬幣",
+          "sense": "coin.名詞.02"
+        },
+        {
+          "id": "read15-f35",
+          "word": "handful of",
+          "start": 160,
+          "end": 170,
+          "lemma": "handful of",
+          "pos": "片語",
+          "meaning": "一小把",
+          "sense": "phrase:handful of"
+        },
+        {
+          "id": "read15-w36",
+          "word": "yet",
+          "start": 178,
+          "end": 181,
+          "lemma": "yet",
+          "pos": "副詞",
+          "meaning": "尚",
+          "sense": "yet.副詞.02"
+        },
+        {
+          "id": "read15-w37",
+          "word": "on",
+          "start": 182,
+          "end": 184,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read15-w38",
+          "word": "the",
+          "start": 185,
+          "end": 188,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w39",
+          "word": "fifth",
+          "start": 189,
+          "end": 194,
+          "lemma": "fifth",
+          "pos": "數詞",
+          "meaning": "第五",
+          "sense": "fifth.數詞.02"
+        },
+        {
+          "id": "read15-w40",
+          "word": "trip",
+          "start": 195,
+          "end": 199,
+          "lemma": "trip",
+          "pos": "名詞",
+          "meaning": "行程",
+          "sense": "trip.名詞.02"
+        },
+        {
+          "id": "read15-w41",
+          "word": "you",
+          "start": 200,
+          "end": 203,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read15-w42",
+          "word": "notice",
+          "start": 204,
+          "end": 210,
+          "lemma": "notice",
+          "pos": "動詞",
+          "meaning": "注意到",
+          "sense": "notice.動詞.02"
+        },
+        {
+          "id": "read15-w43",
+          "word": "a",
+          "start": 211,
+          "end": 212,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w44",
+          "word": "gap",
+          "start": 213,
+          "end": 216,
+          "lemma": "gap",
+          "pos": "名詞",
+          "meaning": "縫隙",
+          "sense": "gap.名詞.02"
+        },
+        {
+          "id": "read15-w45",
+          "word": "between",
+          "start": 217,
+          "end": 224,
+          "lemma": "between",
+          "pos": "介系詞",
+          "meaning": "在…之間",
+          "sense": "between.介系詞.02"
+        },
+        {
+          "id": "read15-w46",
+          "word": "two",
+          "start": 225,
+          "end": 228,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read15-w47",
+          "word": "rocks",
+          "start": 229,
+          "end": 234,
+          "lemma": "rock",
+          "pos": "名詞",
+          "meaning": "岩石",
+          "sense": "rock.名詞.02"
+        },
+        {
+          "id": "read15-w48",
+          "word": "could",
+          "start": 236,
+          "end": 241,
+          "lemma": "could",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "could.助動詞.02"
+        },
+        {
+          "id": "read15-w49",
+          "word": "you",
+          "start": 242,
+          "end": 245,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read15-w50",
+          "word": "get",
+          "start": 246,
+          "end": 249,
+          "lemma": "get",
+          "pos": "動詞",
+          "meaning": "到達",
+          "sense": "get.動詞.02"
+        },
+        {
+          "id": "read15-w51",
+          "word": "through",
+          "start": 250,
+          "end": 257,
+          "lemma": "through",
+          "pos": "介系詞",
+          "meaning": "透過",
+          "sense": "through.介系詞.02"
+        },
+        {
+          "id": "read15-w52",
+          "word": "before",
+          "start": 258,
+          "end": 264,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read15-w53",
+          "word": "the",
+          "start": 265,
+          "end": 268,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w54",
+          "word": "tide",
+          "start": 269,
+          "end": 273,
+          "lemma": "tide",
+          "pos": "名詞",
+          "meaning": "潮汐",
+          "sense": "tide.名詞.02"
+        },
+        {
+          "id": "read15-w55",
+          "word": "turns",
+          "start": 274,
+          "end": 279,
+          "lemma": "turn",
+          "pos": "動詞",
+          "meaning": "轉向",
+          "sense": "turn.動詞.轉向"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read15-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 90,
+          "text": "In a game about a small island, you sail the same route every morning to deliver supplies.",
+          "translation": "在一款以小島為背景的遊戲裡，你每天早上都沿著同一條航線運送物資。",
+          "occurrenceIds": [
+            "read15-w1",
+            "read15-w2",
+            "read15-w3",
+            "read15-w4",
+            "read15-w5",
+            "read15-w6",
+            "read15-w7",
+            "read15-w8",
+            "read15-w9",
+            "read15-w10",
+            "read15-w11",
+            "read15-w12",
+            "read15-w13",
+            "read15-w14",
+            "read15-w15",
+            "read15-w16",
+            "read15-w17"
+          ]
+        },
+        {
+          "id": "read15-s2",
+          "paragraphId": "p1",
+          "start": 91,
+          "end": 177,
+          "text": "The boat is slow, the harbor is familiar, and the reward is always a handful of coins.",
+          "translation": "船開得慢，港口早已熟悉，報酬也總是一小把硬幣。",
+          "occurrenceIds": [
+            "read15-w18",
+            "read15-w19",
+            "read15-w20",
+            "read15-w21",
+            "read15-w22",
+            "read15-w23",
+            "read15-w24",
+            "read15-w25",
+            "read15-w26",
+            "read15-w27",
+            "read15-w28",
+            "read15-w29",
+            "read15-w30",
+            "read15-w31",
+            "read15-w32",
+            "read15-w33",
+            "read15-w34",
+            "read15-f35"
+          ]
+        },
+        {
+          "id": "read15-s3",
+          "paragraphId": "p1",
+          "start": 178,
+          "end": 235,
+          "text": "Yet on the fifth trip you notice a gap between two rocks.",
+          "translation": "可是到了第五趟，你注意到兩塊岩石之間有道縫隙。",
+          "occurrenceIds": [
+            "read15-w36",
+            "read15-w37",
+            "read15-w38",
+            "read15-w39",
+            "read15-w40",
+            "read15-w41",
+            "read15-w42",
+            "read15-w43",
+            "read15-w44",
+            "read15-w45",
+            "read15-w46",
+            "read15-w47"
+          ]
+        },
+        {
+          "id": "read15-s4",
+          "paragraphId": "p1",
+          "start": 236,
+          "end": 280,
+          "text": "Could you get through before the tide turns?",
+          "translation": "你能趕在潮水轉向前穿過去嗎？",
+          "occurrenceIds": [
+            "read15-w48",
+            "read15-w49",
+            "read15-w50",
+            "read15-w51",
+            "read15-w52",
+            "read15-w53",
+            "read15-w54",
+            "read15-w55"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "A designer might describe the basic loop as a series of simple actions. Choose a route, deliver the cargo, collect the reward and improve the boat. What changes from one trip to the next is the question the player is trying to answer. At first, reaching the harbor is enough. Later, the same player may want to arrive without wasting a single turn.",
+      "occurrences": [
+        {
+          "id": "read15-w56",
+          "word": "a",
+          "start": 0,
+          "end": 1,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w57",
+          "word": "designer",
+          "start": 2,
+          "end": 10,
+          "lemma": "designer",
+          "pos": "名詞",
+          "meaning": "設計師",
+          "sense": "designer.名詞.02"
+        },
+        {
+          "id": "read15-w58",
+          "word": "might",
+          "start": 11,
+          "end": 16,
+          "lemma": "might",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "might.助動詞.02"
+        },
+        {
+          "id": "read15-w59",
+          "word": "describe",
+          "start": 17,
+          "end": 25,
+          "lemma": "describe",
+          "pos": "動詞",
+          "meaning": "描述",
+          "sense": "describe.動詞.02"
+        },
+        {
+          "id": "read15-w60",
+          "word": "the",
+          "start": 26,
+          "end": 29,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w61",
+          "word": "basic",
+          "start": 30,
+          "end": 35,
+          "lemma": "basic",
+          "pos": "形容詞",
+          "meaning": "基本的",
+          "sense": "basic.形容詞.02"
+        },
+        {
+          "id": "read15-w62",
+          "word": "loop",
+          "start": 36,
+          "end": 40,
+          "lemma": "loop",
+          "pos": "名詞",
+          "meaning": "循環",
+          "sense": "loop.名詞.02"
+        },
+        {
+          "id": "read15-w63",
+          "word": "as",
+          "start": 41,
+          "end": 43,
+          "lemma": "as",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "as.連接詞.02"
+        },
+        {
+          "id": "read15-w64",
+          "word": "a",
+          "start": 44,
+          "end": 45,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w65",
+          "word": "series",
+          "start": 46,
+          "end": 52,
+          "lemma": "series",
+          "pos": "名詞",
+          "meaning": "一連串",
+          "sense": "series.名詞.02"
+        },
+        {
+          "id": "read15-w66",
+          "word": "of",
+          "start": 53,
+          "end": 55,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read15-w67",
+          "word": "simple",
+          "start": 56,
+          "end": 62,
+          "lemma": "simple",
+          "pos": "形容詞",
+          "meaning": "簡單的",
+          "sense": "simple.形容詞.02"
+        },
+        {
+          "id": "read15-w68",
+          "word": "actions",
+          "start": 63,
+          "end": 70,
+          "lemma": "action",
+          "pos": "名詞",
+          "meaning": "行動",
+          "sense": "action.名詞.02"
+        },
+        {
+          "id": "read15-w69",
+          "word": "choose",
+          "start": 72,
+          "end": 78,
+          "lemma": "choose",
+          "pos": "動詞",
+          "meaning": "選擇",
+          "sense": "choose.動詞.02"
+        },
+        {
+          "id": "read15-w70",
+          "word": "a",
+          "start": 79,
+          "end": 80,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w71",
+          "word": "route",
+          "start": 81,
+          "end": 86,
+          "lemma": "route",
+          "pos": "名詞",
+          "meaning": "路線",
+          "sense": "route.名詞.02"
+        },
+        {
+          "id": "read15-w72",
+          "word": "deliver",
+          "start": 88,
+          "end": 95,
+          "lemma": "deliver",
+          "pos": "動詞",
+          "meaning": "送達",
+          "sense": "deliver.動詞.02"
+        },
+        {
+          "id": "read15-w73",
+          "word": "the",
+          "start": 96,
+          "end": 99,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w74",
+          "word": "cargo",
+          "start": 100,
+          "end": 105,
+          "lemma": "cargo",
+          "pos": "名詞",
+          "meaning": "貨物",
+          "sense": "cargo.名詞.02"
+        },
+        {
+          "id": "read15-w75",
+          "word": "collect",
+          "start": 107,
+          "end": 114,
+          "lemma": "collect",
+          "pos": "動詞",
+          "meaning": "收集",
+          "sense": "collect.動詞.02"
+        },
+        {
+          "id": "read15-w76",
+          "word": "the",
+          "start": 115,
+          "end": 118,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w77",
+          "word": "reward",
+          "start": 119,
+          "end": 125,
+          "lemma": "reward",
+          "pos": "名詞",
+          "meaning": "獎勵",
+          "sense": "reward.名詞.02"
+        },
+        {
+          "id": "read15-w78",
+          "word": "and",
+          "start": 126,
+          "end": 129,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read15-w79",
+          "word": "improve",
+          "start": 130,
+          "end": 137,
+          "lemma": "improve",
+          "pos": "動詞",
+          "meaning": "升級",
+          "sense": "improve.動詞.升級"
+        },
+        {
+          "id": "read15-w80",
+          "word": "the",
+          "start": 138,
+          "end": 141,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w81",
+          "word": "boat",
+          "start": 142,
+          "end": 146,
+          "lemma": "boat",
+          "pos": "名詞",
+          "meaning": "船",
+          "sense": "boat.名詞.02"
+        },
+        {
+          "id": "read15-w82",
+          "word": "what",
+          "start": 148,
+          "end": 152,
+          "lemma": "what",
+          "pos": "代名詞",
+          "meaning": "所…的事物",
+          "sense": "what.代名詞.所…的事物"
+        },
+        {
+          "id": "read15-w83",
+          "word": "changes",
+          "start": 153,
+          "end": 160,
+          "lemma": "change",
+          "pos": "動詞",
+          "meaning": "改變",
+          "sense": "change.動詞.02"
+        },
+        {
+          "id": "read15-w84",
+          "word": "from",
+          "start": 161,
+          "end": 165,
+          "lemma": "from",
+          "pos": "介系詞",
+          "meaning": "從",
+          "sense": "from.介系詞.02"
+        },
+        {
+          "id": "read15-w85",
+          "word": "one",
+          "start": 166,
+          "end": 169,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read15-w86",
+          "word": "trip",
+          "start": 170,
+          "end": 174,
+          "lemma": "trip",
+          "pos": "名詞",
+          "meaning": "行程",
+          "sense": "trip.名詞.02"
+        },
+        {
+          "id": "read15-w87",
+          "word": "to",
+          "start": 175,
+          "end": 177,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read15-w88",
+          "word": "the",
+          "start": 178,
+          "end": 181,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w89",
+          "word": "next",
+          "start": 182,
+          "end": 186,
+          "lemma": "next",
+          "pos": "形容詞",
+          "meaning": "下一個的",
+          "sense": "next.形容詞.02"
+        },
+        {
+          "id": "read15-w90",
+          "word": "is",
+          "start": 187,
+          "end": 189,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read15-w91",
+          "word": "the",
+          "start": 190,
+          "end": 193,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w92",
+          "word": "question",
+          "start": 194,
+          "end": 202,
+          "lemma": "question",
+          "pos": "名詞",
+          "meaning": "問題",
+          "sense": "question.名詞.02"
+        },
+        {
+          "id": "read15-w93",
+          "word": "the",
+          "start": 203,
+          "end": 206,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w94",
+          "word": "player",
+          "start": 207,
+          "end": 213,
+          "lemma": "player",
+          "pos": "名詞",
+          "meaning": "玩家",
+          "sense": "player.名詞.02"
+        },
+        {
+          "id": "read15-w95",
+          "word": "is",
+          "start": 214,
+          "end": 216,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read15-w96",
+          "word": "trying",
+          "start": 217,
+          "end": 223,
+          "lemma": "try",
+          "pos": "動詞",
+          "meaning": "嘗試",
+          "sense": "try.動詞.02"
+        },
+        {
+          "id": "read15-w97",
+          "word": "to",
+          "start": 224,
+          "end": 226,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read15-w98",
+          "word": "answer",
+          "start": 227,
+          "end": 233,
+          "lemma": "answer",
+          "pos": "動詞",
+          "meaning": "回答",
+          "sense": "answer.動詞.02"
+        },
+        {
+          "id": "read15-f99",
+          "word": "from one trip to the next",
+          "start": 161,
+          "end": 186,
+          "lemma": "from one trip to the next",
+          "pos": "片語",
+          "meaning": "從一趟到下一趟",
+          "sense": "phrase:from one trip to the next"
+        },
+        {
+          "id": "read15-w100",
+          "word": "at",
+          "start": 235,
+          "end": 237,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read15-w101",
+          "word": "first",
+          "start": 238,
+          "end": 243,
+          "lemma": "first",
+          "pos": "數詞",
+          "meaning": "第一",
+          "sense": "first.數詞.02"
+        },
+        {
+          "id": "read15-w102",
+          "word": "reaching",
+          "start": 245,
+          "end": 253,
+          "lemma": "reach",
+          "pos": "動詞",
+          "meaning": "抵達",
+          "sense": "reach.動詞.02"
+        },
+        {
+          "id": "read15-w103",
+          "word": "the",
+          "start": 254,
+          "end": 257,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w104",
+          "word": "harbor",
+          "start": 258,
+          "end": 264,
+          "lemma": "harbor",
+          "pos": "名詞",
+          "meaning": "港口",
+          "sense": "harbor.名詞.02"
+        },
+        {
+          "id": "read15-w105",
+          "word": "is",
+          "start": 265,
+          "end": 267,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read15-w106",
+          "word": "enough",
+          "start": 268,
+          "end": 274,
+          "lemma": "enough",
+          "pos": "限定詞",
+          "meaning": "足夠的",
+          "sense": "enough.限定詞.02"
+        },
+        {
+          "id": "read15-f107",
+          "word": "at first",
+          "start": 235,
+          "end": 243,
+          "lemma": "at first",
+          "pos": "片語",
+          "meaning": "起初",
+          "sense": "phrase:at first"
+        },
+        {
+          "id": "read15-w108",
+          "word": "later",
+          "start": 276,
+          "end": 281,
+          "lemma": "later",
+          "pos": "副詞",
+          "meaning": "稍後",
+          "sense": "later.副詞.02"
+        },
+        {
+          "id": "read15-w109",
+          "word": "the",
+          "start": 283,
+          "end": 286,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w110",
+          "word": "same",
+          "start": 287,
+          "end": 291,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read15-w111",
+          "word": "player",
+          "start": 292,
+          "end": 298,
+          "lemma": "player",
+          "pos": "名詞",
+          "meaning": "玩家",
+          "sense": "player.名詞.02"
+        },
+        {
+          "id": "read15-w112",
+          "word": "may",
+          "start": 299,
+          "end": 302,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read15-w113",
+          "word": "want",
+          "start": 303,
+          "end": 307,
+          "lemma": "want",
+          "pos": "動詞",
+          "meaning": "想要",
+          "sense": "want.動詞.02"
+        },
+        {
+          "id": "read15-w114",
+          "word": "to",
+          "start": 308,
+          "end": 310,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read15-w115",
+          "word": "arrive",
+          "start": 311,
+          "end": 317,
+          "lemma": "arrive",
+          "pos": "動詞",
+          "meaning": "抵達",
+          "sense": "arrive.動詞.02"
+        },
+        {
+          "id": "read15-w116",
+          "word": "without",
+          "start": 318,
+          "end": 325,
+          "lemma": "without",
+          "pos": "介系詞",
+          "meaning": "沒有",
+          "sense": "without.介系詞.02"
+        },
+        {
+          "id": "read15-w117",
+          "word": "wasting",
+          "start": 326,
+          "end": 333,
+          "lemma": "waste",
+          "pos": "動詞",
+          "meaning": "浪費",
+          "sense": "waste.動詞.02"
+        },
+        {
+          "id": "read15-w118",
+          "word": "a",
+          "start": 334,
+          "end": 335,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w119",
+          "word": "single",
+          "start": 336,
+          "end": 342,
+          "lemma": "single",
+          "pos": "形容詞",
+          "meaning": "單一的",
+          "sense": "single.形容詞.02"
+        },
+        {
+          "id": "read15-w120",
+          "word": "turn",
+          "start": 343,
+          "end": 347,
+          "lemma": "turn",
+          "pos": "名詞",
+          "meaning": "轉彎",
+          "sense": "turn.名詞.轉彎"
+        },
+        {
+          "id": "read15-f121",
+          "word": "a single",
+          "start": 334,
+          "end": 342,
+          "lemma": "a single",
+          "pos": "片語",
+          "meaning": "單一的",
+          "sense": "phrase:a single"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read15-s5",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 71,
+          "text": "A designer might describe the basic loop as a series of simple actions.",
+          "translation": "設計師可能會用一連串簡單的動作來描述基本的遊戲循環。",
+          "occurrenceIds": [
+            "read15-w56",
+            "read15-w57",
+            "read15-w58",
+            "read15-w59",
+            "read15-w60",
+            "read15-w61",
+            "read15-w62",
+            "read15-w63",
+            "read15-w64",
+            "read15-w65",
+            "read15-w66",
+            "read15-w67",
+            "read15-w68"
+          ]
+        },
+        {
+          "id": "read15-s6",
+          "paragraphId": "p2",
+          "start": 72,
+          "end": 147,
+          "text": "Choose a route, deliver the cargo, collect the reward and improve the boat.",
+          "translation": "選航線、送貨、領報酬，再升級船隻。",
+          "occurrenceIds": [
+            "read15-w69",
+            "read15-w70",
+            "read15-w71",
+            "read15-w72",
+            "read15-w73",
+            "read15-w74",
+            "read15-w75",
+            "read15-w76",
+            "read15-w77",
+            "read15-w78",
+            "read15-w79",
+            "read15-w80",
+            "read15-w81"
+          ]
+        },
+        {
+          "id": "read15-s7",
+          "paragraphId": "p2",
+          "start": 148,
+          "end": 234,
+          "text": "What changes from one trip to the next is the question the player is trying to answer.",
+          "translation": "每一趟有所不同的，是玩家想解答的問題。",
+          "occurrenceIds": [
+            "read15-w82",
+            "read15-w83",
+            "read15-w84",
+            "read15-w85",
+            "read15-w86",
+            "read15-w87",
+            "read15-w88",
+            "read15-w89",
+            "read15-w90",
+            "read15-w91",
+            "read15-w92",
+            "read15-w93",
+            "read15-w94",
+            "read15-w95",
+            "read15-w96",
+            "read15-w97",
+            "read15-w98",
+            "read15-f99"
+          ]
+        },
+        {
+          "id": "read15-s8",
+          "paragraphId": "p2",
+          "start": 235,
+          "end": 275,
+          "text": "At first, reaching the harbor is enough.",
+          "translation": "一開始，能抵達港口就夠了。",
+          "occurrenceIds": [
+            "read15-w100",
+            "read15-w101",
+            "read15-w102",
+            "read15-w103",
+            "read15-w104",
+            "read15-w105",
+            "read15-w106",
+            "read15-f107"
+          ]
+        },
+        {
+          "id": "read15-s9",
+          "paragraphId": "p2",
+          "start": 276,
+          "end": 348,
+          "text": "Later, the same player may want to arrive without wasting a single turn.",
+          "translation": "後來，同一位玩家可能想試著連一次轉向都不浪費就到港。",
+          "occurrenceIds": [
+            "read15-w108",
+            "read15-w109",
+            "read15-w110",
+            "read15-w111",
+            "read15-w112",
+            "read15-w113",
+            "read15-w114",
+            "read15-w115",
+            "read15-w116",
+            "read15-w117",
+            "read15-w118",
+            "read15-w119",
+            "read15-w120",
+            "read15-f121"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Feedback makes that progress visible. A line on the map shows where the boat went on the previous trip. Even if the player earns exactly the same amount of money, a tighter turn can feel like an achievement. The same mechanism can accommodate different goals. One player may try to beat a personal record while another explores the coast.",
+      "occurrences": [
+        {
+          "id": "read15-w122",
+          "word": "feedback",
+          "start": 0,
+          "end": 8,
+          "lemma": "feedback",
+          "pos": "名詞",
+          "meaning": "回饋",
+          "sense": "feedback.名詞.02"
+        },
+        {
+          "id": "read15-w123",
+          "word": "makes",
+          "start": 9,
+          "end": 14,
+          "lemma": "make",
+          "pos": "動詞",
+          "meaning": "造成",
+          "sense": "make.動詞.02"
+        },
+        {
+          "id": "read15-w124",
+          "word": "that",
+          "start": 15,
+          "end": 19,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read15-w125",
+          "word": "progress",
+          "start": 20,
+          "end": 28,
+          "lemma": "progress",
+          "pos": "名詞",
+          "meaning": "進展",
+          "sense": "progress.名詞.02"
+        },
+        {
+          "id": "read15-w126",
+          "word": "visible",
+          "start": 29,
+          "end": 36,
+          "lemma": "visible",
+          "pos": "形容詞",
+          "meaning": "看得見的",
+          "sense": "visible.形容詞.02"
+        },
+        {
+          "id": "read15-w127",
+          "word": "a",
+          "start": 38,
+          "end": 39,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w128",
+          "word": "line",
+          "start": 40,
+          "end": 44,
+          "lemma": "line",
+          "pos": "名詞",
+          "meaning": "線",
+          "sense": "line.名詞.02"
+        },
+        {
+          "id": "read15-w129",
+          "word": "on",
+          "start": 45,
+          "end": 47,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read15-w130",
+          "word": "the",
+          "start": 48,
+          "end": 51,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w131",
+          "word": "map",
+          "start": 52,
+          "end": 55,
+          "lemma": "map",
+          "pos": "名詞",
+          "meaning": "地圖",
+          "sense": "map.名詞.02"
+        },
+        {
+          "id": "read15-w132",
+          "word": "shows",
+          "start": 56,
+          "end": 61,
+          "lemma": "show",
+          "pos": "動詞",
+          "meaning": "顯示",
+          "sense": "show.動詞.顯示"
+        },
+        {
+          "id": "read15-w133",
+          "word": "where",
+          "start": 62,
+          "end": 67,
+          "lemma": "where",
+          "pos": "副詞",
+          "meaning": "哪裡",
+          "sense": "where.副詞.02"
+        },
+        {
+          "id": "read15-w134",
+          "word": "the",
+          "start": 68,
+          "end": 71,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w135",
+          "word": "boat",
+          "start": 72,
+          "end": 76,
+          "lemma": "boat",
+          "pos": "名詞",
+          "meaning": "船",
+          "sense": "boat.名詞.02"
+        },
+        {
+          "id": "read15-w136",
+          "word": "went",
+          "start": 77,
+          "end": 81,
+          "lemma": "go",
+          "pos": "動詞",
+          "meaning": "行駛",
+          "sense": "go.動詞.行駛"
+        },
+        {
+          "id": "read15-w137",
+          "word": "on",
+          "start": 82,
+          "end": 84,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read15-w138",
+          "word": "the",
+          "start": 85,
+          "end": 88,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w139",
+          "word": "previous",
+          "start": 89,
+          "end": 97,
+          "lemma": "previous",
+          "pos": "形容詞",
+          "meaning": "上一次的",
+          "sense": "previous.形容詞.02"
+        },
+        {
+          "id": "read15-w140",
+          "word": "trip",
+          "start": 98,
+          "end": 102,
+          "lemma": "trip",
+          "pos": "名詞",
+          "meaning": "行程",
+          "sense": "trip.名詞.02"
+        },
+        {
+          "id": "read15-w141",
+          "word": "even",
+          "start": 104,
+          "end": 108,
+          "lemma": "even",
+          "pos": "副詞",
+          "meaning": "甚至",
+          "sense": "even.副詞.02"
+        },
+        {
+          "id": "read15-w142",
+          "word": "if",
+          "start": 109,
+          "end": 111,
+          "lemma": "if",
+          "pos": "連接詞",
+          "meaning": "如果",
+          "sense": "if.連接詞.02"
+        },
+        {
+          "id": "read15-w143",
+          "word": "the",
+          "start": 112,
+          "end": 115,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w144",
+          "word": "player",
+          "start": 116,
+          "end": 122,
+          "lemma": "player",
+          "pos": "名詞",
+          "meaning": "玩家",
+          "sense": "player.名詞.02"
+        },
+        {
+          "id": "read15-w145",
+          "word": "earns",
+          "start": 123,
+          "end": 128,
+          "lemma": "earn",
+          "pos": "動詞",
+          "meaning": "賺得",
+          "sense": "earn.動詞.02"
+        },
+        {
+          "id": "read15-w146",
+          "word": "exactly",
+          "start": 129,
+          "end": 136,
+          "lemma": "exactly",
+          "pos": "副詞",
+          "meaning": "完全",
+          "sense": "exactly.副詞.02"
+        },
+        {
+          "id": "read15-w147",
+          "word": "the",
+          "start": 137,
+          "end": 140,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w148",
+          "word": "same",
+          "start": 141,
+          "end": 145,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read15-w149",
+          "word": "amount",
+          "start": 146,
+          "end": 152,
+          "lemma": "amount",
+          "pos": "名詞",
+          "meaning": "金額",
+          "sense": "amount.名詞.金額"
+        },
+        {
+          "id": "read15-w150",
+          "word": "of",
+          "start": 153,
+          "end": 155,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read15-w151",
+          "word": "money",
+          "start": 156,
+          "end": 161,
+          "lemma": "money",
+          "pos": "名詞",
+          "meaning": "錢",
+          "sense": "money.名詞.01"
+        },
+        {
+          "id": "read15-w152",
+          "word": "a",
+          "start": 163,
+          "end": 164,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w153",
+          "word": "tighter",
+          "start": 165,
+          "end": 172,
+          "lemma": "tight",
+          "pos": "形容詞",
+          "meaning": "俐落的",
+          "sense": "tight.形容詞.02"
+        },
+        {
+          "id": "read15-w154",
+          "word": "turn",
+          "start": 173,
+          "end": 177,
+          "lemma": "turn",
+          "pos": "名詞",
+          "meaning": "轉彎",
+          "sense": "turn.名詞.轉彎"
+        },
+        {
+          "id": "read15-w155",
+          "word": "can",
+          "start": 178,
+          "end": 181,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read15-w156",
+          "word": "feel",
+          "start": 182,
+          "end": 186,
+          "lemma": "feel",
+          "pos": "動詞",
+          "meaning": "讓人覺得",
+          "sense": "feel.動詞.讓人覺得"
+        },
+        {
+          "id": "read15-w157",
+          "word": "like",
+          "start": 187,
+          "end": 191,
+          "lemma": "like",
+          "pos": "介系詞",
+          "meaning": "像",
+          "sense": "like.介系詞.02"
+        },
+        {
+          "id": "read15-w158",
+          "word": "an",
+          "start": 192,
+          "end": 194,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read15-w159",
+          "word": "achievement",
+          "start": 195,
+          "end": 206,
+          "lemma": "achievement",
+          "pos": "名詞",
+          "meaning": "成果",
+          "sense": "achievement.名詞.02"
+        },
+        {
+          "id": "read15-f160",
+          "word": "even if",
+          "start": 104,
+          "end": 111,
+          "lemma": "even if",
+          "pos": "片語",
+          "meaning": "即使",
+          "sense": "phrase:even if"
+        },
+        {
+          "id": "read15-w161",
+          "word": "the",
+          "start": 208,
+          "end": 211,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w162",
+          "word": "same",
+          "start": 212,
+          "end": 216,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read15-w163",
+          "word": "mechanism",
+          "start": 217,
+          "end": 226,
+          "lemma": "mechanism",
+          "pos": "名詞",
+          "meaning": "機制",
+          "sense": "mechanism.名詞.02"
+        },
+        {
+          "id": "read15-w164",
+          "word": "can",
+          "start": 227,
+          "end": 230,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read15-w165",
+          "word": "accommodate",
+          "start": 231,
+          "end": 242,
+          "lemma": "accommodate",
+          "pos": "動詞",
+          "meaning": "配合",
+          "sense": "accommodate.動詞.02"
+        },
+        {
+          "id": "read15-w166",
+          "word": "different",
+          "start": 243,
+          "end": 252,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read15-w167",
+          "word": "goals",
+          "start": 253,
+          "end": 258,
+          "lemma": "goal",
+          "pos": "名詞",
+          "meaning": "目標",
+          "sense": "goal.名詞.02"
+        },
+        {
+          "id": "read15-w168",
+          "word": "one",
+          "start": 260,
+          "end": 263,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read15-w169",
+          "word": "player",
+          "start": 264,
+          "end": 270,
+          "lemma": "player",
+          "pos": "名詞",
+          "meaning": "玩家",
+          "sense": "player.名詞.02"
+        },
+        {
+          "id": "read15-w170",
+          "word": "may",
+          "start": 271,
+          "end": 274,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read15-w171",
+          "word": "try",
+          "start": 275,
+          "end": 278,
+          "lemma": "try",
+          "pos": "動詞",
+          "meaning": "嘗試",
+          "sense": "try.動詞.02"
+        },
+        {
+          "id": "read15-w172",
+          "word": "to",
+          "start": 279,
+          "end": 281,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read15-w173",
+          "word": "beat",
+          "start": 282,
+          "end": 286,
+          "lemma": "beat",
+          "pos": "動詞",
+          "meaning": "打破",
+          "sense": "beat.動詞.02"
+        },
+        {
+          "id": "read15-w174",
+          "word": "a",
+          "start": 287,
+          "end": 288,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w175",
+          "word": "personal",
+          "start": 289,
+          "end": 297,
+          "lemma": "personal",
+          "pos": "形容詞",
+          "meaning": "個人的",
+          "sense": "personal.形容詞.02"
+        },
+        {
+          "id": "read15-w176",
+          "word": "record",
+          "start": 298,
+          "end": 304,
+          "lemma": "record",
+          "pos": "名詞",
+          "meaning": "最佳紀錄",
+          "sense": "record.名詞.best"
+        },
+        {
+          "id": "read15-w177",
+          "word": "while",
+          "start": 305,
+          "end": 310,
+          "lemma": "while",
+          "pos": "連接詞",
+          "meaning": "而",
+          "sense": "while.連接詞.02"
+        },
+        {
+          "id": "read15-w178",
+          "word": "another",
+          "start": 311,
+          "end": 318,
+          "lemma": "another",
+          "pos": "限定詞",
+          "meaning": "另一個",
+          "sense": "another.限定詞.02"
+        },
+        {
+          "id": "read15-w179",
+          "word": "explores",
+          "start": 319,
+          "end": 327,
+          "lemma": "explore",
+          "pos": "動詞",
+          "meaning": "探索",
+          "sense": "explore.動詞.02"
+        },
+        {
+          "id": "read15-w180",
+          "word": "the",
+          "start": 328,
+          "end": 331,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w181",
+          "word": "coast",
+          "start": 332,
+          "end": 337,
+          "lemma": "coast",
+          "pos": "名詞",
+          "meaning": "海岸",
+          "sense": "coast.名詞.01"
+        },
+        {
+          "id": "read15-f182",
+          "word": "personal record",
+          "start": 289,
+          "end": 304,
+          "lemma": "personal record",
+          "pos": "片語",
+          "meaning": "個人紀錄",
+          "sense": "phrase:personal record"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read15-s10",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 37,
+          "text": "Feedback makes that progress visible.",
+          "translation": "回饋讓這種進步變得看得見。",
+          "occurrenceIds": [
+            "read15-w122",
+            "read15-w123",
+            "read15-w124",
+            "read15-w125",
+            "read15-w126"
+          ]
+        },
+        {
+          "id": "read15-s11",
+          "paragraphId": "p3",
+          "start": 38,
+          "end": 103,
+          "text": "A line on the map shows where the boat went on the previous trip.",
+          "translation": "地圖上有一條線，標出上一趟船走過的路。",
+          "occurrenceIds": [
+            "read15-w127",
+            "read15-w128",
+            "read15-w129",
+            "read15-w130",
+            "read15-w131",
+            "read15-w132",
+            "read15-w133",
+            "read15-w134",
+            "read15-w135",
+            "read15-w136",
+            "read15-w137",
+            "read15-w138",
+            "read15-w139",
+            "read15-w140"
+          ]
+        },
+        {
+          "id": "read15-s12",
+          "paragraphId": "p3",
+          "start": 104,
+          "end": 207,
+          "text": "Even if the player earns exactly the same amount of money, a tighter turn can feel like an achievement.",
+          "translation": "即使賺到的錢分毫不差，轉個更俐落的彎也能帶來成就感。",
+          "occurrenceIds": [
+            "read15-w141",
+            "read15-w142",
+            "read15-w143",
+            "read15-w144",
+            "read15-w145",
+            "read15-w146",
+            "read15-w147",
+            "read15-w148",
+            "read15-w149",
+            "read15-w150",
+            "read15-w151",
+            "read15-w152",
+            "read15-w153",
+            "read15-w154",
+            "read15-w155",
+            "read15-w156",
+            "read15-w157",
+            "read15-w158",
+            "read15-w159",
+            "read15-f160"
+          ]
+        },
+        {
+          "id": "read15-s13",
+          "paragraphId": "p3",
+          "start": 208,
+          "end": 259,
+          "text": "The same mechanism can accommodate different goals.",
+          "translation": "同一套機制可以滿足不同的目標。",
+          "occurrenceIds": [
+            "read15-w161",
+            "read15-w162",
+            "read15-w163",
+            "read15-w164",
+            "read15-w165",
+            "read15-w166",
+            "read15-w167"
+          ]
+        },
+        {
+          "id": "read15-s14",
+          "paragraphId": "p3",
+          "start": 260,
+          "end": 338,
+          "text": "One player may try to beat a personal record while another explores the coast.",
+          "translation": "一位玩家可能想打破個人紀錄，另一位則沿岸探索。",
+          "occurrenceIds": [
+            "read15-w168",
+            "read15-w169",
+            "read15-w170",
+            "read15-w171",
+            "read15-w172",
+            "read15-w173",
+            "read15-w174",
+            "read15-w175",
+            "read15-w176",
+            "read15-w177",
+            "read15-w178",
+            "read15-w179",
+            "read15-w180",
+            "read15-w181",
+            "read15-f182"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Now imagine that the designer adds a large bonus for taking the shortest route. The change could have unintended consequences. Players who once stopped to explore may feel that every detour costs them money. If every upgrade depends on that bonus, a choice that once felt interesting may become an obligation. The team must decide how to allocate rewards without making a longer, more demanding route feel like a poor use of time. That decision involves a trade-off between clear direction and freedom to explore.",
+      "occurrences": [
+        {
+          "id": "read15-w183",
+          "word": "now",
+          "start": 0,
+          "end": 3,
+          "lemma": "now",
+          "pos": "副詞",
+          "meaning": "現在",
+          "sense": "now.副詞.02"
+        },
+        {
+          "id": "read15-w184",
+          "word": "imagine",
+          "start": 4,
+          "end": 11,
+          "lemma": "imagine",
+          "pos": "動詞",
+          "meaning": "想像",
+          "sense": "imagine.動詞.01"
+        },
+        {
+          "id": "read15-w185",
+          "word": "that",
+          "start": 12,
+          "end": 16,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read15-w186",
+          "word": "the",
+          "start": 17,
+          "end": 20,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w187",
+          "word": "designer",
+          "start": 21,
+          "end": 29,
+          "lemma": "designer",
+          "pos": "名詞",
+          "meaning": "設計師",
+          "sense": "designer.名詞.02"
+        },
+        {
+          "id": "read15-w188",
+          "word": "adds",
+          "start": 30,
+          "end": 34,
+          "lemma": "add",
+          "pos": "動詞",
+          "meaning": "加入",
+          "sense": "add.動詞.02"
+        },
+        {
+          "id": "read15-w189",
+          "word": "a",
+          "start": 35,
+          "end": 36,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w190",
+          "word": "large",
+          "start": 37,
+          "end": 42,
+          "lemma": "large",
+          "pos": "形容詞",
+          "meaning": "大的",
+          "sense": "large.形容詞.02"
+        },
+        {
+          "id": "read15-w191",
+          "word": "bonus",
+          "start": 43,
+          "end": 48,
+          "lemma": "bonus",
+          "pos": "名詞",
+          "meaning": "額外獎金",
+          "sense": "bonus.名詞.02"
+        },
+        {
+          "id": "read15-w192",
+          "word": "for",
+          "start": 49,
+          "end": 52,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read15-w193",
+          "word": "taking",
+          "start": 53,
+          "end": 59,
+          "lemma": "take",
+          "pos": "動詞",
+          "meaning": "選擇",
+          "sense": "take.動詞.選擇"
+        },
+        {
+          "id": "read15-w194",
+          "word": "the",
+          "start": 60,
+          "end": 63,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w195",
+          "word": "shortest",
+          "start": 64,
+          "end": 72,
+          "lemma": "short",
+          "pos": "形容詞",
+          "meaning": "短的",
+          "sense": "short.形容詞.02"
+        },
+        {
+          "id": "read15-w196",
+          "word": "route",
+          "start": 73,
+          "end": 78,
+          "lemma": "route",
+          "pos": "名詞",
+          "meaning": "路線",
+          "sense": "route.名詞.02"
+        },
+        {
+          "id": "read15-f197",
+          "word": "the shortest route",
+          "start": 60,
+          "end": 78,
+          "lemma": "the shortest route",
+          "pos": "片語",
+          "meaning": "最短的路線",
+          "sense": "phrase:the shortest route"
+        },
+        {
+          "id": "read15-w198",
+          "word": "the",
+          "start": 80,
+          "end": 83,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w199",
+          "word": "change",
+          "start": 84,
+          "end": 90,
+          "lemma": "change",
+          "pos": "名詞",
+          "meaning": "變動",
+          "sense": "change.名詞.02"
+        },
+        {
+          "id": "read15-w200",
+          "word": "could",
+          "start": 91,
+          "end": 96,
+          "lemma": "could",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "could.助動詞.02"
+        },
+        {
+          "id": "read15-w201",
+          "word": "have",
+          "start": 97,
+          "end": 101,
+          "lemma": "have",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "have.動詞.02"
+        },
+        {
+          "id": "read15-w202",
+          "word": "unintended",
+          "start": 102,
+          "end": 112,
+          "lemma": "unintended",
+          "pos": "形容詞",
+          "meaning": "非預期的",
+          "sense": "unintended.形容詞.02"
+        },
+        {
+          "id": "read15-w203",
+          "word": "consequences",
+          "start": 113,
+          "end": 125,
+          "lemma": "consequence",
+          "pos": "名詞",
+          "meaning": "後果",
+          "sense": "consequence.名詞.02"
+        },
+        {
+          "id": "read15-f204",
+          "word": "unintended consequences",
+          "start": 102,
+          "end": 125,
+          "lemma": "unintended consequences",
+          "pos": "片語",
+          "meaning": "非預期後果",
+          "sense": "phrase:unintended consequences"
+        },
+        {
+          "id": "read15-w205",
+          "word": "players",
+          "start": 127,
+          "end": 134,
+          "lemma": "player",
+          "pos": "名詞",
+          "meaning": "玩家",
+          "sense": "player.名詞.02"
+        },
+        {
+          "id": "read15-w206",
+          "word": "who",
+          "start": 135,
+          "end": 138,
+          "lemma": "who",
+          "pos": "代名詞",
+          "meaning": "誰",
+          "sense": "who.代名詞.02"
+        },
+        {
+          "id": "read15-w207",
+          "word": "once",
+          "start": 139,
+          "end": 143,
+          "lemma": "once",
+          "pos": "副詞",
+          "meaning": "一次",
+          "sense": "once.副詞.02"
+        },
+        {
+          "id": "read15-w208",
+          "word": "stopped",
+          "start": 144,
+          "end": 151,
+          "lemma": "stop",
+          "pos": "動詞",
+          "meaning": "停止",
+          "sense": "stop.動詞.02"
+        },
+        {
+          "id": "read15-w209",
+          "word": "to",
+          "start": 152,
+          "end": 154,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read15-w210",
+          "word": "explore",
+          "start": 155,
+          "end": 162,
+          "lemma": "explore",
+          "pos": "動詞",
+          "meaning": "探索",
+          "sense": "explore.動詞.02"
+        },
+        {
+          "id": "read15-w211",
+          "word": "may",
+          "start": 163,
+          "end": 166,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read15-w212",
+          "word": "feel",
+          "start": 167,
+          "end": 171,
+          "lemma": "feel",
+          "pos": "動詞",
+          "meaning": "讓人覺得",
+          "sense": "feel.動詞.讓人覺得"
+        },
+        {
+          "id": "read15-w213",
+          "word": "that",
+          "start": 172,
+          "end": 176,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read15-w214",
+          "word": "every",
+          "start": 177,
+          "end": 182,
+          "lemma": "every",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "every.限定詞.02"
+        },
+        {
+          "id": "read15-w215",
+          "word": "detour",
+          "start": 183,
+          "end": 189,
+          "lemma": "detour",
+          "pos": "名詞",
+          "meaning": "繞路",
+          "sense": "detour.名詞.02"
+        },
+        {
+          "id": "read15-w216",
+          "word": "costs",
+          "start": 190,
+          "end": 195,
+          "lemma": "cost",
+          "pos": "動詞",
+          "meaning": "使付出代價",
+          "sense": "cost.動詞.使付出代價"
+        },
+        {
+          "id": "read15-w217",
+          "word": "them",
+          "start": 196,
+          "end": 200,
+          "lemma": "them",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "them.代名詞.02"
+        },
+        {
+          "id": "read15-w218",
+          "word": "money",
+          "start": 201,
+          "end": 206,
+          "lemma": "money",
+          "pos": "名詞",
+          "meaning": "錢",
+          "sense": "money.名詞.01"
+        },
+        {
+          "id": "read15-w219",
+          "word": "if",
+          "start": 208,
+          "end": 210,
+          "lemma": "if",
+          "pos": "連接詞",
+          "meaning": "如果",
+          "sense": "if.連接詞.02"
+        },
+        {
+          "id": "read15-w220",
+          "word": "every",
+          "start": 211,
+          "end": 216,
+          "lemma": "every",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "every.限定詞.02"
+        },
+        {
+          "id": "read15-w221",
+          "word": "upgrade",
+          "start": 217,
+          "end": 224,
+          "lemma": "upgrade",
+          "pos": "名詞",
+          "meaning": "升級",
+          "sense": "upgrade.名詞.02"
+        },
+        {
+          "id": "read15-w222",
+          "word": "depends",
+          "start": 225,
+          "end": 232,
+          "lemma": "depend",
+          "pos": "動詞",
+          "meaning": "取決於",
+          "sense": "depend.動詞.02"
+        },
+        {
+          "id": "read15-w223",
+          "word": "on",
+          "start": 233,
+          "end": 235,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read15-w224",
+          "word": "that",
+          "start": 236,
+          "end": 240,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read15-w225",
+          "word": "bonus",
+          "start": 241,
+          "end": 246,
+          "lemma": "bonus",
+          "pos": "名詞",
+          "meaning": "額外獎金",
+          "sense": "bonus.名詞.02"
+        },
+        {
+          "id": "read15-w226",
+          "word": "a",
+          "start": 248,
+          "end": 249,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w227",
+          "word": "choice",
+          "start": 250,
+          "end": 256,
+          "lemma": "choice",
+          "pos": "名詞",
+          "meaning": "選擇",
+          "sense": "choice.名詞.02"
+        },
+        {
+          "id": "read15-w228",
+          "word": "that",
+          "start": 257,
+          "end": 261,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read15-w229",
+          "word": "once",
+          "start": 262,
+          "end": 266,
+          "lemma": "once",
+          "pos": "副詞",
+          "meaning": "一次",
+          "sense": "once.副詞.02"
+        },
+        {
+          "id": "read15-w230",
+          "word": "felt",
+          "start": 267,
+          "end": 271,
+          "lemma": "feel",
+          "pos": "動詞",
+          "meaning": "感覺",
+          "sense": "feel.動詞.02"
+        },
+        {
+          "id": "read15-w231",
+          "word": "interesting",
+          "start": 272,
+          "end": 283,
+          "lemma": "interesting",
+          "pos": "形容詞",
+          "meaning": "有趣的",
+          "sense": "interesting.形容詞.02"
+        },
+        {
+          "id": "read15-w232",
+          "word": "may",
+          "start": 284,
+          "end": 287,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read15-w233",
+          "word": "become",
+          "start": 288,
+          "end": 294,
+          "lemma": "become",
+          "pos": "動詞",
+          "meaning": "變成",
+          "sense": "become.動詞.02"
+        },
+        {
+          "id": "read15-w234",
+          "word": "an",
+          "start": 295,
+          "end": 297,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read15-w235",
+          "word": "obligation",
+          "start": 298,
+          "end": 308,
+          "lemma": "obligation",
+          "pos": "名詞",
+          "meaning": "不得不做的事",
+          "sense": "obligation.名詞.02"
+        },
+        {
+          "id": "read15-f236",
+          "word": "depends on",
+          "start": 225,
+          "end": 235,
+          "lemma": "depend on",
+          "pos": "片語",
+          "meaning": "取決於",
+          "sense": "phrase:depend on"
+        },
+        {
+          "id": "read15-w237",
+          "word": "the",
+          "start": 310,
+          "end": 313,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w238",
+          "word": "team",
+          "start": 314,
+          "end": 318,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read15-w239",
+          "word": "must",
+          "start": 319,
+          "end": 323,
+          "lemma": "must",
+          "pos": "助動詞",
+          "meaning": "必須",
+          "sense": "must.助動詞.02"
+        },
+        {
+          "id": "read15-w240",
+          "word": "decide",
+          "start": 324,
+          "end": 330,
+          "lemma": "decide",
+          "pos": "動詞",
+          "meaning": "決定",
+          "sense": "decide.動詞.02"
+        },
+        {
+          "id": "read15-w241",
+          "word": "how",
+          "start": 331,
+          "end": 334,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read15-w242",
+          "word": "to",
+          "start": 335,
+          "end": 337,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read15-w243",
+          "word": "allocate",
+          "start": 338,
+          "end": 346,
+          "lemma": "allocate",
+          "pos": "動詞",
+          "meaning": "分配",
+          "sense": "allocate.動詞.02"
+        },
+        {
+          "id": "read15-w244",
+          "word": "rewards",
+          "start": 347,
+          "end": 354,
+          "lemma": "reward",
+          "pos": "名詞",
+          "meaning": "獎勵",
+          "sense": "reward.名詞.02"
+        },
+        {
+          "id": "read15-w245",
+          "word": "without",
+          "start": 355,
+          "end": 362,
+          "lemma": "without",
+          "pos": "介系詞",
+          "meaning": "沒有",
+          "sense": "without.介系詞.02"
+        },
+        {
+          "id": "read15-w246",
+          "word": "making",
+          "start": 363,
+          "end": 369,
+          "lemma": "make",
+          "pos": "動詞",
+          "meaning": "造成",
+          "sense": "make.動詞.02"
+        },
+        {
+          "id": "read15-w247",
+          "word": "a",
+          "start": 370,
+          "end": 371,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w248",
+          "word": "longer",
+          "start": 372,
+          "end": 378,
+          "lemma": "long",
+          "pos": "形容詞",
+          "meaning": "長的",
+          "sense": "long.形容詞.02"
+        },
+        {
+          "id": "read15-w249",
+          "word": "more",
+          "start": 380,
+          "end": 384,
+          "lemma": "more",
+          "pos": "副詞",
+          "meaning": "更多",
+          "sense": "more.副詞.02"
+        },
+        {
+          "id": "read15-w250",
+          "word": "demanding",
+          "start": 385,
+          "end": 394,
+          "lemma": "demanding",
+          "pos": "形容詞",
+          "meaning": "具挑戰性的",
+          "sense": "demanding.形容詞.02"
+        },
+        {
+          "id": "read15-w251",
+          "word": "route",
+          "start": 395,
+          "end": 400,
+          "lemma": "route",
+          "pos": "名詞",
+          "meaning": "路線",
+          "sense": "route.名詞.02"
+        },
+        {
+          "id": "read15-w252",
+          "word": "feel",
+          "start": 401,
+          "end": 405,
+          "lemma": "feel",
+          "pos": "動詞",
+          "meaning": "讓人覺得",
+          "sense": "feel.動詞.讓人覺得"
+        },
+        {
+          "id": "read15-w253",
+          "word": "like",
+          "start": 406,
+          "end": 410,
+          "lemma": "like",
+          "pos": "介系詞",
+          "meaning": "像",
+          "sense": "like.介系詞.02"
+        },
+        {
+          "id": "read15-w254",
+          "word": "a",
+          "start": 411,
+          "end": 412,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w255",
+          "word": "poor",
+          "start": 413,
+          "end": 417,
+          "lemma": "poor",
+          "pos": "形容詞",
+          "meaning": "不佳的",
+          "sense": "poor.形容詞.02"
+        },
+        {
+          "id": "read15-w256",
+          "word": "use",
+          "start": 418,
+          "end": 421,
+          "lemma": "use",
+          "pos": "名詞",
+          "meaning": "運用",
+          "sense": "use.名詞.02"
+        },
+        {
+          "id": "read15-w257",
+          "word": "of",
+          "start": 422,
+          "end": 424,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read15-w258",
+          "word": "time",
+          "start": 425,
+          "end": 429,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read15-w259",
+          "word": "that",
+          "start": 431,
+          "end": 435,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read15-w260",
+          "word": "decision",
+          "start": 436,
+          "end": 444,
+          "lemma": "decision",
+          "pos": "名詞",
+          "meaning": "決定",
+          "sense": "decision.名詞.02"
+        },
+        {
+          "id": "read15-w261",
+          "word": "involves",
+          "start": 445,
+          "end": 453,
+          "lemma": "involve",
+          "pos": "動詞",
+          "meaning": "涉及",
+          "sense": "involve.動詞.02"
+        },
+        {
+          "id": "read15-w262",
+          "word": "a",
+          "start": 454,
+          "end": 455,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w263",
+          "word": "trade-off",
+          "start": 456,
+          "end": 465,
+          "lemma": "trade-off",
+          "pos": "名詞",
+          "meaning": "取捨",
+          "sense": "trade-off.名詞.02"
+        },
+        {
+          "id": "read15-w264",
+          "word": "between",
+          "start": 466,
+          "end": 473,
+          "lemma": "between",
+          "pos": "介系詞",
+          "meaning": "在…之間",
+          "sense": "between.介系詞.02"
+        },
+        {
+          "id": "read15-w265",
+          "word": "clear",
+          "start": 474,
+          "end": 479,
+          "lemma": "clear",
+          "pos": "形容詞",
+          "meaning": "明確的",
+          "sense": "clear.形容詞.02"
+        },
+        {
+          "id": "read15-w266",
+          "word": "direction",
+          "start": 480,
+          "end": 489,
+          "lemma": "direction",
+          "pos": "名詞",
+          "meaning": "指引",
+          "sense": "direction.名詞.指引"
+        },
+        {
+          "id": "read15-w267",
+          "word": "and",
+          "start": 490,
+          "end": 493,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read15-w268",
+          "word": "freedom",
+          "start": 494,
+          "end": 501,
+          "lemma": "freedom",
+          "pos": "名詞",
+          "meaning": "自由",
+          "sense": "freedom.名詞.02"
+        },
+        {
+          "id": "read15-w269",
+          "word": "to",
+          "start": 502,
+          "end": 504,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read15-w270",
+          "word": "explore",
+          "start": 505,
+          "end": 512,
+          "lemma": "explore",
+          "pos": "動詞",
+          "meaning": "探索",
+          "sense": "explore.動詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read15-s15",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 79,
+          "text": "Now imagine that the designer adds a large bonus for taking the shortest route.",
+          "translation": "現在想像設計師為最短航線加上高額獎金。",
+          "occurrenceIds": [
+            "read15-w183",
+            "read15-w184",
+            "read15-w185",
+            "read15-w186",
+            "read15-w187",
+            "read15-w188",
+            "read15-w189",
+            "read15-w190",
+            "read15-w191",
+            "read15-w192",
+            "read15-w193",
+            "read15-w194",
+            "read15-w195",
+            "read15-w196",
+            "read15-f197"
+          ]
+        },
+        {
+          "id": "read15-s16",
+          "paragraphId": "p4",
+          "start": 80,
+          "end": 126,
+          "text": "The change could have unintended consequences.",
+          "translation": "這項改動可能帶來非預期後果。",
+          "occurrenceIds": [
+            "read15-w198",
+            "read15-w199",
+            "read15-w200",
+            "read15-w201",
+            "read15-w202",
+            "read15-w203",
+            "read15-f204"
+          ]
+        },
+        {
+          "id": "read15-s17",
+          "paragraphId": "p4",
+          "start": 127,
+          "end": 207,
+          "text": "Players who once stopped to explore may feel that every detour costs them money.",
+          "translation": "原本會停下來探索的玩家，可能開始覺得每次繞路都在損失金錢。",
+          "occurrenceIds": [
+            "read15-w205",
+            "read15-w206",
+            "read15-w207",
+            "read15-w208",
+            "read15-w209",
+            "read15-w210",
+            "read15-w211",
+            "read15-w212",
+            "read15-w213",
+            "read15-w214",
+            "read15-w215",
+            "read15-w216",
+            "read15-w217",
+            "read15-w218"
+          ]
+        },
+        {
+          "id": "read15-s18",
+          "paragraphId": "p4",
+          "start": 208,
+          "end": 309,
+          "text": "If every upgrade depends on that bonus, a choice that once felt interesting may become an obligation.",
+          "translation": "如果每次升級都得靠這筆獎金，原本有趣的選擇就可能變成不得不做的事。",
+          "occurrenceIds": [
+            "read15-w219",
+            "read15-w220",
+            "read15-w221",
+            "read15-w222",
+            "read15-w223",
+            "read15-w224",
+            "read15-w225",
+            "read15-w226",
+            "read15-w227",
+            "read15-w228",
+            "read15-w229",
+            "read15-w230",
+            "read15-w231",
+            "read15-w232",
+            "read15-w233",
+            "read15-w234",
+            "read15-w235",
+            "read15-f236"
+          ]
+        },
+        {
+          "id": "read15-s19",
+          "paragraphId": "p4",
+          "start": 310,
+          "end": 430,
+          "text": "The team must decide how to allocate rewards without making a longer, more demanding route feel like a poor use of time.",
+          "translation": "團隊得思考如何分配獎勵，才不會讓玩家覺得選擇較長、更具挑戰性的航線是在浪費時間。",
+          "occurrenceIds": [
+            "read15-w237",
+            "read15-w238",
+            "read15-w239",
+            "read15-w240",
+            "read15-w241",
+            "read15-w242",
+            "read15-w243",
+            "read15-w244",
+            "read15-w245",
+            "read15-w246",
+            "read15-w247",
+            "read15-w248",
+            "read15-w249",
+            "read15-w250",
+            "read15-w251",
+            "read15-w252",
+            "read15-w253",
+            "read15-w254",
+            "read15-w255",
+            "read15-w256",
+            "read15-w257",
+            "read15-w258"
+          ]
+        },
+        {
+          "id": "read15-s20",
+          "paragraphId": "p4",
+          "start": 431,
+          "end": 513,
+          "text": "That decision involves a trade-off between clear direction and freedom to explore.",
+          "translation": "這項決定需要在明確指引與自由探索之間取捨。",
+          "occurrenceIds": [
+            "read15-w259",
+            "read15-w260",
+            "read15-w261",
+            "read15-w262",
+            "read15-w263",
+            "read15-w264",
+            "read15-w265",
+            "read15-w266",
+            "read15-w267",
+            "read15-w268",
+            "read15-w269",
+            "read15-w270"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "How could the team tell whether the new design improved engagement? Counting trips would be a start, but two players could complete the same number for very different reasons. To understand their motivation, the designer could watch which routes they choose after they have earned enough coins for the final upgrade.",
+      "occurrences": [
+        {
+          "id": "read15-w271",
+          "word": "how",
+          "start": 0,
+          "end": 3,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read15-w272",
+          "word": "could",
+          "start": 4,
+          "end": 9,
+          "lemma": "could",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "could.助動詞.02"
+        },
+        {
+          "id": "read15-w273",
+          "word": "the",
+          "start": 10,
+          "end": 13,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w274",
+          "word": "team",
+          "start": 14,
+          "end": 18,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read15-w275",
+          "word": "tell",
+          "start": 19,
+          "end": 23,
+          "lemma": "tell",
+          "pos": "動詞",
+          "meaning": "判斷",
+          "sense": "tell.動詞.判斷"
+        },
+        {
+          "id": "read15-w276",
+          "word": "whether",
+          "start": 24,
+          "end": 31,
+          "lemma": "whether",
+          "pos": "連接詞",
+          "meaning": "是否",
+          "sense": "whether.連接詞.02"
+        },
+        {
+          "id": "read15-w277",
+          "word": "the",
+          "start": 32,
+          "end": 35,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w278",
+          "word": "new",
+          "start": 36,
+          "end": 39,
+          "lemma": "new",
+          "pos": "形容詞",
+          "meaning": "新的",
+          "sense": "new.形容詞.02"
+        },
+        {
+          "id": "read15-w279",
+          "word": "design",
+          "start": 40,
+          "end": 46,
+          "lemma": "design",
+          "pos": "名詞",
+          "meaning": "設計",
+          "sense": "design.名詞.02"
+        },
+        {
+          "id": "read15-w280",
+          "word": "improved",
+          "start": 47,
+          "end": 55,
+          "lemma": "improve",
+          "pos": "動詞",
+          "meaning": "改善",
+          "sense": "improve.動詞.02"
+        },
+        {
+          "id": "read15-w281",
+          "word": "engagement",
+          "start": 56,
+          "end": 66,
+          "lemma": "engagement",
+          "pos": "名詞",
+          "meaning": "投入程度",
+          "sense": "engagement.名詞.02"
+        },
+        {
+          "id": "read15-w282",
+          "word": "counting",
+          "start": 68,
+          "end": 76,
+          "lemma": "count",
+          "pos": "動詞",
+          "meaning": "計數",
+          "sense": "count.動詞.計數"
+        },
+        {
+          "id": "read15-w283",
+          "word": "trips",
+          "start": 77,
+          "end": 82,
+          "lemma": "trip",
+          "pos": "名詞",
+          "meaning": "行程",
+          "sense": "trip.名詞.02"
+        },
+        {
+          "id": "read15-w284",
+          "word": "would",
+          "start": 83,
+          "end": 88,
+          "lemma": "would",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "would.助動詞.02"
+        },
+        {
+          "id": "read15-w285",
+          "word": "be",
+          "start": 89,
+          "end": 91,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read15-w286",
+          "word": "a",
+          "start": 92,
+          "end": 93,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read15-w287",
+          "word": "start",
+          "start": 94,
+          "end": 99,
+          "lemma": "start",
+          "pos": "名詞",
+          "meaning": "起點",
+          "sense": "start.名詞.起點"
+        },
+        {
+          "id": "read15-w288",
+          "word": "but",
+          "start": 101,
+          "end": 104,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read15-w289",
+          "word": "two",
+          "start": 105,
+          "end": 108,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read15-w290",
+          "word": "players",
+          "start": 109,
+          "end": 116,
+          "lemma": "player",
+          "pos": "名詞",
+          "meaning": "玩家",
+          "sense": "player.名詞.02"
+        },
+        {
+          "id": "read15-w291",
+          "word": "could",
+          "start": 117,
+          "end": 122,
+          "lemma": "could",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "could.助動詞.02"
+        },
+        {
+          "id": "read15-w292",
+          "word": "complete",
+          "start": 123,
+          "end": 131,
+          "lemma": "complete",
+          "pos": "動詞",
+          "meaning": "完成",
+          "sense": "complete.動詞.02"
+        },
+        {
+          "id": "read15-w293",
+          "word": "the",
+          "start": 132,
+          "end": 135,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w294",
+          "word": "same",
+          "start": 136,
+          "end": 140,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read15-w295",
+          "word": "number",
+          "start": 141,
+          "end": 147,
+          "lemma": "number",
+          "pos": "名詞",
+          "meaning": "數字",
+          "sense": "number.名詞.02"
+        },
+        {
+          "id": "read15-w296",
+          "word": "for",
+          "start": 148,
+          "end": 151,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read15-w297",
+          "word": "very",
+          "start": 152,
+          "end": 156,
+          "lemma": "very",
+          "pos": "副詞",
+          "meaning": "很",
+          "sense": "very.副詞.02"
+        },
+        {
+          "id": "read15-w298",
+          "word": "different",
+          "start": 157,
+          "end": 166,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read15-w299",
+          "word": "reasons",
+          "start": 167,
+          "end": 174,
+          "lemma": "reason",
+          "pos": "名詞",
+          "meaning": "原因",
+          "sense": "reason.名詞.02"
+        },
+        {
+          "id": "read15-w300",
+          "word": "to",
+          "start": 176,
+          "end": 178,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read15-w301",
+          "word": "understand",
+          "start": 179,
+          "end": 189,
+          "lemma": "understand",
+          "pos": "動詞",
+          "meaning": "了解",
+          "sense": "understand.動詞.02"
+        },
+        {
+          "id": "read15-w302",
+          "word": "their",
+          "start": 190,
+          "end": 195,
+          "lemma": "their",
+          "pos": "限定詞",
+          "meaning": "他們的",
+          "sense": "their.限定詞.02"
+        },
+        {
+          "id": "read15-w303",
+          "word": "motivation",
+          "start": 196,
+          "end": 206,
+          "lemma": "motivation",
+          "pos": "名詞",
+          "meaning": "動機",
+          "sense": "motivation.名詞.02"
+        },
+        {
+          "id": "read15-w304",
+          "word": "the",
+          "start": 208,
+          "end": 211,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w305",
+          "word": "designer",
+          "start": 212,
+          "end": 220,
+          "lemma": "designer",
+          "pos": "名詞",
+          "meaning": "設計師",
+          "sense": "designer.名詞.02"
+        },
+        {
+          "id": "read15-w306",
+          "word": "could",
+          "start": 221,
+          "end": 226,
+          "lemma": "could",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "could.助動詞.02"
+        },
+        {
+          "id": "read15-w307",
+          "word": "watch",
+          "start": 227,
+          "end": 232,
+          "lemma": "watch",
+          "pos": "動詞",
+          "meaning": "觀察",
+          "sense": "watch.動詞.02"
+        },
+        {
+          "id": "read15-w308",
+          "word": "which",
+          "start": 233,
+          "end": 238,
+          "lemma": "which",
+          "pos": "代名詞",
+          "meaning": "哪一個；引導關係子句時指前述事物",
+          "sense": "which.代名詞.02"
+        },
+        {
+          "id": "read15-w309",
+          "word": "routes",
+          "start": 239,
+          "end": 245,
+          "lemma": "route",
+          "pos": "名詞",
+          "meaning": "路線",
+          "sense": "route.名詞.02"
+        },
+        {
+          "id": "read15-w310",
+          "word": "they",
+          "start": 246,
+          "end": 250,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read15-w311",
+          "word": "choose",
+          "start": 251,
+          "end": 257,
+          "lemma": "choose",
+          "pos": "動詞",
+          "meaning": "選擇",
+          "sense": "choose.動詞.02"
+        },
+        {
+          "id": "read15-w312",
+          "word": "after",
+          "start": 258,
+          "end": 263,
+          "lemma": "after",
+          "pos": "介系詞",
+          "meaning": "在…之後",
+          "sense": "after.介系詞.02"
+        },
+        {
+          "id": "read15-w313",
+          "word": "they",
+          "start": 264,
+          "end": 268,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read15-w314",
+          "word": "have",
+          "start": 269,
+          "end": 273,
+          "lemma": "have",
+          "pos": "助動詞",
+          "meaning": "表示已經",
+          "sense": "have.助動詞.perfect"
+        },
+        {
+          "id": "read15-w315",
+          "word": "earned",
+          "start": 274,
+          "end": 280,
+          "lemma": "earn",
+          "pos": "動詞",
+          "meaning": "賺得",
+          "sense": "earn.動詞.02"
+        },
+        {
+          "id": "read15-w316",
+          "word": "enough",
+          "start": 281,
+          "end": 287,
+          "lemma": "enough",
+          "pos": "限定詞",
+          "meaning": "足夠的",
+          "sense": "enough.限定詞.02"
+        },
+        {
+          "id": "read15-w317",
+          "word": "coins",
+          "start": 288,
+          "end": 293,
+          "lemma": "coin",
+          "pos": "名詞",
+          "meaning": "硬幣",
+          "sense": "coin.名詞.02"
+        },
+        {
+          "id": "read15-w318",
+          "word": "for",
+          "start": 294,
+          "end": 297,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read15-w319",
+          "word": "the",
+          "start": 298,
+          "end": 301,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read15-w320",
+          "word": "final",
+          "start": 302,
+          "end": 307,
+          "lemma": "final",
+          "pos": "形容詞",
+          "meaning": "最後的",
+          "sense": "final.形容詞.02"
+        },
+        {
+          "id": "read15-w321",
+          "word": "upgrade",
+          "start": 308,
+          "end": 315,
+          "lemma": "upgrade",
+          "pos": "名詞",
+          "meaning": "升級",
+          "sense": "upgrade.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read15-s21",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 67,
+          "text": "How could the team tell whether the new design improved engagement?",
+          "translation": "團隊要怎麼判斷新設計有沒有提升玩家的投入程度？",
+          "occurrenceIds": [
+            "read15-w271",
+            "read15-w272",
+            "read15-w273",
+            "read15-w274",
+            "read15-w275",
+            "read15-w276",
+            "read15-w277",
+            "read15-w278",
+            "read15-w279",
+            "read15-w280",
+            "read15-w281"
+          ]
+        },
+        {
+          "id": "read15-s22",
+          "paragraphId": "p5",
+          "start": 68,
+          "end": 175,
+          "text": "Counting trips would be a start, but two players could complete the same number for very different reasons.",
+          "translation": "可以先統計航行次數，但兩位玩家跑了同樣多趟，原因卻可能大不相同。",
+          "occurrenceIds": [
+            "read15-w282",
+            "read15-w283",
+            "read15-w284",
+            "read15-w285",
+            "read15-w286",
+            "read15-w287",
+            "read15-w288",
+            "read15-w289",
+            "read15-w290",
+            "read15-w291",
+            "read15-w292",
+            "read15-w293",
+            "read15-w294",
+            "read15-w295",
+            "read15-w296",
+            "read15-w297",
+            "read15-w298",
+            "read15-w299"
+          ]
+        },
+        {
+          "id": "read15-s23",
+          "paragraphId": "p5",
+          "start": 176,
+          "end": 316,
+          "text": "To understand their motivation, the designer could watch which routes they choose after they have earned enough coins for the final upgrade.",
+          "translation": "為了了解玩家的動機，設計師可以觀察他們存夠最後一次升級需要的硬幣後，還會選擇哪些航線。",
+          "occurrenceIds": [
+            "read15-w300",
+            "read15-w301",
+            "read15-w302",
+            "read15-w303",
+            "read15-w304",
+            "read15-w305",
+            "read15-w306",
+            "read15-w307",
+            "read15-w308",
+            "read15-w309",
+            "read15-w310",
+            "read15-w311",
+            "read15-w312",
+            "read15-w313",
+            "read15-w314",
+            "read15-w315",
+            "read15-w316",
+            "read15-w317",
+            "read15-w318",
+            "read15-w319",
+            "read15-w320",
+            "read15-w321"
+          ]
+        }
+      ]
+    }
+  ]
+}

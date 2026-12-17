@@ -1,0 +1,2843 @@
+{
+  "schemaVersion": 2,
+  "id": "read01",
+  "revision": 1,
+  "title": "Why Inventory Records Do Not Match Reality",
+  "titleZh": "為什麼系統庫存和實際庫存對不上？",
+  "category": "職場",
+  "collection": "工作專業英文",
+  "level": "A2",
+  "wordCount": 222,
+  "estimatedMinutes": 3,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "Count, adjust, and reclassify inventory - Business Central | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-count-adjust-reclassify"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "At closing time, a store has twelve blue bags on the shelf. The inventory record shows twenty. Eight bags are missing, or so it seems. The manager asks the team to count again before they adjust the quantity.",
+      "occurrences": [
+        {
+          "id": "read01-w1",
+          "word": "at",
+          "start": 0,
+          "end": 2,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read01-w2",
+          "word": "closing",
+          "start": 3,
+          "end": 10,
+          "lemma": "closing",
+          "pos": "名詞",
+          "meaning": "打烊",
+          "sense": "closing.名詞.02"
+        },
+        {
+          "id": "read01-w3",
+          "word": "time",
+          "start": 11,
+          "end": 15,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read01-w4",
+          "word": "a",
+          "start": 17,
+          "end": 18,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read01-w5",
+          "word": "store",
+          "start": 19,
+          "end": 24,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read01-w6",
+          "word": "has",
+          "start": 25,
+          "end": 28,
+          "lemma": "have",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "have.動詞.02"
+        },
+        {
+          "id": "read01-w7",
+          "word": "twelve",
+          "start": 29,
+          "end": 35,
+          "lemma": "twelve",
+          "pos": "數詞",
+          "meaning": "十二",
+          "sense": "twelve.數詞.02"
+        },
+        {
+          "id": "read01-w8",
+          "word": "blue",
+          "start": 36,
+          "end": 40,
+          "lemma": "blue",
+          "pos": "形容詞",
+          "meaning": "藍色的",
+          "sense": "blue.形容詞.02"
+        },
+        {
+          "id": "read01-w9",
+          "word": "bags",
+          "start": 41,
+          "end": 45,
+          "lemma": "bag",
+          "pos": "名詞",
+          "meaning": "提袋",
+          "sense": "bag.名詞.02"
+        },
+        {
+          "id": "read01-w10",
+          "word": "on",
+          "start": 46,
+          "end": 48,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read01-w11",
+          "word": "the",
+          "start": 49,
+          "end": 52,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w12",
+          "word": "shelf",
+          "start": 53,
+          "end": 58,
+          "lemma": "shelf",
+          "pos": "名詞",
+          "meaning": "貨架",
+          "sense": "shelf.名詞.02"
+        },
+        {
+          "id": "read01-f13",
+          "word": "closing time",
+          "start": 3,
+          "end": 15,
+          "lemma": "closing time",
+          "pos": "片語",
+          "meaning": "打烊時間",
+          "sense": "phrase:closing time"
+        },
+        {
+          "id": "read01-f14",
+          "word": "on the shelf",
+          "start": 46,
+          "end": 58,
+          "lemma": "on the shelf",
+          "pos": "片語",
+          "meaning": "在架上",
+          "sense": "phrase:on the shelf"
+        },
+        {
+          "id": "read01-w15",
+          "word": "the",
+          "start": 60,
+          "end": 63,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w16",
+          "word": "inventory",
+          "start": 64,
+          "end": 73,
+          "lemma": "inventory",
+          "pos": "名詞",
+          "meaning": "庫存",
+          "sense": "inventory.名詞.02"
+        },
+        {
+          "id": "read01-w17",
+          "word": "record",
+          "start": 74,
+          "end": 80,
+          "lemma": "record",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "record.名詞.紀錄"
+        },
+        {
+          "id": "read01-w18",
+          "word": "shows",
+          "start": 81,
+          "end": 86,
+          "lemma": "show",
+          "pos": "動詞",
+          "meaning": "顯示",
+          "sense": "show.動詞.顯示"
+        },
+        {
+          "id": "read01-w19",
+          "word": "twenty",
+          "start": 87,
+          "end": 93,
+          "lemma": "twenty",
+          "pos": "數詞",
+          "meaning": "二十",
+          "sense": "twenty.數詞.02"
+        },
+        {
+          "id": "read01-f20",
+          "word": "inventory record",
+          "start": 64,
+          "end": 80,
+          "lemma": "inventory record",
+          "pos": "片語",
+          "meaning": "庫存紀錄",
+          "sense": "phrase:inventory record"
+        },
+        {
+          "id": "read01-w21",
+          "word": "eight",
+          "start": 95,
+          "end": 100,
+          "lemma": "eight",
+          "pos": "數詞",
+          "meaning": "八",
+          "sense": "eight.數詞.02"
+        },
+        {
+          "id": "read01-w22",
+          "word": "bags",
+          "start": 101,
+          "end": 105,
+          "lemma": "bag",
+          "pos": "名詞",
+          "meaning": "提袋",
+          "sense": "bag.名詞.02"
+        },
+        {
+          "id": "read01-w23",
+          "word": "are",
+          "start": 106,
+          "end": 109,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read01-w24",
+          "word": "missing",
+          "start": 110,
+          "end": 117,
+          "lemma": "miss",
+          "pos": "形容詞",
+          "meaning": "短少的",
+          "sense": "miss.形容詞.短少的"
+        },
+        {
+          "id": "read01-w25",
+          "word": "or",
+          "start": 119,
+          "end": 121,
+          "lemma": "or",
+          "pos": "連接詞",
+          "meaning": "或",
+          "sense": "or.連接詞.02"
+        },
+        {
+          "id": "read01-w26",
+          "word": "so",
+          "start": 122,
+          "end": 124,
+          "lemma": "so",
+          "pos": "連接詞",
+          "meaning": "所以",
+          "sense": "so.連接詞.02"
+        },
+        {
+          "id": "read01-w27",
+          "word": "it",
+          "start": 125,
+          "end": 127,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read01-w28",
+          "word": "seems",
+          "start": 128,
+          "end": 133,
+          "lemma": "seem",
+          "pos": "動詞",
+          "meaning": "似乎",
+          "sense": "seem.動詞.02"
+        },
+        {
+          "id": "read01-w29",
+          "word": "the",
+          "start": 135,
+          "end": 138,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w30",
+          "word": "manager",
+          "start": 139,
+          "end": 146,
+          "lemma": "manager",
+          "pos": "名詞",
+          "meaning": "店長",
+          "sense": "manager.名詞.店長"
+        },
+        {
+          "id": "read01-w31",
+          "word": "asks",
+          "start": 147,
+          "end": 151,
+          "lemma": "ask",
+          "pos": "動詞",
+          "meaning": "請求",
+          "sense": "ask.動詞.請求"
+        },
+        {
+          "id": "read01-w32",
+          "word": "the",
+          "start": 152,
+          "end": 155,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w33",
+          "word": "team",
+          "start": 156,
+          "end": 160,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read01-w34",
+          "word": "to",
+          "start": 161,
+          "end": 163,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read01-w35",
+          "word": "count",
+          "start": 164,
+          "end": 169,
+          "lemma": "count",
+          "pos": "動詞",
+          "meaning": "盤點",
+          "sense": "count.動詞.盤點"
+        },
+        {
+          "id": "read01-w36",
+          "word": "again",
+          "start": 170,
+          "end": 175,
+          "lemma": "again",
+          "pos": "副詞",
+          "meaning": "再一次",
+          "sense": "again.副詞.02"
+        },
+        {
+          "id": "read01-w37",
+          "word": "before",
+          "start": 176,
+          "end": 182,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read01-w38",
+          "word": "they",
+          "start": 183,
+          "end": 187,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read01-w39",
+          "word": "adjust",
+          "start": 188,
+          "end": 194,
+          "lemma": "adjust",
+          "pos": "動詞",
+          "meaning": "調整",
+          "sense": "adjust.動詞.02"
+        },
+        {
+          "id": "read01-w40",
+          "word": "the",
+          "start": 195,
+          "end": 198,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w41",
+          "word": "quantity",
+          "start": 199,
+          "end": 207,
+          "lemma": "quantity",
+          "pos": "名詞",
+          "meaning": "數量",
+          "sense": "quantity.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read01-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 59,
+          "text": "At closing time, a store has twelve blue bags on the shelf.",
+          "translation": "打烊時，門市架上有十二個藍色提袋。",
+          "occurrenceIds": [
+            "read01-w1",
+            "read01-w2",
+            "read01-w3",
+            "read01-w4",
+            "read01-w5",
+            "read01-w6",
+            "read01-w7",
+            "read01-w8",
+            "read01-w9",
+            "read01-w10",
+            "read01-w11",
+            "read01-w12",
+            "read01-f13",
+            "read01-f14"
+          ]
+        },
+        {
+          "id": "read01-s2",
+          "paragraphId": "p1",
+          "start": 60,
+          "end": 94,
+          "text": "The inventory record shows twenty.",
+          "translation": "庫存紀錄卻顯示有二十個。",
+          "occurrenceIds": [
+            "read01-w15",
+            "read01-w16",
+            "read01-w17",
+            "read01-w18",
+            "read01-w19",
+            "read01-f20"
+          ]
+        },
+        {
+          "id": "read01-s3",
+          "paragraphId": "p1",
+          "start": 95,
+          "end": 134,
+          "text": "Eight bags are missing, or so it seems.",
+          "translation": "看來少了八個提袋，至少表面上是這樣。",
+          "occurrenceIds": [
+            "read01-w21",
+            "read01-w22",
+            "read01-w23",
+            "read01-w24",
+            "read01-w25",
+            "read01-w26",
+            "read01-w27",
+            "read01-w28"
+          ]
+        },
+        {
+          "id": "read01-s4",
+          "paragraphId": "p1",
+          "start": 135,
+          "end": 208,
+          "text": "The manager asks the team to count again before they adjust the quantity.",
+          "translation": "店長請同事在調整數量前再盤點一次。",
+          "occurrenceIds": [
+            "read01-w29",
+            "read01-w30",
+            "read01-w31",
+            "read01-w32",
+            "read01-w33",
+            "read01-w34",
+            "read01-w35",
+            "read01-w36",
+            "read01-w37",
+            "read01-w38",
+            "read01-w39",
+            "read01-w40",
+            "read01-w41"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "This time they also check the back room. Two bags are there, ready for a customer. The actual count is fourteen. To identify the right bags, they check the name on the customer order. Those two bags are still in the store, but they are not available for sale.",
+      "occurrences": [
+        {
+          "id": "read01-w42",
+          "word": "this",
+          "start": 0,
+          "end": 4,
+          "lemma": "this",
+          "pos": "限定詞",
+          "meaning": "這個",
+          "sense": "this.限定詞.02"
+        },
+        {
+          "id": "read01-w43",
+          "word": "time",
+          "start": 5,
+          "end": 9,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "次",
+          "sense": "time.名詞.次"
+        },
+        {
+          "id": "read01-w44",
+          "word": "they",
+          "start": 10,
+          "end": 14,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read01-w45",
+          "word": "also",
+          "start": 15,
+          "end": 19,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read01-w46",
+          "word": "check",
+          "start": 20,
+          "end": 25,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read01-w47",
+          "word": "the",
+          "start": 26,
+          "end": 29,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w48",
+          "word": "back",
+          "start": 30,
+          "end": 34,
+          "lemma": "back",
+          "pos": "形容詞",
+          "meaning": "後面的",
+          "sense": "back.形容詞.後面的"
+        },
+        {
+          "id": "read01-w49",
+          "word": "room",
+          "start": 35,
+          "end": 39,
+          "lemma": "room",
+          "pos": "名詞",
+          "meaning": "房間",
+          "sense": "room.名詞.02"
+        },
+        {
+          "id": "read01-w50",
+          "word": "two",
+          "start": 41,
+          "end": 44,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read01-w51",
+          "word": "bags",
+          "start": 45,
+          "end": 49,
+          "lemma": "bag",
+          "pos": "名詞",
+          "meaning": "提袋",
+          "sense": "bag.名詞.02"
+        },
+        {
+          "id": "read01-w52",
+          "word": "are",
+          "start": 50,
+          "end": 53,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read01-w53",
+          "word": "there",
+          "start": 54,
+          "end": 59,
+          "lemma": "there",
+          "pos": "副詞",
+          "meaning": "那裡",
+          "sense": "there.副詞.02"
+        },
+        {
+          "id": "read01-w54",
+          "word": "ready",
+          "start": 61,
+          "end": 66,
+          "lemma": "ready",
+          "pos": "形容詞",
+          "meaning": "準備好的",
+          "sense": "ready.形容詞.02"
+        },
+        {
+          "id": "read01-w55",
+          "word": "for",
+          "start": 67,
+          "end": 70,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read01-w56",
+          "word": "a",
+          "start": 71,
+          "end": 72,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read01-w57",
+          "word": "customer",
+          "start": 73,
+          "end": 81,
+          "lemma": "customer",
+          "pos": "名詞",
+          "meaning": "顧客",
+          "sense": "customer.名詞.02"
+        },
+        {
+          "id": "read01-w58",
+          "word": "the",
+          "start": 83,
+          "end": 86,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w59",
+          "word": "actual",
+          "start": 87,
+          "end": 93,
+          "lemma": "actual",
+          "pos": "形容詞",
+          "meaning": "實際的",
+          "sense": "actual.形容詞.02"
+        },
+        {
+          "id": "read01-w60",
+          "word": "count",
+          "start": 94,
+          "end": 99,
+          "lemma": "count",
+          "pos": "名詞",
+          "meaning": "盤點數量",
+          "sense": "count.名詞.盤點數量"
+        },
+        {
+          "id": "read01-w61",
+          "word": "is",
+          "start": 100,
+          "end": 102,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read01-w62",
+          "word": "fourteen",
+          "start": 103,
+          "end": 111,
+          "lemma": "fourteen",
+          "pos": "數詞",
+          "meaning": "十四",
+          "sense": "fourteen.數詞.02"
+        },
+        {
+          "id": "read01-w63",
+          "word": "to",
+          "start": 113,
+          "end": 115,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read01-w64",
+          "word": "identify",
+          "start": 116,
+          "end": 124,
+          "lemma": "identify",
+          "pos": "動詞",
+          "meaning": "辨識",
+          "sense": "identify.動詞.02"
+        },
+        {
+          "id": "read01-w65",
+          "word": "the",
+          "start": 125,
+          "end": 128,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w66",
+          "word": "right",
+          "start": 129,
+          "end": 134,
+          "lemma": "right",
+          "pos": "形容詞",
+          "meaning": "正確的",
+          "sense": "right.形容詞.02"
+        },
+        {
+          "id": "read01-w67",
+          "word": "bags",
+          "start": 135,
+          "end": 139,
+          "lemma": "bag",
+          "pos": "名詞",
+          "meaning": "提袋",
+          "sense": "bag.名詞.02"
+        },
+        {
+          "id": "read01-w68",
+          "word": "they",
+          "start": 141,
+          "end": 145,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read01-w69",
+          "word": "check",
+          "start": 146,
+          "end": 151,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read01-w70",
+          "word": "the",
+          "start": 152,
+          "end": 155,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w71",
+          "word": "name",
+          "start": 156,
+          "end": 160,
+          "lemma": "name",
+          "pos": "名詞",
+          "meaning": "姓名",
+          "sense": "name.名詞.02"
+        },
+        {
+          "id": "read01-w72",
+          "word": "on",
+          "start": 161,
+          "end": 163,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read01-w73",
+          "word": "the",
+          "start": 164,
+          "end": 167,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w74",
+          "word": "customer",
+          "start": 168,
+          "end": 176,
+          "lemma": "customer",
+          "pos": "名詞",
+          "meaning": "顧客",
+          "sense": "customer.名詞.02"
+        },
+        {
+          "id": "read01-w75",
+          "word": "order",
+          "start": 177,
+          "end": 182,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "訂單",
+          "sense": "order.名詞.訂單"
+        },
+        {
+          "id": "read01-w76",
+          "word": "those",
+          "start": 184,
+          "end": 189,
+          "lemma": "those",
+          "pos": "限定詞",
+          "meaning": "那些",
+          "sense": "those.限定詞.02"
+        },
+        {
+          "id": "read01-w77",
+          "word": "two",
+          "start": 190,
+          "end": 193,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read01-w78",
+          "word": "bags",
+          "start": 194,
+          "end": 198,
+          "lemma": "bag",
+          "pos": "名詞",
+          "meaning": "提袋",
+          "sense": "bag.名詞.02"
+        },
+        {
+          "id": "read01-w79",
+          "word": "are",
+          "start": 199,
+          "end": 202,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read01-w80",
+          "word": "still",
+          "start": 203,
+          "end": 208,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read01-w81",
+          "word": "in",
+          "start": 209,
+          "end": 211,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read01-w82",
+          "word": "the",
+          "start": 212,
+          "end": 215,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w83",
+          "word": "store",
+          "start": 216,
+          "end": 221,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read01-w84",
+          "word": "but",
+          "start": 223,
+          "end": 226,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read01-w85",
+          "word": "they",
+          "start": 227,
+          "end": 231,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read01-w86",
+          "word": "are",
+          "start": 232,
+          "end": 235,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read01-w87",
+          "word": "not",
+          "start": 236,
+          "end": 239,
+          "lemma": "not",
+          "pos": "副詞",
+          "meaning": "不",
+          "sense": "not.副詞.02"
+        },
+        {
+          "id": "read01-w88",
+          "word": "available",
+          "start": 240,
+          "end": 249,
+          "lemma": "available",
+          "pos": "形容詞",
+          "meaning": "可用的",
+          "sense": "available.形容詞.02"
+        },
+        {
+          "id": "read01-w89",
+          "word": "for",
+          "start": 250,
+          "end": 253,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read01-w90",
+          "word": "sale",
+          "start": 254,
+          "end": 258,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read01-f91",
+          "word": "available for sale",
+          "start": 240,
+          "end": 258,
+          "lemma": "available for sale",
+          "pos": "片語",
+          "meaning": "可供出售",
+          "sense": "phrase:available for sale"
+        },
+        {
+          "id": "read01-f92",
+          "word": "in the store",
+          "start": 209,
+          "end": 221,
+          "lemma": "in the store",
+          "pos": "片語",
+          "meaning": "在店內",
+          "sense": "phrase:in the store"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read01-s5",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 40,
+          "text": "This time they also check the back room.",
+          "translation": "這回他們也查了後面的儲藏室。",
+          "occurrenceIds": [
+            "read01-w42",
+            "read01-w43",
+            "read01-w44",
+            "read01-w45",
+            "read01-w46",
+            "read01-w47",
+            "read01-w48",
+            "read01-w49"
+          ]
+        },
+        {
+          "id": "read01-s6",
+          "paragraphId": "p2",
+          "start": 41,
+          "end": 82,
+          "text": "Two bags are there, ready for a customer.",
+          "translation": "那裡有兩個留給顧客的提袋。",
+          "occurrenceIds": [
+            "read01-w50",
+            "read01-w51",
+            "read01-w52",
+            "read01-w53",
+            "read01-w54",
+            "read01-w55",
+            "read01-w56",
+            "read01-w57"
+          ]
+        },
+        {
+          "id": "read01-s7",
+          "paragraphId": "p2",
+          "start": 83,
+          "end": 112,
+          "text": "The actual count is fourteen.",
+          "translation": "實際盤點數量是十四個。",
+          "occurrenceIds": [
+            "read01-w58",
+            "read01-w59",
+            "read01-w60",
+            "read01-w61",
+            "read01-w62"
+          ]
+        },
+        {
+          "id": "read01-s8",
+          "paragraphId": "p2",
+          "start": 113,
+          "end": 183,
+          "text": "To identify the right bags, they check the name on the customer order.",
+          "translation": "為了認出是哪兩個提袋，他們核對了顧客訂單上的姓名。",
+          "occurrenceIds": [
+            "read01-w63",
+            "read01-w64",
+            "read01-w65",
+            "read01-w66",
+            "read01-w67",
+            "read01-w68",
+            "read01-w69",
+            "read01-w70",
+            "read01-w71",
+            "read01-w72",
+            "read01-w73",
+            "read01-w74",
+            "read01-w75"
+          ]
+        },
+        {
+          "id": "read01-s9",
+          "paragraphId": "p2",
+          "start": 184,
+          "end": 259,
+          "text": "Those two bags are still in the store, but they are not available for sale.",
+          "translation": "那兩個提袋還在店裡，卻已經不能賣給別人。",
+          "occurrenceIds": [
+            "read01-w76",
+            "read01-w77",
+            "read01-w78",
+            "read01-w79",
+            "read01-w80",
+            "read01-w81",
+            "read01-w82",
+            "read01-w83",
+            "read01-w84",
+            "read01-w85",
+            "read01-w86",
+            "read01-w87",
+            "read01-w88",
+            "read01-w89",
+            "read01-w90",
+            "read01-f91",
+            "read01-f92"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Can the team account for the other six? They start with the last good count and check each delivery since that day. On Tuesday a worker received two bags but entered eight by mistake. That one entry explains the discrepancy. The team also checks sales and shipments to other stores. All those numbers match. The team checks the time on each record, too. A sale after the count belongs to the next period.",
+      "occurrences": [
+        {
+          "id": "read01-w93",
+          "word": "can",
+          "start": 0,
+          "end": 3,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read01-w94",
+          "word": "the",
+          "start": 4,
+          "end": 7,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w95",
+          "word": "team",
+          "start": 8,
+          "end": 12,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read01-w96",
+          "word": "account",
+          "start": 13,
+          "end": 20,
+          "lemma": "account",
+          "pos": "動詞",
+          "meaning": "解釋",
+          "sense": "account.動詞.解釋"
+        },
+        {
+          "id": "read01-w97",
+          "word": "for",
+          "start": 21,
+          "end": 24,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "與前詞連用表示解釋",
+          "sense": "for.介系詞.與前詞連用表示解釋"
+        },
+        {
+          "id": "read01-w98",
+          "word": "the",
+          "start": 25,
+          "end": 28,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w99",
+          "word": "other",
+          "start": 29,
+          "end": 34,
+          "lemma": "other",
+          "pos": "形容詞",
+          "meaning": "其他的",
+          "sense": "other.形容詞.02"
+        },
+        {
+          "id": "read01-w100",
+          "word": "six",
+          "start": 35,
+          "end": 38,
+          "lemma": "six",
+          "pos": "數詞",
+          "meaning": "六",
+          "sense": "six.數詞.02"
+        },
+        {
+          "id": "read01-f101",
+          "word": "account for",
+          "start": 13,
+          "end": 24,
+          "lemma": "account for",
+          "pos": "片語",
+          "meaning": "解釋…的原因",
+          "sense": "phrase:account for"
+        },
+        {
+          "id": "read01-w102",
+          "word": "they",
+          "start": 40,
+          "end": 44,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read01-w103",
+          "word": "start",
+          "start": 45,
+          "end": 50,
+          "lemma": "start",
+          "pos": "動詞",
+          "meaning": "開始",
+          "sense": "start.動詞.02"
+        },
+        {
+          "id": "read01-w104",
+          "word": "with",
+          "start": 51,
+          "end": 55,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read01-w105",
+          "word": "the",
+          "start": 56,
+          "end": 59,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w106",
+          "word": "last",
+          "start": 60,
+          "end": 64,
+          "lemma": "last",
+          "pos": "形容詞",
+          "meaning": "最後的",
+          "sense": "last.形容詞.02"
+        },
+        {
+          "id": "read01-w107",
+          "word": "good",
+          "start": 65,
+          "end": 69,
+          "lemma": "good",
+          "pos": "形容詞",
+          "meaning": "正確的",
+          "sense": "good.形容詞.02"
+        },
+        {
+          "id": "read01-w108",
+          "word": "count",
+          "start": 70,
+          "end": 75,
+          "lemma": "count",
+          "pos": "名詞",
+          "meaning": "盤點數量",
+          "sense": "count.名詞.盤點數量"
+        },
+        {
+          "id": "read01-w109",
+          "word": "and",
+          "start": 76,
+          "end": 79,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read01-w110",
+          "word": "check",
+          "start": 80,
+          "end": 85,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read01-w111",
+          "word": "each",
+          "start": 86,
+          "end": 90,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read01-w112",
+          "word": "delivery",
+          "start": 91,
+          "end": 99,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read01-w113",
+          "word": "since",
+          "start": 100,
+          "end": 105,
+          "lemma": "since",
+          "pos": "連接詞",
+          "meaning": "自從",
+          "sense": "since.連接詞.02"
+        },
+        {
+          "id": "read01-w114",
+          "word": "that",
+          "start": 106,
+          "end": 110,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read01-w115",
+          "word": "day",
+          "start": 111,
+          "end": 114,
+          "lemma": "day",
+          "pos": "名詞",
+          "meaning": "天",
+          "sense": "day.名詞.02"
+        },
+        {
+          "id": "read01-w116",
+          "word": "on",
+          "start": 116,
+          "end": 118,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read01-w117",
+          "word": "tuesday",
+          "start": 119,
+          "end": 126,
+          "lemma": "tuesday",
+          "pos": "名詞",
+          "meaning": "星期二",
+          "sense": "tuesday.名詞.02"
+        },
+        {
+          "id": "read01-w118",
+          "word": "a",
+          "start": 127,
+          "end": 128,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read01-w119",
+          "word": "worker",
+          "start": 129,
+          "end": 135,
+          "lemma": "worker",
+          "pos": "名詞",
+          "meaning": "作業員",
+          "sense": "worker.名詞.02"
+        },
+        {
+          "id": "read01-w120",
+          "word": "received",
+          "start": 136,
+          "end": 144,
+          "lemma": "receive",
+          "pos": "動詞",
+          "meaning": "收到",
+          "sense": "receive.動詞.02"
+        },
+        {
+          "id": "read01-w121",
+          "word": "two",
+          "start": 145,
+          "end": 148,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read01-w122",
+          "word": "bags",
+          "start": 149,
+          "end": 153,
+          "lemma": "bag",
+          "pos": "名詞",
+          "meaning": "提袋",
+          "sense": "bag.名詞.02"
+        },
+        {
+          "id": "read01-w123",
+          "word": "but",
+          "start": 154,
+          "end": 157,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read01-w124",
+          "word": "entered",
+          "start": 158,
+          "end": 165,
+          "lemma": "enter",
+          "pos": "動詞",
+          "meaning": "輸入",
+          "sense": "enter.動詞.02"
+        },
+        {
+          "id": "read01-w125",
+          "word": "eight",
+          "start": 166,
+          "end": 171,
+          "lemma": "eight",
+          "pos": "數詞",
+          "meaning": "八",
+          "sense": "eight.數詞.02"
+        },
+        {
+          "id": "read01-w126",
+          "word": "by",
+          "start": 172,
+          "end": 174,
+          "lemma": "by",
+          "pos": "介系詞",
+          "meaning": "由",
+          "sense": "by.介系詞.02"
+        },
+        {
+          "id": "read01-w127",
+          "word": "mistake",
+          "start": 175,
+          "end": 182,
+          "lemma": "mistake",
+          "pos": "名詞",
+          "meaning": "錯誤",
+          "sense": "mistake.名詞.02"
+        },
+        {
+          "id": "read01-f128",
+          "word": "by mistake",
+          "start": 172,
+          "end": 182,
+          "lemma": "by mistake",
+          "pos": "片語",
+          "meaning": "不小心",
+          "sense": "phrase:by mistake"
+        },
+        {
+          "id": "read01-w129",
+          "word": "that",
+          "start": 184,
+          "end": 188,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read01-w130",
+          "word": "one",
+          "start": 189,
+          "end": 192,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read01-w131",
+          "word": "entry",
+          "start": 193,
+          "end": 198,
+          "lemma": "entry",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "entry.名詞.02"
+        },
+        {
+          "id": "read01-w132",
+          "word": "explains",
+          "start": 199,
+          "end": 207,
+          "lemma": "explain",
+          "pos": "動詞",
+          "meaning": "解釋",
+          "sense": "explain.動詞.02"
+        },
+        {
+          "id": "read01-w133",
+          "word": "the",
+          "start": 208,
+          "end": 211,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w134",
+          "word": "discrepancy",
+          "start": 212,
+          "end": 223,
+          "lemma": "discrepancy",
+          "pos": "名詞",
+          "meaning": "差異",
+          "sense": "discrepancy.名詞.02"
+        },
+        {
+          "id": "read01-w135",
+          "word": "the",
+          "start": 225,
+          "end": 228,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w136",
+          "word": "team",
+          "start": 229,
+          "end": 233,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read01-w137",
+          "word": "also",
+          "start": 234,
+          "end": 238,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read01-w138",
+          "word": "checks",
+          "start": 239,
+          "end": 245,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read01-w139",
+          "word": "sales",
+          "start": 246,
+          "end": 251,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read01-w140",
+          "word": "and",
+          "start": 252,
+          "end": 255,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read01-w141",
+          "word": "shipments",
+          "start": 256,
+          "end": 265,
+          "lemma": "shipment",
+          "pos": "名詞",
+          "meaning": "出貨",
+          "sense": "shipment.名詞.02"
+        },
+        {
+          "id": "read01-w142",
+          "word": "to",
+          "start": 266,
+          "end": 268,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read01-w143",
+          "word": "other",
+          "start": 269,
+          "end": 274,
+          "lemma": "other",
+          "pos": "形容詞",
+          "meaning": "其他的",
+          "sense": "other.形容詞.02"
+        },
+        {
+          "id": "read01-w144",
+          "word": "stores",
+          "start": 275,
+          "end": 281,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read01-w145",
+          "word": "all",
+          "start": 283,
+          "end": 286,
+          "lemma": "all",
+          "pos": "限定詞",
+          "meaning": "全部",
+          "sense": "all.限定詞.02"
+        },
+        {
+          "id": "read01-w146",
+          "word": "those",
+          "start": 287,
+          "end": 292,
+          "lemma": "those",
+          "pos": "限定詞",
+          "meaning": "那些",
+          "sense": "those.限定詞.02"
+        },
+        {
+          "id": "read01-w147",
+          "word": "numbers",
+          "start": 293,
+          "end": 300,
+          "lemma": "number",
+          "pos": "名詞",
+          "meaning": "數字",
+          "sense": "number.名詞.02"
+        },
+        {
+          "id": "read01-w148",
+          "word": "match",
+          "start": 301,
+          "end": 306,
+          "lemma": "match",
+          "pos": "動詞",
+          "meaning": "相符",
+          "sense": "match.動詞.02"
+        },
+        {
+          "id": "read01-w149",
+          "word": "the",
+          "start": 308,
+          "end": 311,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w150",
+          "word": "team",
+          "start": 312,
+          "end": 316,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read01-w151",
+          "word": "checks",
+          "start": 317,
+          "end": 323,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read01-w152",
+          "word": "the",
+          "start": 324,
+          "end": 327,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w153",
+          "word": "time",
+          "start": 328,
+          "end": 332,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read01-w154",
+          "word": "on",
+          "start": 333,
+          "end": 335,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read01-w155",
+          "word": "each",
+          "start": 336,
+          "end": 340,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read01-w156",
+          "word": "record",
+          "start": 341,
+          "end": 347,
+          "lemma": "record",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "record.名詞.紀錄"
+        },
+        {
+          "id": "read01-w157",
+          "word": "too",
+          "start": 349,
+          "end": 352,
+          "lemma": "too",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "too.副詞.02"
+        },
+        {
+          "id": "read01-w158",
+          "word": "a",
+          "start": 354,
+          "end": 355,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read01-w159",
+          "word": "sale",
+          "start": 356,
+          "end": 360,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read01-w160",
+          "word": "after",
+          "start": 361,
+          "end": 366,
+          "lemma": "after",
+          "pos": "介系詞",
+          "meaning": "在…之後",
+          "sense": "after.介系詞.02"
+        },
+        {
+          "id": "read01-w161",
+          "word": "the",
+          "start": 367,
+          "end": 370,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w162",
+          "word": "count",
+          "start": 371,
+          "end": 376,
+          "lemma": "count",
+          "pos": "名詞",
+          "meaning": "盤點數量",
+          "sense": "count.名詞.盤點數量"
+        },
+        {
+          "id": "read01-w163",
+          "word": "belongs",
+          "start": 377,
+          "end": 384,
+          "lemma": "belong",
+          "pos": "動詞",
+          "meaning": "歸屬",
+          "sense": "belong.動詞.02"
+        },
+        {
+          "id": "read01-w164",
+          "word": "to",
+          "start": 385,
+          "end": 387,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read01-w165",
+          "word": "the",
+          "start": 388,
+          "end": 391,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w166",
+          "word": "next",
+          "start": 392,
+          "end": 396,
+          "lemma": "next",
+          "pos": "形容詞",
+          "meaning": "下一個的",
+          "sense": "next.形容詞.02"
+        },
+        {
+          "id": "read01-w167",
+          "word": "period",
+          "start": 397,
+          "end": 403,
+          "lemma": "period",
+          "pos": "名詞",
+          "meaning": "期間",
+          "sense": "period.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read01-s10",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 39,
+          "text": "Can the team account for the other six?",
+          "translation": "剩下六個的差異，團隊能找出原因嗎？",
+          "occurrenceIds": [
+            "read01-w93",
+            "read01-w94",
+            "read01-w95",
+            "read01-w96",
+            "read01-w97",
+            "read01-w98",
+            "read01-w99",
+            "read01-w100",
+            "read01-f101"
+          ]
+        },
+        {
+          "id": "read01-s11",
+          "paragraphId": "p3",
+          "start": 40,
+          "end": 115,
+          "text": "They start with the last good count and check each delivery since that day.",
+          "translation": "他們從上一次確認無誤的盤點開始，逐筆核對之後的到貨紀錄。",
+          "occurrenceIds": [
+            "read01-w102",
+            "read01-w103",
+            "read01-w104",
+            "read01-w105",
+            "read01-w106",
+            "read01-w107",
+            "read01-w108",
+            "read01-w109",
+            "read01-w110",
+            "read01-w111",
+            "read01-w112",
+            "read01-w113",
+            "read01-w114",
+            "read01-w115"
+          ]
+        },
+        {
+          "id": "read01-s12",
+          "paragraphId": "p3",
+          "start": 116,
+          "end": 183,
+          "text": "On Tuesday a worker received two bags but entered eight by mistake.",
+          "translation": "星期二有位同事收到兩個提袋，卻誤登成八個。",
+          "occurrenceIds": [
+            "read01-w116",
+            "read01-w117",
+            "read01-w118",
+            "read01-w119",
+            "read01-w120",
+            "read01-w121",
+            "read01-w122",
+            "read01-w123",
+            "read01-w124",
+            "read01-w125",
+            "read01-w126",
+            "read01-w127",
+            "read01-f128"
+          ]
+        },
+        {
+          "id": "read01-s13",
+          "paragraphId": "p3",
+          "start": 184,
+          "end": 224,
+          "text": "That one entry explains the discrepancy.",
+          "translation": "這一筆登錄就足以解釋差異。",
+          "occurrenceIds": [
+            "read01-w129",
+            "read01-w130",
+            "read01-w131",
+            "read01-w132",
+            "read01-w133",
+            "read01-w134"
+          ]
+        },
+        {
+          "id": "read01-s14",
+          "paragraphId": "p3",
+          "start": 225,
+          "end": 282,
+          "text": "The team also checks sales and shipments to other stores.",
+          "translation": "團隊也核對了銷售紀錄和調撥到其他門市的出貨紀錄。",
+          "occurrenceIds": [
+            "read01-w135",
+            "read01-w136",
+            "read01-w137",
+            "read01-w138",
+            "read01-w139",
+            "read01-w140",
+            "read01-w141",
+            "read01-w142",
+            "read01-w143",
+            "read01-w144"
+          ]
+        },
+        {
+          "id": "read01-s15",
+          "paragraphId": "p3",
+          "start": 283,
+          "end": 307,
+          "text": "All those numbers match.",
+          "translation": "這些數字都對得上。",
+          "occurrenceIds": [
+            "read01-w145",
+            "read01-w146",
+            "read01-w147",
+            "read01-w148"
+          ]
+        },
+        {
+          "id": "read01-s16",
+          "paragraphId": "p3",
+          "start": 308,
+          "end": 353,
+          "text": "The team checks the time on each record, too.",
+          "translation": "團隊也逐筆核對紀錄上的時間。",
+          "occurrenceIds": [
+            "read01-w149",
+            "read01-w150",
+            "read01-w151",
+            "read01-w152",
+            "read01-w153",
+            "read01-w154",
+            "read01-w155",
+            "read01-w156",
+            "read01-w157"
+          ]
+        },
+        {
+          "id": "read01-s17",
+          "paragraphId": "p3",
+          "start": 354,
+          "end": 404,
+          "text": "A sale after the count belongs to the next period.",
+          "translation": "盤點後的銷售應該算在下一期。",
+          "occurrenceIds": [
+            "read01-w158",
+            "read01-w159",
+            "read01-w160",
+            "read01-w161",
+            "read01-w162",
+            "read01-w163",
+            "read01-w164",
+            "read01-w165",
+            "read01-w166",
+            "read01-w167"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "To reconcile inventory records, the manager needs both the count and the delivery note. She keeps a copy of the note with the reason for the change. Now the accounts team can see why the stock value fell.",
+      "occurrences": [
+        {
+          "id": "read01-w168",
+          "word": "to",
+          "start": 0,
+          "end": 2,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read01-w169",
+          "word": "reconcile",
+          "start": 3,
+          "end": 12,
+          "lemma": "reconcile",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "reconcile.動詞.02"
+        },
+        {
+          "id": "read01-w170",
+          "word": "inventory",
+          "start": 13,
+          "end": 22,
+          "lemma": "inventory",
+          "pos": "名詞",
+          "meaning": "庫存",
+          "sense": "inventory.名詞.02"
+        },
+        {
+          "id": "read01-w171",
+          "word": "records",
+          "start": 23,
+          "end": 30,
+          "lemma": "record",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "record.名詞.紀錄"
+        },
+        {
+          "id": "read01-w172",
+          "word": "the",
+          "start": 32,
+          "end": 35,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w173",
+          "word": "manager",
+          "start": 36,
+          "end": 43,
+          "lemma": "manager",
+          "pos": "名詞",
+          "meaning": "店長",
+          "sense": "manager.名詞.店長"
+        },
+        {
+          "id": "read01-w174",
+          "word": "needs",
+          "start": 44,
+          "end": 49,
+          "lemma": "need",
+          "pos": "動詞",
+          "meaning": "需要",
+          "sense": "need.動詞.02"
+        },
+        {
+          "id": "read01-w175",
+          "word": "both",
+          "start": 50,
+          "end": 54,
+          "lemma": "both",
+          "pos": "限定詞",
+          "meaning": "兩者",
+          "sense": "both.限定詞.02"
+        },
+        {
+          "id": "read01-w176",
+          "word": "the",
+          "start": 55,
+          "end": 58,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w177",
+          "word": "count",
+          "start": 59,
+          "end": 64,
+          "lemma": "count",
+          "pos": "名詞",
+          "meaning": "盤點數量",
+          "sense": "count.名詞.盤點數量"
+        },
+        {
+          "id": "read01-w178",
+          "word": "and",
+          "start": 65,
+          "end": 68,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read01-w179",
+          "word": "the",
+          "start": 69,
+          "end": 72,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w180",
+          "word": "delivery",
+          "start": 73,
+          "end": 81,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read01-w181",
+          "word": "note",
+          "start": 82,
+          "end": 86,
+          "lemma": "note",
+          "pos": "名詞",
+          "meaning": "送貨單",
+          "sense": "note.名詞.delivery"
+        },
+        {
+          "id": "read01-f182",
+          "word": "reconcile inventory records",
+          "start": 3,
+          "end": 30,
+          "lemma": "reconcile inventory records",
+          "pos": "片語",
+          "meaning": "核對庫存帳",
+          "sense": "phrase:reconcile inventory records"
+        },
+        {
+          "id": "read01-f183",
+          "word": "delivery note",
+          "start": 73,
+          "end": 86,
+          "lemma": "delivery note",
+          "pos": "片語",
+          "meaning": "送貨單",
+          "sense": "phrase:delivery note"
+        },
+        {
+          "id": "read01-w184",
+          "word": "she",
+          "start": 88,
+          "end": 91,
+          "lemma": "she",
+          "pos": "代名詞",
+          "meaning": "她",
+          "sense": "she.代名詞.02"
+        },
+        {
+          "id": "read01-w185",
+          "word": "keeps",
+          "start": 92,
+          "end": 97,
+          "lemma": "keep",
+          "pos": "動詞",
+          "meaning": "保留",
+          "sense": "keep.動詞.保留"
+        },
+        {
+          "id": "read01-w186",
+          "word": "a",
+          "start": 98,
+          "end": 99,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read01-w187",
+          "word": "copy",
+          "start": 100,
+          "end": 104,
+          "lemma": "copy",
+          "pos": "名詞",
+          "meaning": "副本",
+          "sense": "copy.名詞.副本"
+        },
+        {
+          "id": "read01-w188",
+          "word": "of",
+          "start": 105,
+          "end": 107,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read01-w189",
+          "word": "the",
+          "start": 108,
+          "end": 111,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w190",
+          "word": "note",
+          "start": 112,
+          "end": 116,
+          "lemma": "note",
+          "pos": "名詞",
+          "meaning": "送貨單",
+          "sense": "note.名詞.delivery"
+        },
+        {
+          "id": "read01-w191",
+          "word": "with",
+          "start": 117,
+          "end": 121,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read01-w192",
+          "word": "the",
+          "start": 122,
+          "end": 125,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w193",
+          "word": "reason",
+          "start": 126,
+          "end": 132,
+          "lemma": "reason",
+          "pos": "名詞",
+          "meaning": "原因",
+          "sense": "reason.名詞.02"
+        },
+        {
+          "id": "read01-w194",
+          "word": "for",
+          "start": 133,
+          "end": 136,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read01-w195",
+          "word": "the",
+          "start": 137,
+          "end": 140,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w196",
+          "word": "change",
+          "start": 141,
+          "end": 147,
+          "lemma": "change",
+          "pos": "名詞",
+          "meaning": "變動",
+          "sense": "change.名詞.02"
+        },
+        {
+          "id": "read01-w197",
+          "word": "now",
+          "start": 149,
+          "end": 152,
+          "lemma": "now",
+          "pos": "副詞",
+          "meaning": "現在",
+          "sense": "now.副詞.02"
+        },
+        {
+          "id": "read01-w198",
+          "word": "the",
+          "start": 153,
+          "end": 156,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w199",
+          "word": "accounts",
+          "start": 157,
+          "end": 165,
+          "lemma": "account",
+          "pos": "名詞",
+          "meaning": "會計",
+          "sense": "account.名詞.會計"
+        },
+        {
+          "id": "read01-w200",
+          "word": "team",
+          "start": 166,
+          "end": 170,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read01-w201",
+          "word": "can",
+          "start": 171,
+          "end": 174,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read01-w202",
+          "word": "see",
+          "start": 175,
+          "end": 178,
+          "lemma": "see",
+          "pos": "動詞",
+          "meaning": "看見",
+          "sense": "see.動詞.02"
+        },
+        {
+          "id": "read01-w203",
+          "word": "why",
+          "start": 179,
+          "end": 182,
+          "lemma": "why",
+          "pos": "副詞",
+          "meaning": "為什麼",
+          "sense": "why.副詞.02"
+        },
+        {
+          "id": "read01-w204",
+          "word": "the",
+          "start": 183,
+          "end": 186,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w205",
+          "word": "stock",
+          "start": 187,
+          "end": 192,
+          "lemma": "stock",
+          "pos": "名詞",
+          "meaning": "庫存",
+          "sense": "stock.名詞.02"
+        },
+        {
+          "id": "read01-w206",
+          "word": "value",
+          "start": 193,
+          "end": 198,
+          "lemma": "value",
+          "pos": "名詞",
+          "meaning": "價值",
+          "sense": "value.名詞.價值"
+        },
+        {
+          "id": "read01-w207",
+          "word": "fell",
+          "start": 199,
+          "end": 203,
+          "lemma": "fall",
+          "pos": "動詞",
+          "meaning": "下降",
+          "sense": "fall.動詞.下降"
+        },
+        {
+          "id": "read01-f208",
+          "word": "stock value",
+          "start": 187,
+          "end": 198,
+          "lemma": "stock value",
+          "pos": "片語",
+          "meaning": "庫存價值",
+          "sense": "phrase:stock value"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read01-s18",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 87,
+          "text": "To reconcile inventory records, the manager needs both the count and the delivery note.",
+          "translation": "店長要核對庫存帳，就得同時有盤點結果和送貨單。",
+          "occurrenceIds": [
+            "read01-w168",
+            "read01-w169",
+            "read01-w170",
+            "read01-w171",
+            "read01-w172",
+            "read01-w173",
+            "read01-w174",
+            "read01-w175",
+            "read01-w176",
+            "read01-w177",
+            "read01-w178",
+            "read01-w179",
+            "read01-w180",
+            "read01-w181",
+            "read01-f182",
+            "read01-f183"
+          ]
+        },
+        {
+          "id": "read01-s19",
+          "paragraphId": "p4",
+          "start": 88,
+          "end": 148,
+          "text": "She keeps a copy of the note with the reason for the change.",
+          "translation": "她把送貨單影本和異動原因一起留存。",
+          "occurrenceIds": [
+            "read01-w184",
+            "read01-w185",
+            "read01-w186",
+            "read01-w187",
+            "read01-w188",
+            "read01-w189",
+            "read01-w190",
+            "read01-w191",
+            "read01-w192",
+            "read01-w193",
+            "read01-w194",
+            "read01-w195",
+            "read01-w196"
+          ]
+        },
+        {
+          "id": "read01-s20",
+          "paragraphId": "p4",
+          "start": 149,
+          "end": 204,
+          "text": "Now the accounts team can see why the stock value fell.",
+          "translation": "現在會計人員也看得出庫存金額為何下降。",
+          "occurrenceIds": [
+            "read01-w197",
+            "read01-w198",
+            "read01-w199",
+            "read01-w200",
+            "read01-w201",
+            "read01-w202",
+            "read01-w203",
+            "read01-w204",
+            "read01-w205",
+            "read01-w206",
+            "read01-w207",
+            "read01-f208"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "What number should the store put on its website? Fourteen would be right for the count. For a new customer, the answer is twelve.",
+      "occurrences": [
+        {
+          "id": "read01-w209",
+          "word": "what",
+          "start": 0,
+          "end": 4,
+          "lemma": "what",
+          "pos": "代名詞",
+          "meaning": "什麼",
+          "sense": "what.代名詞.02"
+        },
+        {
+          "id": "read01-w210",
+          "word": "number",
+          "start": 5,
+          "end": 11,
+          "lemma": "number",
+          "pos": "名詞",
+          "meaning": "數字",
+          "sense": "number.名詞.02"
+        },
+        {
+          "id": "read01-w211",
+          "word": "should",
+          "start": 12,
+          "end": 18,
+          "lemma": "should",
+          "pos": "助動詞",
+          "meaning": "應該",
+          "sense": "should.助動詞.02"
+        },
+        {
+          "id": "read01-w212",
+          "word": "the",
+          "start": 19,
+          "end": 22,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w213",
+          "word": "store",
+          "start": 23,
+          "end": 28,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read01-w214",
+          "word": "put",
+          "start": 29,
+          "end": 32,
+          "lemma": "put",
+          "pos": "動詞",
+          "meaning": "放上",
+          "sense": "put.動詞.放上"
+        },
+        {
+          "id": "read01-w215",
+          "word": "on",
+          "start": 33,
+          "end": 35,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read01-w216",
+          "word": "its",
+          "start": 36,
+          "end": 39,
+          "lemma": "its",
+          "pos": "限定詞",
+          "meaning": "它的",
+          "sense": "its.限定詞.02"
+        },
+        {
+          "id": "read01-w217",
+          "word": "website",
+          "start": 40,
+          "end": 47,
+          "lemma": "website",
+          "pos": "名詞",
+          "meaning": "網站",
+          "sense": "website.名詞.02"
+        },
+        {
+          "id": "read01-w218",
+          "word": "fourteen",
+          "start": 49,
+          "end": 57,
+          "lemma": "fourteen",
+          "pos": "數詞",
+          "meaning": "十四",
+          "sense": "fourteen.數詞.02"
+        },
+        {
+          "id": "read01-w219",
+          "word": "would",
+          "start": 58,
+          "end": 63,
+          "lemma": "would",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "would.助動詞.02"
+        },
+        {
+          "id": "read01-w220",
+          "word": "be",
+          "start": 64,
+          "end": 66,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read01-w221",
+          "word": "right",
+          "start": 67,
+          "end": 72,
+          "lemma": "right",
+          "pos": "形容詞",
+          "meaning": "正確的",
+          "sense": "right.形容詞.02"
+        },
+        {
+          "id": "read01-w222",
+          "word": "for",
+          "start": 73,
+          "end": 76,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read01-w223",
+          "word": "the",
+          "start": 77,
+          "end": 80,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w224",
+          "word": "count",
+          "start": 81,
+          "end": 86,
+          "lemma": "count",
+          "pos": "名詞",
+          "meaning": "盤點數量",
+          "sense": "count.名詞.盤點數量"
+        },
+        {
+          "id": "read01-w225",
+          "word": "for",
+          "start": 88,
+          "end": 91,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read01-w226",
+          "word": "a",
+          "start": 92,
+          "end": 93,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read01-w227",
+          "word": "new",
+          "start": 94,
+          "end": 97,
+          "lemma": "new",
+          "pos": "形容詞",
+          "meaning": "新的",
+          "sense": "new.形容詞.02"
+        },
+        {
+          "id": "read01-w228",
+          "word": "customer",
+          "start": 98,
+          "end": 106,
+          "lemma": "customer",
+          "pos": "名詞",
+          "meaning": "顧客",
+          "sense": "customer.名詞.02"
+        },
+        {
+          "id": "read01-w229",
+          "word": "the",
+          "start": 108,
+          "end": 111,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read01-w230",
+          "word": "answer",
+          "start": 112,
+          "end": 118,
+          "lemma": "answer",
+          "pos": "名詞",
+          "meaning": "答案",
+          "sense": "answer.名詞.02"
+        },
+        {
+          "id": "read01-w231",
+          "word": "is",
+          "start": 119,
+          "end": 121,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read01-w232",
+          "word": "twelve",
+          "start": 122,
+          "end": 128,
+          "lemma": "twelve",
+          "pos": "數詞",
+          "meaning": "十二",
+          "sense": "twelve.數詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read01-s21",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 48,
+          "text": "What number should the store put on its website?",
+          "translation": "門市應該在網站上顯示多少庫存？",
+          "occurrenceIds": [
+            "read01-w209",
+            "read01-w210",
+            "read01-w211",
+            "read01-w212",
+            "read01-w213",
+            "read01-w214",
+            "read01-w215",
+            "read01-w216",
+            "read01-w217"
+          ]
+        },
+        {
+          "id": "read01-s22",
+          "paragraphId": "p5",
+          "start": 49,
+          "end": 87,
+          "text": "Fourteen would be right for the count.",
+          "translation": "就盤點而言，十四個沒錯。",
+          "occurrenceIds": [
+            "read01-w218",
+            "read01-w219",
+            "read01-w220",
+            "read01-w221",
+            "read01-w222",
+            "read01-w223",
+            "read01-w224"
+          ]
+        },
+        {
+          "id": "read01-s23",
+          "paragraphId": "p5",
+          "start": 88,
+          "end": 129,
+          "text": "For a new customer, the answer is twelve.",
+          "translation": "對新顧客來說，答案卻是十二個。",
+          "occurrenceIds": [
+            "read01-w225",
+            "read01-w226",
+            "read01-w227",
+            "read01-w228",
+            "read01-w229",
+            "read01-w230",
+            "read01-w231",
+            "read01-w232"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3460 @@
+{
+  "schemaVersion": 2,
+  "id": "read04",
+  "revision": 1,
+  "title": "Why Companies Need ERP",
+  "titleZh": "企業為什麼需要 ERP？",
+  "category": "職場",
+  "collection": "工作專業英文",
+  "level": "B1",
+  "wordCount": 276,
+  "estimatedMinutes": 3,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "What is ERP? The Essential Guide | SAP",
+      "url": "https://www.sap.com/products/erp/what-is-erp.html"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "On Monday, a customer returns a coffee machine to a store. By Tuesday, three departments have three different stories about it. Sales has issued a refund, the warehouse expects a delivery, and finance still shows the original sale. Each department can explain its own figures. Nobody can tell the customer why a second charge appeared.",
+      "occurrences": [
+        {
+          "id": "read04-w1",
+          "word": "on",
+          "start": 0,
+          "end": 2,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read04-w2",
+          "word": "monday",
+          "start": 3,
+          "end": 9,
+          "lemma": "monday",
+          "pos": "名詞",
+          "meaning": "星期一",
+          "sense": "monday.名詞.02"
+        },
+        {
+          "id": "read04-w3",
+          "word": "a",
+          "start": 11,
+          "end": 12,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w4",
+          "word": "customer",
+          "start": 13,
+          "end": 21,
+          "lemma": "customer",
+          "pos": "名詞",
+          "meaning": "顧客",
+          "sense": "customer.名詞.02"
+        },
+        {
+          "id": "read04-w5",
+          "word": "returns",
+          "start": 22,
+          "end": 29,
+          "lemma": "return",
+          "pos": "動詞",
+          "meaning": "退回",
+          "sense": "return.動詞.退回"
+        },
+        {
+          "id": "read04-w6",
+          "word": "a",
+          "start": 30,
+          "end": 31,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w7",
+          "word": "coffee",
+          "start": 32,
+          "end": 38,
+          "lemma": "coffee",
+          "pos": "名詞",
+          "meaning": "咖啡",
+          "sense": "coffee.名詞.01"
+        },
+        {
+          "id": "read04-w8",
+          "word": "machine",
+          "start": 39,
+          "end": 46,
+          "lemma": "machine",
+          "pos": "名詞",
+          "meaning": "機器",
+          "sense": "machine.名詞.02"
+        },
+        {
+          "id": "read04-w9",
+          "word": "to",
+          "start": 47,
+          "end": 49,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read04-w10",
+          "word": "a",
+          "start": 50,
+          "end": 51,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w11",
+          "word": "store",
+          "start": 52,
+          "end": 57,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read04-w12",
+          "word": "by",
+          "start": 59,
+          "end": 61,
+          "lemma": "by",
+          "pos": "介系詞",
+          "meaning": "由",
+          "sense": "by.介系詞.02"
+        },
+        {
+          "id": "read04-w13",
+          "word": "tuesday",
+          "start": 62,
+          "end": 69,
+          "lemma": "tuesday",
+          "pos": "名詞",
+          "meaning": "星期二",
+          "sense": "tuesday.名詞.02"
+        },
+        {
+          "id": "read04-w14",
+          "word": "three",
+          "start": 71,
+          "end": 76,
+          "lemma": "three",
+          "pos": "數詞",
+          "meaning": "三",
+          "sense": "three.數詞.02"
+        },
+        {
+          "id": "read04-w15",
+          "word": "departments",
+          "start": 77,
+          "end": 88,
+          "lemma": "department",
+          "pos": "名詞",
+          "meaning": "部門",
+          "sense": "department.名詞.02"
+        },
+        {
+          "id": "read04-w16",
+          "word": "have",
+          "start": 89,
+          "end": 93,
+          "lemma": "have",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "have.動詞.02"
+        },
+        {
+          "id": "read04-w17",
+          "word": "three",
+          "start": 94,
+          "end": 99,
+          "lemma": "three",
+          "pos": "數詞",
+          "meaning": "三",
+          "sense": "three.數詞.02"
+        },
+        {
+          "id": "read04-w18",
+          "word": "different",
+          "start": 100,
+          "end": 109,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read04-w19",
+          "word": "stories",
+          "start": 110,
+          "end": 117,
+          "lemma": "story",
+          "pos": "名詞",
+          "meaning": "說法",
+          "sense": "story.名詞.02"
+        },
+        {
+          "id": "read04-w20",
+          "word": "about",
+          "start": 118,
+          "end": 123,
+          "lemma": "about",
+          "pos": "介系詞",
+          "meaning": "關於",
+          "sense": "about.介系詞.02"
+        },
+        {
+          "id": "read04-w21",
+          "word": "it",
+          "start": 124,
+          "end": 126,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read04-w22",
+          "word": "sales",
+          "start": 128,
+          "end": 133,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "業務部門",
+          "sense": "sale.名詞.業務部門"
+        },
+        {
+          "id": "read04-w23",
+          "word": "has",
+          "start": 134,
+          "end": 137,
+          "lemma": "have",
+          "pos": "助動詞",
+          "meaning": "表示已經完成",
+          "sense": "have.助動詞.perfect"
+        },
+        {
+          "id": "read04-w24",
+          "word": "issued",
+          "start": 138,
+          "end": 144,
+          "lemma": "issue",
+          "pos": "動詞",
+          "meaning": "辦理",
+          "sense": "issue.動詞.辦理"
+        },
+        {
+          "id": "read04-w25",
+          "word": "a",
+          "start": 145,
+          "end": 146,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w26",
+          "word": "refund",
+          "start": 147,
+          "end": 153,
+          "lemma": "refund",
+          "pos": "名詞",
+          "meaning": "退款",
+          "sense": "refund.名詞.02"
+        },
+        {
+          "id": "read04-w27",
+          "word": "the",
+          "start": 155,
+          "end": 158,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w28",
+          "word": "warehouse",
+          "start": 159,
+          "end": 168,
+          "lemma": "warehouse",
+          "pos": "名詞",
+          "meaning": "倉庫",
+          "sense": "warehouse.名詞.02"
+        },
+        {
+          "id": "read04-w29",
+          "word": "expects",
+          "start": 169,
+          "end": 176,
+          "lemma": "expect",
+          "pos": "動詞",
+          "meaning": "預期",
+          "sense": "expect.動詞.02"
+        },
+        {
+          "id": "read04-w30",
+          "word": "a",
+          "start": 177,
+          "end": 178,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w31",
+          "word": "delivery",
+          "start": 179,
+          "end": 187,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read04-w32",
+          "word": "and",
+          "start": 189,
+          "end": 192,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read04-w33",
+          "word": "finance",
+          "start": 193,
+          "end": 200,
+          "lemma": "finance",
+          "pos": "名詞",
+          "meaning": "財務部門",
+          "sense": "finance.名詞.02"
+        },
+        {
+          "id": "read04-w34",
+          "word": "still",
+          "start": 201,
+          "end": 206,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read04-w35",
+          "word": "shows",
+          "start": 207,
+          "end": 212,
+          "lemma": "show",
+          "pos": "動詞",
+          "meaning": "顯示",
+          "sense": "show.動詞.顯示"
+        },
+        {
+          "id": "read04-w36",
+          "word": "the",
+          "start": 213,
+          "end": 216,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w37",
+          "word": "original",
+          "start": 217,
+          "end": 225,
+          "lemma": "original",
+          "pos": "形容詞",
+          "meaning": "原本的",
+          "sense": "original.形容詞.原本的"
+        },
+        {
+          "id": "read04-w38",
+          "word": "sale",
+          "start": 226,
+          "end": 230,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read04-f39",
+          "word": "issued a refund",
+          "start": 138,
+          "end": 153,
+          "lemma": "issue a refund",
+          "pos": "片語",
+          "meaning": "已辦理退款",
+          "sense": "phrase:issue a refund"
+        },
+        {
+          "id": "read04-w40",
+          "word": "each",
+          "start": 232,
+          "end": 236,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read04-w41",
+          "word": "department",
+          "start": 237,
+          "end": 247,
+          "lemma": "department",
+          "pos": "名詞",
+          "meaning": "部門",
+          "sense": "department.名詞.02"
+        },
+        {
+          "id": "read04-w42",
+          "word": "can",
+          "start": 248,
+          "end": 251,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read04-w43",
+          "word": "explain",
+          "start": 252,
+          "end": 259,
+          "lemma": "explain",
+          "pos": "動詞",
+          "meaning": "說明",
+          "sense": "explain.動詞.02"
+        },
+        {
+          "id": "read04-w44",
+          "word": "its",
+          "start": 260,
+          "end": 263,
+          "lemma": "its",
+          "pos": "限定詞",
+          "meaning": "它的",
+          "sense": "its.限定詞.02"
+        },
+        {
+          "id": "read04-w45",
+          "word": "own",
+          "start": 264,
+          "end": 267,
+          "lemma": "own",
+          "pos": "形容詞",
+          "meaning": "自己的",
+          "sense": "own.形容詞.自己的"
+        },
+        {
+          "id": "read04-w46",
+          "word": "figures",
+          "start": 268,
+          "end": 275,
+          "lemma": "figure",
+          "pos": "名詞",
+          "meaning": "數據",
+          "sense": "figure.名詞.02"
+        },
+        {
+          "id": "read04-w47",
+          "word": "nobody",
+          "start": 277,
+          "end": 283,
+          "lemma": "nobody",
+          "pos": "代名詞",
+          "meaning": "沒有人",
+          "sense": "nobody.代名詞.02"
+        },
+        {
+          "id": "read04-w48",
+          "word": "can",
+          "start": 284,
+          "end": 287,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read04-w49",
+          "word": "tell",
+          "start": 288,
+          "end": 292,
+          "lemma": "tell",
+          "pos": "動詞",
+          "meaning": "告訴",
+          "sense": "tell.動詞.02"
+        },
+        {
+          "id": "read04-w50",
+          "word": "the",
+          "start": 293,
+          "end": 296,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w51",
+          "word": "customer",
+          "start": 297,
+          "end": 305,
+          "lemma": "customer",
+          "pos": "名詞",
+          "meaning": "顧客",
+          "sense": "customer.名詞.02"
+        },
+        {
+          "id": "read04-w52",
+          "word": "why",
+          "start": 306,
+          "end": 309,
+          "lemma": "why",
+          "pos": "副詞",
+          "meaning": "為什麼",
+          "sense": "why.副詞.02"
+        },
+        {
+          "id": "read04-w53",
+          "word": "a",
+          "start": 310,
+          "end": 311,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w54",
+          "word": "second",
+          "start": 312,
+          "end": 318,
+          "lemma": "second",
+          "pos": "數詞",
+          "meaning": "第二",
+          "sense": "second.數詞.第二"
+        },
+        {
+          "id": "read04-w55",
+          "word": "charge",
+          "start": 319,
+          "end": 325,
+          "lemma": "charge",
+          "pos": "名詞",
+          "meaning": "扣款",
+          "sense": "charge.名詞.扣款"
+        },
+        {
+          "id": "read04-w56",
+          "word": "appeared",
+          "start": 326,
+          "end": 334,
+          "lemma": "appear",
+          "pos": "動詞",
+          "meaning": "出現",
+          "sense": "appear.動詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read04-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 58,
+          "text": "On Monday, a customer returns a coffee machine to a store.",
+          "translation": "星期一，一位顧客把咖啡機退回門市。",
+          "occurrenceIds": [
+            "read04-w1",
+            "read04-w2",
+            "read04-w3",
+            "read04-w4",
+            "read04-w5",
+            "read04-w6",
+            "read04-w7",
+            "read04-w8",
+            "read04-w9",
+            "read04-w10",
+            "read04-w11"
+          ]
+        },
+        {
+          "id": "read04-s2",
+          "paragraphId": "p1",
+          "start": 59,
+          "end": 127,
+          "text": "By Tuesday, three departments have three different stories about it.",
+          "translation": "到了星期二，三個部門對這台機器的說法各不相同。",
+          "occurrenceIds": [
+            "read04-w12",
+            "read04-w13",
+            "read04-w14",
+            "read04-w15",
+            "read04-w16",
+            "read04-w17",
+            "read04-w18",
+            "read04-w19",
+            "read04-w20",
+            "read04-w21"
+          ]
+        },
+        {
+          "id": "read04-s3",
+          "paragraphId": "p1",
+          "start": 128,
+          "end": 231,
+          "text": "Sales has issued a refund, the warehouse expects a delivery, and finance still shows the original sale.",
+          "translation": "銷售部門已退款，倉庫在等退貨送達，財務系統卻還列著原來的銷售紀錄。",
+          "occurrenceIds": [
+            "read04-w22",
+            "read04-w23",
+            "read04-w24",
+            "read04-w25",
+            "read04-w26",
+            "read04-w27",
+            "read04-w28",
+            "read04-w29",
+            "read04-w30",
+            "read04-w31",
+            "read04-w32",
+            "read04-w33",
+            "read04-w34",
+            "read04-w35",
+            "read04-w36",
+            "read04-w37",
+            "read04-w38",
+            "read04-f39"
+          ]
+        },
+        {
+          "id": "read04-s4",
+          "paragraphId": "p1",
+          "start": 232,
+          "end": 276,
+          "text": "Each department can explain its own figures.",
+          "translation": "每個部門都說得清楚自己的數字。",
+          "occurrenceIds": [
+            "read04-w40",
+            "read04-w41",
+            "read04-w42",
+            "read04-w43",
+            "read04-w44",
+            "read04-w45",
+            "read04-w46"
+          ]
+        },
+        {
+          "id": "read04-s5",
+          "paragraphId": "p1",
+          "start": 277,
+          "end": 335,
+          "text": "Nobody can tell the customer why a second charge appeared.",
+          "translation": "卻沒有人能告訴顧客為何又被扣了一次款。",
+          "occurrenceIds": [
+            "read04-w47",
+            "read04-w48",
+            "read04-w49",
+            "read04-w50",
+            "read04-w51",
+            "read04-w52",
+            "read04-w53",
+            "read04-w54",
+            "read04-w55",
+            "read04-w56"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "The company wants to integrate these activities through enterprise resource planning, or ERP. A module is a part of the system that supports a particular area of work. Different modules can share a product code and a reference to the same return. That gives the team a way to follow a single transaction across departments. Before they implement the new process, the teams agree on who is responsible for checking each refund.",
+      "occurrences": [
+        {
+          "id": "read04-w57",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w58",
+          "word": "company",
+          "start": 4,
+          "end": 11,
+          "lemma": "company",
+          "pos": "名詞",
+          "meaning": "公司",
+          "sense": "company.名詞.02"
+        },
+        {
+          "id": "read04-w59",
+          "word": "wants",
+          "start": 12,
+          "end": 17,
+          "lemma": "want",
+          "pos": "動詞",
+          "meaning": "想要",
+          "sense": "want.動詞.02"
+        },
+        {
+          "id": "read04-w60",
+          "word": "to",
+          "start": 18,
+          "end": 20,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read04-w61",
+          "word": "integrate",
+          "start": 21,
+          "end": 30,
+          "lemma": "integrate",
+          "pos": "動詞",
+          "meaning": "整合",
+          "sense": "integrate.動詞.02"
+        },
+        {
+          "id": "read04-w62",
+          "word": "these",
+          "start": 31,
+          "end": 36,
+          "lemma": "these",
+          "pos": "限定詞",
+          "meaning": "這些",
+          "sense": "these.限定詞.02"
+        },
+        {
+          "id": "read04-w63",
+          "word": "activities",
+          "start": 37,
+          "end": 47,
+          "lemma": "activity",
+          "pos": "名詞",
+          "meaning": "作業",
+          "sense": "activity.名詞.02"
+        },
+        {
+          "id": "read04-w64",
+          "word": "through",
+          "start": 48,
+          "end": 55,
+          "lemma": "through",
+          "pos": "介系詞",
+          "meaning": "透過",
+          "sense": "through.介系詞.02"
+        },
+        {
+          "id": "read04-w65",
+          "word": "enterprise",
+          "start": 56,
+          "end": 66,
+          "lemma": "enterprise",
+          "pos": "名詞",
+          "meaning": "企業",
+          "sense": "enterprise.名詞.02"
+        },
+        {
+          "id": "read04-w66",
+          "word": "resource",
+          "start": 67,
+          "end": 75,
+          "lemma": "resource",
+          "pos": "名詞",
+          "meaning": "資源",
+          "sense": "resource.名詞.02"
+        },
+        {
+          "id": "read04-w67",
+          "word": "planning",
+          "start": 76,
+          "end": 84,
+          "lemma": "planning",
+          "pos": "名詞",
+          "meaning": "規劃",
+          "sense": "planning.名詞.02"
+        },
+        {
+          "id": "read04-w68",
+          "word": "or",
+          "start": 86,
+          "end": 88,
+          "lemma": "or",
+          "pos": "連接詞",
+          "meaning": "或",
+          "sense": "or.連接詞.02"
+        },
+        {
+          "id": "read04-w69",
+          "word": "erp",
+          "start": 89,
+          "end": 92,
+          "lemma": "ERP",
+          "pos": "名詞",
+          "meaning": "企業資源規劃系統",
+          "sense": "ERP.名詞.企業資源規劃系統"
+        },
+        {
+          "id": "read04-f70",
+          "word": "enterprise resource planning",
+          "start": 56,
+          "end": 84,
+          "lemma": "enterprise resource planning",
+          "pos": "片語",
+          "meaning": "企業資源規劃",
+          "sense": "phrase:enterprise resource planning"
+        },
+        {
+          "id": "read04-w71",
+          "word": "a",
+          "start": 94,
+          "end": 95,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w72",
+          "word": "module",
+          "start": 96,
+          "end": 102,
+          "lemma": "module",
+          "pos": "名詞",
+          "meaning": "模組",
+          "sense": "module.名詞.02"
+        },
+        {
+          "id": "read04-w73",
+          "word": "is",
+          "start": 103,
+          "end": 105,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read04-w74",
+          "word": "a",
+          "start": 106,
+          "end": 107,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w75",
+          "word": "part",
+          "start": 108,
+          "end": 112,
+          "lemma": "part",
+          "pos": "名詞",
+          "meaning": "部分",
+          "sense": "part.名詞.02"
+        },
+        {
+          "id": "read04-w76",
+          "word": "of",
+          "start": 113,
+          "end": 115,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read04-w77",
+          "word": "the",
+          "start": 116,
+          "end": 119,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w78",
+          "word": "system",
+          "start": 120,
+          "end": 126,
+          "lemma": "system",
+          "pos": "名詞",
+          "meaning": "系統",
+          "sense": "system.名詞.02"
+        },
+        {
+          "id": "read04-w79",
+          "word": "that",
+          "start": 127,
+          "end": 131,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read04-w80",
+          "word": "supports",
+          "start": 132,
+          "end": 140,
+          "lemma": "support",
+          "pos": "動詞",
+          "meaning": "支援",
+          "sense": "support.動詞.02"
+        },
+        {
+          "id": "read04-w81",
+          "word": "a",
+          "start": 141,
+          "end": 142,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w82",
+          "word": "particular",
+          "start": 143,
+          "end": 153,
+          "lemma": "particular",
+          "pos": "形容詞",
+          "meaning": "特定的",
+          "sense": "particular.形容詞.02"
+        },
+        {
+          "id": "read04-w83",
+          "word": "area",
+          "start": 154,
+          "end": 158,
+          "lemma": "area",
+          "pos": "名詞",
+          "meaning": "領域",
+          "sense": "area.名詞.02"
+        },
+        {
+          "id": "read04-w84",
+          "word": "of",
+          "start": 159,
+          "end": 161,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read04-w85",
+          "word": "work",
+          "start": 162,
+          "end": 166,
+          "lemma": "work",
+          "pos": "名詞",
+          "meaning": "工作",
+          "sense": "work.名詞.工作"
+        },
+        {
+          "id": "read04-w86",
+          "word": "different",
+          "start": 168,
+          "end": 177,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read04-w87",
+          "word": "modules",
+          "start": 178,
+          "end": 185,
+          "lemma": "module",
+          "pos": "名詞",
+          "meaning": "模組",
+          "sense": "module.名詞.02"
+        },
+        {
+          "id": "read04-w88",
+          "word": "can",
+          "start": 186,
+          "end": 189,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read04-w89",
+          "word": "share",
+          "start": 190,
+          "end": 195,
+          "lemma": "share",
+          "pos": "動詞",
+          "meaning": "共用",
+          "sense": "share.動詞.02"
+        },
+        {
+          "id": "read04-w90",
+          "word": "a",
+          "start": 196,
+          "end": 197,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w91",
+          "word": "product",
+          "start": 198,
+          "end": 205,
+          "lemma": "product",
+          "pos": "名詞",
+          "meaning": "商品",
+          "sense": "product.名詞.02"
+        },
+        {
+          "id": "read04-w92",
+          "word": "code",
+          "start": 206,
+          "end": 210,
+          "lemma": "code",
+          "pos": "名詞",
+          "meaning": "代碼",
+          "sense": "code.名詞.02"
+        },
+        {
+          "id": "read04-w93",
+          "word": "and",
+          "start": 211,
+          "end": 214,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read04-w94",
+          "word": "a",
+          "start": 215,
+          "end": 216,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w95",
+          "word": "reference",
+          "start": 217,
+          "end": 226,
+          "lemma": "reference",
+          "pos": "名詞",
+          "meaning": "參照",
+          "sense": "reference.名詞.02"
+        },
+        {
+          "id": "read04-w96",
+          "word": "to",
+          "start": 227,
+          "end": 229,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read04-w97",
+          "word": "the",
+          "start": 230,
+          "end": 233,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w98",
+          "word": "same",
+          "start": 234,
+          "end": 238,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read04-w99",
+          "word": "return",
+          "start": 239,
+          "end": 245,
+          "lemma": "return",
+          "pos": "名詞",
+          "meaning": "退貨",
+          "sense": "return.名詞.退貨"
+        },
+        {
+          "id": "read04-w100",
+          "word": "that",
+          "start": 247,
+          "end": 251,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read04-w101",
+          "word": "gives",
+          "start": 252,
+          "end": 257,
+          "lemma": "give",
+          "pos": "動詞",
+          "meaning": "提供",
+          "sense": "give.動詞.02"
+        },
+        {
+          "id": "read04-w102",
+          "word": "the",
+          "start": 258,
+          "end": 261,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w103",
+          "word": "team",
+          "start": 262,
+          "end": 266,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read04-w104",
+          "word": "a",
+          "start": 267,
+          "end": 268,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w105",
+          "word": "way",
+          "start": 269,
+          "end": 272,
+          "lemma": "way",
+          "pos": "名詞",
+          "meaning": "方式",
+          "sense": "way.名詞.02"
+        },
+        {
+          "id": "read04-w106",
+          "word": "to",
+          "start": 273,
+          "end": 275,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read04-w107",
+          "word": "follow",
+          "start": 276,
+          "end": 282,
+          "lemma": "follow",
+          "pos": "動詞",
+          "meaning": "追蹤",
+          "sense": "follow.動詞.追蹤"
+        },
+        {
+          "id": "read04-w108",
+          "word": "a",
+          "start": 283,
+          "end": 284,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w109",
+          "word": "single",
+          "start": 285,
+          "end": 291,
+          "lemma": "single",
+          "pos": "形容詞",
+          "meaning": "單一的",
+          "sense": "single.形容詞.02"
+        },
+        {
+          "id": "read04-w110",
+          "word": "transaction",
+          "start": 292,
+          "end": 303,
+          "lemma": "transaction",
+          "pos": "名詞",
+          "meaning": "交易",
+          "sense": "transaction.名詞.02"
+        },
+        {
+          "id": "read04-w111",
+          "word": "across",
+          "start": 304,
+          "end": 310,
+          "lemma": "across",
+          "pos": "介系詞",
+          "meaning": "跨越",
+          "sense": "across.介系詞.02"
+        },
+        {
+          "id": "read04-w112",
+          "word": "departments",
+          "start": 311,
+          "end": 322,
+          "lemma": "department",
+          "pos": "名詞",
+          "meaning": "部門",
+          "sense": "department.名詞.02"
+        },
+        {
+          "id": "read04-f113",
+          "word": "a single",
+          "start": 283,
+          "end": 291,
+          "lemma": "a single",
+          "pos": "片語",
+          "meaning": "單一的",
+          "sense": "phrase:a single"
+        },
+        {
+          "id": "read04-w114",
+          "word": "before",
+          "start": 324,
+          "end": 330,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read04-w115",
+          "word": "they",
+          "start": 331,
+          "end": 335,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read04-w116",
+          "word": "implement",
+          "start": 336,
+          "end": 345,
+          "lemma": "implement",
+          "pos": "動詞",
+          "meaning": "實施",
+          "sense": "implement.動詞.02"
+        },
+        {
+          "id": "read04-w117",
+          "word": "the",
+          "start": 346,
+          "end": 349,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w118",
+          "word": "new",
+          "start": 350,
+          "end": 353,
+          "lemma": "new",
+          "pos": "形容詞",
+          "meaning": "新的",
+          "sense": "new.形容詞.02"
+        },
+        {
+          "id": "read04-w119",
+          "word": "process",
+          "start": 354,
+          "end": 361,
+          "lemma": "process",
+          "pos": "名詞",
+          "meaning": "流程",
+          "sense": "process.名詞.02"
+        },
+        {
+          "id": "read04-w120",
+          "word": "the",
+          "start": 363,
+          "end": 366,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w121",
+          "word": "teams",
+          "start": 367,
+          "end": 372,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read04-w122",
+          "word": "agree",
+          "start": 373,
+          "end": 378,
+          "lemma": "agree",
+          "pos": "動詞",
+          "meaning": "同意",
+          "sense": "agree.動詞.02"
+        },
+        {
+          "id": "read04-w123",
+          "word": "on",
+          "start": 379,
+          "end": 381,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read04-w124",
+          "word": "who",
+          "start": 382,
+          "end": 385,
+          "lemma": "who",
+          "pos": "代名詞",
+          "meaning": "誰",
+          "sense": "who.代名詞.02"
+        },
+        {
+          "id": "read04-w125",
+          "word": "is",
+          "start": 386,
+          "end": 388,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read04-w126",
+          "word": "responsible",
+          "start": 389,
+          "end": 400,
+          "lemma": "responsible",
+          "pos": "形容詞",
+          "meaning": "負責的",
+          "sense": "responsible.形容詞.02"
+        },
+        {
+          "id": "read04-w127",
+          "word": "for",
+          "start": 401,
+          "end": 404,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read04-w128",
+          "word": "checking",
+          "start": 405,
+          "end": 413,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "查核",
+          "sense": "check.動詞.核對"
+        },
+        {
+          "id": "read04-w129",
+          "word": "each",
+          "start": 414,
+          "end": 418,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read04-w130",
+          "word": "refund",
+          "start": 419,
+          "end": 425,
+          "lemma": "refund",
+          "pos": "名詞",
+          "meaning": "退款",
+          "sense": "refund.名詞.02"
+        },
+        {
+          "id": "read04-f131",
+          "word": "responsible for",
+          "start": 389,
+          "end": 404,
+          "lemma": "responsible for",
+          "pos": "片語",
+          "meaning": "負責",
+          "sense": "phrase:responsible for"
+        },
+        {
+          "id": "read04-f132",
+          "word": "implement the new process",
+          "start": 336,
+          "end": 361,
+          "lemma": "implement the new process",
+          "pos": "片語",
+          "meaning": "實施新流程",
+          "sense": "phrase:implement the new process"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read04-s6",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 93,
+          "text": "The company wants to integrate these activities through enterprise resource planning, or ERP.",
+          "translation": "公司想透過企業資源規劃系統，也就是 ERP，整合這些作業。",
+          "occurrenceIds": [
+            "read04-w57",
+            "read04-w58",
+            "read04-w59",
+            "read04-w60",
+            "read04-w61",
+            "read04-w62",
+            "read04-w63",
+            "read04-w64",
+            "read04-w65",
+            "read04-w66",
+            "read04-w67",
+            "read04-w68",
+            "read04-w69",
+            "read04-f70"
+          ]
+        },
+        {
+          "id": "read04-s7",
+          "paragraphId": "p2",
+          "start": 94,
+          "end": 167,
+          "text": "A module is a part of the system that supports a particular area of work.",
+          "translation": "模組是系統中支援特定業務領域的部分。",
+          "occurrenceIds": [
+            "read04-w71",
+            "read04-w72",
+            "read04-w73",
+            "read04-w74",
+            "read04-w75",
+            "read04-w76",
+            "read04-w77",
+            "read04-w78",
+            "read04-w79",
+            "read04-w80",
+            "read04-w81",
+            "read04-w82",
+            "read04-w83",
+            "read04-w84",
+            "read04-w85"
+          ]
+        },
+        {
+          "id": "read04-s8",
+          "paragraphId": "p2",
+          "start": 168,
+          "end": 246,
+          "text": "Different modules can share a product code and a reference to the same return.",
+          "translation": "不同模組可以共用商品代碼，並連結到同一筆退貨。",
+          "occurrenceIds": [
+            "read04-w86",
+            "read04-w87",
+            "read04-w88",
+            "read04-w89",
+            "read04-w90",
+            "read04-w91",
+            "read04-w92",
+            "read04-w93",
+            "read04-w94",
+            "read04-w95",
+            "read04-w96",
+            "read04-w97",
+            "read04-w98",
+            "read04-w99"
+          ]
+        },
+        {
+          "id": "read04-s9",
+          "paragraphId": "p2",
+          "start": 247,
+          "end": 323,
+          "text": "That gives the team a way to follow a single transaction across departments.",
+          "translation": "這樣一來，團隊就能跨部門追蹤同一筆交易。",
+          "occurrenceIds": [
+            "read04-w100",
+            "read04-w101",
+            "read04-w102",
+            "read04-w103",
+            "read04-w104",
+            "read04-w105",
+            "read04-w106",
+            "read04-w107",
+            "read04-w108",
+            "read04-w109",
+            "read04-w110",
+            "read04-w111",
+            "read04-w112",
+            "read04-f113"
+          ]
+        },
+        {
+          "id": "read04-s10",
+          "paragraphId": "p2",
+          "start": 324,
+          "end": 426,
+          "text": "Before they implement the new process, the teams agree on who is responsible for checking each refund.",
+          "translation": "在實施新流程前，各團隊先談妥每筆退款由誰負責查核。",
+          "occurrenceIds": [
+            "read04-w114",
+            "read04-w115",
+            "read04-w116",
+            "read04-w117",
+            "read04-w118",
+            "read04-w119",
+            "read04-w120",
+            "read04-w121",
+            "read04-w122",
+            "read04-w123",
+            "read04-w124",
+            "read04-w125",
+            "read04-w126",
+            "read04-w127",
+            "read04-w128",
+            "read04-w129",
+            "read04-w130",
+            "read04-f131",
+            "read04-f132"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "But what should happen to the machine when the driver brings it back? One store sells unopened returns immediately. Another sends every machine for inspection. The configuration must accommodate different business rules while keeping the meaning of each status consistent. If both stores use “received” to mean “ready for sale,” a damaged machine could reach another customer.",
+      "occurrences": [
+        {
+          "id": "read04-w133",
+          "word": "but",
+          "start": 0,
+          "end": 3,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read04-w134",
+          "word": "what",
+          "start": 4,
+          "end": 8,
+          "lemma": "what",
+          "pos": "代名詞",
+          "meaning": "什麼",
+          "sense": "what.代名詞.02"
+        },
+        {
+          "id": "read04-w135",
+          "word": "should",
+          "start": 9,
+          "end": 15,
+          "lemma": "should",
+          "pos": "助動詞",
+          "meaning": "應該",
+          "sense": "should.助動詞.02"
+        },
+        {
+          "id": "read04-w136",
+          "word": "happen",
+          "start": 16,
+          "end": 22,
+          "lemma": "happen",
+          "pos": "動詞",
+          "meaning": "發生",
+          "sense": "happen.動詞.02"
+        },
+        {
+          "id": "read04-w137",
+          "word": "to",
+          "start": 23,
+          "end": 25,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read04-w138",
+          "word": "the",
+          "start": 26,
+          "end": 29,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w139",
+          "word": "machine",
+          "start": 30,
+          "end": 37,
+          "lemma": "machine",
+          "pos": "名詞",
+          "meaning": "機器",
+          "sense": "machine.名詞.02"
+        },
+        {
+          "id": "read04-w140",
+          "word": "when",
+          "start": 38,
+          "end": 42,
+          "lemma": "when",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "when.連接詞.02"
+        },
+        {
+          "id": "read04-w141",
+          "word": "the",
+          "start": 43,
+          "end": 46,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w142",
+          "word": "driver",
+          "start": 47,
+          "end": 53,
+          "lemma": "driver",
+          "pos": "名詞",
+          "meaning": "司機",
+          "sense": "driver.名詞.02"
+        },
+        {
+          "id": "read04-w143",
+          "word": "brings",
+          "start": 54,
+          "end": 60,
+          "lemma": "bring",
+          "pos": "動詞",
+          "meaning": "帶回",
+          "sense": "bring.動詞.帶回"
+        },
+        {
+          "id": "read04-w144",
+          "word": "it",
+          "start": 61,
+          "end": 63,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read04-w145",
+          "word": "back",
+          "start": 64,
+          "end": 68,
+          "lemma": "back",
+          "pos": "副詞",
+          "meaning": "回來",
+          "sense": "back.副詞.回來"
+        },
+        {
+          "id": "read04-w146",
+          "word": "one",
+          "start": 70,
+          "end": 73,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read04-w147",
+          "word": "store",
+          "start": 74,
+          "end": 79,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read04-w148",
+          "word": "sells",
+          "start": 80,
+          "end": 85,
+          "lemma": "sell",
+          "pos": "動詞",
+          "meaning": "銷售",
+          "sense": "sell.動詞.02"
+        },
+        {
+          "id": "read04-w149",
+          "word": "unopened",
+          "start": 86,
+          "end": 94,
+          "lemma": "unopened",
+          "pos": "形容詞",
+          "meaning": "未拆封的",
+          "sense": "unopened.形容詞.02"
+        },
+        {
+          "id": "read04-w150",
+          "word": "returns",
+          "start": 95,
+          "end": 102,
+          "lemma": "return",
+          "pos": "名詞",
+          "meaning": "退貨商品",
+          "sense": "return.名詞.退貨商品"
+        },
+        {
+          "id": "read04-w151",
+          "word": "immediately",
+          "start": 103,
+          "end": 114,
+          "lemma": "immediately",
+          "pos": "副詞",
+          "meaning": "立刻",
+          "sense": "immediately.副詞.02"
+        },
+        {
+          "id": "read04-w152",
+          "word": "another",
+          "start": 116,
+          "end": 123,
+          "lemma": "another",
+          "pos": "限定詞",
+          "meaning": "另一個",
+          "sense": "another.限定詞.02"
+        },
+        {
+          "id": "read04-w153",
+          "word": "sends",
+          "start": 124,
+          "end": 129,
+          "lemma": "send",
+          "pos": "動詞",
+          "meaning": "傳送",
+          "sense": "send.動詞.02"
+        },
+        {
+          "id": "read04-w154",
+          "word": "every",
+          "start": 130,
+          "end": 135,
+          "lemma": "every",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "every.限定詞.02"
+        },
+        {
+          "id": "read04-w155",
+          "word": "machine",
+          "start": 136,
+          "end": 143,
+          "lemma": "machine",
+          "pos": "名詞",
+          "meaning": "機器",
+          "sense": "machine.名詞.02"
+        },
+        {
+          "id": "read04-w156",
+          "word": "for",
+          "start": 144,
+          "end": 147,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read04-w157",
+          "word": "inspection",
+          "start": 148,
+          "end": 158,
+          "lemma": "inspection",
+          "pos": "名詞",
+          "meaning": "檢驗",
+          "sense": "inspection.名詞.02"
+        },
+        {
+          "id": "read04-w158",
+          "word": "the",
+          "start": 160,
+          "end": 163,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w159",
+          "word": "configuration",
+          "start": 164,
+          "end": 177,
+          "lemma": "configuration",
+          "pos": "名詞",
+          "meaning": "系統設定",
+          "sense": "configuration.名詞.02"
+        },
+        {
+          "id": "read04-w160",
+          "word": "must",
+          "start": 178,
+          "end": 182,
+          "lemma": "must",
+          "pos": "助動詞",
+          "meaning": "必須",
+          "sense": "must.助動詞.02"
+        },
+        {
+          "id": "read04-w161",
+          "word": "accommodate",
+          "start": 183,
+          "end": 194,
+          "lemma": "accommodate",
+          "pos": "動詞",
+          "meaning": "配合",
+          "sense": "accommodate.動詞.02"
+        },
+        {
+          "id": "read04-w162",
+          "word": "different",
+          "start": 195,
+          "end": 204,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read04-w163",
+          "word": "business",
+          "start": 205,
+          "end": 213,
+          "lemma": "business",
+          "pos": "名詞",
+          "meaning": "業務",
+          "sense": "business.名詞.02"
+        },
+        {
+          "id": "read04-w164",
+          "word": "rules",
+          "start": 214,
+          "end": 219,
+          "lemma": "rule",
+          "pos": "名詞",
+          "meaning": "規則",
+          "sense": "rule.名詞.02"
+        },
+        {
+          "id": "read04-w165",
+          "word": "while",
+          "start": 220,
+          "end": 225,
+          "lemma": "while",
+          "pos": "連接詞",
+          "meaning": "而",
+          "sense": "while.連接詞.02"
+        },
+        {
+          "id": "read04-w166",
+          "word": "keeping",
+          "start": 226,
+          "end": 233,
+          "lemma": "keep",
+          "pos": "動詞",
+          "meaning": "維持",
+          "sense": "keep.動詞.維持"
+        },
+        {
+          "id": "read04-w167",
+          "word": "the",
+          "start": 234,
+          "end": 237,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w168",
+          "word": "meaning",
+          "start": 238,
+          "end": 245,
+          "lemma": "meaning",
+          "pos": "名詞",
+          "meaning": "意義",
+          "sense": "meaning.名詞.02"
+        },
+        {
+          "id": "read04-w169",
+          "word": "of",
+          "start": 246,
+          "end": 248,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read04-w170",
+          "word": "each",
+          "start": 249,
+          "end": 253,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read04-w171",
+          "word": "status",
+          "start": 254,
+          "end": 260,
+          "lemma": "status",
+          "pos": "名詞",
+          "meaning": "狀態",
+          "sense": "status.名詞.02"
+        },
+        {
+          "id": "read04-w172",
+          "word": "consistent",
+          "start": 261,
+          "end": 271,
+          "lemma": "consistent",
+          "pos": "形容詞",
+          "meaning": "一致的",
+          "sense": "consistent.形容詞.02"
+        },
+        {
+          "id": "read04-f173",
+          "word": "accommodate different business rules",
+          "start": 183,
+          "end": 219,
+          "lemma": "accommodate different business rules",
+          "pos": "片語",
+          "meaning": "配合不同的商業規則",
+          "sense": "phrase:accommodate different business rules"
+        },
+        {
+          "id": "read04-f174",
+          "word": "business rules",
+          "start": 205,
+          "end": 219,
+          "lemma": "business rules",
+          "pos": "片語",
+          "meaning": "商業規則",
+          "sense": "phrase:business rules"
+        },
+        {
+          "id": "read04-w175",
+          "word": "if",
+          "start": 273,
+          "end": 275,
+          "lemma": "if",
+          "pos": "連接詞",
+          "meaning": "如果",
+          "sense": "if.連接詞.02"
+        },
+        {
+          "id": "read04-w176",
+          "word": "both",
+          "start": 276,
+          "end": 280,
+          "lemma": "both",
+          "pos": "限定詞",
+          "meaning": "兩者",
+          "sense": "both.限定詞.02"
+        },
+        {
+          "id": "read04-w177",
+          "word": "stores",
+          "start": 281,
+          "end": 287,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read04-w178",
+          "word": "use",
+          "start": 288,
+          "end": 291,
+          "lemma": "use",
+          "pos": "動詞",
+          "meaning": "使用",
+          "sense": "use.動詞.02"
+        },
+        {
+          "id": "read04-w179",
+          "word": "received",
+          "start": 293,
+          "end": 301,
+          "lemma": "receive",
+          "pos": "動詞",
+          "meaning": "已收貨",
+          "sense": "receive.動詞.02"
+        },
+        {
+          "id": "read04-w180",
+          "word": "to",
+          "start": 303,
+          "end": 305,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read04-w181",
+          "word": "mean",
+          "start": 306,
+          "end": 310,
+          "lemma": "mean",
+          "pos": "動詞",
+          "meaning": "表示",
+          "sense": "mean.動詞.02"
+        },
+        {
+          "id": "read04-w182",
+          "word": "ready",
+          "start": 312,
+          "end": 317,
+          "lemma": "ready",
+          "pos": "形容詞",
+          "meaning": "準備好的",
+          "sense": "ready.形容詞.02"
+        },
+        {
+          "id": "read04-w183",
+          "word": "for",
+          "start": 318,
+          "end": 321,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read04-w184",
+          "word": "sale",
+          "start": 322,
+          "end": 326,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read04-w185",
+          "word": "a",
+          "start": 329,
+          "end": 330,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w186",
+          "word": "damaged",
+          "start": 331,
+          "end": 338,
+          "lemma": "damaged",
+          "pos": "形容詞",
+          "meaning": "損壞的",
+          "sense": "damaged.形容詞.02"
+        },
+        {
+          "id": "read04-w187",
+          "word": "machine",
+          "start": 339,
+          "end": 346,
+          "lemma": "machine",
+          "pos": "名詞",
+          "meaning": "機器",
+          "sense": "machine.名詞.02"
+        },
+        {
+          "id": "read04-w188",
+          "word": "could",
+          "start": 347,
+          "end": 352,
+          "lemma": "could",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "could.助動詞.02"
+        },
+        {
+          "id": "read04-w189",
+          "word": "reach",
+          "start": 353,
+          "end": 358,
+          "lemma": "reach",
+          "pos": "名詞",
+          "meaning": "可及範圍",
+          "sense": "reach.名詞.02"
+        },
+        {
+          "id": "read04-w190",
+          "word": "another",
+          "start": 359,
+          "end": 366,
+          "lemma": "another",
+          "pos": "限定詞",
+          "meaning": "另一個",
+          "sense": "another.限定詞.02"
+        },
+        {
+          "id": "read04-w191",
+          "word": "customer",
+          "start": 367,
+          "end": 375,
+          "lemma": "customer",
+          "pos": "名詞",
+          "meaning": "顧客",
+          "sense": "customer.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read04-s11",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 69,
+          "text": "But what should happen to the machine when the driver brings it back?",
+          "translation": "可是，司機把咖啡機載回來時，該怎麼處理？",
+          "occurrenceIds": [
+            "read04-w133",
+            "read04-w134",
+            "read04-w135",
+            "read04-w136",
+            "read04-w137",
+            "read04-w138",
+            "read04-w139",
+            "read04-w140",
+            "read04-w141",
+            "read04-w142",
+            "read04-w143",
+            "read04-w144",
+            "read04-w145"
+          ]
+        },
+        {
+          "id": "read04-s12",
+          "paragraphId": "p3",
+          "start": 70,
+          "end": 115,
+          "text": "One store sells unopened returns immediately.",
+          "translation": "有家店會立刻把未拆封的退貨重新上架。",
+          "occurrenceIds": [
+            "read04-w146",
+            "read04-w147",
+            "read04-w148",
+            "read04-w149",
+            "read04-w150",
+            "read04-w151"
+          ]
+        },
+        {
+          "id": "read04-s13",
+          "paragraphId": "p3",
+          "start": 116,
+          "end": 159,
+          "text": "Another sends every machine for inspection.",
+          "translation": "另一家店則把每台機器都送檢。",
+          "occurrenceIds": [
+            "read04-w152",
+            "read04-w153",
+            "read04-w154",
+            "read04-w155",
+            "read04-w156",
+            "read04-w157"
+          ]
+        },
+        {
+          "id": "read04-s14",
+          "paragraphId": "p3",
+          "start": 160,
+          "end": 272,
+          "text": "The configuration must accommodate different business rules while keeping the meaning of each status consistent.",
+          "translation": "系統設定得兼顧不同的商業規則，同時讓每個狀態的意義保持一致。",
+          "occurrenceIds": [
+            "read04-w158",
+            "read04-w159",
+            "read04-w160",
+            "read04-w161",
+            "read04-w162",
+            "read04-w163",
+            "read04-w164",
+            "read04-w165",
+            "read04-w166",
+            "read04-w167",
+            "read04-w168",
+            "read04-w169",
+            "read04-w170",
+            "read04-w171",
+            "read04-w172",
+            "read04-f173",
+            "read04-f174"
+          ]
+        },
+        {
+          "id": "read04-s15",
+          "paragraphId": "p3",
+          "start": 273,
+          "end": 376,
+          "text": "If both stores use “received” to mean “ready for sale,” a damaged machine could reach another customer.",
+          "translation": "如果兩家店都把「已收貨」當成「可以銷售」，損壞的機器就可能流到下一位顧客手上。",
+          "occurrenceIds": [
+            "read04-w175",
+            "read04-w176",
+            "read04-w177",
+            "read04-w178",
+            "read04-w179",
+            "read04-w180",
+            "read04-w181",
+            "read04-w182",
+            "read04-w183",
+            "read04-w184",
+            "read04-w185",
+            "read04-w186",
+            "read04-w187",
+            "read04-w188",
+            "read04-w189",
+            "read04-w190",
+            "read04-w191"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "The project team decides to streamline daily operations by removing a step. Staff will no longer copy return numbers into a second file. They will still record the result of each inspection. That detail helps the company distinguish between goods it owns and goods it can sell. It also gives downstream teams a reliable starting point when they investigate a second charge on a customer account.",
+      "occurrences": [
+        {
+          "id": "read04-w192",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w193",
+          "word": "project",
+          "start": 4,
+          "end": 11,
+          "lemma": "project",
+          "pos": "名詞",
+          "meaning": "專案",
+          "sense": "project.名詞.專案"
+        },
+        {
+          "id": "read04-w194",
+          "word": "team",
+          "start": 12,
+          "end": 16,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read04-w195",
+          "word": "decides",
+          "start": 17,
+          "end": 24,
+          "lemma": "decide",
+          "pos": "動詞",
+          "meaning": "決定",
+          "sense": "decide.動詞.02"
+        },
+        {
+          "id": "read04-w196",
+          "word": "to",
+          "start": 25,
+          "end": 27,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read04-w197",
+          "word": "streamline",
+          "start": 28,
+          "end": 38,
+          "lemma": "streamline",
+          "pos": "動詞",
+          "meaning": "簡化",
+          "sense": "streamline.動詞.02"
+        },
+        {
+          "id": "read04-w198",
+          "word": "daily",
+          "start": 39,
+          "end": 44,
+          "lemma": "daily",
+          "pos": "形容詞",
+          "meaning": "日常的",
+          "sense": "daily.形容詞.02"
+        },
+        {
+          "id": "read04-w199",
+          "word": "operations",
+          "start": 45,
+          "end": 55,
+          "lemma": "operation",
+          "pos": "名詞",
+          "meaning": "作業",
+          "sense": "operation.名詞.02"
+        },
+        {
+          "id": "read04-w200",
+          "word": "by",
+          "start": 56,
+          "end": 58,
+          "lemma": "by",
+          "pos": "介系詞",
+          "meaning": "由",
+          "sense": "by.介系詞.02"
+        },
+        {
+          "id": "read04-w201",
+          "word": "removing",
+          "start": 59,
+          "end": 67,
+          "lemma": "remove",
+          "pos": "動詞",
+          "meaning": "移除",
+          "sense": "remove.動詞.02"
+        },
+        {
+          "id": "read04-w202",
+          "word": "a",
+          "start": 68,
+          "end": 69,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w203",
+          "word": "step",
+          "start": 70,
+          "end": 74,
+          "lemma": "step",
+          "pos": "名詞",
+          "meaning": "步驟",
+          "sense": "step.名詞.02"
+        },
+        {
+          "id": "read04-f204",
+          "word": "streamline daily operations",
+          "start": 28,
+          "end": 55,
+          "lemma": "streamline daily operations",
+          "pos": "片語",
+          "meaning": "簡化日常作業",
+          "sense": "phrase:streamline daily operations"
+        },
+        {
+          "id": "read04-f205",
+          "word": "daily operations",
+          "start": 39,
+          "end": 55,
+          "lemma": "daily operations",
+          "pos": "片語",
+          "meaning": "日常營運",
+          "sense": "phrase:daily operations"
+        },
+        {
+          "id": "read04-w206",
+          "word": "staff",
+          "start": 76,
+          "end": 81,
+          "lemma": "staff",
+          "pos": "名詞",
+          "meaning": "員工",
+          "sense": "staff.名詞.02"
+        },
+        {
+          "id": "read04-w207",
+          "word": "will",
+          "start": 82,
+          "end": 86,
+          "lemma": "will",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "will.助動詞.02"
+        },
+        {
+          "id": "read04-w208",
+          "word": "no",
+          "start": 87,
+          "end": 89,
+          "lemma": "no",
+          "pos": "副詞",
+          "meaning": "不",
+          "sense": "no.副詞.02"
+        },
+        {
+          "id": "read04-w209",
+          "word": "longer",
+          "start": 90,
+          "end": 96,
+          "lemma": "long",
+          "pos": "副詞",
+          "meaning": "再（與 no 連用）",
+          "sense": "long.副詞.anymore"
+        },
+        {
+          "id": "read04-w210",
+          "word": "copy",
+          "start": 97,
+          "end": 101,
+          "lemma": "copy",
+          "pos": "動詞",
+          "meaning": "抄錄",
+          "sense": "copy.動詞.抄錄"
+        },
+        {
+          "id": "read04-w211",
+          "word": "return",
+          "start": 102,
+          "end": 108,
+          "lemma": "return",
+          "pos": "名詞",
+          "meaning": "退貨",
+          "sense": "return.名詞.退貨"
+        },
+        {
+          "id": "read04-w212",
+          "word": "numbers",
+          "start": 109,
+          "end": 116,
+          "lemma": "number",
+          "pos": "名詞",
+          "meaning": "數字",
+          "sense": "number.名詞.02"
+        },
+        {
+          "id": "read04-w213",
+          "word": "into",
+          "start": 117,
+          "end": 121,
+          "lemma": "into",
+          "pos": "介系詞",
+          "meaning": "進入",
+          "sense": "into.介系詞.02"
+        },
+        {
+          "id": "read04-w214",
+          "word": "a",
+          "start": 122,
+          "end": 123,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w215",
+          "word": "second",
+          "start": 124,
+          "end": 130,
+          "lemma": "second",
+          "pos": "數詞",
+          "meaning": "第二",
+          "sense": "second.數詞.第二"
+        },
+        {
+          "id": "read04-w216",
+          "word": "file",
+          "start": 131,
+          "end": 135,
+          "lemma": "file",
+          "pos": "名詞",
+          "meaning": "檔案",
+          "sense": "file.名詞.02"
+        },
+        {
+          "id": "read04-f217",
+          "word": "copy return numbers",
+          "start": 97,
+          "end": 116,
+          "lemma": "copy return numbers",
+          "pos": "片語",
+          "meaning": "抄錄退貨編號",
+          "sense": "phrase:copy return numbers"
+        },
+        {
+          "id": "read04-w218",
+          "word": "they",
+          "start": 137,
+          "end": 141,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read04-w219",
+          "word": "will",
+          "start": 142,
+          "end": 146,
+          "lemma": "will",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "will.助動詞.02"
+        },
+        {
+          "id": "read04-w220",
+          "word": "still",
+          "start": 147,
+          "end": 152,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read04-w221",
+          "word": "record",
+          "start": 153,
+          "end": 159,
+          "lemma": "record",
+          "pos": "動詞",
+          "meaning": "記錄",
+          "sense": "record.動詞.記錄"
+        },
+        {
+          "id": "read04-w222",
+          "word": "the",
+          "start": 160,
+          "end": 163,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w223",
+          "word": "result",
+          "start": 164,
+          "end": 170,
+          "lemma": "result",
+          "pos": "名詞",
+          "meaning": "結果",
+          "sense": "result.名詞.02"
+        },
+        {
+          "id": "read04-w224",
+          "word": "of",
+          "start": 171,
+          "end": 173,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read04-w225",
+          "word": "each",
+          "start": 174,
+          "end": 178,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read04-w226",
+          "word": "inspection",
+          "start": 179,
+          "end": 189,
+          "lemma": "inspection",
+          "pos": "名詞",
+          "meaning": "檢驗",
+          "sense": "inspection.名詞.02"
+        },
+        {
+          "id": "read04-w227",
+          "word": "that",
+          "start": 191,
+          "end": 195,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read04-w228",
+          "word": "detail",
+          "start": 196,
+          "end": 202,
+          "lemma": "detail",
+          "pos": "名詞",
+          "meaning": "細節",
+          "sense": "detail.名詞.02"
+        },
+        {
+          "id": "read04-w229",
+          "word": "helps",
+          "start": 203,
+          "end": 208,
+          "lemma": "help",
+          "pos": "動詞",
+          "meaning": "協助",
+          "sense": "help.動詞.02"
+        },
+        {
+          "id": "read04-w230",
+          "word": "the",
+          "start": 209,
+          "end": 212,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w231",
+          "word": "company",
+          "start": 213,
+          "end": 220,
+          "lemma": "company",
+          "pos": "名詞",
+          "meaning": "公司",
+          "sense": "company.名詞.02"
+        },
+        {
+          "id": "read04-w232",
+          "word": "distinguish",
+          "start": 221,
+          "end": 232,
+          "lemma": "distinguish",
+          "pos": "動詞",
+          "meaning": "區分",
+          "sense": "distinguish.動詞.02"
+        },
+        {
+          "id": "read04-w233",
+          "word": "between",
+          "start": 233,
+          "end": 240,
+          "lemma": "between",
+          "pos": "介系詞",
+          "meaning": "在…之間",
+          "sense": "between.介系詞.02"
+        },
+        {
+          "id": "read04-w234",
+          "word": "goods",
+          "start": 241,
+          "end": 246,
+          "lemma": "goods",
+          "pos": "名詞",
+          "meaning": "貨物",
+          "sense": "goods.名詞.02"
+        },
+        {
+          "id": "read04-w235",
+          "word": "it",
+          "start": 247,
+          "end": 249,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read04-w236",
+          "word": "owns",
+          "start": 250,
+          "end": 254,
+          "lemma": "own",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "own.動詞.02"
+        },
+        {
+          "id": "read04-w237",
+          "word": "and",
+          "start": 255,
+          "end": 258,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read04-w238",
+          "word": "goods",
+          "start": 259,
+          "end": 264,
+          "lemma": "goods",
+          "pos": "名詞",
+          "meaning": "貨物",
+          "sense": "goods.名詞.02"
+        },
+        {
+          "id": "read04-w239",
+          "word": "it",
+          "start": 265,
+          "end": 267,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read04-w240",
+          "word": "can",
+          "start": 268,
+          "end": 271,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read04-w241",
+          "word": "sell",
+          "start": 272,
+          "end": 276,
+          "lemma": "sell",
+          "pos": "動詞",
+          "meaning": "銷售",
+          "sense": "sell.動詞.02"
+        },
+        {
+          "id": "read04-f242",
+          "word": "distinguish between",
+          "start": 221,
+          "end": 240,
+          "lemma": "distinguish between",
+          "pos": "片語",
+          "meaning": "區分",
+          "sense": "phrase:distinguish between"
+        },
+        {
+          "id": "read04-w243",
+          "word": "it",
+          "start": 278,
+          "end": 280,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read04-w244",
+          "word": "also",
+          "start": 281,
+          "end": 285,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read04-w245",
+          "word": "gives",
+          "start": 286,
+          "end": 291,
+          "lemma": "give",
+          "pos": "動詞",
+          "meaning": "提供",
+          "sense": "give.動詞.02"
+        },
+        {
+          "id": "read04-w246",
+          "word": "downstream",
+          "start": 292,
+          "end": 302,
+          "lemma": "downstream",
+          "pos": "形容詞",
+          "meaning": "下游的",
+          "sense": "downstream.形容詞.02"
+        },
+        {
+          "id": "read04-w247",
+          "word": "teams",
+          "start": 303,
+          "end": 308,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read04-w248",
+          "word": "a",
+          "start": 309,
+          "end": 310,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w249",
+          "word": "reliable",
+          "start": 311,
+          "end": 319,
+          "lemma": "reliable",
+          "pos": "形容詞",
+          "meaning": "可靠的",
+          "sense": "reliable.形容詞.02"
+        },
+        {
+          "id": "read04-w250",
+          "word": "starting",
+          "start": 320,
+          "end": 328,
+          "lemma": "start",
+          "pos": "動詞",
+          "meaning": "開始",
+          "sense": "start.動詞.02"
+        },
+        {
+          "id": "read04-w251",
+          "word": "point",
+          "start": 329,
+          "end": 334,
+          "lemma": "point",
+          "pos": "名詞",
+          "meaning": "起點",
+          "sense": "point.名詞.起點"
+        },
+        {
+          "id": "read04-w252",
+          "word": "when",
+          "start": 335,
+          "end": 339,
+          "lemma": "when",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "when.連接詞.02"
+        },
+        {
+          "id": "read04-w253",
+          "word": "they",
+          "start": 340,
+          "end": 344,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read04-w254",
+          "word": "investigate",
+          "start": 345,
+          "end": 356,
+          "lemma": "investigate",
+          "pos": "動詞",
+          "meaning": "調查",
+          "sense": "investigate.動詞.02"
+        },
+        {
+          "id": "read04-w255",
+          "word": "a",
+          "start": 357,
+          "end": 358,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w256",
+          "word": "second",
+          "start": 359,
+          "end": 365,
+          "lemma": "second",
+          "pos": "數詞",
+          "meaning": "第二",
+          "sense": "second.數詞.第二"
+        },
+        {
+          "id": "read04-w257",
+          "word": "charge",
+          "start": 366,
+          "end": 372,
+          "lemma": "charge",
+          "pos": "名詞",
+          "meaning": "扣款",
+          "sense": "charge.名詞.扣款"
+        },
+        {
+          "id": "read04-w258",
+          "word": "on",
+          "start": 373,
+          "end": 375,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read04-w259",
+          "word": "a",
+          "start": 376,
+          "end": 377,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w260",
+          "word": "customer",
+          "start": 378,
+          "end": 386,
+          "lemma": "customer",
+          "pos": "名詞",
+          "meaning": "顧客",
+          "sense": "customer.名詞.02"
+        },
+        {
+          "id": "read04-w261",
+          "word": "account",
+          "start": 387,
+          "end": 394,
+          "lemma": "account",
+          "pos": "名詞",
+          "meaning": "顧客帳戶",
+          "sense": "account.名詞.customer"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read04-s16",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 75,
+          "text": "The project team decides to streamline daily operations by removing a step.",
+          "translation": "專案團隊決定省去一道手續，簡化日常作業。",
+          "occurrenceIds": [
+            "read04-w192",
+            "read04-w193",
+            "read04-w194",
+            "read04-w195",
+            "read04-w196",
+            "read04-w197",
+            "read04-w198",
+            "read04-w199",
+            "read04-w200",
+            "read04-w201",
+            "read04-w202",
+            "read04-w203",
+            "read04-f204",
+            "read04-f205"
+          ]
+        },
+        {
+          "id": "read04-s17",
+          "paragraphId": "p4",
+          "start": 76,
+          "end": 136,
+          "text": "Staff will no longer copy return numbers into a second file.",
+          "translation": "員工不用再把退貨編號抄到另一份檔案。",
+          "occurrenceIds": [
+            "read04-w206",
+            "read04-w207",
+            "read04-w208",
+            "read04-w209",
+            "read04-w210",
+            "read04-w211",
+            "read04-w212",
+            "read04-w213",
+            "read04-w214",
+            "read04-w215",
+            "read04-w216",
+            "read04-f217"
+          ]
+        },
+        {
+          "id": "read04-s18",
+          "paragraphId": "p4",
+          "start": 137,
+          "end": 190,
+          "text": "They will still record the result of each inspection.",
+          "translation": "不過，每次檢查的結果仍然要記錄。",
+          "occurrenceIds": [
+            "read04-w218",
+            "read04-w219",
+            "read04-w220",
+            "read04-w221",
+            "read04-w222",
+            "read04-w223",
+            "read04-w224",
+            "read04-w225",
+            "read04-w226"
+          ]
+        },
+        {
+          "id": "read04-s19",
+          "paragraphId": "p4",
+          "start": 191,
+          "end": 277,
+          "text": "That detail helps the company distinguish between goods it owns and goods it can sell.",
+          "translation": "這項細節能幫公司分辨哪些商品屬於公司、哪些商品已經可以出售。",
+          "occurrenceIds": [
+            "read04-w227",
+            "read04-w228",
+            "read04-w229",
+            "read04-w230",
+            "read04-w231",
+            "read04-w232",
+            "read04-w233",
+            "read04-w234",
+            "read04-w235",
+            "read04-w236",
+            "read04-w237",
+            "read04-w238",
+            "read04-w239",
+            "read04-w240",
+            "read04-w241",
+            "read04-f242"
+          ]
+        },
+        {
+          "id": "read04-s20",
+          "paragraphId": "p4",
+          "start": 278,
+          "end": 395,
+          "text": "It also gives downstream teams a reliable starting point when they investigate a second charge on a customer account.",
+          "translation": "下游團隊追查顧客帳戶為何重複扣款時，也有了可靠的查核起點。",
+          "occurrenceIds": [
+            "read04-w243",
+            "read04-w244",
+            "read04-w245",
+            "read04-w246",
+            "read04-w247",
+            "read04-w248",
+            "read04-w249",
+            "read04-w250",
+            "read04-w251",
+            "read04-w252",
+            "read04-w253",
+            "read04-w254",
+            "read04-w255",
+            "read04-w256",
+            "read04-w257",
+            "read04-w258",
+            "read04-w259",
+            "read04-w260",
+            "read04-w261"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "At the next review, the manager picks one return at random. Can the team trace the refund and the physical machine without a single phone call?",
+      "occurrences": [
+        {
+          "id": "read04-w262",
+          "word": "at",
+          "start": 0,
+          "end": 2,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read04-w263",
+          "word": "the",
+          "start": 3,
+          "end": 6,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w264",
+          "word": "next",
+          "start": 7,
+          "end": 11,
+          "lemma": "next",
+          "pos": "形容詞",
+          "meaning": "下一個的",
+          "sense": "next.形容詞.02"
+        },
+        {
+          "id": "read04-w265",
+          "word": "review",
+          "start": 12,
+          "end": 18,
+          "lemma": "review",
+          "pos": "名詞",
+          "meaning": "檢討",
+          "sense": "review.名詞.檢討"
+        },
+        {
+          "id": "read04-w266",
+          "word": "the",
+          "start": 20,
+          "end": 23,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w267",
+          "word": "manager",
+          "start": 24,
+          "end": 31,
+          "lemma": "manager",
+          "pos": "名詞",
+          "meaning": "主管",
+          "sense": "manager.名詞.02"
+        },
+        {
+          "id": "read04-w268",
+          "word": "picks",
+          "start": 32,
+          "end": 37,
+          "lemma": "pick",
+          "pos": "動詞",
+          "meaning": "挑選",
+          "sense": "pick.動詞.02"
+        },
+        {
+          "id": "read04-w269",
+          "word": "one",
+          "start": 38,
+          "end": 41,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read04-w270",
+          "word": "return",
+          "start": 42,
+          "end": 48,
+          "lemma": "return",
+          "pos": "名詞",
+          "meaning": "退貨",
+          "sense": "return.名詞.退貨"
+        },
+        {
+          "id": "read04-w271",
+          "word": "at",
+          "start": 49,
+          "end": 51,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read04-w272",
+          "word": "random",
+          "start": 52,
+          "end": 58,
+          "lemma": "random",
+          "pos": "形容詞",
+          "meaning": "隨機的",
+          "sense": "random.形容詞.02"
+        },
+        {
+          "id": "read04-f273",
+          "word": "at random",
+          "start": 49,
+          "end": 58,
+          "lemma": "at random",
+          "pos": "片語",
+          "meaning": "隨機",
+          "sense": "phrase:at random"
+        },
+        {
+          "id": "read04-w274",
+          "word": "can",
+          "start": 60,
+          "end": 63,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read04-w275",
+          "word": "the",
+          "start": 64,
+          "end": 67,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w276",
+          "word": "team",
+          "start": 68,
+          "end": 72,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read04-w277",
+          "word": "trace",
+          "start": 73,
+          "end": 78,
+          "lemma": "trace",
+          "pos": "動詞",
+          "meaning": "追查",
+          "sense": "trace.動詞.02"
+        },
+        {
+          "id": "read04-w278",
+          "word": "the",
+          "start": 79,
+          "end": 82,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w279",
+          "word": "refund",
+          "start": 83,
+          "end": 89,
+          "lemma": "refund",
+          "pos": "名詞",
+          "meaning": "退款",
+          "sense": "refund.名詞.02"
+        },
+        {
+          "id": "read04-w280",
+          "word": "and",
+          "start": 90,
+          "end": 93,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read04-w281",
+          "word": "the",
+          "start": 94,
+          "end": 97,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read04-w282",
+          "word": "physical",
+          "start": 98,
+          "end": 106,
+          "lemma": "physical",
+          "pos": "形容詞",
+          "meaning": "實體的",
+          "sense": "physical.形容詞.02"
+        },
+        {
+          "id": "read04-w283",
+          "word": "machine",
+          "start": 107,
+          "end": 114,
+          "lemma": "machine",
+          "pos": "名詞",
+          "meaning": "機器",
+          "sense": "machine.名詞.02"
+        },
+        {
+          "id": "read04-w284",
+          "word": "without",
+          "start": 115,
+          "end": 122,
+          "lemma": "without",
+          "pos": "介系詞",
+          "meaning": "沒有",
+          "sense": "without.介系詞.02"
+        },
+        {
+          "id": "read04-w285",
+          "word": "a",
+          "start": 123,
+          "end": 124,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read04-w286",
+          "word": "single",
+          "start": 125,
+          "end": 131,
+          "lemma": "single",
+          "pos": "形容詞",
+          "meaning": "單一的",
+          "sense": "single.形容詞.02"
+        },
+        {
+          "id": "read04-w287",
+          "word": "phone",
+          "start": 132,
+          "end": 137,
+          "lemma": "phone",
+          "pos": "名詞",
+          "meaning": "電話",
+          "sense": "phone.名詞.02"
+        },
+        {
+          "id": "read04-w288",
+          "word": "call",
+          "start": 138,
+          "end": 142,
+          "lemma": "call",
+          "pos": "名詞",
+          "meaning": "電話",
+          "sense": "call.名詞.電話"
+        },
+        {
+          "id": "read04-f289",
+          "word": "a single",
+          "start": 123,
+          "end": 131,
+          "lemma": "a single",
+          "pos": "片語",
+          "meaning": "單一的",
+          "sense": "phrase:a single"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read04-s21",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 59,
+          "text": "At the next review, the manager picks one return at random.",
+          "translation": "下次檢討時，主管隨機挑出一筆退貨。",
+          "occurrenceIds": [
+            "read04-w262",
+            "read04-w263",
+            "read04-w264",
+            "read04-w265",
+            "read04-w266",
+            "read04-w267",
+            "read04-w268",
+            "read04-w269",
+            "read04-w270",
+            "read04-w271",
+            "read04-w272",
+            "read04-f273"
+          ]
+        },
+        {
+          "id": "read04-s22",
+          "paragraphId": "p5",
+          "start": 60,
+          "end": 143,
+          "text": "Can the team trace the refund and the physical machine without a single phone call?",
+          "translation": "團隊能不能一通電話都不用打，就查到退款進度和實品下落？",
+          "occurrenceIds": [
+            "read04-w274",
+            "read04-w275",
+            "read04-w276",
+            "read04-w277",
+            "read04-w278",
+            "read04-w279",
+            "read04-w280",
+            "read04-w281",
+            "read04-w282",
+            "read04-w283",
+            "read04-w284",
+            "read04-w285",
+            "read04-w286",
+            "read04-w287",
+            "read04-w288",
+            "read04-f289"
+          ]
+        }
+      ]
+    }
+  ]
+}

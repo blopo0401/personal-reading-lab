@@ -1,0 +1,2701 @@
+{
+  "schemaVersion": 2,
+  "id": "read10",
+  "revision": 1,
+  "title": "How to Communicate a Project Delay",
+  "titleZh": "專案進度落後時，該怎麼說？",
+  "category": "商務",
+  "collection": "商務英文",
+  "level": "A2",
+  "wordCount": 206,
+  "estimatedMinutes": 3,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "The Project Tracking Meeting - a Recommended Agenda | PMI",
+      "url": "https://www.pmi.org/learning/library/project-tracking-meeting-recommended-agenda-4630"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "At nine on Monday, a project lead writes a short update. “Due to unforeseen circumstances, our schedule is subject to change.” The message is true, but a store manager still has a question. Should she ask six people to work on Saturday?",
+      "occurrences": [
+        {
+          "id": "read10-w1",
+          "word": "at",
+          "start": 0,
+          "end": 2,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read10-w2",
+          "word": "nine",
+          "start": 3,
+          "end": 7,
+          "lemma": "nine",
+          "pos": "數詞",
+          "meaning": "九",
+          "sense": "nine.數詞.02"
+        },
+        {
+          "id": "read10-w3",
+          "word": "on",
+          "start": 8,
+          "end": 10,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read10-w4",
+          "word": "monday",
+          "start": 11,
+          "end": 17,
+          "lemma": "monday",
+          "pos": "名詞",
+          "meaning": "星期一",
+          "sense": "monday.名詞.02"
+        },
+        {
+          "id": "read10-w5",
+          "word": "a",
+          "start": 19,
+          "end": 20,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read10-w6",
+          "word": "project",
+          "start": 21,
+          "end": 28,
+          "lemma": "project",
+          "pos": "名詞",
+          "meaning": "專案",
+          "sense": "project.名詞.專案"
+        },
+        {
+          "id": "read10-w7",
+          "word": "lead",
+          "start": 29,
+          "end": 33,
+          "lemma": "lead",
+          "pos": "名詞",
+          "meaning": "負責人",
+          "sense": "lead.名詞.負責人"
+        },
+        {
+          "id": "read10-w8",
+          "word": "writes",
+          "start": 34,
+          "end": 40,
+          "lemma": "write",
+          "pos": "動詞",
+          "meaning": "撰寫",
+          "sense": "write.動詞.02"
+        },
+        {
+          "id": "read10-w9",
+          "word": "a",
+          "start": 41,
+          "end": 42,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read10-w10",
+          "word": "short",
+          "start": 43,
+          "end": 48,
+          "lemma": "short",
+          "pos": "形容詞",
+          "meaning": "短的",
+          "sense": "short.形容詞.02"
+        },
+        {
+          "id": "read10-w11",
+          "word": "update",
+          "start": 49,
+          "end": 55,
+          "lemma": "update",
+          "pos": "名詞",
+          "meaning": "更新",
+          "sense": "update.名詞.更新"
+        },
+        {
+          "id": "read10-f12",
+          "word": "project lead",
+          "start": 21,
+          "end": 33,
+          "lemma": "project lead",
+          "pos": "片語",
+          "meaning": "專案負責人",
+          "sense": "phrase:project lead"
+        },
+        {
+          "id": "read10-w13",
+          "word": "due",
+          "start": 58,
+          "end": 61,
+          "lemma": "due",
+          "pos": "形容詞",
+          "meaning": "到期的",
+          "sense": "due.形容詞.02"
+        },
+        {
+          "id": "read10-w14",
+          "word": "to",
+          "start": 62,
+          "end": 64,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read10-w15",
+          "word": "unforeseen",
+          "start": 65,
+          "end": 75,
+          "lemma": "unforeseen",
+          "pos": "形容詞",
+          "meaning": "未預見的",
+          "sense": "unforeseen.形容詞.02"
+        },
+        {
+          "id": "read10-w16",
+          "word": "circumstances",
+          "start": 76,
+          "end": 89,
+          "lemma": "circumstance",
+          "pos": "名詞",
+          "meaning": "情況",
+          "sense": "circumstance.名詞.02"
+        },
+        {
+          "id": "read10-w17",
+          "word": "our",
+          "start": 91,
+          "end": 94,
+          "lemma": "our",
+          "pos": "限定詞",
+          "meaning": "我們的",
+          "sense": "our.限定詞.02"
+        },
+        {
+          "id": "read10-w18",
+          "word": "schedule",
+          "start": 95,
+          "end": 103,
+          "lemma": "schedule",
+          "pos": "名詞",
+          "meaning": "時程",
+          "sense": "schedule.名詞.02"
+        },
+        {
+          "id": "read10-w19",
+          "word": "is",
+          "start": 104,
+          "end": 106,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read10-w20",
+          "word": "subject",
+          "start": 107,
+          "end": 114,
+          "lemma": "subject",
+          "pos": "形容詞",
+          "meaning": "可能受到…影響",
+          "sense": "subject.形容詞.可能受到…影響"
+        },
+        {
+          "id": "read10-w21",
+          "word": "to",
+          "start": 115,
+          "end": 117,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read10-w22",
+          "word": "change",
+          "start": 118,
+          "end": 124,
+          "lemma": "change",
+          "pos": "名詞",
+          "meaning": "變動",
+          "sense": "change.名詞.02"
+        },
+        {
+          "id": "read10-f23",
+          "word": "subject to change",
+          "start": 107,
+          "end": 124,
+          "lemma": "subject to change",
+          "pos": "片語",
+          "meaning": "可能變動",
+          "sense": "phrase:subject to change"
+        },
+        {
+          "id": "read10-f24",
+          "word": "unforeseen circumstances",
+          "start": 65,
+          "end": 89,
+          "lemma": "unforeseen circumstances",
+          "pos": "片語",
+          "meaning": "預料之外的情況",
+          "sense": "phrase:unforeseen circumstances"
+        },
+        {
+          "id": "read10-f25",
+          "word": "due to",
+          "start": 58,
+          "end": 64,
+          "lemma": "due to",
+          "pos": "片語",
+          "meaning": "由於",
+          "sense": "phrase:due to"
+        },
+        {
+          "id": "read10-w26",
+          "word": "the",
+          "start": 127,
+          "end": 130,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w27",
+          "word": "message",
+          "start": 131,
+          "end": 138,
+          "lemma": "message",
+          "pos": "名詞",
+          "meaning": "訊息",
+          "sense": "message.名詞.02"
+        },
+        {
+          "id": "read10-w28",
+          "word": "is",
+          "start": 139,
+          "end": 141,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read10-w29",
+          "word": "true",
+          "start": 142,
+          "end": 146,
+          "lemma": "true",
+          "pos": "形容詞",
+          "meaning": "屬實的",
+          "sense": "true.形容詞.02"
+        },
+        {
+          "id": "read10-w30",
+          "word": "but",
+          "start": 148,
+          "end": 151,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read10-w31",
+          "word": "a",
+          "start": 152,
+          "end": 153,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read10-w32",
+          "word": "store",
+          "start": 154,
+          "end": 159,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read10-w33",
+          "word": "manager",
+          "start": 160,
+          "end": 167,
+          "lemma": "manager",
+          "pos": "名詞",
+          "meaning": "店長",
+          "sense": "manager.名詞.店長"
+        },
+        {
+          "id": "read10-w34",
+          "word": "still",
+          "start": 168,
+          "end": 173,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read10-w35",
+          "word": "has",
+          "start": 174,
+          "end": 177,
+          "lemma": "have",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "have.動詞.02"
+        },
+        {
+          "id": "read10-w36",
+          "word": "a",
+          "start": 178,
+          "end": 179,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read10-w37",
+          "word": "question",
+          "start": 180,
+          "end": 188,
+          "lemma": "question",
+          "pos": "名詞",
+          "meaning": "問題",
+          "sense": "question.名詞.02"
+        },
+        {
+          "id": "read10-f38",
+          "word": "store manager",
+          "start": 154,
+          "end": 167,
+          "lemma": "store manager",
+          "pos": "片語",
+          "meaning": "店長",
+          "sense": "phrase:store manager"
+        },
+        {
+          "id": "read10-w39",
+          "word": "should",
+          "start": 190,
+          "end": 196,
+          "lemma": "should",
+          "pos": "助動詞",
+          "meaning": "應該",
+          "sense": "should.助動詞.02"
+        },
+        {
+          "id": "read10-w40",
+          "word": "she",
+          "start": 197,
+          "end": 200,
+          "lemma": "she",
+          "pos": "代名詞",
+          "meaning": "她",
+          "sense": "she.代名詞.02"
+        },
+        {
+          "id": "read10-w41",
+          "word": "ask",
+          "start": 201,
+          "end": 204,
+          "lemma": "ask",
+          "pos": "動詞",
+          "meaning": "請求",
+          "sense": "ask.動詞.請求"
+        },
+        {
+          "id": "read10-w42",
+          "word": "six",
+          "start": 205,
+          "end": 208,
+          "lemma": "six",
+          "pos": "數詞",
+          "meaning": "六",
+          "sense": "six.數詞.02"
+        },
+        {
+          "id": "read10-w43",
+          "word": "people",
+          "start": 209,
+          "end": 215,
+          "lemma": "people",
+          "pos": "名詞",
+          "meaning": "人員",
+          "sense": "people.名詞.02"
+        },
+        {
+          "id": "read10-w44",
+          "word": "to",
+          "start": 216,
+          "end": 218,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read10-w45",
+          "word": "work",
+          "start": 219,
+          "end": 223,
+          "lemma": "work",
+          "pos": "動詞",
+          "meaning": "上班",
+          "sense": "work.動詞.上班"
+        },
+        {
+          "id": "read10-w46",
+          "word": "on",
+          "start": 224,
+          "end": 226,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read10-w47",
+          "word": "saturday",
+          "start": 227,
+          "end": 235,
+          "lemma": "saturday",
+          "pos": "名詞",
+          "meaning": "星期六",
+          "sense": "saturday.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read10-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 56,
+          "text": "At nine on Monday, a project lead writes a short update.",
+          "translation": "星期一早上九點，專案負責人寫了一則簡短的進度更新。",
+          "occurrenceIds": [
+            "read10-w1",
+            "read10-w2",
+            "read10-w3",
+            "read10-w4",
+            "read10-w5",
+            "read10-w6",
+            "read10-w7",
+            "read10-w8",
+            "read10-w9",
+            "read10-w10",
+            "read10-w11",
+            "read10-f12"
+          ]
+        },
+        {
+          "id": "read10-s2",
+          "paragraphId": "p1",
+          "start": 57,
+          "end": 126,
+          "text": "“Due to unforeseen circumstances, our schedule is subject to change.”",
+          "translation": "「由於發生未預見的情況，時程可能會調整。」",
+          "occurrenceIds": [
+            "read10-w13",
+            "read10-w14",
+            "read10-w15",
+            "read10-w16",
+            "read10-w17",
+            "read10-w18",
+            "read10-w19",
+            "read10-w20",
+            "read10-w21",
+            "read10-w22",
+            "read10-f23",
+            "read10-f24",
+            "read10-f25"
+          ]
+        },
+        {
+          "id": "read10-s3",
+          "paragraphId": "p1",
+          "start": 127,
+          "end": 189,
+          "text": "The message is true, but a store manager still has a question.",
+          "translation": "這則訊息說的是實話，但店長還有疑問。",
+          "occurrenceIds": [
+            "read10-w26",
+            "read10-w27",
+            "read10-w28",
+            "read10-w29",
+            "read10-w30",
+            "read10-w31",
+            "read10-w32",
+            "read10-w33",
+            "read10-w34",
+            "read10-w35",
+            "read10-w36",
+            "read10-w37",
+            "read10-f38"
+          ]
+        },
+        {
+          "id": "read10-s4",
+          "paragraphId": "p1",
+          "start": 190,
+          "end": 236,
+          "text": "Should she ask six people to work on Saturday?",
+          "translation": "她該請六位同事星期六來上班嗎？",
+          "occurrenceIds": [
+            "read10-w39",
+            "read10-w40",
+            "read10-w41",
+            "read10-w42",
+            "read10-w43",
+            "read10-w44",
+            "read10-w45",
+            "read10-w46",
+            "read10-w47"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "The project lead tries again. “The new scanners did not arrive on Friday. We cannot complete the store test by the Tuesday deadline. We need to reschedule the test for Thursday. Please keep the Saturday shift open for now.” Now the manager knows what to do.",
+      "occurrences": [
+        {
+          "id": "read10-w48",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w49",
+          "word": "project",
+          "start": 4,
+          "end": 11,
+          "lemma": "project",
+          "pos": "名詞",
+          "meaning": "專案",
+          "sense": "project.名詞.專案"
+        },
+        {
+          "id": "read10-w50",
+          "word": "lead",
+          "start": 12,
+          "end": 16,
+          "lemma": "lead",
+          "pos": "名詞",
+          "meaning": "負責人",
+          "sense": "lead.名詞.負責人"
+        },
+        {
+          "id": "read10-w51",
+          "word": "tries",
+          "start": 17,
+          "end": 22,
+          "lemma": "try",
+          "pos": "動詞",
+          "meaning": "嘗試",
+          "sense": "try.動詞.02"
+        },
+        {
+          "id": "read10-w52",
+          "word": "again",
+          "start": 23,
+          "end": 28,
+          "lemma": "again",
+          "pos": "副詞",
+          "meaning": "再一次",
+          "sense": "again.副詞.02"
+        },
+        {
+          "id": "read10-f53",
+          "word": "project lead",
+          "start": 4,
+          "end": 16,
+          "lemma": "project lead",
+          "pos": "片語",
+          "meaning": "專案負責人",
+          "sense": "phrase:project lead"
+        },
+        {
+          "id": "read10-w54",
+          "word": "the",
+          "start": 31,
+          "end": 34,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w55",
+          "word": "new",
+          "start": 35,
+          "end": 38,
+          "lemma": "new",
+          "pos": "形容詞",
+          "meaning": "新的",
+          "sense": "new.形容詞.02"
+        },
+        {
+          "id": "read10-w56",
+          "word": "scanners",
+          "start": 39,
+          "end": 47,
+          "lemma": "scanner",
+          "pos": "名詞",
+          "meaning": "掃描器",
+          "sense": "scanner.名詞.02"
+        },
+        {
+          "id": "read10-w57",
+          "word": "did",
+          "start": 48,
+          "end": 51,
+          "lemma": "do",
+          "pos": "助動詞",
+          "meaning": "用於疑問或否定",
+          "sense": "do.助動詞.02"
+        },
+        {
+          "id": "read10-w58",
+          "word": "not",
+          "start": 52,
+          "end": 55,
+          "lemma": "not",
+          "pos": "副詞",
+          "meaning": "不",
+          "sense": "not.副詞.02"
+        },
+        {
+          "id": "read10-w59",
+          "word": "arrive",
+          "start": 56,
+          "end": 62,
+          "lemma": "arrive",
+          "pos": "動詞",
+          "meaning": "抵達",
+          "sense": "arrive.動詞.02"
+        },
+        {
+          "id": "read10-w60",
+          "word": "on",
+          "start": 63,
+          "end": 65,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read10-w61",
+          "word": "friday",
+          "start": 66,
+          "end": 72,
+          "lemma": "friday",
+          "pos": "名詞",
+          "meaning": "星期五",
+          "sense": "friday.名詞.02"
+        },
+        {
+          "id": "read10-w62",
+          "word": "we",
+          "start": 74,
+          "end": 76,
+          "lemma": "we",
+          "pos": "代名詞",
+          "meaning": "我們",
+          "sense": "we.代名詞.02"
+        },
+        {
+          "id": "read10-w63",
+          "word": "cannot",
+          "start": 77,
+          "end": 83,
+          "lemma": "cannot",
+          "pos": "助動詞",
+          "meaning": "無法",
+          "sense": "cannot.助動詞.02"
+        },
+        {
+          "id": "read10-w64",
+          "word": "complete",
+          "start": 84,
+          "end": 92,
+          "lemma": "complete",
+          "pos": "動詞",
+          "meaning": "完成",
+          "sense": "complete.動詞.02"
+        },
+        {
+          "id": "read10-w65",
+          "word": "the",
+          "start": 93,
+          "end": 96,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w66",
+          "word": "store",
+          "start": 97,
+          "end": 102,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read10-w67",
+          "word": "test",
+          "start": 103,
+          "end": 107,
+          "lemma": "test",
+          "pos": "名詞",
+          "meaning": "測試",
+          "sense": "test.名詞.測試"
+        },
+        {
+          "id": "read10-w68",
+          "word": "by",
+          "start": 108,
+          "end": 110,
+          "lemma": "by",
+          "pos": "介系詞",
+          "meaning": "由",
+          "sense": "by.介系詞.02"
+        },
+        {
+          "id": "read10-w69",
+          "word": "the",
+          "start": 111,
+          "end": 114,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w70",
+          "word": "tuesday",
+          "start": 115,
+          "end": 122,
+          "lemma": "tuesday",
+          "pos": "名詞",
+          "meaning": "星期二",
+          "sense": "tuesday.名詞.02"
+        },
+        {
+          "id": "read10-w71",
+          "word": "deadline",
+          "start": 123,
+          "end": 131,
+          "lemma": "deadline",
+          "pos": "名詞",
+          "meaning": "期限",
+          "sense": "deadline.名詞.02"
+        },
+        {
+          "id": "read10-w72",
+          "word": "we",
+          "start": 133,
+          "end": 135,
+          "lemma": "we",
+          "pos": "代名詞",
+          "meaning": "我們",
+          "sense": "we.代名詞.02"
+        },
+        {
+          "id": "read10-w73",
+          "word": "need",
+          "start": 136,
+          "end": 140,
+          "lemma": "need",
+          "pos": "動詞",
+          "meaning": "需要",
+          "sense": "need.動詞.02"
+        },
+        {
+          "id": "read10-w74",
+          "word": "to",
+          "start": 141,
+          "end": 143,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read10-w75",
+          "word": "reschedule",
+          "start": 144,
+          "end": 154,
+          "lemma": "reschedule",
+          "pos": "動詞",
+          "meaning": "重新排定",
+          "sense": "reschedule.動詞.02"
+        },
+        {
+          "id": "read10-w76",
+          "word": "the",
+          "start": 155,
+          "end": 158,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w77",
+          "word": "test",
+          "start": 159,
+          "end": 163,
+          "lemma": "test",
+          "pos": "名詞",
+          "meaning": "測試",
+          "sense": "test.名詞.測試"
+        },
+        {
+          "id": "read10-w78",
+          "word": "for",
+          "start": 164,
+          "end": 167,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read10-w79",
+          "word": "thursday",
+          "start": 168,
+          "end": 176,
+          "lemma": "thursday",
+          "pos": "名詞",
+          "meaning": "星期四",
+          "sense": "thursday.名詞.02"
+        },
+        {
+          "id": "read10-w80",
+          "word": "please",
+          "start": 178,
+          "end": 184,
+          "lemma": "please",
+          "pos": "副詞",
+          "meaning": "請",
+          "sense": "please.副詞.02"
+        },
+        {
+          "id": "read10-w81",
+          "word": "keep",
+          "start": 185,
+          "end": 189,
+          "lemma": "keep",
+          "pos": "動詞",
+          "meaning": "保留",
+          "sense": "keep.動詞.保留"
+        },
+        {
+          "id": "read10-w82",
+          "word": "the",
+          "start": 190,
+          "end": 193,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w83",
+          "word": "saturday",
+          "start": 194,
+          "end": 202,
+          "lemma": "saturday",
+          "pos": "名詞",
+          "meaning": "星期六",
+          "sense": "saturday.名詞.02"
+        },
+        {
+          "id": "read10-w84",
+          "word": "shift",
+          "start": 203,
+          "end": 208,
+          "lemma": "shift",
+          "pos": "名詞",
+          "meaning": "班次",
+          "sense": "shift.名詞.02"
+        },
+        {
+          "id": "read10-w85",
+          "word": "open",
+          "start": 209,
+          "end": 213,
+          "lemma": "open",
+          "pos": "形容詞",
+          "meaning": "保留的",
+          "sense": "open.形容詞.保留的"
+        },
+        {
+          "id": "read10-w86",
+          "word": "for",
+          "start": 214,
+          "end": 217,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read10-w87",
+          "word": "now",
+          "start": 218,
+          "end": 221,
+          "lemma": "now",
+          "pos": "副詞",
+          "meaning": "現在",
+          "sense": "now.副詞.02"
+        },
+        {
+          "id": "read10-f88",
+          "word": "for now",
+          "start": 214,
+          "end": 221,
+          "lemma": "for now",
+          "pos": "片語",
+          "meaning": "暫時",
+          "sense": "phrase:for now"
+        },
+        {
+          "id": "read10-w89",
+          "word": "now",
+          "start": 224,
+          "end": 227,
+          "lemma": "now",
+          "pos": "副詞",
+          "meaning": "現在",
+          "sense": "now.副詞.02"
+        },
+        {
+          "id": "read10-w90",
+          "word": "the",
+          "start": 228,
+          "end": 231,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w91",
+          "word": "manager",
+          "start": 232,
+          "end": 239,
+          "lemma": "manager",
+          "pos": "名詞",
+          "meaning": "店長",
+          "sense": "manager.名詞.店長"
+        },
+        {
+          "id": "read10-w92",
+          "word": "knows",
+          "start": 240,
+          "end": 245,
+          "lemma": "know",
+          "pos": "動詞",
+          "meaning": "知道",
+          "sense": "know.動詞.02"
+        },
+        {
+          "id": "read10-w93",
+          "word": "what",
+          "start": 246,
+          "end": 250,
+          "lemma": "what",
+          "pos": "代名詞",
+          "meaning": "什麼",
+          "sense": "what.代名詞.02"
+        },
+        {
+          "id": "read10-w94",
+          "word": "to",
+          "start": 251,
+          "end": 253,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read10-w95",
+          "word": "do",
+          "start": 254,
+          "end": 256,
+          "lemma": "do",
+          "pos": "助動詞",
+          "meaning": "用於疑問或否定",
+          "sense": "do.助動詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read10-s5",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 29,
+          "text": "The project lead tries again.",
+          "translation": "專案負責人重新寫了一次。",
+          "occurrenceIds": [
+            "read10-w48",
+            "read10-w49",
+            "read10-w50",
+            "read10-w51",
+            "read10-w52",
+            "read10-f53"
+          ]
+        },
+        {
+          "id": "read10-s6",
+          "paragraphId": "p2",
+          "start": 30,
+          "end": 73,
+          "text": "“The new scanners did not arrive on Friday.",
+          "translation": "「新掃描器星期五沒送到。",
+          "occurrenceIds": [
+            "read10-w54",
+            "read10-w55",
+            "read10-w56",
+            "read10-w57",
+            "read10-w58",
+            "read10-w59",
+            "read10-w60",
+            "read10-w61"
+          ]
+        },
+        {
+          "id": "read10-s7",
+          "paragraphId": "p2",
+          "start": 74,
+          "end": 132,
+          "text": "We cannot complete the store test by the Tuesday deadline.",
+          "translation": "我們無法在星期二的期限前完成門市測試。",
+          "occurrenceIds": [
+            "read10-w62",
+            "read10-w63",
+            "read10-w64",
+            "read10-w65",
+            "read10-w66",
+            "read10-w67",
+            "read10-w68",
+            "read10-w69",
+            "read10-w70",
+            "read10-w71"
+          ]
+        },
+        {
+          "id": "read10-s8",
+          "paragraphId": "p2",
+          "start": 133,
+          "end": 177,
+          "text": "We need to reschedule the test for Thursday.",
+          "translation": "我們得把測試改到星期四。",
+          "occurrenceIds": [
+            "read10-w72",
+            "read10-w73",
+            "read10-w74",
+            "read10-w75",
+            "read10-w76",
+            "read10-w77",
+            "read10-w78",
+            "read10-w79"
+          ]
+        },
+        {
+          "id": "read10-s9",
+          "paragraphId": "p2",
+          "start": 178,
+          "end": 223,
+          "text": "Please keep the Saturday shift open for now.”",
+          "translation": "請先保留星期六的班表。」",
+          "occurrenceIds": [
+            "read10-w80",
+            "read10-w81",
+            "read10-w82",
+            "read10-w83",
+            "read10-w84",
+            "read10-w85",
+            "read10-w86",
+            "read10-w87",
+            "read10-f88"
+          ]
+        },
+        {
+          "id": "read10-s10",
+          "paragraphId": "p2",
+          "start": 224,
+          "end": 257,
+          "text": "Now the manager knows what to do.",
+          "translation": "現在店長知道該怎麼做了。",
+          "occurrenceIds": [
+            "read10-w89",
+            "read10-w90",
+            "read10-w91",
+            "read10-w92",
+            "read10-w93",
+            "read10-w94",
+            "read10-w95"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "One problem remains. The supplier cannot confirm a delivery date until noon. Thursday is a plan, not a promise. The project lead adds a clear time for the next update. “I will call you at two today, even if we have no news.”",
+      "occurrences": [
+        {
+          "id": "read10-w96",
+          "word": "one",
+          "start": 0,
+          "end": 3,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read10-w97",
+          "word": "problem",
+          "start": 4,
+          "end": 11,
+          "lemma": "problem",
+          "pos": "名詞",
+          "meaning": "問題",
+          "sense": "problem.名詞.02"
+        },
+        {
+          "id": "read10-w98",
+          "word": "remains",
+          "start": 12,
+          "end": 19,
+          "lemma": "remain",
+          "pos": "動詞",
+          "meaning": "仍然是",
+          "sense": "remain.動詞.02"
+        },
+        {
+          "id": "read10-w99",
+          "word": "the",
+          "start": 21,
+          "end": 24,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w100",
+          "word": "supplier",
+          "start": 25,
+          "end": 33,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read10-w101",
+          "word": "cannot",
+          "start": 34,
+          "end": 40,
+          "lemma": "cannot",
+          "pos": "助動詞",
+          "meaning": "無法",
+          "sense": "cannot.助動詞.02"
+        },
+        {
+          "id": "read10-w102",
+          "word": "confirm",
+          "start": 41,
+          "end": 48,
+          "lemma": "confirm",
+          "pos": "動詞",
+          "meaning": "確認",
+          "sense": "confirm.動詞.02"
+        },
+        {
+          "id": "read10-w103",
+          "word": "a",
+          "start": 49,
+          "end": 50,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read10-w104",
+          "word": "delivery",
+          "start": 51,
+          "end": 59,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read10-w105",
+          "word": "date",
+          "start": 60,
+          "end": 64,
+          "lemma": "date",
+          "pos": "名詞",
+          "meaning": "日期",
+          "sense": "date.名詞.02"
+        },
+        {
+          "id": "read10-w106",
+          "word": "until",
+          "start": 65,
+          "end": 70,
+          "lemma": "until",
+          "pos": "連接詞",
+          "meaning": "直到",
+          "sense": "until.連接詞.02"
+        },
+        {
+          "id": "read10-w107",
+          "word": "noon",
+          "start": 71,
+          "end": 75,
+          "lemma": "noon",
+          "pos": "名詞",
+          "meaning": "中午",
+          "sense": "noon.名詞.02"
+        },
+        {
+          "id": "read10-f108",
+          "word": "delivery date",
+          "start": 51,
+          "end": 64,
+          "lemma": "delivery date",
+          "pos": "片語",
+          "meaning": "交貨日期",
+          "sense": "phrase:delivery date"
+        },
+        {
+          "id": "read10-w109",
+          "word": "thursday",
+          "start": 77,
+          "end": 85,
+          "lemma": "thursday",
+          "pos": "名詞",
+          "meaning": "星期四",
+          "sense": "thursday.名詞.02"
+        },
+        {
+          "id": "read10-w110",
+          "word": "is",
+          "start": 86,
+          "end": 88,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read10-w111",
+          "word": "a",
+          "start": 89,
+          "end": 90,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read10-w112",
+          "word": "plan",
+          "start": 91,
+          "end": 95,
+          "lemma": "plan",
+          "pos": "名詞",
+          "meaning": "計畫",
+          "sense": "plan.名詞.02"
+        },
+        {
+          "id": "read10-w113",
+          "word": "not",
+          "start": 97,
+          "end": 100,
+          "lemma": "not",
+          "pos": "副詞",
+          "meaning": "不",
+          "sense": "not.副詞.02"
+        },
+        {
+          "id": "read10-w114",
+          "word": "a",
+          "start": 101,
+          "end": 102,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read10-w115",
+          "word": "promise",
+          "start": 103,
+          "end": 110,
+          "lemma": "promise",
+          "pos": "名詞",
+          "meaning": "承諾",
+          "sense": "promise.名詞.02"
+        },
+        {
+          "id": "read10-w116",
+          "word": "the",
+          "start": 112,
+          "end": 115,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w117",
+          "word": "project",
+          "start": 116,
+          "end": 123,
+          "lemma": "project",
+          "pos": "名詞",
+          "meaning": "專案",
+          "sense": "project.名詞.專案"
+        },
+        {
+          "id": "read10-w118",
+          "word": "lead",
+          "start": 124,
+          "end": 128,
+          "lemma": "lead",
+          "pos": "名詞",
+          "meaning": "負責人",
+          "sense": "lead.名詞.負責人"
+        },
+        {
+          "id": "read10-w119",
+          "word": "adds",
+          "start": 129,
+          "end": 133,
+          "lemma": "add",
+          "pos": "動詞",
+          "meaning": "加入",
+          "sense": "add.動詞.02"
+        },
+        {
+          "id": "read10-w120",
+          "word": "a",
+          "start": 134,
+          "end": 135,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read10-w121",
+          "word": "clear",
+          "start": 136,
+          "end": 141,
+          "lemma": "clear",
+          "pos": "形容詞",
+          "meaning": "明確的",
+          "sense": "clear.形容詞.02"
+        },
+        {
+          "id": "read10-w122",
+          "word": "time",
+          "start": 142,
+          "end": 146,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read10-w123",
+          "word": "for",
+          "start": 147,
+          "end": 150,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read10-w124",
+          "word": "the",
+          "start": 151,
+          "end": 154,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w125",
+          "word": "next",
+          "start": 155,
+          "end": 159,
+          "lemma": "next",
+          "pos": "形容詞",
+          "meaning": "下一個的",
+          "sense": "next.形容詞.02"
+        },
+        {
+          "id": "read10-w126",
+          "word": "update",
+          "start": 160,
+          "end": 166,
+          "lemma": "update",
+          "pos": "名詞",
+          "meaning": "更新",
+          "sense": "update.名詞.更新"
+        },
+        {
+          "id": "read10-f127",
+          "word": "project lead",
+          "start": 116,
+          "end": 128,
+          "lemma": "project lead",
+          "pos": "片語",
+          "meaning": "專案負責人",
+          "sense": "phrase:project lead"
+        },
+        {
+          "id": "read10-w128",
+          "word": "i",
+          "start": 169,
+          "end": 170,
+          "lemma": "i",
+          "pos": "代名詞",
+          "meaning": "我",
+          "sense": "i.代名詞.02"
+        },
+        {
+          "id": "read10-w129",
+          "word": "will",
+          "start": 171,
+          "end": 175,
+          "lemma": "will",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "will.助動詞.02"
+        },
+        {
+          "id": "read10-w130",
+          "word": "call",
+          "start": 176,
+          "end": 180,
+          "lemma": "call",
+          "pos": "動詞",
+          "meaning": "打電話",
+          "sense": "call.動詞.打電話"
+        },
+        {
+          "id": "read10-w131",
+          "word": "you",
+          "start": 181,
+          "end": 184,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read10-w132",
+          "word": "at",
+          "start": 185,
+          "end": 187,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read10-w133",
+          "word": "two",
+          "start": 188,
+          "end": 191,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read10-w134",
+          "word": "today",
+          "start": 192,
+          "end": 197,
+          "lemma": "today",
+          "pos": "副詞",
+          "meaning": "今天",
+          "sense": "today.副詞.02"
+        },
+        {
+          "id": "read10-w135",
+          "word": "even",
+          "start": 199,
+          "end": 203,
+          "lemma": "even",
+          "pos": "副詞",
+          "meaning": "甚至",
+          "sense": "even.副詞.02"
+        },
+        {
+          "id": "read10-w136",
+          "word": "if",
+          "start": 204,
+          "end": 206,
+          "lemma": "if",
+          "pos": "連接詞",
+          "meaning": "如果",
+          "sense": "if.連接詞.02"
+        },
+        {
+          "id": "read10-w137",
+          "word": "we",
+          "start": 207,
+          "end": 209,
+          "lemma": "we",
+          "pos": "代名詞",
+          "meaning": "我們",
+          "sense": "we.代名詞.02"
+        },
+        {
+          "id": "read10-w138",
+          "word": "have",
+          "start": 210,
+          "end": 214,
+          "lemma": "have",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "have.動詞.02"
+        },
+        {
+          "id": "read10-w139",
+          "word": "no",
+          "start": 215,
+          "end": 217,
+          "lemma": "no",
+          "pos": "副詞",
+          "meaning": "不",
+          "sense": "no.副詞.02"
+        },
+        {
+          "id": "read10-w140",
+          "word": "news",
+          "start": 218,
+          "end": 222,
+          "lemma": "news",
+          "pos": "名詞",
+          "meaning": "消息",
+          "sense": "news.名詞.02"
+        },
+        {
+          "id": "read10-f141",
+          "word": "even if",
+          "start": 199,
+          "end": 206,
+          "lemma": "even if",
+          "pos": "片語",
+          "meaning": "即使",
+          "sense": "phrase:even if"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read10-s11",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 20,
+          "text": "One problem remains.",
+          "translation": "還有一個問題。",
+          "occurrenceIds": [
+            "read10-w96",
+            "read10-w97",
+            "read10-w98"
+          ]
+        },
+        {
+          "id": "read10-s12",
+          "paragraphId": "p3",
+          "start": 21,
+          "end": 76,
+          "text": "The supplier cannot confirm a delivery date until noon.",
+          "translation": "供應商要到中午才能確認交貨日期。",
+          "occurrenceIds": [
+            "read10-w99",
+            "read10-w100",
+            "read10-w101",
+            "read10-w102",
+            "read10-w103",
+            "read10-w104",
+            "read10-w105",
+            "read10-w106",
+            "read10-w107",
+            "read10-f108"
+          ]
+        },
+        {
+          "id": "read10-s13",
+          "paragraphId": "p3",
+          "start": 77,
+          "end": 111,
+          "text": "Thursday is a plan, not a promise.",
+          "translation": "星期四是預計日期，還不能保證。",
+          "occurrenceIds": [
+            "read10-w109",
+            "read10-w110",
+            "read10-w111",
+            "read10-w112",
+            "read10-w113",
+            "read10-w114",
+            "read10-w115"
+          ]
+        },
+        {
+          "id": "read10-s14",
+          "paragraphId": "p3",
+          "start": 112,
+          "end": 167,
+          "text": "The project lead adds a clear time for the next update.",
+          "translation": "專案負責人補上了下次更新的確切時間。",
+          "occurrenceIds": [
+            "read10-w116",
+            "read10-w117",
+            "read10-w118",
+            "read10-w119",
+            "read10-w120",
+            "read10-w121",
+            "read10-w122",
+            "read10-w123",
+            "read10-w124",
+            "read10-w125",
+            "read10-w126",
+            "read10-f127"
+          ]
+        },
+        {
+          "id": "read10-s15",
+          "paragraphId": "p3",
+          "start": 168,
+          "end": 224,
+          "text": "“I will call you at two today, even if we have no news.”",
+          "translation": "「今天兩點我會打給你，即使沒有新消息也會打。」",
+          "occurrenceIds": [
+            "read10-w128",
+            "read10-w129",
+            "read10-w130",
+            "read10-w131",
+            "read10-w132",
+            "read10-w133",
+            "read10-w134",
+            "read10-w135",
+            "read10-w136",
+            "read10-w137",
+            "read10-w138",
+            "read10-w139",
+            "read10-w140",
+            "read10-f141"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "What about the work at the other stores? Only the test at this store is on hold. Training can continue at the other sites. The team explains why the test was put on hold and lists the tasks that can still move forward.",
+      "occurrences": [
+        {
+          "id": "read10-w142",
+          "word": "what",
+          "start": 0,
+          "end": 4,
+          "lemma": "what",
+          "pos": "代名詞",
+          "meaning": "什麼",
+          "sense": "what.代名詞.02"
+        },
+        {
+          "id": "read10-w143",
+          "word": "about",
+          "start": 5,
+          "end": 10,
+          "lemma": "about",
+          "pos": "介系詞",
+          "meaning": "關於",
+          "sense": "about.介系詞.02"
+        },
+        {
+          "id": "read10-w144",
+          "word": "the",
+          "start": 11,
+          "end": 14,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w145",
+          "word": "work",
+          "start": 15,
+          "end": 19,
+          "lemma": "work",
+          "pos": "名詞",
+          "meaning": "工作",
+          "sense": "work.名詞.工作"
+        },
+        {
+          "id": "read10-w146",
+          "word": "at",
+          "start": 20,
+          "end": 22,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read10-w147",
+          "word": "the",
+          "start": 23,
+          "end": 26,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w148",
+          "word": "other",
+          "start": 27,
+          "end": 32,
+          "lemma": "other",
+          "pos": "形容詞",
+          "meaning": "其他的",
+          "sense": "other.形容詞.02"
+        },
+        {
+          "id": "read10-w149",
+          "word": "stores",
+          "start": 33,
+          "end": 39,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read10-w150",
+          "word": "only",
+          "start": 41,
+          "end": 45,
+          "lemma": "only",
+          "pos": "副詞",
+          "meaning": "只有",
+          "sense": "only.副詞.02"
+        },
+        {
+          "id": "read10-w151",
+          "word": "the",
+          "start": 46,
+          "end": 49,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w152",
+          "word": "test",
+          "start": 50,
+          "end": 54,
+          "lemma": "test",
+          "pos": "名詞",
+          "meaning": "測試",
+          "sense": "test.名詞.測試"
+        },
+        {
+          "id": "read10-w153",
+          "word": "at",
+          "start": 55,
+          "end": 57,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read10-w154",
+          "word": "this",
+          "start": 58,
+          "end": 62,
+          "lemma": "this",
+          "pos": "限定詞",
+          "meaning": "這個",
+          "sense": "this.限定詞.02"
+        },
+        {
+          "id": "read10-w155",
+          "word": "store",
+          "start": 63,
+          "end": 68,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read10-w156",
+          "word": "is",
+          "start": 69,
+          "end": 71,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read10-w157",
+          "word": "on",
+          "start": 72,
+          "end": 74,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "處於",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read10-w158",
+          "word": "hold",
+          "start": 75,
+          "end": 79,
+          "lemma": "hold",
+          "pos": "名詞",
+          "meaning": "暫停",
+          "sense": "hold.名詞.暫停"
+        },
+        {
+          "id": "read10-f159",
+          "word": "on hold",
+          "start": 72,
+          "end": 79,
+          "lemma": "on hold",
+          "pos": "片語",
+          "meaning": "暫停中",
+          "sense": "phrase:on hold"
+        },
+        {
+          "id": "read10-w160",
+          "word": "training",
+          "start": 81,
+          "end": 89,
+          "lemma": "training",
+          "pos": "名詞",
+          "meaning": "訓練",
+          "sense": "training.名詞.02"
+        },
+        {
+          "id": "read10-w161",
+          "word": "can",
+          "start": 90,
+          "end": 93,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read10-w162",
+          "word": "continue",
+          "start": 94,
+          "end": 102,
+          "lemma": "continue",
+          "pos": "動詞",
+          "meaning": "繼續",
+          "sense": "continue.動詞.02"
+        },
+        {
+          "id": "read10-w163",
+          "word": "at",
+          "start": 103,
+          "end": 105,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read10-w164",
+          "word": "the",
+          "start": 106,
+          "end": 109,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w165",
+          "word": "other",
+          "start": 110,
+          "end": 115,
+          "lemma": "other",
+          "pos": "形容詞",
+          "meaning": "其他的",
+          "sense": "other.形容詞.02"
+        },
+        {
+          "id": "read10-w166",
+          "word": "sites",
+          "start": 116,
+          "end": 121,
+          "lemma": "site",
+          "pos": "名詞",
+          "meaning": "據點",
+          "sense": "site.名詞.02"
+        },
+        {
+          "id": "read10-w167",
+          "word": "the",
+          "start": 123,
+          "end": 126,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w168",
+          "word": "team",
+          "start": 127,
+          "end": 131,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read10-w169",
+          "word": "explains",
+          "start": 132,
+          "end": 140,
+          "lemma": "explain",
+          "pos": "動詞",
+          "meaning": "解釋",
+          "sense": "explain.動詞.02"
+        },
+        {
+          "id": "read10-w170",
+          "word": "why",
+          "start": 141,
+          "end": 144,
+          "lemma": "why",
+          "pos": "副詞",
+          "meaning": "為什麼",
+          "sense": "why.副詞.02"
+        },
+        {
+          "id": "read10-w171",
+          "word": "the",
+          "start": 145,
+          "end": 148,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w172",
+          "word": "test",
+          "start": 149,
+          "end": 153,
+          "lemma": "test",
+          "pos": "名詞",
+          "meaning": "測試",
+          "sense": "test.名詞.測試"
+        },
+        {
+          "id": "read10-w173",
+          "word": "was",
+          "start": 154,
+          "end": 157,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read10-w174",
+          "word": "put",
+          "start": 158,
+          "end": 161,
+          "lemma": "put",
+          "pos": "動詞",
+          "meaning": "使處於某種狀態",
+          "sense": "put.動詞.使處於某種狀態"
+        },
+        {
+          "id": "read10-w175",
+          "word": "on",
+          "start": 162,
+          "end": 164,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "處於",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read10-w176",
+          "word": "hold",
+          "start": 165,
+          "end": 169,
+          "lemma": "hold",
+          "pos": "名詞",
+          "meaning": "暫停",
+          "sense": "hold.名詞.暫停"
+        },
+        {
+          "id": "read10-w177",
+          "word": "and",
+          "start": 170,
+          "end": 173,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read10-w178",
+          "word": "lists",
+          "start": 174,
+          "end": 179,
+          "lemma": "list",
+          "pos": "動詞",
+          "meaning": "列出",
+          "sense": "list.動詞.02"
+        },
+        {
+          "id": "read10-w179",
+          "word": "the",
+          "start": 180,
+          "end": 183,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w180",
+          "word": "tasks",
+          "start": 184,
+          "end": 189,
+          "lemma": "task",
+          "pos": "名詞",
+          "meaning": "工作",
+          "sense": "task.名詞.02"
+        },
+        {
+          "id": "read10-w181",
+          "word": "that",
+          "start": 190,
+          "end": 194,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read10-w182",
+          "word": "can",
+          "start": 195,
+          "end": 198,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read10-w183",
+          "word": "still",
+          "start": 199,
+          "end": 204,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read10-w184",
+          "word": "move",
+          "start": 205,
+          "end": 209,
+          "lemma": "move",
+          "pos": "動詞",
+          "meaning": "移動",
+          "sense": "move.動詞.02"
+        },
+        {
+          "id": "read10-w185",
+          "word": "forward",
+          "start": 210,
+          "end": 217,
+          "lemma": "forward",
+          "pos": "副詞",
+          "meaning": "向前",
+          "sense": "forward.副詞.02"
+        },
+        {
+          "id": "read10-f186",
+          "word": "put on hold",
+          "start": 158,
+          "end": 169,
+          "lemma": "put on hold",
+          "pos": "片語",
+          "meaning": "暫停進行",
+          "sense": "phrase:put on hold"
+        },
+        {
+          "id": "read10-f187",
+          "word": "on hold",
+          "start": 162,
+          "end": 169,
+          "lemma": "on hold",
+          "pos": "片語",
+          "meaning": "暫停中",
+          "sense": "phrase:on hold"
+        },
+        {
+          "id": "read10-f188",
+          "word": "move forward",
+          "start": 205,
+          "end": 217,
+          "lemma": "move forward",
+          "pos": "片語",
+          "meaning": "繼續推進",
+          "sense": "phrase:move forward"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read10-s16",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 40,
+          "text": "What about the work at the other stores?",
+          "translation": "其他門市的工作呢？",
+          "occurrenceIds": [
+            "read10-w142",
+            "read10-w143",
+            "read10-w144",
+            "read10-w145",
+            "read10-w146",
+            "read10-w147",
+            "read10-w148",
+            "read10-w149"
+          ]
+        },
+        {
+          "id": "read10-s17",
+          "paragraphId": "p4",
+          "start": 41,
+          "end": 80,
+          "text": "Only the test at this store is on hold.",
+          "translation": "只有這家門市的測試暫停了。",
+          "occurrenceIds": [
+            "read10-w150",
+            "read10-w151",
+            "read10-w152",
+            "read10-w153",
+            "read10-w154",
+            "read10-w155",
+            "read10-w156",
+            "read10-w157",
+            "read10-w158",
+            "read10-f159"
+          ]
+        },
+        {
+          "id": "read10-s18",
+          "paragraphId": "p4",
+          "start": 81,
+          "end": 122,
+          "text": "Training can continue at the other sites.",
+          "translation": "其他據點仍可繼續訓練。",
+          "occurrenceIds": [
+            "read10-w160",
+            "read10-w161",
+            "read10-w162",
+            "read10-w163",
+            "read10-w164",
+            "read10-w165",
+            "read10-w166"
+          ]
+        },
+        {
+          "id": "read10-s19",
+          "paragraphId": "p4",
+          "start": 123,
+          "end": 218,
+          "text": "The team explains why the test was put on hold and lists the tasks that can still move forward.",
+          "translation": "團隊說明了測試暫停的原因，也列出可以繼續進行的工作。",
+          "occurrenceIds": [
+            "read10-w167",
+            "read10-w168",
+            "read10-w169",
+            "read10-w170",
+            "read10-w171",
+            "read10-w172",
+            "read10-w173",
+            "read10-w174",
+            "read10-w175",
+            "read10-w176",
+            "read10-w177",
+            "read10-w178",
+            "read10-w179",
+            "read10-w180",
+            "read10-w181",
+            "read10-w182",
+            "read10-w183",
+            "read10-w184",
+            "read10-w185",
+            "read10-f186",
+            "read10-f187",
+            "read10-f188"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "By two, the driver has called. The team can report some progress, but the delay still affects Saturday. This time the manager hears about it before she sends out the final schedule.",
+      "occurrences": [
+        {
+          "id": "read10-w189",
+          "word": "by",
+          "start": 0,
+          "end": 2,
+          "lemma": "by",
+          "pos": "介系詞",
+          "meaning": "由",
+          "sense": "by.介系詞.02"
+        },
+        {
+          "id": "read10-w190",
+          "word": "two",
+          "start": 3,
+          "end": 6,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read10-w191",
+          "word": "the",
+          "start": 8,
+          "end": 11,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w192",
+          "word": "driver",
+          "start": 12,
+          "end": 18,
+          "lemma": "driver",
+          "pos": "名詞",
+          "meaning": "司機",
+          "sense": "driver.名詞.02"
+        },
+        {
+          "id": "read10-w193",
+          "word": "has",
+          "start": 19,
+          "end": 22,
+          "lemma": "have",
+          "pos": "助動詞",
+          "meaning": "表示已經完成",
+          "sense": "have.助動詞.perfect"
+        },
+        {
+          "id": "read10-w194",
+          "word": "called",
+          "start": 23,
+          "end": 29,
+          "lemma": "call",
+          "pos": "動詞",
+          "meaning": "打電話",
+          "sense": "call.動詞.打電話"
+        },
+        {
+          "id": "read10-w195",
+          "word": "the",
+          "start": 31,
+          "end": 34,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w196",
+          "word": "team",
+          "start": 35,
+          "end": 39,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read10-w197",
+          "word": "can",
+          "start": 40,
+          "end": 43,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read10-w198",
+          "word": "report",
+          "start": 44,
+          "end": 50,
+          "lemma": "report",
+          "pos": "動詞",
+          "meaning": "回報",
+          "sense": "report.動詞.回報"
+        },
+        {
+          "id": "read10-w199",
+          "word": "some",
+          "start": 51,
+          "end": 55,
+          "lemma": "some",
+          "pos": "限定詞",
+          "meaning": "一些",
+          "sense": "some.限定詞.02"
+        },
+        {
+          "id": "read10-w200",
+          "word": "progress",
+          "start": 56,
+          "end": 64,
+          "lemma": "progress",
+          "pos": "名詞",
+          "meaning": "進展",
+          "sense": "progress.名詞.02"
+        },
+        {
+          "id": "read10-w201",
+          "word": "but",
+          "start": 66,
+          "end": 69,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read10-w202",
+          "word": "the",
+          "start": 70,
+          "end": 73,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w203",
+          "word": "delay",
+          "start": 74,
+          "end": 79,
+          "lemma": "delay",
+          "pos": "名詞",
+          "meaning": "延誤",
+          "sense": "delay.名詞.02"
+        },
+        {
+          "id": "read10-w204",
+          "word": "still",
+          "start": 80,
+          "end": 85,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read10-w205",
+          "word": "affects",
+          "start": 86,
+          "end": 93,
+          "lemma": "affect",
+          "pos": "動詞",
+          "meaning": "影響",
+          "sense": "affect.動詞.02"
+        },
+        {
+          "id": "read10-w206",
+          "word": "saturday",
+          "start": 94,
+          "end": 102,
+          "lemma": "saturday",
+          "pos": "名詞",
+          "meaning": "星期六",
+          "sense": "saturday.名詞.02"
+        },
+        {
+          "id": "read10-w207",
+          "word": "this",
+          "start": 104,
+          "end": 108,
+          "lemma": "this",
+          "pos": "限定詞",
+          "meaning": "這個",
+          "sense": "this.限定詞.02"
+        },
+        {
+          "id": "read10-w208",
+          "word": "time",
+          "start": 109,
+          "end": 113,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "次",
+          "sense": "time.名詞.次"
+        },
+        {
+          "id": "read10-w209",
+          "word": "the",
+          "start": 114,
+          "end": 117,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w210",
+          "word": "manager",
+          "start": 118,
+          "end": 125,
+          "lemma": "manager",
+          "pos": "名詞",
+          "meaning": "店長",
+          "sense": "manager.名詞.店長"
+        },
+        {
+          "id": "read10-w211",
+          "word": "hears",
+          "start": 126,
+          "end": 131,
+          "lemma": "hear",
+          "pos": "動詞",
+          "meaning": "聽到",
+          "sense": "hear.動詞.02"
+        },
+        {
+          "id": "read10-w212",
+          "word": "about",
+          "start": 132,
+          "end": 137,
+          "lemma": "about",
+          "pos": "介系詞",
+          "meaning": "關於",
+          "sense": "about.介系詞.02"
+        },
+        {
+          "id": "read10-w213",
+          "word": "it",
+          "start": 138,
+          "end": 140,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read10-w214",
+          "word": "before",
+          "start": 141,
+          "end": 147,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read10-w215",
+          "word": "she",
+          "start": 148,
+          "end": 151,
+          "lemma": "she",
+          "pos": "代名詞",
+          "meaning": "她",
+          "sense": "she.代名詞.02"
+        },
+        {
+          "id": "read10-w216",
+          "word": "sends",
+          "start": 152,
+          "end": 157,
+          "lemma": "send",
+          "pos": "動詞",
+          "meaning": "傳送",
+          "sense": "send.動詞.02"
+        },
+        {
+          "id": "read10-w217",
+          "word": "out",
+          "start": 158,
+          "end": 161,
+          "lemma": "out",
+          "pos": "副詞",
+          "meaning": "向外",
+          "sense": "out.副詞.02"
+        },
+        {
+          "id": "read10-w218",
+          "word": "the",
+          "start": 162,
+          "end": 165,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read10-w219",
+          "word": "final",
+          "start": 166,
+          "end": 171,
+          "lemma": "final",
+          "pos": "形容詞",
+          "meaning": "最後的",
+          "sense": "final.形容詞.02"
+        },
+        {
+          "id": "read10-w220",
+          "word": "schedule",
+          "start": 172,
+          "end": 180,
+          "lemma": "schedule",
+          "pos": "名詞",
+          "meaning": "時程",
+          "sense": "schedule.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read10-s20",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 30,
+          "text": "By two, the driver has called.",
+          "translation": "到了兩點，司機已經來過電話了。",
+          "occurrenceIds": [
+            "read10-w189",
+            "read10-w190",
+            "read10-w191",
+            "read10-w192",
+            "read10-w193",
+            "read10-w194"
+          ]
+        },
+        {
+          "id": "read10-s21",
+          "paragraphId": "p5",
+          "start": 31,
+          "end": 103,
+          "text": "The team can report some progress, but the delay still affects Saturday.",
+          "translation": "團隊有進展可以回報，但延誤仍會影響星期六的安排。",
+          "occurrenceIds": [
+            "read10-w195",
+            "read10-w196",
+            "read10-w197",
+            "read10-w198",
+            "read10-w199",
+            "read10-w200",
+            "read10-w201",
+            "read10-w202",
+            "read10-w203",
+            "read10-w204",
+            "read10-w205",
+            "read10-w206"
+          ]
+        },
+        {
+          "id": "read10-s22",
+          "paragraphId": "p5",
+          "start": 104,
+          "end": 181,
+          "text": "This time the manager hears about it before she sends out the final schedule.",
+          "translation": "這回店長在發出最後班表前就知道了。",
+          "occurrenceIds": [
+            "read10-w207",
+            "read10-w208",
+            "read10-w209",
+            "read10-w210",
+            "read10-w211",
+            "read10-w212",
+            "read10-w213",
+            "read10-w214",
+            "read10-w215",
+            "read10-w216",
+            "read10-w217",
+            "read10-w218",
+            "read10-w219",
+            "read10-w220"
+          ]
+        }
+      ]
+    }
+  ]
+}

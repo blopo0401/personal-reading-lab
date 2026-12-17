@@ -1,0 +1,1803 @@
+{
+  "id": "ship",
+  "level": "B2",
+  "category": "物流",
+  "title": "Trade in a Box",
+  "titleZh": "改變世界貿易的鐵箱子",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Imagine paying a crew to unpack your suitcase at every train station, carry each shirt across the platform and pack everything again. For much of its history, international trade worked along similar lines.",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 7,
+          "word": "imagine",
+          "id": "ship-p1-w1"
+        },
+        {
+          "start": 8,
+          "end": 14,
+          "word": "paying",
+          "id": "ship-p1-w2"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "word": "a",
+          "id": "ship-p1-w3"
+        },
+        {
+          "start": 17,
+          "end": 21,
+          "word": "crew",
+          "id": "ship-p1-w4"
+        },
+        {
+          "start": 22,
+          "end": 24,
+          "word": "to",
+          "id": "ship-p1-w5"
+        },
+        {
+          "start": 25,
+          "end": 31,
+          "word": "unpack",
+          "id": "ship-p1-w6"
+        },
+        {
+          "start": 32,
+          "end": 36,
+          "word": "your",
+          "id": "ship-p1-w7"
+        },
+        {
+          "start": 37,
+          "end": 45,
+          "word": "suitcase",
+          "id": "ship-p1-w8"
+        },
+        {
+          "start": 46,
+          "end": 48,
+          "word": "at",
+          "id": "ship-p1-w9"
+        },
+        {
+          "start": 49,
+          "end": 54,
+          "word": "every",
+          "id": "ship-p1-w10"
+        },
+        {
+          "start": 55,
+          "end": 60,
+          "word": "train",
+          "id": "ship-p1-w11"
+        },
+        {
+          "start": 61,
+          "end": 68,
+          "word": "station",
+          "id": "ship-p1-w12"
+        },
+        {
+          "start": 70,
+          "end": 75,
+          "word": "carry",
+          "id": "ship-p1-w13"
+        },
+        {
+          "start": 76,
+          "end": 80,
+          "word": "each",
+          "id": "ship-p1-w14"
+        },
+        {
+          "start": 81,
+          "end": 86,
+          "word": "shirt",
+          "id": "ship-p1-w15"
+        },
+        {
+          "start": 87,
+          "end": 93,
+          "word": "across",
+          "id": "ship-p1-w16"
+        },
+        {
+          "start": 94,
+          "end": 97,
+          "word": "the",
+          "id": "ship-p1-w17"
+        },
+        {
+          "start": 98,
+          "end": 106,
+          "word": "platform",
+          "id": "ship-p1-w18"
+        },
+        {
+          "start": 107,
+          "end": 110,
+          "word": "and",
+          "id": "ship-p1-w19"
+        },
+        {
+          "start": 111,
+          "end": 115,
+          "word": "pack",
+          "id": "ship-p1-w20"
+        },
+        {
+          "start": 116,
+          "end": 126,
+          "word": "everything",
+          "id": "ship-p1-w21"
+        },
+        {
+          "start": 127,
+          "end": 132,
+          "word": "again",
+          "id": "ship-p1-w22"
+        },
+        {
+          "start": 134,
+          "end": 137,
+          "word": "for",
+          "meaning": "在…期間",
+          "id": "ship-p1-w23"
+        },
+        {
+          "start": 138,
+          "end": 142,
+          "word": "much",
+          "id": "ship-p1-w24"
+        },
+        {
+          "start": 143,
+          "end": 145,
+          "word": "of",
+          "id": "ship-p1-w25"
+        },
+        {
+          "start": 146,
+          "end": 149,
+          "word": "its",
+          "id": "ship-p1-w26"
+        },
+        {
+          "start": 150,
+          "end": 157,
+          "word": "history",
+          "id": "ship-p1-w27"
+        },
+        {
+          "start": 159,
+          "end": 172,
+          "word": "international",
+          "id": "ship-p1-w28"
+        },
+        {
+          "start": 173,
+          "end": 178,
+          "word": "trade",
+          "id": "ship-p1-w29"
+        },
+        {
+          "start": 179,
+          "end": 185,
+          "word": "worked",
+          "id": "ship-p1-w30"
+        },
+        {
+          "start": 186,
+          "end": 191,
+          "word": "along",
+          "id": "ship-p1-w31"
+        },
+        {
+          "start": 192,
+          "end": 199,
+          "word": "similar",
+          "id": "ship-p1-w32"
+        },
+        {
+          "start": 200,
+          "end": 205,
+          "word": "lines",
+          "id": "ship-p1-w33"
+        },
+        {
+          "start": 186,
+          "end": 205,
+          "word": "along similar lines",
+          "meaning": "以類似方式",
+          "id": "ship-p1-w34"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "ship-s001",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 133,
+          "text": "Imagine paying a crew to unpack your suitcase at every train station, carry each shirt across the platform and pack everything again.",
+          "translation": "想像一下，每到一座火車站，你都得花錢請一群人打開你的行李箱，把襯衫一件件拿過月台，再把所有東西重新裝箱。",
+          "occurrenceIds": [
+            "ship-p1-w1",
+            "ship-p1-w2",
+            "ship-p1-w3",
+            "ship-p1-w4",
+            "ship-p1-w5",
+            "ship-p1-w6",
+            "ship-p1-w7",
+            "ship-p1-w8",
+            "ship-p1-w9",
+            "ship-p1-w10",
+            "ship-p1-w11",
+            "ship-p1-w12",
+            "ship-p1-w13",
+            "ship-p1-w14",
+            "ship-p1-w15",
+            "ship-p1-w16",
+            "ship-p1-w17",
+            "ship-p1-w18",
+            "ship-p1-w19",
+            "ship-p1-w20",
+            "ship-p1-w21",
+            "ship-p1-w22"
+          ]
+        },
+        {
+          "id": "ship-s002",
+          "paragraphId": "p1",
+          "start": 134,
+          "end": 206,
+          "text": "For much of its history, international trade worked along similar lines.",
+          "translation": "回顧國際貿易的歷史，大部分時間裡，貨物的運送方式都跟這差不多。",
+          "occurrenceIds": [
+            "ship-p1-w23",
+            "ship-p1-w24",
+            "ship-p1-w25",
+            "ship-p1-w26",
+            "ship-p1-w27",
+            "ship-p1-w28",
+            "ship-p1-w29",
+            "ship-p1-w30",
+            "ship-p1-w31",
+            "ship-p1-w32",
+            "ship-p1-w33",
+            "ship-p1-w34"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "On the bank of a busy river, workers lifted sacks of coffee and wooden cases of tools into the hold of a ship. Each item demanded a separate decision. Could a heavy case crush a lighter one? Would a leaking barrel ruin the coffee? A ship might spend more time in port than at sea.",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 2,
+          "word": "on",
+          "id": "ship-p2-w1"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "word": "the",
+          "id": "ship-p2-w2"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "word": "bank",
+          "meaning": "河岸",
+          "id": "ship-p2-w3"
+        },
+        {
+          "start": 12,
+          "end": 14,
+          "word": "of",
+          "id": "ship-p2-w4"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "word": "a",
+          "id": "ship-p2-w5"
+        },
+        {
+          "start": 17,
+          "end": 21,
+          "word": "busy",
+          "id": "ship-p2-w6"
+        },
+        {
+          "start": 22,
+          "end": 27,
+          "word": "river",
+          "id": "ship-p2-w7"
+        },
+        {
+          "start": 29,
+          "end": 36,
+          "word": "workers",
+          "id": "ship-p2-w8"
+        },
+        {
+          "start": 37,
+          "end": 43,
+          "word": "lifted",
+          "id": "ship-p2-w9"
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "word": "sacks",
+          "id": "ship-p2-w10"
+        },
+        {
+          "start": 50,
+          "end": 52,
+          "word": "of",
+          "id": "ship-p2-w11"
+        },
+        {
+          "start": 53,
+          "end": 59,
+          "word": "coffee",
+          "id": "ship-p2-w12"
+        },
+        {
+          "start": 60,
+          "end": 63,
+          "word": "and",
+          "id": "ship-p2-w13"
+        },
+        {
+          "start": 64,
+          "end": 70,
+          "word": "wooden",
+          "id": "ship-p2-w14"
+        },
+        {
+          "start": 71,
+          "end": 76,
+          "word": "cases",
+          "id": "ship-p2-w15"
+        },
+        {
+          "start": 77,
+          "end": 79,
+          "word": "of",
+          "id": "ship-p2-w16"
+        },
+        {
+          "start": 80,
+          "end": 85,
+          "word": "tools",
+          "id": "ship-p2-w17"
+        },
+        {
+          "start": 86,
+          "end": 90,
+          "word": "into",
+          "id": "ship-p2-w18"
+        },
+        {
+          "start": 91,
+          "end": 94,
+          "word": "the",
+          "id": "ship-p2-w19"
+        },
+        {
+          "start": 95,
+          "end": 99,
+          "word": "hold",
+          "meaning": "船艙",
+          "id": "ship-p2-w20"
+        },
+        {
+          "start": 100,
+          "end": 102,
+          "word": "of",
+          "id": "ship-p2-w21"
+        },
+        {
+          "start": 103,
+          "end": 104,
+          "word": "a",
+          "id": "ship-p2-w22"
+        },
+        {
+          "start": 105,
+          "end": 109,
+          "word": "ship",
+          "id": "ship-p2-w23"
+        },
+        {
+          "start": 111,
+          "end": 115,
+          "word": "each",
+          "id": "ship-p2-w24"
+        },
+        {
+          "start": 116,
+          "end": 120,
+          "word": "item",
+          "id": "ship-p2-w25"
+        },
+        {
+          "start": 121,
+          "end": 129,
+          "word": "demanded",
+          "id": "ship-p2-w26"
+        },
+        {
+          "start": 130,
+          "end": 131,
+          "word": "a",
+          "id": "ship-p2-w27"
+        },
+        {
+          "start": 132,
+          "end": 140,
+          "word": "separate",
+          "id": "ship-p2-w28"
+        },
+        {
+          "start": 141,
+          "end": 149,
+          "word": "decision",
+          "id": "ship-p2-w29"
+        },
+        {
+          "start": 151,
+          "end": 156,
+          "word": "could",
+          "id": "ship-p2-w30"
+        },
+        {
+          "start": 157,
+          "end": 158,
+          "word": "a",
+          "id": "ship-p2-w31"
+        },
+        {
+          "start": 159,
+          "end": 164,
+          "word": "heavy",
+          "id": "ship-p2-w32"
+        },
+        {
+          "start": 165,
+          "end": 169,
+          "word": "case",
+          "id": "ship-p2-w33"
+        },
+        {
+          "start": 170,
+          "end": 175,
+          "word": "crush",
+          "id": "ship-p2-w34"
+        },
+        {
+          "start": 176,
+          "end": 177,
+          "word": "a",
+          "id": "ship-p2-w35"
+        },
+        {
+          "start": 178,
+          "end": 185,
+          "word": "lighter",
+          "meaning": "重量較輕的",
+          "id": "ship-p2-w36"
+        },
+        {
+          "start": 186,
+          "end": 189,
+          "word": "one",
+          "id": "ship-p2-w37"
+        },
+        {
+          "start": 191,
+          "end": 196,
+          "word": "would",
+          "id": "ship-p2-w38"
+        },
+        {
+          "start": 197,
+          "end": 198,
+          "word": "a",
+          "id": "ship-p2-w39"
+        },
+        {
+          "start": 199,
+          "end": 206,
+          "word": "leaking",
+          "id": "ship-p2-w40"
+        },
+        {
+          "start": 207,
+          "end": 213,
+          "word": "barrel",
+          "id": "ship-p2-w41"
+        },
+        {
+          "start": 214,
+          "end": 218,
+          "word": "ruin",
+          "id": "ship-p2-w42"
+        },
+        {
+          "start": 219,
+          "end": 222,
+          "word": "the",
+          "id": "ship-p2-w43"
+        },
+        {
+          "start": 223,
+          "end": 229,
+          "word": "coffee",
+          "id": "ship-p2-w44"
+        },
+        {
+          "start": 231,
+          "end": 232,
+          "word": "a",
+          "id": "ship-p2-w45"
+        },
+        {
+          "start": 233,
+          "end": 237,
+          "word": "ship",
+          "id": "ship-p2-w46"
+        },
+        {
+          "start": 238,
+          "end": 243,
+          "word": "might",
+          "id": "ship-p2-w47"
+        },
+        {
+          "start": 244,
+          "end": 249,
+          "word": "spend",
+          "id": "ship-p2-w48"
+        },
+        {
+          "start": 250,
+          "end": 254,
+          "word": "more",
+          "id": "ship-p2-w49"
+        },
+        {
+          "start": 255,
+          "end": 259,
+          "word": "time",
+          "meaning": "時間長度",
+          "id": "ship-p2-w50"
+        },
+        {
+          "start": 260,
+          "end": 262,
+          "word": "in",
+          "id": "ship-p2-w51"
+        },
+        {
+          "start": 263,
+          "end": 267,
+          "word": "port",
+          "id": "ship-p2-w52"
+        },
+        {
+          "start": 268,
+          "end": 272,
+          "word": "than",
+          "id": "ship-p2-w53"
+        },
+        {
+          "start": 273,
+          "end": 275,
+          "word": "at",
+          "id": "ship-p2-w54"
+        },
+        {
+          "start": 276,
+          "end": 279,
+          "word": "sea",
+          "id": "ship-p2-w55"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "ship-s003",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 110,
+          "text": "On the bank of a busy river, workers lifted sacks of coffee and wooden cases of tools into the hold of a ship.",
+          "translation": "在一條船隻往來頻繁的河流岸邊，工人把一袋袋咖啡和一箱箱用木箱裝的工具搬進船艙。",
+          "occurrenceIds": [
+            "ship-p2-w1",
+            "ship-p2-w2",
+            "ship-p2-w3",
+            "ship-p2-w4",
+            "ship-p2-w5",
+            "ship-p2-w6",
+            "ship-p2-w7",
+            "ship-p2-w8",
+            "ship-p2-w9",
+            "ship-p2-w10",
+            "ship-p2-w11",
+            "ship-p2-w12",
+            "ship-p2-w13",
+            "ship-p2-w14",
+            "ship-p2-w15",
+            "ship-p2-w16",
+            "ship-p2-w17",
+            "ship-p2-w18",
+            "ship-p2-w19",
+            "ship-p2-w20",
+            "ship-p2-w21",
+            "ship-p2-w22",
+            "ship-p2-w23"
+          ]
+        },
+        {
+          "id": "ship-s004",
+          "paragraphId": "p2",
+          "start": 111,
+          "end": 150,
+          "text": "Each item demanded a separate decision.",
+          "translation": "每件貨物該怎麼放，都得個別判斷。",
+          "occurrenceIds": [
+            "ship-p2-w24",
+            "ship-p2-w25",
+            "ship-p2-w26",
+            "ship-p2-w27",
+            "ship-p2-w28",
+            "ship-p2-w29"
+          ]
+        },
+        {
+          "id": "ship-s005",
+          "paragraphId": "p2",
+          "start": 151,
+          "end": 190,
+          "text": "Could a heavy case crush a lighter one?",
+          "translation": "重箱子會不會壓壞輕箱子？",
+          "occurrenceIds": [
+            "ship-p2-w30",
+            "ship-p2-w31",
+            "ship-p2-w32",
+            "ship-p2-w33",
+            "ship-p2-w34",
+            "ship-p2-w35",
+            "ship-p2-w36",
+            "ship-p2-w37"
+          ]
+        },
+        {
+          "id": "ship-s006",
+          "paragraphId": "p2",
+          "start": 191,
+          "end": 230,
+          "text": "Would a leaking barrel ruin the coffee?",
+          "translation": "要是有個桶子漏了，會不會毀了咖啡？",
+          "occurrenceIds": [
+            "ship-p2-w38",
+            "ship-p2-w39",
+            "ship-p2-w40",
+            "ship-p2-w41",
+            "ship-p2-w42",
+            "ship-p2-w43",
+            "ship-p2-w44"
+          ]
+        },
+        {
+          "id": "ship-s007",
+          "paragraphId": "p2",
+          "start": 231,
+          "end": 280,
+          "text": "A ship might spend more time in port than at sea.",
+          "translation": "一艘船停在港裡的時間，可能比在海上航行的時間還長。",
+          "occurrenceIds": [
+            "ship-p2-w45",
+            "ship-p2-w46",
+            "ship-p2-w47",
+            "ship-p2-w48",
+            "ship-p2-w49",
+            "ship-p2-w50",
+            "ship-p2-w51",
+            "ship-p2-w52",
+            "ship-p2-w53",
+            "ship-p2-w54",
+            "ship-p2-w55"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "The shipping container offered a surprisingly simple solution. Instead of handling individual goods, workers could move an entire steel box from a truck onto a ship. The real breakthrough, however, was getting competitors to agree on the dimensions of the box and the precise location of its corner fittings.",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 3,
+          "word": "the",
+          "id": "ship-p3-w1"
+        },
+        {
+          "start": 4,
+          "end": 12,
+          "word": "shipping",
+          "id": "ship-p3-w2"
+        },
+        {
+          "start": 13,
+          "end": 22,
+          "word": "container",
+          "id": "ship-p3-w3"
+        },
+        {
+          "start": 23,
+          "end": 30,
+          "word": "offered",
+          "id": "ship-p3-w4"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "word": "a",
+          "id": "ship-p3-w5"
+        },
+        {
+          "start": 33,
+          "end": 45,
+          "word": "surprisingly",
+          "id": "ship-p3-w6"
+        },
+        {
+          "start": 46,
+          "end": 52,
+          "word": "simple",
+          "id": "ship-p3-w7"
+        },
+        {
+          "start": 53,
+          "end": 61,
+          "word": "solution",
+          "id": "ship-p3-w8"
+        },
+        {
+          "start": 63,
+          "end": 70,
+          "word": "instead",
+          "id": "ship-p3-w9"
+        },
+        {
+          "start": 71,
+          "end": 73,
+          "word": "of",
+          "id": "ship-p3-w10"
+        },
+        {
+          "start": 74,
+          "end": 82,
+          "word": "handling",
+          "id": "ship-p3-w11"
+        },
+        {
+          "start": 83,
+          "end": 93,
+          "word": "individual",
+          "id": "ship-p3-w12"
+        },
+        {
+          "start": 94,
+          "end": 99,
+          "word": "goods",
+          "id": "ship-p3-w13"
+        },
+        {
+          "start": 101,
+          "end": 108,
+          "word": "workers",
+          "id": "ship-p3-w14"
+        },
+        {
+          "start": 109,
+          "end": 114,
+          "word": "could",
+          "id": "ship-p3-w15"
+        },
+        {
+          "start": 115,
+          "end": 119,
+          "word": "move",
+          "id": "ship-p3-w16"
+        },
+        {
+          "start": 120,
+          "end": 122,
+          "word": "an",
+          "id": "ship-p3-w17"
+        },
+        {
+          "start": 123,
+          "end": 129,
+          "word": "entire",
+          "id": "ship-p3-w18"
+        },
+        {
+          "start": 130,
+          "end": 135,
+          "word": "steel",
+          "id": "ship-p3-w19"
+        },
+        {
+          "start": 136,
+          "end": 139,
+          "word": "box",
+          "id": "ship-p3-w20"
+        },
+        {
+          "start": 140,
+          "end": 144,
+          "word": "from",
+          "id": "ship-p3-w21"
+        },
+        {
+          "start": 145,
+          "end": 146,
+          "word": "a",
+          "id": "ship-p3-w22"
+        },
+        {
+          "start": 147,
+          "end": 152,
+          "word": "truck",
+          "id": "ship-p3-w23"
+        },
+        {
+          "start": 153,
+          "end": 157,
+          "word": "onto",
+          "id": "ship-p3-w24"
+        },
+        {
+          "start": 158,
+          "end": 159,
+          "word": "a",
+          "id": "ship-p3-w25"
+        },
+        {
+          "start": 160,
+          "end": 164,
+          "word": "ship",
+          "id": "ship-p3-w26"
+        },
+        {
+          "start": 166,
+          "end": 169,
+          "word": "the",
+          "id": "ship-p3-w27"
+        },
+        {
+          "start": 170,
+          "end": 174,
+          "word": "real",
+          "id": "ship-p3-w28"
+        },
+        {
+          "start": 175,
+          "end": 187,
+          "word": "breakthrough",
+          "id": "ship-p3-w29"
+        },
+        {
+          "start": 189,
+          "end": 196,
+          "word": "however",
+          "id": "ship-p3-w30"
+        },
+        {
+          "start": 198,
+          "end": 201,
+          "word": "was",
+          "id": "ship-p3-w31"
+        },
+        {
+          "start": 202,
+          "end": 209,
+          "word": "getting",
+          "id": "ship-p3-w32"
+        },
+        {
+          "start": 210,
+          "end": 221,
+          "word": "competitors",
+          "id": "ship-p3-w33"
+        },
+        {
+          "start": 222,
+          "end": 224,
+          "word": "to",
+          "id": "ship-p3-w34"
+        },
+        {
+          "start": 225,
+          "end": 230,
+          "word": "agree",
+          "id": "ship-p3-w35"
+        },
+        {
+          "start": 231,
+          "end": 233,
+          "word": "on",
+          "id": "ship-p3-w36"
+        },
+        {
+          "start": 234,
+          "end": 237,
+          "word": "the",
+          "id": "ship-p3-w37"
+        },
+        {
+          "start": 238,
+          "end": 248,
+          "word": "dimensions",
+          "id": "ship-p3-w38"
+        },
+        {
+          "start": 249,
+          "end": 251,
+          "word": "of",
+          "id": "ship-p3-w39"
+        },
+        {
+          "start": 252,
+          "end": 255,
+          "word": "the",
+          "id": "ship-p3-w40"
+        },
+        {
+          "start": 256,
+          "end": 259,
+          "word": "box",
+          "id": "ship-p3-w41"
+        },
+        {
+          "start": 260,
+          "end": 263,
+          "word": "and",
+          "id": "ship-p3-w42"
+        },
+        {
+          "start": 264,
+          "end": 267,
+          "word": "the",
+          "id": "ship-p3-w43"
+        },
+        {
+          "start": 268,
+          "end": 275,
+          "word": "precise",
+          "id": "ship-p3-w44"
+        },
+        {
+          "start": 276,
+          "end": 284,
+          "word": "location",
+          "id": "ship-p3-w45"
+        },
+        {
+          "start": 285,
+          "end": 287,
+          "word": "of",
+          "id": "ship-p3-w46"
+        },
+        {
+          "start": 288,
+          "end": 291,
+          "word": "its",
+          "id": "ship-p3-w47"
+        },
+        {
+          "start": 292,
+          "end": 298,
+          "word": "corner",
+          "id": "ship-p3-w48"
+        },
+        {
+          "start": 299,
+          "end": 307,
+          "word": "fittings",
+          "id": "ship-p3-w49"
+        },
+        {
+          "start": 63,
+          "end": 73,
+          "word": "instead of",
+          "meaning": "取代；而非",
+          "id": "ship-p3-w50"
+        },
+        {
+          "start": 4,
+          "end": 22,
+          "word": "shipping container",
+          "meaning": "海運貨櫃",
+          "id": "ship-p3-w51"
+        },
+        {
+          "start": 292,
+          "end": 307,
+          "word": "corner fittings",
+          "meaning": "貨櫃角件",
+          "id": "ship-p3-w52"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "ship-s008",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 62,
+          "text": "The shipping container offered a surprisingly simple solution.",
+          "translation": "貨櫃提供了一個簡單得出人意料的解決辦法。",
+          "occurrenceIds": [
+            "ship-p3-w1",
+            "ship-p3-w2",
+            "ship-p3-w3",
+            "ship-p3-w4",
+            "ship-p3-w5",
+            "ship-p3-w6",
+            "ship-p3-w7",
+            "ship-p3-w8",
+            "ship-p3-w51"
+          ]
+        },
+        {
+          "id": "ship-s009",
+          "paragraphId": "p3",
+          "start": 63,
+          "end": 165,
+          "text": "Instead of handling individual goods, workers could move an entire steel box from a truck onto a ship.",
+          "translation": "工人可以把整個鋼製貨櫃從卡車搬到船上，省去逐件搬運的麻煩。",
+          "occurrenceIds": [
+            "ship-p3-w9",
+            "ship-p3-w10",
+            "ship-p3-w11",
+            "ship-p3-w12",
+            "ship-p3-w13",
+            "ship-p3-w14",
+            "ship-p3-w15",
+            "ship-p3-w16",
+            "ship-p3-w17",
+            "ship-p3-w18",
+            "ship-p3-w19",
+            "ship-p3-w20",
+            "ship-p3-w21",
+            "ship-p3-w22",
+            "ship-p3-w23",
+            "ship-p3-w24",
+            "ship-p3-w25",
+            "ship-p3-w26",
+            "ship-p3-w50"
+          ]
+        },
+        {
+          "id": "ship-s010",
+          "paragraphId": "p3",
+          "start": 166,
+          "end": 308,
+          "text": "The real breakthrough, however, was getting competitors to agree on the dimensions of the box and the precise location of its corner fittings.",
+          "translation": "不過，真正的突破在於讓競爭對手就貨櫃的尺寸和角件的精確位置達成共識。",
+          "occurrenceIds": [
+            "ship-p3-w27",
+            "ship-p3-w28",
+            "ship-p3-w29",
+            "ship-p3-w30",
+            "ship-p3-w31",
+            "ship-p3-w32",
+            "ship-p3-w33",
+            "ship-p3-w34",
+            "ship-p3-w35",
+            "ship-p3-w36",
+            "ship-p3-w37",
+            "ship-p3-w38",
+            "ship-p3-w39",
+            "ship-p3-w40",
+            "ship-p3-w41",
+            "ship-p3-w42",
+            "ship-p3-w43",
+            "ship-p3-w44",
+            "ship-p3-w45",
+            "ship-p3-w46",
+            "ship-p3-w47",
+            "ship-p3-w48",
+            "ship-p3-w49",
+            "ship-p3-w52"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Once those details became predictable, a crane operator could lift a sealed container without knowing whether it held shoes or machine parts. A factory could pack the box hundreds of miles from the coast. In effect, the port had moved inland.",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 4,
+          "word": "once",
+          "meaning": "一旦",
+          "sense": "once.連接詞.when",
+          "id": "ship-p4-w1"
+        },
+        {
+          "start": 5,
+          "end": 10,
+          "word": "those",
+          "id": "ship-p4-w2"
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "word": "details",
+          "id": "ship-p4-w3"
+        },
+        {
+          "start": 19,
+          "end": 25,
+          "word": "became",
+          "id": "ship-p4-w4"
+        },
+        {
+          "start": 26,
+          "end": 37,
+          "word": "predictable",
+          "id": "ship-p4-w5"
+        },
+        {
+          "start": 39,
+          "end": 40,
+          "word": "a",
+          "id": "ship-p4-w6"
+        },
+        {
+          "start": 41,
+          "end": 46,
+          "word": "crane",
+          "id": "ship-p4-w7"
+        },
+        {
+          "start": 47,
+          "end": 55,
+          "word": "operator",
+          "id": "ship-p4-w8"
+        },
+        {
+          "start": 56,
+          "end": 61,
+          "word": "could",
+          "id": "ship-p4-w9"
+        },
+        {
+          "start": 62,
+          "end": 66,
+          "word": "lift",
+          "id": "ship-p4-w10"
+        },
+        {
+          "start": 67,
+          "end": 68,
+          "word": "a",
+          "id": "ship-p4-w11"
+        },
+        {
+          "start": 69,
+          "end": 75,
+          "word": "sealed",
+          "id": "ship-p4-w12"
+        },
+        {
+          "start": 76,
+          "end": 85,
+          "word": "container",
+          "id": "ship-p4-w13"
+        },
+        {
+          "start": 86,
+          "end": 93,
+          "word": "without",
+          "id": "ship-p4-w14"
+        },
+        {
+          "start": 94,
+          "end": 101,
+          "word": "knowing",
+          "id": "ship-p4-w15"
+        },
+        {
+          "start": 102,
+          "end": 109,
+          "word": "whether",
+          "id": "ship-p4-w16"
+        },
+        {
+          "start": 110,
+          "end": 112,
+          "word": "it",
+          "meaning": "指貨櫃",
+          "id": "ship-p4-w17"
+        },
+        {
+          "start": 113,
+          "end": 117,
+          "word": "held",
+          "id": "ship-p4-w18"
+        },
+        {
+          "start": 118,
+          "end": 123,
+          "word": "shoes",
+          "id": "ship-p4-w19"
+        },
+        {
+          "start": 124,
+          "end": 126,
+          "word": "or",
+          "id": "ship-p4-w20"
+        },
+        {
+          "start": 127,
+          "end": 134,
+          "word": "machine",
+          "id": "ship-p4-w21"
+        },
+        {
+          "start": 135,
+          "end": 140,
+          "word": "parts",
+          "id": "ship-p4-w22"
+        },
+        {
+          "start": 142,
+          "end": 143,
+          "word": "a",
+          "id": "ship-p4-w23"
+        },
+        {
+          "start": 144,
+          "end": 151,
+          "word": "factory",
+          "id": "ship-p4-w24"
+        },
+        {
+          "start": 152,
+          "end": 157,
+          "word": "could",
+          "id": "ship-p4-w25"
+        },
+        {
+          "start": 158,
+          "end": 162,
+          "word": "pack",
+          "id": "ship-p4-w26"
+        },
+        {
+          "start": 163,
+          "end": 166,
+          "word": "the",
+          "id": "ship-p4-w27"
+        },
+        {
+          "start": 167,
+          "end": 170,
+          "word": "box",
+          "id": "ship-p4-w28"
+        },
+        {
+          "start": 171,
+          "end": 179,
+          "word": "hundreds",
+          "id": "ship-p4-w29"
+        },
+        {
+          "start": 180,
+          "end": 182,
+          "word": "of",
+          "id": "ship-p4-w30"
+        },
+        {
+          "start": 183,
+          "end": 188,
+          "word": "miles",
+          "id": "ship-p4-w31"
+        },
+        {
+          "start": 189,
+          "end": 193,
+          "word": "from",
+          "id": "ship-p4-w32"
+        },
+        {
+          "start": 194,
+          "end": 197,
+          "word": "the",
+          "id": "ship-p4-w33"
+        },
+        {
+          "start": 198,
+          "end": 203,
+          "word": "coast",
+          "id": "ship-p4-w34"
+        },
+        {
+          "start": 205,
+          "end": 207,
+          "word": "in",
+          "id": "ship-p4-w35"
+        },
+        {
+          "start": 208,
+          "end": 214,
+          "word": "effect",
+          "id": "ship-p4-w36"
+        },
+        {
+          "start": 216,
+          "end": 219,
+          "word": "the",
+          "id": "ship-p4-w37"
+        },
+        {
+          "start": 220,
+          "end": 224,
+          "word": "port",
+          "id": "ship-p4-w38"
+        },
+        {
+          "start": 225,
+          "end": 228,
+          "word": "had",
+          "meaning": "表示過去已發生",
+          "sense": "have.助動詞.perfect",
+          "id": "ship-p4-w39"
+        },
+        {
+          "start": 229,
+          "end": 234,
+          "word": "moved",
+          "id": "ship-p4-w40"
+        },
+        {
+          "start": 235,
+          "end": 241,
+          "word": "inland",
+          "id": "ship-p4-w41"
+        },
+        {
+          "start": 205,
+          "end": 214,
+          "word": "in effect",
+          "meaning": "實際上",
+          "id": "ship-p4-w42"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "ship-s011",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 141,
+          "text": "Once those details became predictable, a crane operator could lift a sealed container without knowing whether it held shoes or machine parts.",
+          "translation": "這些細節一旦有了定準，起重機操作員就算不知道密封的貨櫃裡裝的是鞋子還是機器零件，也能把它吊起來。",
+          "occurrenceIds": [
+            "ship-p4-w1",
+            "ship-p4-w2",
+            "ship-p4-w3",
+            "ship-p4-w4",
+            "ship-p4-w5",
+            "ship-p4-w6",
+            "ship-p4-w7",
+            "ship-p4-w8",
+            "ship-p4-w9",
+            "ship-p4-w10",
+            "ship-p4-w11",
+            "ship-p4-w12",
+            "ship-p4-w13",
+            "ship-p4-w14",
+            "ship-p4-w15",
+            "ship-p4-w16",
+            "ship-p4-w17",
+            "ship-p4-w18",
+            "ship-p4-w19",
+            "ship-p4-w20",
+            "ship-p4-w21",
+            "ship-p4-w22"
+          ]
+        },
+        {
+          "id": "ship-s012",
+          "paragraphId": "p4",
+          "start": 142,
+          "end": 204,
+          "text": "A factory could pack the box hundreds of miles from the coast.",
+          "translation": "工廠遠在離海岸好幾百英里的地方，就能把貨物裝進貨櫃。",
+          "occurrenceIds": [
+            "ship-p4-w23",
+            "ship-p4-w24",
+            "ship-p4-w25",
+            "ship-p4-w26",
+            "ship-p4-w27",
+            "ship-p4-w28",
+            "ship-p4-w29",
+            "ship-p4-w30",
+            "ship-p4-w31",
+            "ship-p4-w32",
+            "ship-p4-w33",
+            "ship-p4-w34"
+          ]
+        },
+        {
+          "id": "ship-s013",
+          "paragraphId": "p4",
+          "start": 205,
+          "end": 242,
+          "text": "In effect, the port had moved inland.",
+          "translation": "這等於把港口搬到了內陸。",
+          "occurrenceIds": [
+            "ship-p4-w35",
+            "ship-p4-w36",
+            "ship-p4-w37",
+            "ship-p4-w38",
+            "ship-p4-w39",
+            "ship-p4-w40",
+            "ship-p4-w41",
+            "ship-p4-w42"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "Efficiency came at a price. As new terminals opened on cheaper land, older waterfront districts lost jobs. Today, a quiet park beside a river may be the only visible clue that a neighborhood once helped move goods around the world.",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 10,
+          "word": "efficiency",
+          "id": "ship-p5-w1"
+        },
+        {
+          "start": 11,
+          "end": 15,
+          "word": "came",
+          "meaning": "伴隨而來",
+          "sense": "come.動詞.cost",
+          "id": "ship-p5-w2"
+        },
+        {
+          "start": 16,
+          "end": 18,
+          "word": "at",
+          "id": "ship-p5-w3"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "word": "a",
+          "id": "ship-p5-w4"
+        },
+        {
+          "start": 21,
+          "end": 26,
+          "word": "price",
+          "id": "ship-p5-w5"
+        },
+        {
+          "start": 28,
+          "end": 30,
+          "word": "as",
+          "meaning": "隨著",
+          "sense": "as.連接詞.when",
+          "id": "ship-p5-w6"
+        },
+        {
+          "start": 31,
+          "end": 34,
+          "word": "new",
+          "id": "ship-p5-w7"
+        },
+        {
+          "start": 35,
+          "end": 44,
+          "word": "terminals",
+          "id": "ship-p5-w8"
+        },
+        {
+          "start": 45,
+          "end": 51,
+          "word": "opened",
+          "id": "ship-p5-w9"
+        },
+        {
+          "start": 52,
+          "end": 54,
+          "word": "on",
+          "id": "ship-p5-w10"
+        },
+        {
+          "start": 55,
+          "end": 62,
+          "word": "cheaper",
+          "id": "ship-p5-w11"
+        },
+        {
+          "start": 63,
+          "end": 67,
+          "word": "land",
+          "id": "ship-p5-w12"
+        },
+        {
+          "start": 69,
+          "end": 74,
+          "word": "older",
+          "id": "ship-p5-w13"
+        },
+        {
+          "start": 75,
+          "end": 85,
+          "word": "waterfront",
+          "id": "ship-p5-w14"
+        },
+        {
+          "start": 86,
+          "end": 95,
+          "word": "districts",
+          "id": "ship-p5-w15"
+        },
+        {
+          "start": 96,
+          "end": 100,
+          "word": "lost",
+          "meaning": "失去了",
+          "id": "ship-p5-w16"
+        },
+        {
+          "start": 101,
+          "end": 105,
+          "word": "jobs",
+          "id": "ship-p5-w17"
+        },
+        {
+          "start": 107,
+          "end": 112,
+          "word": "today",
+          "id": "ship-p5-w18"
+        },
+        {
+          "start": 114,
+          "end": 115,
+          "word": "a",
+          "id": "ship-p5-w19"
+        },
+        {
+          "start": 116,
+          "end": 121,
+          "word": "quiet",
+          "id": "ship-p5-w20"
+        },
+        {
+          "start": 122,
+          "end": 126,
+          "word": "park",
+          "id": "ship-p5-w21"
+        },
+        {
+          "start": 127,
+          "end": 133,
+          "word": "beside",
+          "id": "ship-p5-w22"
+        },
+        {
+          "start": 134,
+          "end": 135,
+          "word": "a",
+          "id": "ship-p5-w23"
+        },
+        {
+          "start": 136,
+          "end": 141,
+          "word": "river",
+          "id": "ship-p5-w24"
+        },
+        {
+          "start": 142,
+          "end": 145,
+          "word": "may",
+          "id": "ship-p5-w25"
+        },
+        {
+          "start": 146,
+          "end": 148,
+          "word": "be",
+          "id": "ship-p5-w26"
+        },
+        {
+          "start": 149,
+          "end": 152,
+          "word": "the",
+          "id": "ship-p5-w27"
+        },
+        {
+          "start": 153,
+          "end": 157,
+          "word": "only",
+          "id": "ship-p5-w28"
+        },
+        {
+          "start": 158,
+          "end": 165,
+          "word": "visible",
+          "id": "ship-p5-w29"
+        },
+        {
+          "start": 166,
+          "end": 170,
+          "word": "clue",
+          "id": "ship-p5-w30"
+        },
+        {
+          "start": 171,
+          "end": 175,
+          "word": "that",
+          "id": "ship-p5-w31"
+        },
+        {
+          "start": 176,
+          "end": 177,
+          "word": "a",
+          "id": "ship-p5-w32"
+        },
+        {
+          "start": 178,
+          "end": 190,
+          "word": "neighborhood",
+          "id": "ship-p5-w33"
+        },
+        {
+          "start": 191,
+          "end": 195,
+          "word": "once",
+          "meaning": "曾經",
+          "sense": "once.副詞.past",
+          "id": "ship-p5-w34"
+        },
+        {
+          "start": 196,
+          "end": 202,
+          "word": "helped",
+          "id": "ship-p5-w35"
+        },
+        {
+          "start": 203,
+          "end": 207,
+          "word": "move",
+          "id": "ship-p5-w36"
+        },
+        {
+          "start": 208,
+          "end": 213,
+          "word": "goods",
+          "id": "ship-p5-w37"
+        },
+        {
+          "start": 214,
+          "end": 220,
+          "word": "around",
+          "meaning": "遍及",
+          "id": "ship-p5-w38"
+        },
+        {
+          "start": 221,
+          "end": 224,
+          "word": "the",
+          "id": "ship-p5-w39"
+        },
+        {
+          "start": 225,
+          "end": 230,
+          "word": "world",
+          "id": "ship-p5-w40"
+        },
+        {
+          "start": 16,
+          "end": 26,
+          "word": "at a price",
+          "meaning": "付出代價",
+          "id": "ship-p5-w41"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "ship-s014",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 27,
+          "text": "Efficiency came at a price.",
+          "translation": "效率也有代價。",
+          "occurrenceIds": [
+            "ship-p5-w1",
+            "ship-p5-w2",
+            "ship-p5-w3",
+            "ship-p5-w4",
+            "ship-p5-w5",
+            "ship-p5-w41"
+          ]
+        },
+        {
+          "id": "ship-s015",
+          "paragraphId": "p5",
+          "start": 28,
+          "end": 106,
+          "text": "As new terminals opened on cheaper land, older waterfront districts lost jobs.",
+          "translation": "隨著新的貨櫃碼頭在地價較低的地方啟用，老港區的工作機會也跟著流失。",
+          "occurrenceIds": [
+            "ship-p5-w6",
+            "ship-p5-w7",
+            "ship-p5-w8",
+            "ship-p5-w9",
+            "ship-p5-w10",
+            "ship-p5-w11",
+            "ship-p5-w12",
+            "ship-p5-w13",
+            "ship-p5-w14",
+            "ship-p5-w15",
+            "ship-p5-w16",
+            "ship-p5-w17"
+          ]
+        },
+        {
+          "id": "ship-s016",
+          "paragraphId": "p5",
+          "start": 107,
+          "end": 231,
+          "text": "Today, a quiet park beside a river may be the only visible clue that a neighborhood once helped move goods around the world.",
+          "translation": "如今，一座靜謐的河濱公園，或許是唯一還看得見的線索，讓人知道這一帶曾協助把貨物運往世界各地。",
+          "occurrenceIds": [
+            "ship-p5-w18",
+            "ship-p5-w19",
+            "ship-p5-w20",
+            "ship-p5-w21",
+            "ship-p5-w22",
+            "ship-p5-w23",
+            "ship-p5-w24",
+            "ship-p5-w25",
+            "ship-p5-w26",
+            "ship-p5-w27",
+            "ship-p5-w28",
+            "ship-p5-w29",
+            "ship-p5-w30",
+            "ship-p5-w31",
+            "ship-p5-w32",
+            "ship-p5-w33",
+            "ship-p5-w34",
+            "ship-p5-w35",
+            "ship-p5-w36",
+            "ship-p5-w37",
+            "ship-p5-w38",
+            "ship-p5-w39",
+            "ship-p5-w40"
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": 2,
+  "schemaVersion": 2
+}

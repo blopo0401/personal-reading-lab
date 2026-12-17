@@ -1,0 +1,2684 @@
+{
+  "schemaVersion": 2,
+  "id": "read13",
+  "revision": 1,
+  "title": "Why Hamsters Stuff Their Cheeks",
+  "titleZh": "倉鼠為什麼把食物塞進頰囊？",
+  "category": "動物",
+  "collection": "興趣閱讀",
+  "level": "A2",
+  "wordCount": 212,
+  "estimatedMinutes": 3,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "MSD Veterinary Manual · Description and Physical Characteristics of Hamsters",
+      "url": "https://www.msdvetmanual.com/all-other-pets/hamsters/description-and-physical-characteristics-of-hamsters"
+    },
+    {
+      "title": "Providing a Home for a Hamster - All Other Pets - MSD Veterinary Manual",
+      "url": "https://www.msdvetmanual.com/all-other-pets/hamsters/providing-a-home-for-a-hamster"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "A hamster finds a small pile of seeds near a field. In a short time, most of the seeds are gone. The hamster looks much bigger around the face. How much did it eat? Perhaps very little.",
+      "occurrences": [
+        {
+          "id": "read13-w1",
+          "word": "a",
+          "start": 0,
+          "end": 1,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read13-w2",
+          "word": "hamster",
+          "start": 2,
+          "end": 9,
+          "lemma": "hamster",
+          "pos": "名詞",
+          "meaning": "倉鼠",
+          "sense": "hamster.名詞.02"
+        },
+        {
+          "id": "read13-w3",
+          "word": "finds",
+          "start": 10,
+          "end": 15,
+          "lemma": "find",
+          "pos": "動詞",
+          "meaning": "找到",
+          "sense": "find.動詞.02"
+        },
+        {
+          "id": "read13-w4",
+          "word": "a",
+          "start": 16,
+          "end": 17,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read13-w5",
+          "word": "small",
+          "start": 18,
+          "end": 23,
+          "lemma": "small",
+          "pos": "形容詞",
+          "meaning": "小的",
+          "sense": "small.形容詞.02"
+        },
+        {
+          "id": "read13-w6",
+          "word": "pile",
+          "start": 24,
+          "end": 28,
+          "lemma": "pile",
+          "pos": "名詞",
+          "meaning": "一堆",
+          "sense": "pile.名詞.02"
+        },
+        {
+          "id": "read13-w7",
+          "word": "of",
+          "start": 29,
+          "end": 31,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read13-w8",
+          "word": "seeds",
+          "start": 32,
+          "end": 37,
+          "lemma": "seed",
+          "pos": "名詞",
+          "meaning": "種子",
+          "sense": "seed.名詞.02"
+        },
+        {
+          "id": "read13-w9",
+          "word": "near",
+          "start": 38,
+          "end": 42,
+          "lemma": "near",
+          "pos": "介系詞",
+          "meaning": "靠近",
+          "sense": "near.介系詞.02"
+        },
+        {
+          "id": "read13-w10",
+          "word": "a",
+          "start": 43,
+          "end": 44,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read13-w11",
+          "word": "field",
+          "start": 45,
+          "end": 50,
+          "lemma": "field",
+          "pos": "名詞",
+          "meaning": "田地",
+          "sense": "field.名詞.02"
+        },
+        {
+          "id": "read13-w12",
+          "word": "in",
+          "start": 52,
+          "end": 54,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read13-w13",
+          "word": "a",
+          "start": 55,
+          "end": 56,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read13-w14",
+          "word": "short",
+          "start": 57,
+          "end": 62,
+          "lemma": "short",
+          "pos": "形容詞",
+          "meaning": "短的",
+          "sense": "short.形容詞.02"
+        },
+        {
+          "id": "read13-w15",
+          "word": "time",
+          "start": 63,
+          "end": 67,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read13-w16",
+          "word": "most",
+          "start": 69,
+          "end": 73,
+          "lemma": "most",
+          "pos": "副詞",
+          "meaning": "大部分",
+          "sense": "most.副詞.02"
+        },
+        {
+          "id": "read13-w17",
+          "word": "of",
+          "start": 74,
+          "end": 76,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read13-w18",
+          "word": "the",
+          "start": 77,
+          "end": 80,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w19",
+          "word": "seeds",
+          "start": 81,
+          "end": 86,
+          "lemma": "seed",
+          "pos": "名詞",
+          "meaning": "種子",
+          "sense": "seed.名詞.02"
+        },
+        {
+          "id": "read13-w20",
+          "word": "are",
+          "start": 87,
+          "end": 90,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read13-w21",
+          "word": "gone",
+          "start": 91,
+          "end": 95,
+          "lemma": "go",
+          "pos": "形容詞",
+          "meaning": "不見的",
+          "sense": "go.形容詞.不見的"
+        },
+        {
+          "id": "read13-w22",
+          "word": "the",
+          "start": 97,
+          "end": 100,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w23",
+          "word": "hamster",
+          "start": 101,
+          "end": 108,
+          "lemma": "hamster",
+          "pos": "名詞",
+          "meaning": "倉鼠",
+          "sense": "hamster.名詞.02"
+        },
+        {
+          "id": "read13-w24",
+          "word": "looks",
+          "start": 109,
+          "end": 114,
+          "lemma": "look",
+          "pos": "動詞",
+          "meaning": "看起來",
+          "sense": "look.動詞.02"
+        },
+        {
+          "id": "read13-w25",
+          "word": "much",
+          "start": 115,
+          "end": 119,
+          "lemma": "much",
+          "pos": "限定詞",
+          "meaning": "許多",
+          "sense": "much.限定詞.02"
+        },
+        {
+          "id": "read13-w26",
+          "word": "bigger",
+          "start": 120,
+          "end": 126,
+          "lemma": "big",
+          "pos": "形容詞",
+          "meaning": "大的",
+          "sense": "big.形容詞.02"
+        },
+        {
+          "id": "read13-w27",
+          "word": "around",
+          "start": 127,
+          "end": 133,
+          "lemma": "around",
+          "pos": "副詞",
+          "meaning": "周圍",
+          "sense": "around.副詞.02"
+        },
+        {
+          "id": "read13-w28",
+          "word": "the",
+          "start": 134,
+          "end": 137,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w29",
+          "word": "face",
+          "start": 138,
+          "end": 142,
+          "lemma": "face",
+          "pos": "名詞",
+          "meaning": "臉",
+          "sense": "face.名詞.臉"
+        },
+        {
+          "id": "read13-w30",
+          "word": "how",
+          "start": 144,
+          "end": 147,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read13-w31",
+          "word": "much",
+          "start": 148,
+          "end": 152,
+          "lemma": "much",
+          "pos": "限定詞",
+          "meaning": "許多",
+          "sense": "much.限定詞.02"
+        },
+        {
+          "id": "read13-w32",
+          "word": "did",
+          "start": 153,
+          "end": 156,
+          "lemma": "do",
+          "pos": "助動詞",
+          "meaning": "用於疑問或否定",
+          "sense": "do.助動詞.02"
+        },
+        {
+          "id": "read13-w33",
+          "word": "it",
+          "start": 157,
+          "end": 159,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read13-w34",
+          "word": "eat",
+          "start": 160,
+          "end": 163,
+          "lemma": "eat",
+          "pos": "動詞",
+          "meaning": "吃",
+          "sense": "eat.動詞.01"
+        },
+        {
+          "id": "read13-w35",
+          "word": "perhaps",
+          "start": 165,
+          "end": 172,
+          "lemma": "perhaps",
+          "pos": "副詞",
+          "meaning": "也許",
+          "sense": "perhaps.副詞.02"
+        },
+        {
+          "id": "read13-w36",
+          "word": "very",
+          "start": 173,
+          "end": 177,
+          "lemma": "very",
+          "pos": "副詞",
+          "meaning": "很",
+          "sense": "very.副詞.02"
+        },
+        {
+          "id": "read13-w37",
+          "word": "little",
+          "start": 178,
+          "end": 184,
+          "lemma": "little",
+          "pos": "形容詞",
+          "meaning": "少量的",
+          "sense": "little.形容詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read13-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 51,
+          "text": "A hamster finds a small pile of seeds near a field.",
+          "translation": "一隻倉鼠在田邊找到一小堆種子。",
+          "occurrenceIds": [
+            "read13-w1",
+            "read13-w2",
+            "read13-w3",
+            "read13-w4",
+            "read13-w5",
+            "read13-w6",
+            "read13-w7",
+            "read13-w8",
+            "read13-w9",
+            "read13-w10",
+            "read13-w11"
+          ]
+        },
+        {
+          "id": "read13-s2",
+          "paragraphId": "p1",
+          "start": 52,
+          "end": 96,
+          "text": "In a short time, most of the seeds are gone.",
+          "translation": "沒多久，大部分種子就不見了。",
+          "occurrenceIds": [
+            "read13-w12",
+            "read13-w13",
+            "read13-w14",
+            "read13-w15",
+            "read13-w16",
+            "read13-w17",
+            "read13-w18",
+            "read13-w19",
+            "read13-w20",
+            "read13-w21"
+          ]
+        },
+        {
+          "id": "read13-s3",
+          "paragraphId": "p1",
+          "start": 97,
+          "end": 143,
+          "text": "The hamster looks much bigger around the face.",
+          "translation": "倉鼠的臉看起來大了一圈。",
+          "occurrenceIds": [
+            "read13-w22",
+            "read13-w23",
+            "read13-w24",
+            "read13-w25",
+            "read13-w26",
+            "read13-w27",
+            "read13-w28",
+            "read13-w29"
+          ]
+        },
+        {
+          "id": "read13-s4",
+          "paragraphId": "p1",
+          "start": 144,
+          "end": 164,
+          "text": "How much did it eat?",
+          "translation": "牠吃了多少？",
+          "occurrenceIds": [
+            "read13-w30",
+            "read13-w31",
+            "read13-w32",
+            "read13-w33",
+            "read13-w34"
+          ]
+        },
+        {
+          "id": "read13-s5",
+          "paragraphId": "p1",
+          "start": 165,
+          "end": 185,
+          "text": "Perhaps very little.",
+          "translation": "也許只吃了一點點。",
+          "occurrenceIds": [
+            "read13-w35",
+            "read13-w36",
+            "read13-w37"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "A hamster has a pouch inside each cheek. These pockets can stretch back toward its shoulders. They give the animal a way to carry food while it runs. The seeds can stay in the pouches until the hamster gets home.",
+      "occurrences": [
+        {
+          "id": "read13-w38",
+          "word": "a",
+          "start": 0,
+          "end": 1,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read13-w39",
+          "word": "hamster",
+          "start": 2,
+          "end": 9,
+          "lemma": "hamster",
+          "pos": "名詞",
+          "meaning": "倉鼠",
+          "sense": "hamster.名詞.02"
+        },
+        {
+          "id": "read13-w40",
+          "word": "has",
+          "start": 10,
+          "end": 13,
+          "lemma": "have",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "have.動詞.02"
+        },
+        {
+          "id": "read13-w41",
+          "word": "a",
+          "start": 14,
+          "end": 15,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read13-w42",
+          "word": "pouch",
+          "start": 16,
+          "end": 21,
+          "lemma": "pouch",
+          "pos": "名詞",
+          "meaning": "囊袋",
+          "sense": "pouch.名詞.02"
+        },
+        {
+          "id": "read13-w43",
+          "word": "inside",
+          "start": 22,
+          "end": 28,
+          "lemma": "inside",
+          "pos": "介系詞",
+          "meaning": "在…內",
+          "sense": "inside.介系詞.02"
+        },
+        {
+          "id": "read13-w44",
+          "word": "each",
+          "start": 29,
+          "end": 33,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read13-w45",
+          "word": "cheek",
+          "start": 34,
+          "end": 39,
+          "lemma": "cheek",
+          "pos": "名詞",
+          "meaning": "臉頰",
+          "sense": "cheek.名詞.02"
+        },
+        {
+          "id": "read13-w46",
+          "word": "these",
+          "start": 41,
+          "end": 46,
+          "lemma": "these",
+          "pos": "限定詞",
+          "meaning": "這些",
+          "sense": "these.限定詞.02"
+        },
+        {
+          "id": "read13-w47",
+          "word": "pockets",
+          "start": 47,
+          "end": 54,
+          "lemma": "pocket",
+          "pos": "名詞",
+          "meaning": "囊袋",
+          "sense": "pocket.名詞.囊袋"
+        },
+        {
+          "id": "read13-w48",
+          "word": "can",
+          "start": 55,
+          "end": 58,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read13-w49",
+          "word": "stretch",
+          "start": 59,
+          "end": 66,
+          "lemma": "stretch",
+          "pos": "動詞",
+          "meaning": "延伸",
+          "sense": "stretch.動詞.01"
+        },
+        {
+          "id": "read13-w50",
+          "word": "back",
+          "start": 67,
+          "end": 71,
+          "lemma": "back",
+          "pos": "副詞",
+          "meaning": "回去",
+          "sense": "back.副詞.02"
+        },
+        {
+          "id": "read13-w51",
+          "word": "toward",
+          "start": 72,
+          "end": 78,
+          "lemma": "toward",
+          "pos": "介系詞",
+          "meaning": "朝",
+          "sense": "toward.介系詞.02"
+        },
+        {
+          "id": "read13-w52",
+          "word": "its",
+          "start": 79,
+          "end": 82,
+          "lemma": "its",
+          "pos": "限定詞",
+          "meaning": "它的",
+          "sense": "its.限定詞.02"
+        },
+        {
+          "id": "read13-w53",
+          "word": "shoulders",
+          "start": 83,
+          "end": 92,
+          "lemma": "shoulder",
+          "pos": "名詞",
+          "meaning": "肩膀",
+          "sense": "shoulder.名詞.02"
+        },
+        {
+          "id": "read13-f54",
+          "word": "stretch back",
+          "start": 59,
+          "end": 71,
+          "lemma": "stretch back",
+          "pos": "片語",
+          "meaning": "往後延伸",
+          "sense": "phrase:stretch back"
+        },
+        {
+          "id": "read13-w55",
+          "word": "they",
+          "start": 94,
+          "end": 98,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read13-w56",
+          "word": "give",
+          "start": 99,
+          "end": 103,
+          "lemma": "give",
+          "pos": "動詞",
+          "meaning": "提供",
+          "sense": "give.動詞.02"
+        },
+        {
+          "id": "read13-w57",
+          "word": "the",
+          "start": 104,
+          "end": 107,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w58",
+          "word": "animal",
+          "start": 108,
+          "end": 114,
+          "lemma": "animal",
+          "pos": "名詞",
+          "meaning": "動物",
+          "sense": "animal.名詞.01"
+        },
+        {
+          "id": "read13-w59",
+          "word": "a",
+          "start": 115,
+          "end": 116,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read13-w60",
+          "word": "way",
+          "start": 117,
+          "end": 120,
+          "lemma": "way",
+          "pos": "名詞",
+          "meaning": "方式",
+          "sense": "way.名詞.02"
+        },
+        {
+          "id": "read13-w61",
+          "word": "to",
+          "start": 121,
+          "end": 123,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read13-w62",
+          "word": "carry",
+          "start": 124,
+          "end": 129,
+          "lemma": "carry",
+          "pos": "動詞",
+          "meaning": "攜帶",
+          "sense": "carry.動詞.01"
+        },
+        {
+          "id": "read13-w63",
+          "word": "food",
+          "start": 130,
+          "end": 134,
+          "lemma": "food",
+          "pos": "名詞",
+          "meaning": "食物",
+          "sense": "food.名詞.01"
+        },
+        {
+          "id": "read13-w64",
+          "word": "while",
+          "start": 135,
+          "end": 140,
+          "lemma": "while",
+          "pos": "連接詞",
+          "meaning": "而",
+          "sense": "while.連接詞.02"
+        },
+        {
+          "id": "read13-w65",
+          "word": "it",
+          "start": 141,
+          "end": 143,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read13-w66",
+          "word": "runs",
+          "start": 144,
+          "end": 148,
+          "lemma": "run",
+          "pos": "動詞",
+          "meaning": "奔跑",
+          "sense": "run.動詞.奔跑"
+        },
+        {
+          "id": "read13-w67",
+          "word": "the",
+          "start": 150,
+          "end": 153,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w68",
+          "word": "seeds",
+          "start": 154,
+          "end": 159,
+          "lemma": "seed",
+          "pos": "名詞",
+          "meaning": "種子",
+          "sense": "seed.名詞.02"
+        },
+        {
+          "id": "read13-w69",
+          "word": "can",
+          "start": 160,
+          "end": 163,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read13-w70",
+          "word": "stay",
+          "start": 164,
+          "end": 168,
+          "lemma": "stay",
+          "pos": "動詞",
+          "meaning": "保持",
+          "sense": "stay.動詞.02"
+        },
+        {
+          "id": "read13-w71",
+          "word": "in",
+          "start": 169,
+          "end": 171,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read13-w72",
+          "word": "the",
+          "start": 172,
+          "end": 175,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w73",
+          "word": "pouches",
+          "start": 176,
+          "end": 183,
+          "lemma": "pouch",
+          "pos": "名詞",
+          "meaning": "囊袋",
+          "sense": "pouch.名詞.02"
+        },
+        {
+          "id": "read13-w74",
+          "word": "until",
+          "start": 184,
+          "end": 189,
+          "lemma": "until",
+          "pos": "連接詞",
+          "meaning": "直到",
+          "sense": "until.連接詞.02"
+        },
+        {
+          "id": "read13-w75",
+          "word": "the",
+          "start": 190,
+          "end": 193,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w76",
+          "word": "hamster",
+          "start": 194,
+          "end": 201,
+          "lemma": "hamster",
+          "pos": "名詞",
+          "meaning": "倉鼠",
+          "sense": "hamster.名詞.02"
+        },
+        {
+          "id": "read13-w77",
+          "word": "gets",
+          "start": 202,
+          "end": 206,
+          "lemma": "get",
+          "pos": "動詞",
+          "meaning": "到達",
+          "sense": "get.動詞.02"
+        },
+        {
+          "id": "read13-w78",
+          "word": "home",
+          "start": 207,
+          "end": 211,
+          "lemma": "home",
+          "pos": "副詞",
+          "meaning": "回家",
+          "sense": "home.副詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read13-s6",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 40,
+          "text": "A hamster has a pouch inside each cheek.",
+          "translation": "倉鼠兩邊臉頰內側各有一個囊袋。",
+          "occurrenceIds": [
+            "read13-w38",
+            "read13-w39",
+            "read13-w40",
+            "read13-w41",
+            "read13-w42",
+            "read13-w43",
+            "read13-w44",
+            "read13-w45"
+          ]
+        },
+        {
+          "id": "read13-s7",
+          "paragraphId": "p2",
+          "start": 41,
+          "end": 93,
+          "text": "These pockets can stretch back toward its shoulders.",
+          "translation": "這些口袋可以向後延伸到肩膀附近。",
+          "occurrenceIds": [
+            "read13-w46",
+            "read13-w47",
+            "read13-w48",
+            "read13-w49",
+            "read13-w50",
+            "read13-w51",
+            "read13-w52",
+            "read13-w53",
+            "read13-f54"
+          ]
+        },
+        {
+          "id": "read13-s8",
+          "paragraphId": "p2",
+          "start": 94,
+          "end": 149,
+          "text": "They give the animal a way to carry food while it runs.",
+          "translation": "有了頰囊，倉鼠就能帶著食物奔跑。",
+          "occurrenceIds": [
+            "read13-w55",
+            "read13-w56",
+            "read13-w57",
+            "read13-w58",
+            "read13-w59",
+            "read13-w60",
+            "read13-w61",
+            "read13-w62",
+            "read13-w63",
+            "read13-w64",
+            "read13-w65",
+            "read13-w66"
+          ]
+        },
+        {
+          "id": "read13-s9",
+          "paragraphId": "p2",
+          "start": 150,
+          "end": 212,
+          "text": "The seeds can stay in the pouches until the hamster gets home.",
+          "translation": "種子可以留在頰囊裡，等倉鼠回到家再取出。",
+          "occurrenceIds": [
+            "read13-w67",
+            "read13-w68",
+            "read13-w69",
+            "read13-w70",
+            "read13-w71",
+            "read13-w72",
+            "read13-w73",
+            "read13-w74",
+            "read13-w75",
+            "read13-w76",
+            "read13-w77",
+            "read13-w78"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Think about the trip from the field to the burrow. The hamster must cross open ground on the way. A bird may see it there. If the hamster can collect many seeds in one trip, it needs fewer trips across that ground. It can eat later, under cover. On a route prone to flooding, even a small change in the weather can make the next trip harder.",
+      "occurrences": [
+        {
+          "id": "read13-w79",
+          "word": "think",
+          "start": 0,
+          "end": 5,
+          "lemma": "think",
+          "pos": "動詞",
+          "meaning": "思考",
+          "sense": "think.動詞.02"
+        },
+        {
+          "id": "read13-w80",
+          "word": "about",
+          "start": 6,
+          "end": 11,
+          "lemma": "about",
+          "pos": "介系詞",
+          "meaning": "關於",
+          "sense": "about.介系詞.02"
+        },
+        {
+          "id": "read13-w81",
+          "word": "the",
+          "start": 12,
+          "end": 15,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w82",
+          "word": "trip",
+          "start": 16,
+          "end": 20,
+          "lemma": "trip",
+          "pos": "名詞",
+          "meaning": "行程",
+          "sense": "trip.名詞.02"
+        },
+        {
+          "id": "read13-w83",
+          "word": "from",
+          "start": 21,
+          "end": 25,
+          "lemma": "from",
+          "pos": "介系詞",
+          "meaning": "從",
+          "sense": "from.介系詞.02"
+        },
+        {
+          "id": "read13-w84",
+          "word": "the",
+          "start": 26,
+          "end": 29,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w85",
+          "word": "field",
+          "start": 30,
+          "end": 35,
+          "lemma": "field",
+          "pos": "名詞",
+          "meaning": "田地",
+          "sense": "field.名詞.02"
+        },
+        {
+          "id": "read13-w86",
+          "word": "to",
+          "start": 36,
+          "end": 38,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read13-w87",
+          "word": "the",
+          "start": 39,
+          "end": 42,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w88",
+          "word": "burrow",
+          "start": 43,
+          "end": 49,
+          "lemma": "burrow",
+          "pos": "名詞",
+          "meaning": "洞穴",
+          "sense": "burrow.名詞.02"
+        },
+        {
+          "id": "read13-w89",
+          "word": "the",
+          "start": 51,
+          "end": 54,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w90",
+          "word": "hamster",
+          "start": 55,
+          "end": 62,
+          "lemma": "hamster",
+          "pos": "名詞",
+          "meaning": "倉鼠",
+          "sense": "hamster.名詞.02"
+        },
+        {
+          "id": "read13-w91",
+          "word": "must",
+          "start": 63,
+          "end": 67,
+          "lemma": "must",
+          "pos": "助動詞",
+          "meaning": "必須",
+          "sense": "must.助動詞.02"
+        },
+        {
+          "id": "read13-w92",
+          "word": "cross",
+          "start": 68,
+          "end": 73,
+          "lemma": "cross",
+          "pos": "動詞",
+          "meaning": "跨越",
+          "sense": "cross.動詞.02"
+        },
+        {
+          "id": "read13-w93",
+          "word": "open",
+          "start": 74,
+          "end": 78,
+          "lemma": "open",
+          "pos": "形容詞",
+          "meaning": "空曠的",
+          "sense": "open.形容詞.空曠的"
+        },
+        {
+          "id": "read13-w94",
+          "word": "ground",
+          "start": 79,
+          "end": 85,
+          "lemma": "ground",
+          "pos": "名詞",
+          "meaning": "地面",
+          "sense": "ground.名詞.02"
+        },
+        {
+          "id": "read13-w95",
+          "word": "on",
+          "start": 86,
+          "end": 88,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read13-w96",
+          "word": "the",
+          "start": 89,
+          "end": 92,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w97",
+          "word": "way",
+          "start": 93,
+          "end": 96,
+          "lemma": "way",
+          "pos": "名詞",
+          "meaning": "方式",
+          "sense": "way.名詞.02"
+        },
+        {
+          "id": "read13-f98",
+          "word": "on the way",
+          "start": 86,
+          "end": 96,
+          "lemma": "on the way",
+          "pos": "片語",
+          "meaning": "在途中",
+          "sense": "phrase:on the way"
+        },
+        {
+          "id": "read13-w99",
+          "word": "a",
+          "start": 98,
+          "end": 99,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read13-w100",
+          "word": "bird",
+          "start": 100,
+          "end": 104,
+          "lemma": "bird",
+          "pos": "名詞",
+          "meaning": "鳥",
+          "sense": "bird.名詞.02"
+        },
+        {
+          "id": "read13-w101",
+          "word": "may",
+          "start": 105,
+          "end": 108,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read13-w102",
+          "word": "see",
+          "start": 109,
+          "end": 112,
+          "lemma": "see",
+          "pos": "動詞",
+          "meaning": "看見",
+          "sense": "see.動詞.02"
+        },
+        {
+          "id": "read13-w103",
+          "word": "it",
+          "start": 113,
+          "end": 115,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read13-w104",
+          "word": "there",
+          "start": 116,
+          "end": 121,
+          "lemma": "there",
+          "pos": "副詞",
+          "meaning": "那裡",
+          "sense": "there.副詞.02"
+        },
+        {
+          "id": "read13-w105",
+          "word": "if",
+          "start": 123,
+          "end": 125,
+          "lemma": "if",
+          "pos": "連接詞",
+          "meaning": "如果",
+          "sense": "if.連接詞.02"
+        },
+        {
+          "id": "read13-w106",
+          "word": "the",
+          "start": 126,
+          "end": 129,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w107",
+          "word": "hamster",
+          "start": 130,
+          "end": 137,
+          "lemma": "hamster",
+          "pos": "名詞",
+          "meaning": "倉鼠",
+          "sense": "hamster.名詞.02"
+        },
+        {
+          "id": "read13-w108",
+          "word": "can",
+          "start": 138,
+          "end": 141,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read13-w109",
+          "word": "collect",
+          "start": 142,
+          "end": 149,
+          "lemma": "collect",
+          "pos": "動詞",
+          "meaning": "收集",
+          "sense": "collect.動詞.02"
+        },
+        {
+          "id": "read13-w110",
+          "word": "many",
+          "start": 150,
+          "end": 154,
+          "lemma": "many",
+          "pos": "限定詞",
+          "meaning": "許多",
+          "sense": "many.限定詞.02"
+        },
+        {
+          "id": "read13-w111",
+          "word": "seeds",
+          "start": 155,
+          "end": 160,
+          "lemma": "seed",
+          "pos": "名詞",
+          "meaning": "種子",
+          "sense": "seed.名詞.02"
+        },
+        {
+          "id": "read13-w112",
+          "word": "in",
+          "start": 161,
+          "end": 163,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read13-w113",
+          "word": "one",
+          "start": 164,
+          "end": 167,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read13-w114",
+          "word": "trip",
+          "start": 168,
+          "end": 172,
+          "lemma": "trip",
+          "pos": "名詞",
+          "meaning": "行程",
+          "sense": "trip.名詞.02"
+        },
+        {
+          "id": "read13-w115",
+          "word": "it",
+          "start": 174,
+          "end": 176,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read13-w116",
+          "word": "needs",
+          "start": 177,
+          "end": 182,
+          "lemma": "need",
+          "pos": "動詞",
+          "meaning": "需要",
+          "sense": "need.動詞.02"
+        },
+        {
+          "id": "read13-w117",
+          "word": "fewer",
+          "start": 183,
+          "end": 188,
+          "lemma": "fewer",
+          "pos": "限定詞",
+          "meaning": "較少的",
+          "sense": "fewer.限定詞.02"
+        },
+        {
+          "id": "read13-w118",
+          "word": "trips",
+          "start": 189,
+          "end": 194,
+          "lemma": "trip",
+          "pos": "名詞",
+          "meaning": "行程",
+          "sense": "trip.名詞.02"
+        },
+        {
+          "id": "read13-w119",
+          "word": "across",
+          "start": 195,
+          "end": 201,
+          "lemma": "across",
+          "pos": "介系詞",
+          "meaning": "跨越",
+          "sense": "across.介系詞.02"
+        },
+        {
+          "id": "read13-w120",
+          "word": "that",
+          "start": 202,
+          "end": 206,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read13-w121",
+          "word": "ground",
+          "start": 207,
+          "end": 213,
+          "lemma": "ground",
+          "pos": "名詞",
+          "meaning": "地面",
+          "sense": "ground.名詞.02"
+        },
+        {
+          "id": "read13-w122",
+          "word": "it",
+          "start": 215,
+          "end": 217,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read13-w123",
+          "word": "can",
+          "start": 218,
+          "end": 221,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read13-w124",
+          "word": "eat",
+          "start": 222,
+          "end": 225,
+          "lemma": "eat",
+          "pos": "動詞",
+          "meaning": "吃",
+          "sense": "eat.動詞.01"
+        },
+        {
+          "id": "read13-w125",
+          "word": "later",
+          "start": 226,
+          "end": 231,
+          "lemma": "later",
+          "pos": "副詞",
+          "meaning": "稍後",
+          "sense": "later.副詞.02"
+        },
+        {
+          "id": "read13-w126",
+          "word": "under",
+          "start": 233,
+          "end": 238,
+          "lemma": "under",
+          "pos": "介系詞",
+          "meaning": "依據",
+          "sense": "under.介系詞.02"
+        },
+        {
+          "id": "read13-w127",
+          "word": "cover",
+          "start": 239,
+          "end": 244,
+          "lemma": "cover",
+          "pos": "名詞",
+          "meaning": "遮蔽",
+          "sense": "cover.名詞.02"
+        },
+        {
+          "id": "read13-f128",
+          "word": "under cover",
+          "start": 233,
+          "end": 244,
+          "lemma": "under cover",
+          "pos": "片語",
+          "meaning": "在有遮蔽的地方",
+          "sense": "phrase:under cover"
+        },
+        {
+          "id": "read13-w129",
+          "word": "on",
+          "start": 246,
+          "end": 248,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read13-w130",
+          "word": "a",
+          "start": 249,
+          "end": 250,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read13-w131",
+          "word": "route",
+          "start": 251,
+          "end": 256,
+          "lemma": "route",
+          "pos": "名詞",
+          "meaning": "路線",
+          "sense": "route.名詞.02"
+        },
+        {
+          "id": "read13-w132",
+          "word": "prone",
+          "start": 257,
+          "end": 262,
+          "lemma": "prone",
+          "pos": "形容詞",
+          "meaning": "容易遭遇的",
+          "sense": "prone.形容詞.02"
+        },
+        {
+          "id": "read13-w133",
+          "word": "to",
+          "start": 263,
+          "end": 265,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "引出容易遇到的情況",
+          "sense": "to.介系詞.引出容易遇到的情況"
+        },
+        {
+          "id": "read13-w134",
+          "word": "flooding",
+          "start": 266,
+          "end": 274,
+          "lemma": "flooding",
+          "pos": "名詞",
+          "meaning": "淹水",
+          "sense": "flooding.名詞.02"
+        },
+        {
+          "id": "read13-w135",
+          "word": "even",
+          "start": 276,
+          "end": 280,
+          "lemma": "even",
+          "pos": "副詞",
+          "meaning": "甚至",
+          "sense": "even.副詞.02"
+        },
+        {
+          "id": "read13-w136",
+          "word": "a",
+          "start": 281,
+          "end": 282,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read13-w137",
+          "word": "small",
+          "start": 283,
+          "end": 288,
+          "lemma": "small",
+          "pos": "形容詞",
+          "meaning": "小的",
+          "sense": "small.形容詞.02"
+        },
+        {
+          "id": "read13-w138",
+          "word": "change",
+          "start": 289,
+          "end": 295,
+          "lemma": "change",
+          "pos": "名詞",
+          "meaning": "變動",
+          "sense": "change.名詞.02"
+        },
+        {
+          "id": "read13-w139",
+          "word": "in",
+          "start": 296,
+          "end": 298,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read13-w140",
+          "word": "the",
+          "start": 299,
+          "end": 302,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w141",
+          "word": "weather",
+          "start": 303,
+          "end": 310,
+          "lemma": "weather",
+          "pos": "名詞",
+          "meaning": "天氣",
+          "sense": "weather.名詞.02"
+        },
+        {
+          "id": "read13-w142",
+          "word": "can",
+          "start": 311,
+          "end": 314,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read13-w143",
+          "word": "make",
+          "start": 315,
+          "end": 319,
+          "lemma": "make",
+          "pos": "動詞",
+          "meaning": "造成",
+          "sense": "make.動詞.02"
+        },
+        {
+          "id": "read13-w144",
+          "word": "the",
+          "start": 320,
+          "end": 323,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w145",
+          "word": "next",
+          "start": 324,
+          "end": 328,
+          "lemma": "next",
+          "pos": "形容詞",
+          "meaning": "下一個的",
+          "sense": "next.形容詞.02"
+        },
+        {
+          "id": "read13-w146",
+          "word": "trip",
+          "start": 329,
+          "end": 333,
+          "lemma": "trip",
+          "pos": "名詞",
+          "meaning": "行程",
+          "sense": "trip.名詞.02"
+        },
+        {
+          "id": "read13-w147",
+          "word": "harder",
+          "start": 334,
+          "end": 340,
+          "lemma": "hard",
+          "pos": "形容詞",
+          "meaning": "困難的",
+          "sense": "hard.形容詞.02"
+        },
+        {
+          "id": "read13-f148",
+          "word": "prone to",
+          "start": 257,
+          "end": 265,
+          "lemma": "prone to",
+          "pos": "片語",
+          "meaning": "容易發生；易受…影響",
+          "sense": "phrase:prone to"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read13-s10",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 50,
+          "text": "Think about the trip from the field to the burrow.",
+          "translation": "想一想從田裡回到洞穴的這段路。",
+          "occurrenceIds": [
+            "read13-w79",
+            "read13-w80",
+            "read13-w81",
+            "read13-w82",
+            "read13-w83",
+            "read13-w84",
+            "read13-w85",
+            "read13-w86",
+            "read13-w87",
+            "read13-w88"
+          ]
+        },
+        {
+          "id": "read13-s11",
+          "paragraphId": "p3",
+          "start": 51,
+          "end": 97,
+          "text": "The hamster must cross open ground on the way.",
+          "translation": "倉鼠途中得穿過空曠的地面。",
+          "occurrenceIds": [
+            "read13-w89",
+            "read13-w90",
+            "read13-w91",
+            "read13-w92",
+            "read13-w93",
+            "read13-w94",
+            "read13-w95",
+            "read13-w96",
+            "read13-w97",
+            "read13-f98"
+          ]
+        },
+        {
+          "id": "read13-s12",
+          "paragraphId": "p3",
+          "start": 98,
+          "end": 122,
+          "text": "A bird may see it there.",
+          "translation": "鳥兒可能會在那裡發現牠。",
+          "occurrenceIds": [
+            "read13-w99",
+            "read13-w100",
+            "read13-w101",
+            "read13-w102",
+            "read13-w103",
+            "read13-w104"
+          ]
+        },
+        {
+          "id": "read13-s13",
+          "paragraphId": "p3",
+          "start": 123,
+          "end": 214,
+          "text": "If the hamster can collect many seeds in one trip, it needs fewer trips across that ground.",
+          "translation": "如果一趟就能帶走很多種子，倉鼠就能少跑幾趟空地。",
+          "occurrenceIds": [
+            "read13-w105",
+            "read13-w106",
+            "read13-w107",
+            "read13-w108",
+            "read13-w109",
+            "read13-w110",
+            "read13-w111",
+            "read13-w112",
+            "read13-w113",
+            "read13-w114",
+            "read13-w115",
+            "read13-w116",
+            "read13-w117",
+            "read13-w118",
+            "read13-w119",
+            "read13-w120",
+            "read13-w121"
+          ]
+        },
+        {
+          "id": "read13-s14",
+          "paragraphId": "p3",
+          "start": 215,
+          "end": 245,
+          "text": "It can eat later, under cover.",
+          "translation": "牠可以等到了有遮蔽的地方再吃。",
+          "occurrenceIds": [
+            "read13-w122",
+            "read13-w123",
+            "read13-w124",
+            "read13-w125",
+            "read13-w126",
+            "read13-w127",
+            "read13-f128"
+          ]
+        },
+        {
+          "id": "read13-s15",
+          "paragraphId": "p3",
+          "start": 246,
+          "end": 341,
+          "text": "On a route prone to flooding, even a small change in the weather can make the next trip harder.",
+          "translation": "如果沿途容易淹水，天氣稍有變化，下一趟路就可能更難走。",
+          "occurrenceIds": [
+            "read13-w129",
+            "read13-w130",
+            "read13-w131",
+            "read13-w132",
+            "read13-w133",
+            "read13-w134",
+            "read13-w135",
+            "read13-w136",
+            "read13-w137",
+            "read13-w138",
+            "read13-w139",
+            "read13-w140",
+            "read13-w141",
+            "read13-w142",
+            "read13-w143",
+            "read13-w144",
+            "read13-w145",
+            "read13-w146",
+            "read13-w147",
+            "read13-f148"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "The field may have plenty of food today. Next week, the same seeds may be hard to find. A hamster can store food in its burrow and keep a supply for days when less food is available.",
+      "occurrences": [
+        {
+          "id": "read13-w149",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w150",
+          "word": "field",
+          "start": 4,
+          "end": 9,
+          "lemma": "field",
+          "pos": "名詞",
+          "meaning": "田地",
+          "sense": "field.名詞.02"
+        },
+        {
+          "id": "read13-w151",
+          "word": "may",
+          "start": 10,
+          "end": 13,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read13-w152",
+          "word": "have",
+          "start": 14,
+          "end": 18,
+          "lemma": "have",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "have.動詞.02"
+        },
+        {
+          "id": "read13-w153",
+          "word": "plenty",
+          "start": 19,
+          "end": 25,
+          "lemma": "plenty",
+          "pos": "名詞",
+          "meaning": "充足的量",
+          "sense": "plenty.名詞.02"
+        },
+        {
+          "id": "read13-w154",
+          "word": "of",
+          "start": 26,
+          "end": 28,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read13-w155",
+          "word": "food",
+          "start": 29,
+          "end": 33,
+          "lemma": "food",
+          "pos": "名詞",
+          "meaning": "食物",
+          "sense": "food.名詞.01"
+        },
+        {
+          "id": "read13-w156",
+          "word": "today",
+          "start": 34,
+          "end": 39,
+          "lemma": "today",
+          "pos": "副詞",
+          "meaning": "今天",
+          "sense": "today.副詞.02"
+        },
+        {
+          "id": "read13-f157",
+          "word": "plenty of",
+          "start": 19,
+          "end": 28,
+          "lemma": "plenty of",
+          "pos": "片語",
+          "meaning": "充足的",
+          "sense": "phrase:plenty of"
+        },
+        {
+          "id": "read13-w158",
+          "word": "next",
+          "start": 41,
+          "end": 45,
+          "lemma": "next",
+          "pos": "形容詞",
+          "meaning": "下一個的",
+          "sense": "next.形容詞.02"
+        },
+        {
+          "id": "read13-w159",
+          "word": "week",
+          "start": 46,
+          "end": 50,
+          "lemma": "week",
+          "pos": "名詞",
+          "meaning": "星期",
+          "sense": "week.名詞.02"
+        },
+        {
+          "id": "read13-w160",
+          "word": "the",
+          "start": 52,
+          "end": 55,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w161",
+          "word": "same",
+          "start": 56,
+          "end": 60,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read13-w162",
+          "word": "seeds",
+          "start": 61,
+          "end": 66,
+          "lemma": "seed",
+          "pos": "名詞",
+          "meaning": "種子",
+          "sense": "seed.名詞.02"
+        },
+        {
+          "id": "read13-w163",
+          "word": "may",
+          "start": 67,
+          "end": 70,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read13-w164",
+          "word": "be",
+          "start": 71,
+          "end": 73,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read13-w165",
+          "word": "hard",
+          "start": 74,
+          "end": 78,
+          "lemma": "hard",
+          "pos": "形容詞",
+          "meaning": "困難的",
+          "sense": "hard.形容詞.02"
+        },
+        {
+          "id": "read13-w166",
+          "word": "to",
+          "start": 79,
+          "end": 81,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read13-w167",
+          "word": "find",
+          "start": 82,
+          "end": 86,
+          "lemma": "find",
+          "pos": "動詞",
+          "meaning": "找到",
+          "sense": "find.動詞.02"
+        },
+        {
+          "id": "read13-w168",
+          "word": "a",
+          "start": 88,
+          "end": 89,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read13-w169",
+          "word": "hamster",
+          "start": 90,
+          "end": 97,
+          "lemma": "hamster",
+          "pos": "名詞",
+          "meaning": "倉鼠",
+          "sense": "hamster.名詞.02"
+        },
+        {
+          "id": "read13-w170",
+          "word": "can",
+          "start": 98,
+          "end": 101,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read13-w171",
+          "word": "store",
+          "start": 102,
+          "end": 107,
+          "lemma": "store",
+          "pos": "動詞",
+          "meaning": "儲藏",
+          "sense": "store.動詞.儲藏"
+        },
+        {
+          "id": "read13-w172",
+          "word": "food",
+          "start": 108,
+          "end": 112,
+          "lemma": "food",
+          "pos": "名詞",
+          "meaning": "食物",
+          "sense": "food.名詞.01"
+        },
+        {
+          "id": "read13-w173",
+          "word": "in",
+          "start": 113,
+          "end": 115,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read13-w174",
+          "word": "its",
+          "start": 116,
+          "end": 119,
+          "lemma": "its",
+          "pos": "限定詞",
+          "meaning": "它的",
+          "sense": "its.限定詞.02"
+        },
+        {
+          "id": "read13-w175",
+          "word": "burrow",
+          "start": 120,
+          "end": 126,
+          "lemma": "burrow",
+          "pos": "名詞",
+          "meaning": "洞穴",
+          "sense": "burrow.名詞.02"
+        },
+        {
+          "id": "read13-w176",
+          "word": "and",
+          "start": 127,
+          "end": 130,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read13-w177",
+          "word": "keep",
+          "start": 131,
+          "end": 135,
+          "lemma": "keep",
+          "pos": "動詞",
+          "meaning": "保留",
+          "sense": "keep.動詞.保留"
+        },
+        {
+          "id": "read13-w178",
+          "word": "a",
+          "start": 136,
+          "end": 137,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read13-w179",
+          "word": "supply",
+          "start": 138,
+          "end": 144,
+          "lemma": "supply",
+          "pos": "名詞",
+          "meaning": "儲糧",
+          "sense": "supply.名詞.儲糧"
+        },
+        {
+          "id": "read13-w180",
+          "word": "for",
+          "start": 145,
+          "end": 148,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read13-w181",
+          "word": "days",
+          "start": 149,
+          "end": 153,
+          "lemma": "day",
+          "pos": "名詞",
+          "meaning": "天",
+          "sense": "day.名詞.02"
+        },
+        {
+          "id": "read13-w182",
+          "word": "when",
+          "start": 154,
+          "end": 158,
+          "lemma": "when",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "when.連接詞.02"
+        },
+        {
+          "id": "read13-w183",
+          "word": "less",
+          "start": 159,
+          "end": 163,
+          "lemma": "less",
+          "pos": "副詞",
+          "meaning": "較少",
+          "sense": "less.副詞.02"
+        },
+        {
+          "id": "read13-w184",
+          "word": "food",
+          "start": 164,
+          "end": 168,
+          "lemma": "food",
+          "pos": "名詞",
+          "meaning": "食物",
+          "sense": "food.名詞.01"
+        },
+        {
+          "id": "read13-w185",
+          "word": "is",
+          "start": 169,
+          "end": 171,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read13-w186",
+          "word": "available",
+          "start": 172,
+          "end": 181,
+          "lemma": "available",
+          "pos": "形容詞",
+          "meaning": "可取得的",
+          "sense": "available.形容詞.02"
+        },
+        {
+          "id": "read13-f187",
+          "word": "keep a supply",
+          "start": 131,
+          "end": 144,
+          "lemma": "keep a supply",
+          "pos": "片語",
+          "meaning": "留存一些存糧",
+          "sense": "phrase:keep a supply"
+        },
+        {
+          "id": "read13-f188",
+          "word": "store food",
+          "start": 102,
+          "end": 112,
+          "lemma": "store food",
+          "pos": "片語",
+          "meaning": "儲藏食物",
+          "sense": "phrase:store food"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read13-s16",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 40,
+          "text": "The field may have plenty of food today.",
+          "translation": "今天田裡的食物或許很充足。",
+          "occurrenceIds": [
+            "read13-w149",
+            "read13-w150",
+            "read13-w151",
+            "read13-w152",
+            "read13-w153",
+            "read13-w154",
+            "read13-w155",
+            "read13-w156",
+            "read13-f157"
+          ]
+        },
+        {
+          "id": "read13-s17",
+          "paragraphId": "p4",
+          "start": 41,
+          "end": 87,
+          "text": "Next week, the same seeds may be hard to find.",
+          "translation": "下星期，同樣的種子可能就很難找了。",
+          "occurrenceIds": [
+            "read13-w158",
+            "read13-w159",
+            "read13-w160",
+            "read13-w161",
+            "read13-w162",
+            "read13-w163",
+            "read13-w164",
+            "read13-w165",
+            "read13-w166",
+            "read13-w167"
+          ]
+        },
+        {
+          "id": "read13-s18",
+          "paragraphId": "p4",
+          "start": 88,
+          "end": 182,
+          "text": "A hamster can store food in its burrow and keep a supply for days when less food is available.",
+          "translation": "倉鼠能把食物儲藏在洞裡，留到食物較少的日子再吃。",
+          "occurrenceIds": [
+            "read13-w168",
+            "read13-w169",
+            "read13-w170",
+            "read13-w171",
+            "read13-w172",
+            "read13-w173",
+            "read13-w174",
+            "read13-w175",
+            "read13-w176",
+            "read13-w177",
+            "read13-w178",
+            "read13-w179",
+            "read13-w180",
+            "read13-w181",
+            "read13-w182",
+            "read13-w183",
+            "read13-w184",
+            "read13-w185",
+            "read13-w186",
+            "read13-f187",
+            "read13-f188"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "So there are two places to look for the missing seeds. The cheeks carry the food for a short time. The burrow is where the hamster can keep it for later.",
+      "occurrences": [
+        {
+          "id": "read13-w189",
+          "word": "so",
+          "start": 0,
+          "end": 2,
+          "lemma": "so",
+          "pos": "連接詞",
+          "meaning": "所以",
+          "sense": "so.連接詞.02"
+        },
+        {
+          "id": "read13-w190",
+          "word": "there",
+          "start": 3,
+          "end": 8,
+          "lemma": "there",
+          "pos": "副詞",
+          "meaning": "那裡",
+          "sense": "there.副詞.02"
+        },
+        {
+          "id": "read13-w191",
+          "word": "are",
+          "start": 9,
+          "end": 12,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read13-w192",
+          "word": "two",
+          "start": 13,
+          "end": 16,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read13-w193",
+          "word": "places",
+          "start": 17,
+          "end": 23,
+          "lemma": "place",
+          "pos": "名詞",
+          "meaning": "地方",
+          "sense": "place.名詞.02"
+        },
+        {
+          "id": "read13-w194",
+          "word": "to",
+          "start": 24,
+          "end": 26,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read13-w195",
+          "word": "look",
+          "start": 27,
+          "end": 31,
+          "lemma": "look",
+          "pos": "動詞",
+          "meaning": "尋找",
+          "sense": "look.動詞.尋找"
+        },
+        {
+          "id": "read13-w196",
+          "word": "for",
+          "start": 32,
+          "end": 35,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read13-w197",
+          "word": "the",
+          "start": 36,
+          "end": 39,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w198",
+          "word": "missing",
+          "start": 40,
+          "end": 47,
+          "lemma": "miss",
+          "pos": "形容詞",
+          "meaning": "消失的",
+          "sense": "miss.形容詞.消失的"
+        },
+        {
+          "id": "read13-w199",
+          "word": "seeds",
+          "start": 48,
+          "end": 53,
+          "lemma": "seed",
+          "pos": "名詞",
+          "meaning": "種子",
+          "sense": "seed.名詞.02"
+        },
+        {
+          "id": "read13-w200",
+          "word": "the",
+          "start": 55,
+          "end": 58,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w201",
+          "word": "cheeks",
+          "start": 59,
+          "end": 65,
+          "lemma": "cheek",
+          "pos": "名詞",
+          "meaning": "臉頰",
+          "sense": "cheek.名詞.02"
+        },
+        {
+          "id": "read13-w202",
+          "word": "carry",
+          "start": 66,
+          "end": 71,
+          "lemma": "carry",
+          "pos": "動詞",
+          "meaning": "攜帶",
+          "sense": "carry.動詞.01"
+        },
+        {
+          "id": "read13-w203",
+          "word": "the",
+          "start": 72,
+          "end": 75,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w204",
+          "word": "food",
+          "start": 76,
+          "end": 80,
+          "lemma": "food",
+          "pos": "名詞",
+          "meaning": "食物",
+          "sense": "food.名詞.01"
+        },
+        {
+          "id": "read13-w205",
+          "word": "for",
+          "start": 81,
+          "end": 84,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read13-w206",
+          "word": "a",
+          "start": 85,
+          "end": 86,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read13-w207",
+          "word": "short",
+          "start": 87,
+          "end": 92,
+          "lemma": "short",
+          "pos": "形容詞",
+          "meaning": "短的",
+          "sense": "short.形容詞.02"
+        },
+        {
+          "id": "read13-w208",
+          "word": "time",
+          "start": 93,
+          "end": 97,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read13-w209",
+          "word": "the",
+          "start": 99,
+          "end": 102,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w210",
+          "word": "burrow",
+          "start": 103,
+          "end": 109,
+          "lemma": "burrow",
+          "pos": "名詞",
+          "meaning": "洞穴",
+          "sense": "burrow.名詞.02"
+        },
+        {
+          "id": "read13-w211",
+          "word": "is",
+          "start": 110,
+          "end": 112,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read13-w212",
+          "word": "where",
+          "start": 113,
+          "end": 118,
+          "lemma": "where",
+          "pos": "副詞",
+          "meaning": "哪裡",
+          "sense": "where.副詞.02"
+        },
+        {
+          "id": "read13-w213",
+          "word": "the",
+          "start": 119,
+          "end": 122,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read13-w214",
+          "word": "hamster",
+          "start": 123,
+          "end": 130,
+          "lemma": "hamster",
+          "pos": "名詞",
+          "meaning": "倉鼠",
+          "sense": "hamster.名詞.02"
+        },
+        {
+          "id": "read13-w215",
+          "word": "can",
+          "start": 131,
+          "end": 134,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read13-w216",
+          "word": "keep",
+          "start": 135,
+          "end": 139,
+          "lemma": "keep",
+          "pos": "動詞",
+          "meaning": "保留",
+          "sense": "keep.動詞.保留"
+        },
+        {
+          "id": "read13-w217",
+          "word": "it",
+          "start": 140,
+          "end": 142,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read13-w218",
+          "word": "for",
+          "start": 143,
+          "end": 146,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read13-w219",
+          "word": "later",
+          "start": 147,
+          "end": 152,
+          "lemma": "later",
+          "pos": "副詞",
+          "meaning": "稍後",
+          "sense": "later.副詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read13-s19",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 54,
+          "text": "So there are two places to look for the missing seeds.",
+          "translation": "所以，要找那些消失的種子，有兩個地方可以看。",
+          "occurrenceIds": [
+            "read13-w189",
+            "read13-w190",
+            "read13-w191",
+            "read13-w192",
+            "read13-w193",
+            "read13-w194",
+            "read13-w195",
+            "read13-w196",
+            "read13-w197",
+            "read13-w198",
+            "read13-w199"
+          ]
+        },
+        {
+          "id": "read13-s20",
+          "paragraphId": "p5",
+          "start": 55,
+          "end": 98,
+          "text": "The cheeks carry the food for a short time.",
+          "translation": "頰囊負責短暫運送食物。",
+          "occurrenceIds": [
+            "read13-w200",
+            "read13-w201",
+            "read13-w202",
+            "read13-w203",
+            "read13-w204",
+            "read13-w205",
+            "read13-w206",
+            "read13-w207",
+            "read13-w208"
+          ]
+        },
+        {
+          "id": "read13-s21",
+          "paragraphId": "p5",
+          "start": 99,
+          "end": 153,
+          "text": "The burrow is where the hamster can keep it for later.",
+          "translation": "洞穴才是倉鼠能把食物留到以後的地方。",
+          "occurrenceIds": [
+            "read13-w209",
+            "read13-w210",
+            "read13-w211",
+            "read13-w212",
+            "read13-w213",
+            "read13-w214",
+            "read13-w215",
+            "read13-w216",
+            "read13-w217",
+            "read13-w218",
+            "read13-w219"
+          ]
+        }
+      ]
+    }
+  ]
+}

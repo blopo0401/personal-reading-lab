@@ -1,0 +1,4102 @@
+{
+  "schemaVersion": 2,
+  "id": "read08",
+  "revision": 1,
+  "title": "How SAP MM Connects Procurement and Inventory",
+  "titleZh": "SAP MM 如何串起採購與庫存管理？",
+  "category": "職場",
+  "collection": "工作專業英文",
+  "level": "B2",
+  "wordCount": 323,
+  "estimatedMinutes": 4,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "Exploring the Procure-to-Pay Process",
+      "url": "https://learning.sap.com/courses/explaining-payables-invoice-processing/exploring-the-procure-to-pay-process_d7a4061e-3d6a-44ff-bab5-e548bc258dfc"
+    },
+    {
+      "title": "Creating a Material",
+      "url": "https://learning.sap.com/courses/exploring-basic-data-for-manufacturing-and-product-management-in-sap-s-4hana/creating-a-material_a2aa4f6d-2026-4014-883e-c0d157d18d93"
+    },
+    {
+      "title": "Moving Goods with the Post Goods Movement App",
+      "url": "https://learning.sap.com/courses/inventory-management-and-physical-inventory-in-sap-s-4hana/moving-goods-with-the-post-goods-movement-app"
+    },
+    {
+      "title": "Understanding Purchasing (MM Integration)",
+      "url": "https://learning.sap.com/courses/configuring-additional-settings-in-financial-accounting-in-sap-s-4hana/understanding-purchasing-mm-integration"
+    },
+    {
+      "title": "Working with Logistics Invoice Verification",
+      "url": "https://learning.sap.com/courses/exploring-foundations-of-logistics-invoice-verification-in-sap-s-4hana-cloud-private-edition/working-with-logistics-invoice-verification-1"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "A buyer orders a hundred filters for a factory, but only eighty arrive on the first truck. Later that afternoon, a supplier invoice arrives for the full quantity. In a project interview, you might be asked which document you would check first. Your answer depends on whether you need evidence of a commitment, a physical delivery or a claim for payment.",
+      "occurrences": [
+        {
+          "id": "read08-w1",
+          "word": "a",
+          "start": 0,
+          "end": 1,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w2",
+          "word": "buyer",
+          "start": 2,
+          "end": 7,
+          "lemma": "buyer",
+          "pos": "名詞",
+          "meaning": "採購人員",
+          "sense": "buyer.名詞.02"
+        },
+        {
+          "id": "read08-w3",
+          "word": "orders",
+          "start": 8,
+          "end": 14,
+          "lemma": "order",
+          "pos": "動詞",
+          "meaning": "訂購",
+          "sense": "order.動詞.訂購"
+        },
+        {
+          "id": "read08-w4",
+          "word": "a",
+          "start": 15,
+          "end": 16,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w5",
+          "word": "hundred",
+          "start": 17,
+          "end": 24,
+          "lemma": "hundred",
+          "pos": "數詞",
+          "meaning": "百",
+          "sense": "hundred.數詞.02"
+        },
+        {
+          "id": "read08-w6",
+          "word": "filters",
+          "start": 25,
+          "end": 32,
+          "lemma": "filter",
+          "pos": "名詞",
+          "meaning": "濾芯",
+          "sense": "filter.名詞.02"
+        },
+        {
+          "id": "read08-w7",
+          "word": "for",
+          "start": 33,
+          "end": 36,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read08-w8",
+          "word": "a",
+          "start": 37,
+          "end": 38,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w9",
+          "word": "factory",
+          "start": 39,
+          "end": 46,
+          "lemma": "factory",
+          "pos": "名詞",
+          "meaning": "工廠",
+          "sense": "factory.名詞.01"
+        },
+        {
+          "id": "read08-w10",
+          "word": "but",
+          "start": 48,
+          "end": 51,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read08-w11",
+          "word": "only",
+          "start": 52,
+          "end": 56,
+          "lemma": "only",
+          "pos": "副詞",
+          "meaning": "只有",
+          "sense": "only.副詞.02"
+        },
+        {
+          "id": "read08-w12",
+          "word": "eighty",
+          "start": 57,
+          "end": 63,
+          "lemma": "eighty",
+          "pos": "數詞",
+          "meaning": "八十",
+          "sense": "eighty.數詞.02"
+        },
+        {
+          "id": "read08-w13",
+          "word": "arrive",
+          "start": 64,
+          "end": 70,
+          "lemma": "arrive",
+          "pos": "動詞",
+          "meaning": "抵達",
+          "sense": "arrive.動詞.02"
+        },
+        {
+          "id": "read08-w14",
+          "word": "on",
+          "start": 71,
+          "end": 73,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read08-w15",
+          "word": "the",
+          "start": 74,
+          "end": 77,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w16",
+          "word": "first",
+          "start": 78,
+          "end": 83,
+          "lemma": "first",
+          "pos": "數詞",
+          "meaning": "第一",
+          "sense": "first.數詞.02"
+        },
+        {
+          "id": "read08-w17",
+          "word": "truck",
+          "start": 84,
+          "end": 89,
+          "lemma": "truck",
+          "pos": "名詞",
+          "meaning": "貨車",
+          "sense": "truck.名詞.02"
+        },
+        {
+          "id": "read08-w18",
+          "word": "later",
+          "start": 91,
+          "end": 96,
+          "lemma": "later",
+          "pos": "副詞",
+          "meaning": "稍後",
+          "sense": "later.副詞.02"
+        },
+        {
+          "id": "read08-w19",
+          "word": "that",
+          "start": 97,
+          "end": 101,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read08-w20",
+          "word": "afternoon",
+          "start": 102,
+          "end": 111,
+          "lemma": "afternoon",
+          "pos": "名詞",
+          "meaning": "下午",
+          "sense": "afternoon.名詞.02"
+        },
+        {
+          "id": "read08-w21",
+          "word": "a",
+          "start": 113,
+          "end": 114,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w22",
+          "word": "supplier",
+          "start": 115,
+          "end": 123,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read08-w23",
+          "word": "invoice",
+          "start": 124,
+          "end": 131,
+          "lemma": "invoice",
+          "pos": "名詞",
+          "meaning": "發票",
+          "sense": "invoice.名詞.02"
+        },
+        {
+          "id": "read08-w24",
+          "word": "arrives",
+          "start": 132,
+          "end": 139,
+          "lemma": "arrive",
+          "pos": "動詞",
+          "meaning": "抵達",
+          "sense": "arrive.動詞.02"
+        },
+        {
+          "id": "read08-w25",
+          "word": "for",
+          "start": 140,
+          "end": 143,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read08-w26",
+          "word": "the",
+          "start": 144,
+          "end": 147,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w27",
+          "word": "full",
+          "start": 148,
+          "end": 152,
+          "lemma": "full",
+          "pos": "形容詞",
+          "meaning": "完整的",
+          "sense": "full.形容詞.02"
+        },
+        {
+          "id": "read08-w28",
+          "word": "quantity",
+          "start": 153,
+          "end": 161,
+          "lemma": "quantity",
+          "pos": "名詞",
+          "meaning": "數量",
+          "sense": "quantity.名詞.02"
+        },
+        {
+          "id": "read08-w29",
+          "word": "in",
+          "start": 163,
+          "end": 165,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read08-w30",
+          "word": "a",
+          "start": 166,
+          "end": 167,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w31",
+          "word": "project",
+          "start": 168,
+          "end": 175,
+          "lemma": "project",
+          "pos": "名詞",
+          "meaning": "專案",
+          "sense": "project.名詞.專案"
+        },
+        {
+          "id": "read08-w32",
+          "word": "interview",
+          "start": 176,
+          "end": 185,
+          "lemma": "interview",
+          "pos": "名詞",
+          "meaning": "面試",
+          "sense": "interview.名詞.面試"
+        },
+        {
+          "id": "read08-w33",
+          "word": "you",
+          "start": 187,
+          "end": 190,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read08-w34",
+          "word": "might",
+          "start": 191,
+          "end": 196,
+          "lemma": "might",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "might.助動詞.02"
+        },
+        {
+          "id": "read08-w35",
+          "word": "be",
+          "start": 197,
+          "end": 199,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read08-w36",
+          "word": "asked",
+          "start": 200,
+          "end": 205,
+          "lemma": "ask",
+          "pos": "動詞",
+          "meaning": "詢問",
+          "sense": "ask.動詞.02"
+        },
+        {
+          "id": "read08-w37",
+          "word": "which",
+          "start": 206,
+          "end": 211,
+          "lemma": "which",
+          "pos": "限定詞",
+          "meaning": "哪一份",
+          "sense": "which.限定詞.哪一份"
+        },
+        {
+          "id": "read08-w38",
+          "word": "document",
+          "start": 212,
+          "end": 220,
+          "lemma": "document",
+          "pos": "名詞",
+          "meaning": "文件",
+          "sense": "document.名詞.02"
+        },
+        {
+          "id": "read08-w39",
+          "word": "you",
+          "start": 221,
+          "end": 224,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read08-w40",
+          "word": "would",
+          "start": 225,
+          "end": 230,
+          "lemma": "would",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "would.助動詞.02"
+        },
+        {
+          "id": "read08-w41",
+          "word": "check",
+          "start": 231,
+          "end": 236,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read08-w42",
+          "word": "first",
+          "start": 237,
+          "end": 242,
+          "lemma": "first",
+          "pos": "副詞",
+          "meaning": "首先",
+          "sense": "first.副詞.首先"
+        },
+        {
+          "id": "read08-w43",
+          "word": "your",
+          "start": 244,
+          "end": 248,
+          "lemma": "your",
+          "pos": "限定詞",
+          "meaning": "你的",
+          "sense": "your.限定詞.02"
+        },
+        {
+          "id": "read08-w44",
+          "word": "answer",
+          "start": 249,
+          "end": 255,
+          "lemma": "answer",
+          "pos": "名詞",
+          "meaning": "回答",
+          "sense": "answer.名詞.02"
+        },
+        {
+          "id": "read08-w45",
+          "word": "depends",
+          "start": 256,
+          "end": 263,
+          "lemma": "depend",
+          "pos": "動詞",
+          "meaning": "取決於",
+          "sense": "depend.動詞.02"
+        },
+        {
+          "id": "read08-w46",
+          "word": "on",
+          "start": 264,
+          "end": 266,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read08-w47",
+          "word": "whether",
+          "start": 267,
+          "end": 274,
+          "lemma": "whether",
+          "pos": "連接詞",
+          "meaning": "是否",
+          "sense": "whether.連接詞.02"
+        },
+        {
+          "id": "read08-w48",
+          "word": "you",
+          "start": 275,
+          "end": 278,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read08-w49",
+          "word": "need",
+          "start": 279,
+          "end": 283,
+          "lemma": "need",
+          "pos": "名詞",
+          "meaning": "需求",
+          "sense": "need.名詞.需求"
+        },
+        {
+          "id": "read08-w50",
+          "word": "evidence",
+          "start": 284,
+          "end": 292,
+          "lemma": "evidence",
+          "pos": "名詞",
+          "meaning": "依據",
+          "sense": "evidence.名詞.02"
+        },
+        {
+          "id": "read08-w51",
+          "word": "of",
+          "start": 293,
+          "end": 295,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read08-w52",
+          "word": "a",
+          "start": 296,
+          "end": 297,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w53",
+          "word": "commitment",
+          "start": 298,
+          "end": 308,
+          "lemma": "commitment",
+          "pos": "名詞",
+          "meaning": "承諾",
+          "sense": "commitment.名詞.02"
+        },
+        {
+          "id": "read08-w54",
+          "word": "a",
+          "start": 310,
+          "end": 311,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w55",
+          "word": "physical",
+          "start": 312,
+          "end": 320,
+          "lemma": "physical",
+          "pos": "形容詞",
+          "meaning": "實體的",
+          "sense": "physical.形容詞.02"
+        },
+        {
+          "id": "read08-w56",
+          "word": "delivery",
+          "start": 321,
+          "end": 329,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read08-w57",
+          "word": "or",
+          "start": 330,
+          "end": 332,
+          "lemma": "or",
+          "pos": "連接詞",
+          "meaning": "或",
+          "sense": "or.連接詞.02"
+        },
+        {
+          "id": "read08-w58",
+          "word": "a",
+          "start": 333,
+          "end": 334,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w59",
+          "word": "claim",
+          "start": 335,
+          "end": 340,
+          "lemma": "claim",
+          "pos": "名詞",
+          "meaning": "請求",
+          "sense": "claim.名詞.02"
+        },
+        {
+          "id": "read08-w60",
+          "word": "for",
+          "start": 341,
+          "end": 344,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read08-w61",
+          "word": "payment",
+          "start": 345,
+          "end": 352,
+          "lemma": "payment",
+          "pos": "名詞",
+          "meaning": "付款",
+          "sense": "payment.名詞.02"
+        },
+        {
+          "id": "read08-f62",
+          "word": "depends on",
+          "start": 256,
+          "end": 266,
+          "lemma": "depend on",
+          "pos": "片語",
+          "meaning": "取決於",
+          "sense": "phrase:depend on"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read08-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 90,
+          "text": "A buyer orders a hundred filters for a factory, but only eighty arrive on the first truck.",
+          "translation": "採購人員替工廠訂了一百個濾芯，第一車卻只送來八十個。",
+          "occurrenceIds": [
+            "read08-w1",
+            "read08-w2",
+            "read08-w3",
+            "read08-w4",
+            "read08-w5",
+            "read08-w6",
+            "read08-w7",
+            "read08-w8",
+            "read08-w9",
+            "read08-w10",
+            "read08-w11",
+            "read08-w12",
+            "read08-w13",
+            "read08-w14",
+            "read08-w15",
+            "read08-w16",
+            "read08-w17"
+          ]
+        },
+        {
+          "id": "read08-s2",
+          "paragraphId": "p1",
+          "start": 91,
+          "end": 162,
+          "text": "Later that afternoon, a supplier invoice arrives for the full quantity.",
+          "translation": "當天下午稍晚，供應商開來一張全額請款的發票。",
+          "occurrenceIds": [
+            "read08-w18",
+            "read08-w19",
+            "read08-w20",
+            "read08-w21",
+            "read08-w22",
+            "read08-w23",
+            "read08-w24",
+            "read08-w25",
+            "read08-w26",
+            "read08-w27",
+            "read08-w28"
+          ]
+        },
+        {
+          "id": "read08-s3",
+          "paragraphId": "p1",
+          "start": 163,
+          "end": 243,
+          "text": "In a project interview, you might be asked which document you would check first.",
+          "translation": "在專案相關的面試中，面試官可能會問你會先查哪一份文件。",
+          "occurrenceIds": [
+            "read08-w29",
+            "read08-w30",
+            "read08-w31",
+            "read08-w32",
+            "read08-w33",
+            "read08-w34",
+            "read08-w35",
+            "read08-w36",
+            "read08-w37",
+            "read08-w38",
+            "read08-w39",
+            "read08-w40",
+            "read08-w41",
+            "read08-w42"
+          ]
+        },
+        {
+          "id": "read08-s4",
+          "paragraphId": "p1",
+          "start": 244,
+          "end": 353,
+          "text": "Your answer depends on whether you need evidence of a commitment, a physical delivery or a claim for payment.",
+          "translation": "答案取決於你要查的是採購承諾、實際交貨，還是付款請求的依據。",
+          "occurrenceIds": [
+            "read08-w43",
+            "read08-w44",
+            "read08-w45",
+            "read08-w46",
+            "read08-w47",
+            "read08-w48",
+            "read08-w49",
+            "read08-w50",
+            "read08-w51",
+            "read08-w52",
+            "read08-w53",
+            "read08-w54",
+            "read08-w55",
+            "read08-w56",
+            "read08-w57",
+            "read08-w58",
+            "read08-w59",
+            "read08-w60",
+            "read08-w61",
+            "read08-f62"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Consider a simple stock purchase in SAP S/4HANA. Materials Management, often called SAP MM, connects procurement with inventory management. A purchase requisition can start the process by recording an internal need. The buyer then creates a purchase order that specifies the supplier, price, quantity and delivery date. The order itself does not put filters on the shelf.",
+      "occurrences": [
+        {
+          "id": "read08-w63",
+          "word": "consider",
+          "start": 0,
+          "end": 8,
+          "lemma": "consider",
+          "pos": "動詞",
+          "meaning": "想想",
+          "sense": "consider.動詞.02"
+        },
+        {
+          "id": "read08-w64",
+          "word": "a",
+          "start": 9,
+          "end": 10,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w65",
+          "word": "simple",
+          "start": 11,
+          "end": 17,
+          "lemma": "simple",
+          "pos": "形容詞",
+          "meaning": "簡單的",
+          "sense": "simple.形容詞.02"
+        },
+        {
+          "id": "read08-w66",
+          "word": "stock",
+          "start": 18,
+          "end": 23,
+          "lemma": "stock",
+          "pos": "名詞",
+          "meaning": "庫存",
+          "sense": "stock.名詞.02"
+        },
+        {
+          "id": "read08-w67",
+          "word": "purchase",
+          "start": 24,
+          "end": 32,
+          "lemma": "purchase",
+          "pos": "名詞",
+          "meaning": "採購",
+          "sense": "purchase.名詞.02"
+        },
+        {
+          "id": "read08-w68",
+          "word": "in",
+          "start": 33,
+          "end": 35,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read08-w69",
+          "word": "sap",
+          "start": 36,
+          "end": 39,
+          "lemma": "SAP",
+          "pos": "專有名詞",
+          "meaning": "企業軟體品牌",
+          "sense": "SAP.專有名詞.企業軟體品牌"
+        },
+        {
+          "id": "read08-w70",
+          "word": "s/4hana",
+          "start": 40,
+          "end": 47,
+          "lemma": "S/4HANA",
+          "pos": "專有名詞",
+          "meaning": "企業應用軟體套件",
+          "sense": "S/4HANA.專有名詞.企業應用軟體套件"
+        },
+        {
+          "id": "read08-f71",
+          "word": "stock purchase",
+          "start": 18,
+          "end": 32,
+          "lemma": "stock purchase",
+          "pos": "片語",
+          "meaning": "庫存採購",
+          "sense": "phrase:stock purchase"
+        },
+        {
+          "id": "read08-w72",
+          "word": "materials",
+          "start": 49,
+          "end": 58,
+          "lemma": "material",
+          "pos": "名詞",
+          "meaning": "物料",
+          "sense": "material.名詞.02"
+        },
+        {
+          "id": "read08-w73",
+          "word": "management",
+          "start": 59,
+          "end": 69,
+          "lemma": "management",
+          "pos": "名詞",
+          "meaning": "管理",
+          "sense": "management.名詞.02"
+        },
+        {
+          "id": "read08-w74",
+          "word": "often",
+          "start": 71,
+          "end": 76,
+          "lemma": "often",
+          "pos": "副詞",
+          "meaning": "經常",
+          "sense": "often.副詞.02"
+        },
+        {
+          "id": "read08-w75",
+          "word": "called",
+          "start": 77,
+          "end": 83,
+          "lemma": "call",
+          "pos": "動詞",
+          "meaning": "稱為",
+          "sense": "call.動詞.稱為"
+        },
+        {
+          "id": "read08-w76",
+          "word": "sap",
+          "start": 84,
+          "end": 87,
+          "lemma": "SAP",
+          "pos": "專有名詞",
+          "meaning": "企業軟體品牌",
+          "sense": "SAP.專有名詞.企業軟體品牌"
+        },
+        {
+          "id": "read08-w77",
+          "word": "mm",
+          "start": 88,
+          "end": 90,
+          "lemma": "MM",
+          "pos": "名詞",
+          "meaning": "物料管理",
+          "sense": "MM.名詞.物料管理"
+        },
+        {
+          "id": "read08-w78",
+          "word": "connects",
+          "start": 92,
+          "end": 100,
+          "lemma": "connect",
+          "pos": "動詞",
+          "meaning": "連結",
+          "sense": "connect.動詞.02"
+        },
+        {
+          "id": "read08-w79",
+          "word": "procurement",
+          "start": 101,
+          "end": 112,
+          "lemma": "procurement",
+          "pos": "名詞",
+          "meaning": "採購",
+          "sense": "procurement.名詞.02"
+        },
+        {
+          "id": "read08-w80",
+          "word": "with",
+          "start": 113,
+          "end": 117,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read08-w81",
+          "word": "inventory",
+          "start": 118,
+          "end": 127,
+          "lemma": "inventory",
+          "pos": "名詞",
+          "meaning": "庫存",
+          "sense": "inventory.名詞.02"
+        },
+        {
+          "id": "read08-w82",
+          "word": "management",
+          "start": 128,
+          "end": 138,
+          "lemma": "management",
+          "pos": "名詞",
+          "meaning": "管理",
+          "sense": "management.名詞.02"
+        },
+        {
+          "id": "read08-f83",
+          "word": "materials management",
+          "start": 49,
+          "end": 69,
+          "lemma": "materials management",
+          "pos": "片語",
+          "meaning": "物料管理",
+          "sense": "phrase:materials management"
+        },
+        {
+          "id": "read08-f84",
+          "word": "sap mm",
+          "start": 84,
+          "end": 90,
+          "lemma": "sap mm",
+          "pos": "片語",
+          "meaning": "SAP 物料管理",
+          "sense": "phrase:sap mm"
+        },
+        {
+          "id": "read08-w85",
+          "word": "a",
+          "start": 140,
+          "end": 141,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w86",
+          "word": "purchase",
+          "start": 142,
+          "end": 150,
+          "lemma": "purchase",
+          "pos": "名詞",
+          "meaning": "採購",
+          "sense": "purchase.名詞.02"
+        },
+        {
+          "id": "read08-w87",
+          "word": "requisition",
+          "start": 151,
+          "end": 162,
+          "lemma": "requisition",
+          "pos": "名詞",
+          "meaning": "請購單",
+          "sense": "requisition.名詞.02"
+        },
+        {
+          "id": "read08-w88",
+          "word": "can",
+          "start": 163,
+          "end": 166,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read08-w89",
+          "word": "start",
+          "start": 167,
+          "end": 172,
+          "lemma": "start",
+          "pos": "動詞",
+          "meaning": "開始",
+          "sense": "start.動詞.02"
+        },
+        {
+          "id": "read08-w90",
+          "word": "the",
+          "start": 173,
+          "end": 176,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w91",
+          "word": "process",
+          "start": 177,
+          "end": 184,
+          "lemma": "process",
+          "pos": "名詞",
+          "meaning": "流程",
+          "sense": "process.名詞.02"
+        },
+        {
+          "id": "read08-w92",
+          "word": "by",
+          "start": 185,
+          "end": 187,
+          "lemma": "by",
+          "pos": "介系詞",
+          "meaning": "由",
+          "sense": "by.介系詞.02"
+        },
+        {
+          "id": "read08-w93",
+          "word": "recording",
+          "start": 188,
+          "end": 197,
+          "lemma": "record",
+          "pos": "動詞",
+          "meaning": "記錄",
+          "sense": "record.動詞.記錄"
+        },
+        {
+          "id": "read08-w94",
+          "word": "an",
+          "start": 198,
+          "end": 200,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read08-w95",
+          "word": "internal",
+          "start": 201,
+          "end": 209,
+          "lemma": "internal",
+          "pos": "形容詞",
+          "meaning": "內部的",
+          "sense": "internal.形容詞.02"
+        },
+        {
+          "id": "read08-w96",
+          "word": "need",
+          "start": 210,
+          "end": 214,
+          "lemma": "need",
+          "pos": "名詞",
+          "meaning": "需求",
+          "sense": "need.名詞.需求"
+        },
+        {
+          "id": "read08-f97",
+          "word": "purchase requisition",
+          "start": 142,
+          "end": 162,
+          "lemma": "purchase requisition",
+          "pos": "片語",
+          "meaning": "採購申請",
+          "sense": "phrase:purchase requisition"
+        },
+        {
+          "id": "read08-w98",
+          "word": "the",
+          "start": 216,
+          "end": 219,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w99",
+          "word": "buyer",
+          "start": 220,
+          "end": 225,
+          "lemma": "buyer",
+          "pos": "名詞",
+          "meaning": "採購人員",
+          "sense": "buyer.名詞.02"
+        },
+        {
+          "id": "read08-w100",
+          "word": "then",
+          "start": 226,
+          "end": 230,
+          "lemma": "then",
+          "pos": "副詞",
+          "meaning": "接著",
+          "sense": "then.副詞.02"
+        },
+        {
+          "id": "read08-w101",
+          "word": "creates",
+          "start": 231,
+          "end": 238,
+          "lemma": "create",
+          "pos": "動詞",
+          "meaning": "建立",
+          "sense": "create.動詞.02"
+        },
+        {
+          "id": "read08-w102",
+          "word": "a",
+          "start": 239,
+          "end": 240,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w103",
+          "word": "purchase",
+          "start": 241,
+          "end": 249,
+          "lemma": "purchase",
+          "pos": "名詞",
+          "meaning": "採購",
+          "sense": "purchase.名詞.02"
+        },
+        {
+          "id": "read08-w104",
+          "word": "order",
+          "start": 250,
+          "end": 255,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "採購單",
+          "sense": "order.名詞.採購單"
+        },
+        {
+          "id": "read08-w105",
+          "word": "that",
+          "start": 256,
+          "end": 260,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read08-w106",
+          "word": "specifies",
+          "start": 261,
+          "end": 270,
+          "lemma": "specify",
+          "pos": "動詞",
+          "meaning": "載明",
+          "sense": "specify.動詞.02"
+        },
+        {
+          "id": "read08-w107",
+          "word": "the",
+          "start": 271,
+          "end": 274,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w108",
+          "word": "supplier",
+          "start": 275,
+          "end": 283,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read08-w109",
+          "word": "price",
+          "start": 285,
+          "end": 290,
+          "lemma": "price",
+          "pos": "名詞",
+          "meaning": "價格",
+          "sense": "price.名詞.價格"
+        },
+        {
+          "id": "read08-w110",
+          "word": "quantity",
+          "start": 292,
+          "end": 300,
+          "lemma": "quantity",
+          "pos": "名詞",
+          "meaning": "數量",
+          "sense": "quantity.名詞.02"
+        },
+        {
+          "id": "read08-w111",
+          "word": "and",
+          "start": 301,
+          "end": 304,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read08-w112",
+          "word": "delivery",
+          "start": 305,
+          "end": 313,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read08-w113",
+          "word": "date",
+          "start": 314,
+          "end": 318,
+          "lemma": "date",
+          "pos": "名詞",
+          "meaning": "日期",
+          "sense": "date.名詞.02"
+        },
+        {
+          "id": "read08-f114",
+          "word": "purchase order",
+          "start": 241,
+          "end": 255,
+          "lemma": "purchase order",
+          "pos": "片語",
+          "meaning": "採購單",
+          "sense": "phrase:purchase order"
+        },
+        {
+          "id": "read08-f115",
+          "word": "delivery date",
+          "start": 305,
+          "end": 318,
+          "lemma": "delivery date",
+          "pos": "片語",
+          "meaning": "交貨日期",
+          "sense": "phrase:delivery date"
+        },
+        {
+          "id": "read08-w116",
+          "word": "the",
+          "start": 320,
+          "end": 323,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w117",
+          "word": "order",
+          "start": 324,
+          "end": 329,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "採購單",
+          "sense": "order.名詞.採購單"
+        },
+        {
+          "id": "read08-w118",
+          "word": "itself",
+          "start": 330,
+          "end": 336,
+          "lemma": "itself",
+          "pos": "代名詞",
+          "meaning": "本身",
+          "sense": "itself.代名詞.02"
+        },
+        {
+          "id": "read08-w119",
+          "word": "does",
+          "start": 337,
+          "end": 341,
+          "lemma": "do",
+          "pos": "助動詞",
+          "meaning": "用於疑問或否定",
+          "sense": "do.助動詞.02"
+        },
+        {
+          "id": "read08-w120",
+          "word": "not",
+          "start": 342,
+          "end": 345,
+          "lemma": "not",
+          "pos": "副詞",
+          "meaning": "不",
+          "sense": "not.副詞.02"
+        },
+        {
+          "id": "read08-w121",
+          "word": "put",
+          "start": 346,
+          "end": 349,
+          "lemma": "put",
+          "pos": "動詞",
+          "meaning": "放置",
+          "sense": "put.動詞.02"
+        },
+        {
+          "id": "read08-w122",
+          "word": "filters",
+          "start": 350,
+          "end": 357,
+          "lemma": "filter",
+          "pos": "名詞",
+          "meaning": "濾芯",
+          "sense": "filter.名詞.02"
+        },
+        {
+          "id": "read08-w123",
+          "word": "on",
+          "start": 358,
+          "end": 360,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read08-w124",
+          "word": "the",
+          "start": 361,
+          "end": 364,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w125",
+          "word": "shelf",
+          "start": 365,
+          "end": 370,
+          "lemma": "shelf",
+          "pos": "名詞",
+          "meaning": "貨架",
+          "sense": "shelf.名詞.02"
+        },
+        {
+          "id": "read08-f126",
+          "word": "on the shelf",
+          "start": 358,
+          "end": 370,
+          "lemma": "on the shelf",
+          "pos": "片語",
+          "meaning": "在架上",
+          "sense": "phrase:on the shelf"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read08-s5",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 48,
+          "text": "Consider a simple stock purchase in SAP S/4HANA.",
+          "translation": "以 SAP S/4HANA 中一筆簡單的庫存採購為例。",
+          "occurrenceIds": [
+            "read08-w63",
+            "read08-w64",
+            "read08-w65",
+            "read08-w66",
+            "read08-w67",
+            "read08-w68",
+            "read08-w69",
+            "read08-w70",
+            "read08-f71"
+          ]
+        },
+        {
+          "id": "read08-s6",
+          "paragraphId": "p2",
+          "start": 49,
+          "end": 139,
+          "text": "Materials Management, often called SAP MM, connects procurement with inventory management.",
+          "translation": "物料管理通常簡稱 SAP MM，負責串聯採購與庫存管理。",
+          "occurrenceIds": [
+            "read08-w72",
+            "read08-w73",
+            "read08-w74",
+            "read08-w75",
+            "read08-w76",
+            "read08-w77",
+            "read08-w78",
+            "read08-w79",
+            "read08-w80",
+            "read08-w81",
+            "read08-w82",
+            "read08-f83",
+            "read08-f84"
+          ]
+        },
+        {
+          "id": "read08-s7",
+          "paragraphId": "p2",
+          "start": 140,
+          "end": 215,
+          "text": "A purchase requisition can start the process by recording an internal need.",
+          "translation": "流程可以從採購申請開始，先記下內部需求。",
+          "occurrenceIds": [
+            "read08-w85",
+            "read08-w86",
+            "read08-w87",
+            "read08-w88",
+            "read08-w89",
+            "read08-w90",
+            "read08-w91",
+            "read08-w92",
+            "read08-w93",
+            "read08-w94",
+            "read08-w95",
+            "read08-w96",
+            "read08-f97"
+          ]
+        },
+        {
+          "id": "read08-s8",
+          "paragraphId": "p2",
+          "start": 216,
+          "end": 319,
+          "text": "The buyer then creates a purchase order that specifies the supplier, price, quantity and delivery date.",
+          "translation": "接著，採購人員建立採購單，載明供應商、價格、數量及交貨日期。",
+          "occurrenceIds": [
+            "read08-w98",
+            "read08-w99",
+            "read08-w100",
+            "read08-w101",
+            "read08-w102",
+            "read08-w103",
+            "read08-w104",
+            "read08-w105",
+            "read08-w106",
+            "read08-w107",
+            "read08-w108",
+            "read08-w109",
+            "read08-w110",
+            "read08-w111",
+            "read08-w112",
+            "read08-w113",
+            "read08-f114",
+            "read08-f115"
+          ]
+        },
+        {
+          "id": "read08-s9",
+          "paragraphId": "p2",
+          "start": 320,
+          "end": 371,
+          "text": "The order itself does not put filters on the shelf.",
+          "translation": "光是開出採購單，架上並不會多出濾芯。",
+          "occurrenceIds": [
+            "read08-w116",
+            "read08-w117",
+            "read08-w118",
+            "read08-w119",
+            "read08-w120",
+            "read08-w121",
+            "read08-w122",
+            "read08-w123",
+            "read08-w124",
+            "read08-w125",
+            "read08-f126"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "At the dock, a worker posts a goods receipt for eighty filters against the order. This movement creates a material document and increases stock in our example. The material master matters because the supplier may sell filters by the box while the factory counts individual units. An incorrect conversion can turn an accurate count into a costly discrepancy. The buyer can compare the expected delivery date with the date on the first receipt.",
+      "occurrences": [
+        {
+          "id": "read08-w127",
+          "word": "at",
+          "start": 0,
+          "end": 2,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read08-w128",
+          "word": "the",
+          "start": 3,
+          "end": 6,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w129",
+          "word": "dock",
+          "start": 7,
+          "end": 11,
+          "lemma": "dock",
+          "pos": "名詞",
+          "meaning": "裝卸區",
+          "sense": "dock.名詞.02"
+        },
+        {
+          "id": "read08-w130",
+          "word": "a",
+          "start": 13,
+          "end": 14,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w131",
+          "word": "worker",
+          "start": 15,
+          "end": 21,
+          "lemma": "worker",
+          "pos": "名詞",
+          "meaning": "作業員",
+          "sense": "worker.名詞.02"
+        },
+        {
+          "id": "read08-w132",
+          "word": "posts",
+          "start": 22,
+          "end": 27,
+          "lemma": "post",
+          "pos": "動詞",
+          "meaning": "過帳",
+          "sense": "post.動詞.02"
+        },
+        {
+          "id": "read08-w133",
+          "word": "a",
+          "start": 28,
+          "end": 29,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w134",
+          "word": "goods",
+          "start": 30,
+          "end": 35,
+          "lemma": "goods",
+          "pos": "名詞",
+          "meaning": "貨物",
+          "sense": "goods.名詞.02"
+        },
+        {
+          "id": "read08-w135",
+          "word": "receipt",
+          "start": 36,
+          "end": 43,
+          "lemma": "receipt",
+          "pos": "名詞",
+          "meaning": "收貨",
+          "sense": "receipt.名詞.收貨"
+        },
+        {
+          "id": "read08-w136",
+          "word": "for",
+          "start": 44,
+          "end": 47,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read08-w137",
+          "word": "eighty",
+          "start": 48,
+          "end": 54,
+          "lemma": "eighty",
+          "pos": "數詞",
+          "meaning": "八十",
+          "sense": "eighty.數詞.02"
+        },
+        {
+          "id": "read08-w138",
+          "word": "filters",
+          "start": 55,
+          "end": 62,
+          "lemma": "filter",
+          "pos": "名詞",
+          "meaning": "濾芯",
+          "sense": "filter.名詞.02"
+        },
+        {
+          "id": "read08-w139",
+          "word": "against",
+          "start": 63,
+          "end": 70,
+          "lemma": "against",
+          "pos": "介系詞",
+          "meaning": "對照",
+          "sense": "against.介系詞.02"
+        },
+        {
+          "id": "read08-w140",
+          "word": "the",
+          "start": 71,
+          "end": 74,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w141",
+          "word": "order",
+          "start": 75,
+          "end": 80,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "採購單",
+          "sense": "order.名詞.採購單"
+        },
+        {
+          "id": "read08-f142",
+          "word": "goods receipt",
+          "start": 30,
+          "end": 43,
+          "lemma": "goods receipt",
+          "pos": "片語",
+          "meaning": "收貨",
+          "sense": "phrase:goods receipt"
+        },
+        {
+          "id": "read08-w143",
+          "word": "this",
+          "start": 82,
+          "end": 86,
+          "lemma": "this",
+          "pos": "限定詞",
+          "meaning": "這個",
+          "sense": "this.限定詞.02"
+        },
+        {
+          "id": "read08-w144",
+          "word": "movement",
+          "start": 87,
+          "end": 95,
+          "lemma": "movement",
+          "pos": "名詞",
+          "meaning": "庫存異動",
+          "sense": "movement.名詞.庫存異動"
+        },
+        {
+          "id": "read08-w145",
+          "word": "creates",
+          "start": 96,
+          "end": 103,
+          "lemma": "create",
+          "pos": "動詞",
+          "meaning": "建立",
+          "sense": "create.動詞.02"
+        },
+        {
+          "id": "read08-w146",
+          "word": "a",
+          "start": 104,
+          "end": 105,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w147",
+          "word": "material",
+          "start": 106,
+          "end": 114,
+          "lemma": "material",
+          "pos": "名詞",
+          "meaning": "物料",
+          "sense": "material.名詞.02"
+        },
+        {
+          "id": "read08-w148",
+          "word": "document",
+          "start": 115,
+          "end": 123,
+          "lemma": "document",
+          "pos": "名詞",
+          "meaning": "文件",
+          "sense": "document.名詞.02"
+        },
+        {
+          "id": "read08-w149",
+          "word": "and",
+          "start": 124,
+          "end": 127,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read08-w150",
+          "word": "increases",
+          "start": 128,
+          "end": 137,
+          "lemma": "increase",
+          "pos": "動詞",
+          "meaning": "增加",
+          "sense": "increase.動詞.02"
+        },
+        {
+          "id": "read08-w151",
+          "word": "stock",
+          "start": 138,
+          "end": 143,
+          "lemma": "stock",
+          "pos": "名詞",
+          "meaning": "庫存",
+          "sense": "stock.名詞.02"
+        },
+        {
+          "id": "read08-w152",
+          "word": "in",
+          "start": 144,
+          "end": 146,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read08-w153",
+          "word": "our",
+          "start": 147,
+          "end": 150,
+          "lemma": "our",
+          "pos": "限定詞",
+          "meaning": "我們的",
+          "sense": "our.限定詞.02"
+        },
+        {
+          "id": "read08-w154",
+          "word": "example",
+          "start": 151,
+          "end": 158,
+          "lemma": "example",
+          "pos": "名詞",
+          "meaning": "例子",
+          "sense": "example.名詞.02"
+        },
+        {
+          "id": "read08-f155",
+          "word": "material document",
+          "start": 106,
+          "end": 123,
+          "lemma": "material document",
+          "pos": "片語",
+          "meaning": "物料文件",
+          "sense": "phrase:material document"
+        },
+        {
+          "id": "read08-w156",
+          "word": "the",
+          "start": 160,
+          "end": 163,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w157",
+          "word": "material",
+          "start": 164,
+          "end": 172,
+          "lemma": "material",
+          "pos": "名詞",
+          "meaning": "物料",
+          "sense": "material.名詞.02"
+        },
+        {
+          "id": "read08-w158",
+          "word": "master",
+          "start": 173,
+          "end": 179,
+          "lemma": "master",
+          "pos": "名詞",
+          "meaning": "主檔",
+          "sense": "master.名詞.02"
+        },
+        {
+          "id": "read08-w159",
+          "word": "matters",
+          "start": 180,
+          "end": 187,
+          "lemma": "matter",
+          "pos": "動詞",
+          "meaning": "很重要",
+          "sense": "matter.動詞.02"
+        },
+        {
+          "id": "read08-w160",
+          "word": "because",
+          "start": 188,
+          "end": 195,
+          "lemma": "because",
+          "pos": "連接詞",
+          "meaning": "因為",
+          "sense": "because.連接詞.02"
+        },
+        {
+          "id": "read08-w161",
+          "word": "the",
+          "start": 196,
+          "end": 199,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w162",
+          "word": "supplier",
+          "start": 200,
+          "end": 208,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read08-w163",
+          "word": "may",
+          "start": 209,
+          "end": 212,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read08-w164",
+          "word": "sell",
+          "start": 213,
+          "end": 217,
+          "lemma": "sell",
+          "pos": "動詞",
+          "meaning": "銷售",
+          "sense": "sell.動詞.02"
+        },
+        {
+          "id": "read08-w165",
+          "word": "filters",
+          "start": 218,
+          "end": 225,
+          "lemma": "filter",
+          "pos": "名詞",
+          "meaning": "濾芯",
+          "sense": "filter.名詞.02"
+        },
+        {
+          "id": "read08-w166",
+          "word": "by",
+          "start": 226,
+          "end": 228,
+          "lemma": "by",
+          "pos": "介系詞",
+          "meaning": "由",
+          "sense": "by.介系詞.02"
+        },
+        {
+          "id": "read08-w167",
+          "word": "the",
+          "start": 229,
+          "end": 232,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w168",
+          "word": "box",
+          "start": 233,
+          "end": 236,
+          "lemma": "box",
+          "pos": "名詞",
+          "meaning": "箱子",
+          "sense": "box.名詞.02"
+        },
+        {
+          "id": "read08-w169",
+          "word": "while",
+          "start": 237,
+          "end": 242,
+          "lemma": "while",
+          "pos": "連接詞",
+          "meaning": "而",
+          "sense": "while.連接詞.02"
+        },
+        {
+          "id": "read08-w170",
+          "word": "the",
+          "start": 243,
+          "end": 246,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w171",
+          "word": "factory",
+          "start": 247,
+          "end": 254,
+          "lemma": "factory",
+          "pos": "名詞",
+          "meaning": "工廠",
+          "sense": "factory.名詞.01"
+        },
+        {
+          "id": "read08-w172",
+          "word": "counts",
+          "start": 255,
+          "end": 261,
+          "lemma": "count",
+          "pos": "動詞",
+          "meaning": "計數",
+          "sense": "count.動詞.計數"
+        },
+        {
+          "id": "read08-w173",
+          "word": "individual",
+          "start": 262,
+          "end": 272,
+          "lemma": "individual",
+          "pos": "形容詞",
+          "meaning": "個別的",
+          "sense": "individual.形容詞.02"
+        },
+        {
+          "id": "read08-w174",
+          "word": "units",
+          "start": 273,
+          "end": 278,
+          "lemma": "unit",
+          "pos": "名詞",
+          "meaning": "單位",
+          "sense": "unit.名詞.02"
+        },
+        {
+          "id": "read08-f175",
+          "word": "material master",
+          "start": 164,
+          "end": 179,
+          "lemma": "material master",
+          "pos": "片語",
+          "meaning": "物料主檔",
+          "sense": "phrase:material master"
+        },
+        {
+          "id": "read08-w176",
+          "word": "an",
+          "start": 280,
+          "end": 282,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read08-w177",
+          "word": "incorrect",
+          "start": 283,
+          "end": 292,
+          "lemma": "incorrect",
+          "pos": "形容詞",
+          "meaning": "錯誤的",
+          "sense": "incorrect.形容詞.02"
+        },
+        {
+          "id": "read08-w178",
+          "word": "conversion",
+          "start": 293,
+          "end": 303,
+          "lemma": "conversion",
+          "pos": "名詞",
+          "meaning": "換算",
+          "sense": "conversion.名詞.02"
+        },
+        {
+          "id": "read08-w179",
+          "word": "can",
+          "start": 304,
+          "end": 307,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read08-w180",
+          "word": "turn",
+          "start": 308,
+          "end": 312,
+          "lemma": "turn",
+          "pos": "動詞",
+          "meaning": "使變成",
+          "sense": "turn.動詞.使變成"
+        },
+        {
+          "id": "read08-w181",
+          "word": "an",
+          "start": 313,
+          "end": 315,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read08-w182",
+          "word": "accurate",
+          "start": 316,
+          "end": 324,
+          "lemma": "accurate",
+          "pos": "形容詞",
+          "meaning": "正確的",
+          "sense": "accurate.形容詞.02"
+        },
+        {
+          "id": "read08-w183",
+          "word": "count",
+          "start": 325,
+          "end": 330,
+          "lemma": "count",
+          "pos": "名詞",
+          "meaning": "盤點數量",
+          "sense": "count.名詞.盤點數量"
+        },
+        {
+          "id": "read08-w184",
+          "word": "into",
+          "start": 331,
+          "end": 335,
+          "lemma": "into",
+          "pos": "介系詞",
+          "meaning": "進入",
+          "sense": "into.介系詞.02"
+        },
+        {
+          "id": "read08-w185",
+          "word": "a",
+          "start": 336,
+          "end": 337,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w186",
+          "word": "costly",
+          "start": 338,
+          "end": 344,
+          "lemma": "costly",
+          "pos": "形容詞",
+          "meaning": "代價高昂的",
+          "sense": "costly.形容詞.02"
+        },
+        {
+          "id": "read08-w187",
+          "word": "discrepancy",
+          "start": 345,
+          "end": 356,
+          "lemma": "discrepancy",
+          "pos": "名詞",
+          "meaning": "差異",
+          "sense": "discrepancy.名詞.02"
+        },
+        {
+          "id": "read08-w188",
+          "word": "the",
+          "start": 358,
+          "end": 361,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w189",
+          "word": "buyer",
+          "start": 362,
+          "end": 367,
+          "lemma": "buyer",
+          "pos": "名詞",
+          "meaning": "採購人員",
+          "sense": "buyer.名詞.02"
+        },
+        {
+          "id": "read08-w190",
+          "word": "can",
+          "start": 368,
+          "end": 371,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read08-w191",
+          "word": "compare",
+          "start": 372,
+          "end": 379,
+          "lemma": "compare",
+          "pos": "動詞",
+          "meaning": "比對",
+          "sense": "compare.動詞.02"
+        },
+        {
+          "id": "read08-w192",
+          "word": "the",
+          "start": 380,
+          "end": 383,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w193",
+          "word": "expected",
+          "start": 384,
+          "end": 392,
+          "lemma": "expected",
+          "pos": "形容詞",
+          "meaning": "預期的",
+          "sense": "expected.形容詞.02"
+        },
+        {
+          "id": "read08-w194",
+          "word": "delivery",
+          "start": 393,
+          "end": 401,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read08-w195",
+          "word": "date",
+          "start": 402,
+          "end": 406,
+          "lemma": "date",
+          "pos": "名詞",
+          "meaning": "日期",
+          "sense": "date.名詞.02"
+        },
+        {
+          "id": "read08-w196",
+          "word": "with",
+          "start": 407,
+          "end": 411,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read08-w197",
+          "word": "the",
+          "start": 412,
+          "end": 415,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w198",
+          "word": "date",
+          "start": 416,
+          "end": 420,
+          "lemma": "date",
+          "pos": "名詞",
+          "meaning": "日期",
+          "sense": "date.名詞.02"
+        },
+        {
+          "id": "read08-w199",
+          "word": "on",
+          "start": 421,
+          "end": 423,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read08-w200",
+          "word": "the",
+          "start": 424,
+          "end": 427,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w201",
+          "word": "first",
+          "start": 428,
+          "end": 433,
+          "lemma": "first",
+          "pos": "副詞",
+          "meaning": "首先",
+          "sense": "first.副詞.首先"
+        },
+        {
+          "id": "read08-w202",
+          "word": "receipt",
+          "start": 434,
+          "end": 441,
+          "lemma": "receipt",
+          "pos": "名詞",
+          "meaning": "收貨",
+          "sense": "receipt.名詞.收貨"
+        },
+        {
+          "id": "read08-f203",
+          "word": "delivery date",
+          "start": 393,
+          "end": 406,
+          "lemma": "delivery date",
+          "pos": "片語",
+          "meaning": "交貨日期",
+          "sense": "phrase:delivery date"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read08-s10",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 81,
+          "text": "At the dock, a worker posts a goods receipt for eighty filters against the order.",
+          "translation": "在卸貨區，作業員參照採購單，將八十個濾芯收貨過帳。",
+          "occurrenceIds": [
+            "read08-w127",
+            "read08-w128",
+            "read08-w129",
+            "read08-w130",
+            "read08-w131",
+            "read08-w132",
+            "read08-w133",
+            "read08-w134",
+            "read08-w135",
+            "read08-w136",
+            "read08-w137",
+            "read08-w138",
+            "read08-w139",
+            "read08-w140",
+            "read08-w141",
+            "read08-f142"
+          ]
+        },
+        {
+          "id": "read08-s11",
+          "paragraphId": "p3",
+          "start": 82,
+          "end": 159,
+          "text": "This movement creates a material document and increases stock in our example.",
+          "translation": "在這個例子中，這筆異動會產生物料文件並增加庫存。",
+          "occurrenceIds": [
+            "read08-w143",
+            "read08-w144",
+            "read08-w145",
+            "read08-w146",
+            "read08-w147",
+            "read08-w148",
+            "read08-w149",
+            "read08-w150",
+            "read08-w151",
+            "read08-w152",
+            "read08-w153",
+            "read08-w154",
+            "read08-f155"
+          ]
+        },
+        {
+          "id": "read08-s12",
+          "paragraphId": "p3",
+          "start": 160,
+          "end": 279,
+          "text": "The material master matters because the supplier may sell filters by the box while the factory counts individual units.",
+          "translation": "物料主檔很重要，因為供應商可能整箱販售，工廠卻以個為單位計數。",
+          "occurrenceIds": [
+            "read08-w156",
+            "read08-w157",
+            "read08-w158",
+            "read08-w159",
+            "read08-w160",
+            "read08-w161",
+            "read08-w162",
+            "read08-w163",
+            "read08-w164",
+            "read08-w165",
+            "read08-w166",
+            "read08-w167",
+            "read08-w168",
+            "read08-w169",
+            "read08-w170",
+            "read08-w171",
+            "read08-w172",
+            "read08-w173",
+            "read08-w174",
+            "read08-f175"
+          ]
+        },
+        {
+          "id": "read08-s13",
+          "paragraphId": "p3",
+          "start": 280,
+          "end": 357,
+          "text": "An incorrect conversion can turn an accurate count into a costly discrepancy.",
+          "translation": "換算關係一旦有誤，即使點收正確，也可能形成代價高昂的差異。",
+          "occurrenceIds": [
+            "read08-w176",
+            "read08-w177",
+            "read08-w178",
+            "read08-w179",
+            "read08-w180",
+            "read08-w181",
+            "read08-w182",
+            "read08-w183",
+            "read08-w184",
+            "read08-w185",
+            "read08-w186",
+            "read08-w187"
+          ]
+        },
+        {
+          "id": "read08-s14",
+          "paragraphId": "p3",
+          "start": 358,
+          "end": 442,
+          "text": "The buyer can compare the expected delivery date with the date on the first receipt.",
+          "translation": "採購人員可以比對預計交貨日和第一筆收貨紀錄上的日期。",
+          "occurrenceIds": [
+            "read08-w188",
+            "read08-w189",
+            "read08-w190",
+            "read08-w191",
+            "read08-w192",
+            "read08-w193",
+            "read08-w194",
+            "read08-w195",
+            "read08-w196",
+            "read08-w197",
+            "read08-w198",
+            "read08-w199",
+            "read08-w200",
+            "read08-w201",
+            "read08-w202",
+            "read08-f203"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "For a receipt that updates stock value, the system also creates an accounting document. The valuation of the receipt depends in part on how the material is priced in the system. Quantity and value are related, but they answer different questions.",
+      "occurrences": [
+        {
+          "id": "read08-w204",
+          "word": "for",
+          "start": 0,
+          "end": 3,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read08-w205",
+          "word": "a",
+          "start": 4,
+          "end": 5,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w206",
+          "word": "receipt",
+          "start": 6,
+          "end": 13,
+          "lemma": "receipt",
+          "pos": "名詞",
+          "meaning": "收貨",
+          "sense": "receipt.名詞.收貨"
+        },
+        {
+          "id": "read08-w207",
+          "word": "that",
+          "start": 14,
+          "end": 18,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read08-w208",
+          "word": "updates",
+          "start": 19,
+          "end": 26,
+          "lemma": "update",
+          "pos": "動詞",
+          "meaning": "更新",
+          "sense": "update.動詞.更新"
+        },
+        {
+          "id": "read08-w209",
+          "word": "stock",
+          "start": 27,
+          "end": 32,
+          "lemma": "stock",
+          "pos": "名詞",
+          "meaning": "庫存",
+          "sense": "stock.名詞.02"
+        },
+        {
+          "id": "read08-w210",
+          "word": "value",
+          "start": 33,
+          "end": 38,
+          "lemma": "value",
+          "pos": "名詞",
+          "meaning": "價值",
+          "sense": "value.名詞.價值"
+        },
+        {
+          "id": "read08-w211",
+          "word": "the",
+          "start": 40,
+          "end": 43,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w212",
+          "word": "system",
+          "start": 44,
+          "end": 50,
+          "lemma": "system",
+          "pos": "名詞",
+          "meaning": "系統",
+          "sense": "system.名詞.02"
+        },
+        {
+          "id": "read08-w213",
+          "word": "also",
+          "start": 51,
+          "end": 55,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read08-w214",
+          "word": "creates",
+          "start": 56,
+          "end": 63,
+          "lemma": "create",
+          "pos": "動詞",
+          "meaning": "建立",
+          "sense": "create.動詞.02"
+        },
+        {
+          "id": "read08-w215",
+          "word": "an",
+          "start": 64,
+          "end": 66,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read08-w216",
+          "word": "accounting",
+          "start": 67,
+          "end": 77,
+          "lemma": "accounting",
+          "pos": "名詞",
+          "meaning": "會計",
+          "sense": "accounting.名詞.02"
+        },
+        {
+          "id": "read08-w217",
+          "word": "document",
+          "start": 78,
+          "end": 86,
+          "lemma": "document",
+          "pos": "名詞",
+          "meaning": "文件",
+          "sense": "document.名詞.02"
+        },
+        {
+          "id": "read08-f218",
+          "word": "stock value",
+          "start": 27,
+          "end": 38,
+          "lemma": "stock value",
+          "pos": "片語",
+          "meaning": "庫存價值",
+          "sense": "phrase:stock value"
+        },
+        {
+          "id": "read08-f219",
+          "word": "accounting document",
+          "start": 67,
+          "end": 86,
+          "lemma": "accounting document",
+          "pos": "片語",
+          "meaning": "會計文件",
+          "sense": "phrase:accounting document"
+        },
+        {
+          "id": "read08-w220",
+          "word": "the",
+          "start": 88,
+          "end": 91,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w221",
+          "word": "valuation",
+          "start": 92,
+          "end": 101,
+          "lemma": "valuation",
+          "pos": "名詞",
+          "meaning": "評價",
+          "sense": "valuation.名詞.02"
+        },
+        {
+          "id": "read08-w222",
+          "word": "of",
+          "start": 102,
+          "end": 104,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read08-w223",
+          "word": "the",
+          "start": 105,
+          "end": 108,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w224",
+          "word": "receipt",
+          "start": 109,
+          "end": 116,
+          "lemma": "receipt",
+          "pos": "名詞",
+          "meaning": "收貨",
+          "sense": "receipt.名詞.收貨"
+        },
+        {
+          "id": "read08-w225",
+          "word": "depends",
+          "start": 117,
+          "end": 124,
+          "lemma": "depend",
+          "pos": "動詞",
+          "meaning": "取決於",
+          "sense": "depend.動詞.02"
+        },
+        {
+          "id": "read08-w226",
+          "word": "in",
+          "start": 125,
+          "end": 127,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read08-w227",
+          "word": "part",
+          "start": 128,
+          "end": 132,
+          "lemma": "part",
+          "pos": "名詞",
+          "meaning": "部分",
+          "sense": "part.名詞.02"
+        },
+        {
+          "id": "read08-w228",
+          "word": "on",
+          "start": 133,
+          "end": 135,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read08-w229",
+          "word": "how",
+          "start": 136,
+          "end": 139,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read08-w230",
+          "word": "the",
+          "start": 140,
+          "end": 143,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w231",
+          "word": "material",
+          "start": 144,
+          "end": 152,
+          "lemma": "material",
+          "pos": "名詞",
+          "meaning": "物料",
+          "sense": "material.名詞.02"
+        },
+        {
+          "id": "read08-w232",
+          "word": "is",
+          "start": 153,
+          "end": 155,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read08-w233",
+          "word": "priced",
+          "start": 156,
+          "end": 162,
+          "lemma": "price",
+          "pos": "動詞",
+          "meaning": "計價",
+          "sense": "price.動詞.計價"
+        },
+        {
+          "id": "read08-w234",
+          "word": "in",
+          "start": 163,
+          "end": 165,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read08-w235",
+          "word": "the",
+          "start": 166,
+          "end": 169,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w236",
+          "word": "system",
+          "start": 170,
+          "end": 176,
+          "lemma": "system",
+          "pos": "名詞",
+          "meaning": "系統",
+          "sense": "system.名詞.02"
+        },
+        {
+          "id": "read08-f237",
+          "word": "in part",
+          "start": 125,
+          "end": 132,
+          "lemma": "in part",
+          "pos": "片語",
+          "meaning": "部分地",
+          "sense": "phrase:in part"
+        },
+        {
+          "id": "read08-w238",
+          "word": "quantity",
+          "start": 178,
+          "end": 186,
+          "lemma": "quantity",
+          "pos": "名詞",
+          "meaning": "數量",
+          "sense": "quantity.名詞.02"
+        },
+        {
+          "id": "read08-w239",
+          "word": "and",
+          "start": 187,
+          "end": 190,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read08-w240",
+          "word": "value",
+          "start": 191,
+          "end": 196,
+          "lemma": "value",
+          "pos": "名詞",
+          "meaning": "價值",
+          "sense": "value.名詞.價值"
+        },
+        {
+          "id": "read08-w241",
+          "word": "are",
+          "start": 197,
+          "end": 200,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read08-w242",
+          "word": "related",
+          "start": 201,
+          "end": 208,
+          "lemma": "related",
+          "pos": "形容詞",
+          "meaning": "相關的",
+          "sense": "related.形容詞.02"
+        },
+        {
+          "id": "read08-w243",
+          "word": "but",
+          "start": 210,
+          "end": 213,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read08-w244",
+          "word": "they",
+          "start": 214,
+          "end": 218,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read08-w245",
+          "word": "answer",
+          "start": 219,
+          "end": 225,
+          "lemma": "answer",
+          "pos": "名詞",
+          "meaning": "答案",
+          "sense": "answer.名詞.02"
+        },
+        {
+          "id": "read08-w246",
+          "word": "different",
+          "start": 226,
+          "end": 235,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read08-w247",
+          "word": "questions",
+          "start": 236,
+          "end": 245,
+          "lemma": "question",
+          "pos": "名詞",
+          "meaning": "問題",
+          "sense": "question.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read08-s15",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 87,
+          "text": "For a receipt that updates stock value, the system also creates an accounting document.",
+          "translation": "如果這筆收貨會更新庫存價值，系統還會產生會計文件。",
+          "occurrenceIds": [
+            "read08-w204",
+            "read08-w205",
+            "read08-w206",
+            "read08-w207",
+            "read08-w208",
+            "read08-w209",
+            "read08-w210",
+            "read08-w211",
+            "read08-w212",
+            "read08-w213",
+            "read08-w214",
+            "read08-w215",
+            "read08-w216",
+            "read08-w217",
+            "read08-f218",
+            "read08-f219"
+          ]
+        },
+        {
+          "id": "read08-s16",
+          "paragraphId": "p4",
+          "start": 88,
+          "end": 177,
+          "text": "The valuation of the receipt depends in part on how the material is priced in the system.",
+          "translation": "收貨評價有一部分取決於系統對這項物料採用的計價方式。",
+          "occurrenceIds": [
+            "read08-w220",
+            "read08-w221",
+            "read08-w222",
+            "read08-w223",
+            "read08-w224",
+            "read08-w225",
+            "read08-w226",
+            "read08-w227",
+            "read08-w228",
+            "read08-w229",
+            "read08-w230",
+            "read08-w231",
+            "read08-w232",
+            "read08-w233",
+            "read08-w234",
+            "read08-w235",
+            "read08-w236",
+            "read08-f237"
+          ]
+        },
+        {
+          "id": "read08-s17",
+          "paragraphId": "p4",
+          "start": 178,
+          "end": 246,
+          "text": "Quantity and value are related, but they answer different questions.",
+          "translation": "數量和金額彼此相關，回答的卻是不同問題。",
+          "occurrenceIds": [
+            "read08-w238",
+            "read08-w239",
+            "read08-w240",
+            "read08-w241",
+            "read08-w242",
+            "read08-w243",
+            "read08-w244",
+            "read08-w245",
+            "read08-w246",
+            "read08-w247"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "During invoice verification, the clerk can compare the invoice with the order and the recorded receipts. Depending on the configuration and tolerance limits, the invoice may be blocked for payment. There is no reason to assume that the remaining twenty filters are lost. A second truck may be on its way. To reconcile the difference, the clerk checks the purchase order history and asks the warehouse to confirm the second delivery before requesting a correction. An unforeseen delay at the dock could leave the invoice waiting even after the goods arrive.",
+      "occurrences": [
+        {
+          "id": "read08-w248",
+          "word": "during",
+          "start": 0,
+          "end": 6,
+          "lemma": "during",
+          "pos": "介系詞",
+          "meaning": "在…期間",
+          "sense": "during.介系詞.02"
+        },
+        {
+          "id": "read08-w249",
+          "word": "invoice",
+          "start": 7,
+          "end": 14,
+          "lemma": "invoice",
+          "pos": "名詞",
+          "meaning": "發票",
+          "sense": "invoice.名詞.02"
+        },
+        {
+          "id": "read08-w250",
+          "word": "verification",
+          "start": 15,
+          "end": 27,
+          "lemma": "verification",
+          "pos": "名詞",
+          "meaning": "驗證",
+          "sense": "verification.名詞.02"
+        },
+        {
+          "id": "read08-w251",
+          "word": "the",
+          "start": 29,
+          "end": 32,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w252",
+          "word": "clerk",
+          "start": 33,
+          "end": 38,
+          "lemma": "clerk",
+          "pos": "名詞",
+          "meaning": "經辦人員",
+          "sense": "clerk.名詞.02"
+        },
+        {
+          "id": "read08-w253",
+          "word": "can",
+          "start": 39,
+          "end": 42,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read08-w254",
+          "word": "compare",
+          "start": 43,
+          "end": 50,
+          "lemma": "compare",
+          "pos": "動詞",
+          "meaning": "比對",
+          "sense": "compare.動詞.02"
+        },
+        {
+          "id": "read08-w255",
+          "word": "the",
+          "start": 51,
+          "end": 54,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w256",
+          "word": "invoice",
+          "start": 55,
+          "end": 62,
+          "lemma": "invoice",
+          "pos": "名詞",
+          "meaning": "發票",
+          "sense": "invoice.名詞.02"
+        },
+        {
+          "id": "read08-w257",
+          "word": "with",
+          "start": 63,
+          "end": 67,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read08-w258",
+          "word": "the",
+          "start": 68,
+          "end": 71,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w259",
+          "word": "order",
+          "start": 72,
+          "end": 77,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "採購單",
+          "sense": "order.名詞.採購單"
+        },
+        {
+          "id": "read08-w260",
+          "word": "and",
+          "start": 78,
+          "end": 81,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read08-w261",
+          "word": "the",
+          "start": 82,
+          "end": 85,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w262",
+          "word": "recorded",
+          "start": 86,
+          "end": 94,
+          "lemma": "record",
+          "pos": "動詞",
+          "meaning": "記錄",
+          "sense": "record.動詞.記錄"
+        },
+        {
+          "id": "read08-w263",
+          "word": "receipts",
+          "start": 95,
+          "end": 103,
+          "lemma": "receipt",
+          "pos": "名詞",
+          "meaning": "收貨紀錄",
+          "sense": "receipt.名詞.02"
+        },
+        {
+          "id": "read08-f264",
+          "word": "invoice verification",
+          "start": 7,
+          "end": 27,
+          "lemma": "invoice verification",
+          "pos": "片語",
+          "meaning": "發票驗證",
+          "sense": "phrase:invoice verification"
+        },
+        {
+          "id": "read08-w265",
+          "word": "depending",
+          "start": 105,
+          "end": 114,
+          "lemma": "depend",
+          "pos": "動詞",
+          "meaning": "取決於",
+          "sense": "depend.動詞.02"
+        },
+        {
+          "id": "read08-w266",
+          "word": "on",
+          "start": 115,
+          "end": 117,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read08-w267",
+          "word": "the",
+          "start": 118,
+          "end": 121,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w268",
+          "word": "configuration",
+          "start": 122,
+          "end": 135,
+          "lemma": "configuration",
+          "pos": "名詞",
+          "meaning": "系統設定",
+          "sense": "configuration.名詞.02"
+        },
+        {
+          "id": "read08-w269",
+          "word": "and",
+          "start": 136,
+          "end": 139,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read08-w270",
+          "word": "tolerance",
+          "start": 140,
+          "end": 149,
+          "lemma": "tolerance",
+          "pos": "名詞",
+          "meaning": "容差",
+          "sense": "tolerance.名詞.02"
+        },
+        {
+          "id": "read08-w271",
+          "word": "limits",
+          "start": 150,
+          "end": 156,
+          "lemma": "limit",
+          "pos": "名詞",
+          "meaning": "上限",
+          "sense": "limit.名詞.02"
+        },
+        {
+          "id": "read08-w272",
+          "word": "the",
+          "start": 158,
+          "end": 161,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w273",
+          "word": "invoice",
+          "start": 162,
+          "end": 169,
+          "lemma": "invoice",
+          "pos": "名詞",
+          "meaning": "發票",
+          "sense": "invoice.名詞.02"
+        },
+        {
+          "id": "read08-w274",
+          "word": "may",
+          "start": 170,
+          "end": 173,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read08-w275",
+          "word": "be",
+          "start": 174,
+          "end": 176,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read08-w276",
+          "word": "blocked",
+          "start": 177,
+          "end": 184,
+          "lemma": "block",
+          "pos": "動詞",
+          "meaning": "凍結",
+          "sense": "block.動詞.凍結"
+        },
+        {
+          "id": "read08-w277",
+          "word": "for",
+          "start": 185,
+          "end": 188,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read08-w278",
+          "word": "payment",
+          "start": 189,
+          "end": 196,
+          "lemma": "payment",
+          "pos": "名詞",
+          "meaning": "付款",
+          "sense": "payment.名詞.02"
+        },
+        {
+          "id": "read08-f279",
+          "word": "tolerance limits",
+          "start": 140,
+          "end": 156,
+          "lemma": "tolerance limits",
+          "pos": "片語",
+          "meaning": "容差上限",
+          "sense": "phrase:tolerance limits"
+        },
+        {
+          "id": "read08-f280",
+          "word": "blocked for payment",
+          "start": 177,
+          "end": 196,
+          "lemma": "blocked for payment",
+          "pos": "片語",
+          "meaning": "凍結付款",
+          "sense": "phrase:blocked for payment"
+        },
+        {
+          "id": "read08-f281",
+          "word": "depending on",
+          "start": 105,
+          "end": 117,
+          "lemma": "depend on",
+          "pos": "片語",
+          "meaning": "視…而定",
+          "sense": "phrase:depend on"
+        },
+        {
+          "id": "read08-w282",
+          "word": "there",
+          "start": 198,
+          "end": 203,
+          "lemma": "there",
+          "pos": "副詞",
+          "meaning": "那裡",
+          "sense": "there.副詞.02"
+        },
+        {
+          "id": "read08-w283",
+          "word": "is",
+          "start": 204,
+          "end": 206,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read08-w284",
+          "word": "no",
+          "start": 207,
+          "end": 209,
+          "lemma": "no",
+          "pos": "副詞",
+          "meaning": "不",
+          "sense": "no.副詞.02"
+        },
+        {
+          "id": "read08-w285",
+          "word": "reason",
+          "start": 210,
+          "end": 216,
+          "lemma": "reason",
+          "pos": "名詞",
+          "meaning": "原因",
+          "sense": "reason.名詞.02"
+        },
+        {
+          "id": "read08-w286",
+          "word": "to",
+          "start": 217,
+          "end": 219,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read08-w287",
+          "word": "assume",
+          "start": 220,
+          "end": 226,
+          "lemma": "assume",
+          "pos": "動詞",
+          "meaning": "假定",
+          "sense": "assume.動詞.02"
+        },
+        {
+          "id": "read08-w288",
+          "word": "that",
+          "start": 227,
+          "end": 231,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read08-w289",
+          "word": "the",
+          "start": 232,
+          "end": 235,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w290",
+          "word": "remaining",
+          "start": 236,
+          "end": 245,
+          "lemma": "remaining",
+          "pos": "形容詞",
+          "meaning": "剩餘的",
+          "sense": "remaining.形容詞.02"
+        },
+        {
+          "id": "read08-w291",
+          "word": "twenty",
+          "start": 246,
+          "end": 252,
+          "lemma": "twenty",
+          "pos": "數詞",
+          "meaning": "二十",
+          "sense": "twenty.數詞.02"
+        },
+        {
+          "id": "read08-w292",
+          "word": "filters",
+          "start": 253,
+          "end": 260,
+          "lemma": "filter",
+          "pos": "名詞",
+          "meaning": "濾芯",
+          "sense": "filter.名詞.02"
+        },
+        {
+          "id": "read08-w293",
+          "word": "are",
+          "start": 261,
+          "end": 264,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read08-w294",
+          "word": "lost",
+          "start": 265,
+          "end": 269,
+          "lemma": "lost",
+          "pos": "形容詞",
+          "meaning": "遺失的",
+          "sense": "lost.形容詞.02"
+        },
+        {
+          "id": "read08-w295",
+          "word": "a",
+          "start": 271,
+          "end": 272,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w296",
+          "word": "second",
+          "start": 273,
+          "end": 279,
+          "lemma": "second",
+          "pos": "數詞",
+          "meaning": "第二",
+          "sense": "second.數詞.第二"
+        },
+        {
+          "id": "read08-w297",
+          "word": "truck",
+          "start": 280,
+          "end": 285,
+          "lemma": "truck",
+          "pos": "名詞",
+          "meaning": "貨車",
+          "sense": "truck.名詞.02"
+        },
+        {
+          "id": "read08-w298",
+          "word": "may",
+          "start": 286,
+          "end": 289,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read08-w299",
+          "word": "be",
+          "start": 290,
+          "end": 292,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read08-w300",
+          "word": "on",
+          "start": 293,
+          "end": 295,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read08-w301",
+          "word": "its",
+          "start": 296,
+          "end": 299,
+          "lemma": "its",
+          "pos": "限定詞",
+          "meaning": "它的",
+          "sense": "its.限定詞.02"
+        },
+        {
+          "id": "read08-w302",
+          "word": "way",
+          "start": 300,
+          "end": 303,
+          "lemma": "way",
+          "pos": "名詞",
+          "meaning": "方式",
+          "sense": "way.名詞.02"
+        },
+        {
+          "id": "read08-f303",
+          "word": "on its way",
+          "start": 293,
+          "end": 303,
+          "lemma": "on its way",
+          "pos": "片語",
+          "meaning": "在途中",
+          "sense": "phrase:on its way"
+        },
+        {
+          "id": "read08-w304",
+          "word": "to",
+          "start": 305,
+          "end": 307,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read08-w305",
+          "word": "reconcile",
+          "start": 308,
+          "end": 317,
+          "lemma": "reconcile",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "reconcile.動詞.02"
+        },
+        {
+          "id": "read08-w306",
+          "word": "the",
+          "start": 318,
+          "end": 321,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w307",
+          "word": "difference",
+          "start": 322,
+          "end": 332,
+          "lemma": "difference",
+          "pos": "名詞",
+          "meaning": "差異",
+          "sense": "difference.名詞.02"
+        },
+        {
+          "id": "read08-w308",
+          "word": "the",
+          "start": 334,
+          "end": 337,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w309",
+          "word": "clerk",
+          "start": 338,
+          "end": 343,
+          "lemma": "clerk",
+          "pos": "名詞",
+          "meaning": "經辦人員",
+          "sense": "clerk.名詞.02"
+        },
+        {
+          "id": "read08-w310",
+          "word": "checks",
+          "start": 344,
+          "end": 350,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read08-w311",
+          "word": "the",
+          "start": 351,
+          "end": 354,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w312",
+          "word": "purchase",
+          "start": 355,
+          "end": 363,
+          "lemma": "purchase",
+          "pos": "名詞",
+          "meaning": "採購",
+          "sense": "purchase.名詞.02"
+        },
+        {
+          "id": "read08-w313",
+          "word": "order",
+          "start": 364,
+          "end": 369,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "採購單",
+          "sense": "order.名詞.採購單"
+        },
+        {
+          "id": "read08-w314",
+          "word": "history",
+          "start": 370,
+          "end": 377,
+          "lemma": "history",
+          "pos": "名詞",
+          "meaning": "歷史紀錄",
+          "sense": "history.名詞.02"
+        },
+        {
+          "id": "read08-w315",
+          "word": "and",
+          "start": 378,
+          "end": 381,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read08-w316",
+          "word": "asks",
+          "start": 382,
+          "end": 386,
+          "lemma": "ask",
+          "pos": "動詞",
+          "meaning": "請求",
+          "sense": "ask.動詞.請求"
+        },
+        {
+          "id": "read08-w317",
+          "word": "the",
+          "start": 387,
+          "end": 390,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w318",
+          "word": "warehouse",
+          "start": 391,
+          "end": 400,
+          "lemma": "warehouse",
+          "pos": "名詞",
+          "meaning": "倉庫",
+          "sense": "warehouse.名詞.02"
+        },
+        {
+          "id": "read08-w319",
+          "word": "to",
+          "start": 401,
+          "end": 403,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read08-w320",
+          "word": "confirm",
+          "start": 404,
+          "end": 411,
+          "lemma": "confirm",
+          "pos": "動詞",
+          "meaning": "確認",
+          "sense": "confirm.動詞.02"
+        },
+        {
+          "id": "read08-w321",
+          "word": "the",
+          "start": 412,
+          "end": 415,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w322",
+          "word": "second",
+          "start": 416,
+          "end": 422,
+          "lemma": "second",
+          "pos": "數詞",
+          "meaning": "第二",
+          "sense": "second.數詞.第二"
+        },
+        {
+          "id": "read08-w323",
+          "word": "delivery",
+          "start": 423,
+          "end": 431,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read08-w324",
+          "word": "before",
+          "start": 432,
+          "end": 438,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read08-w325",
+          "word": "requesting",
+          "start": 439,
+          "end": 449,
+          "lemma": "request",
+          "pos": "動詞",
+          "meaning": "要求",
+          "sense": "request.動詞.02"
+        },
+        {
+          "id": "read08-w326",
+          "word": "a",
+          "start": 450,
+          "end": 451,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read08-w327",
+          "word": "correction",
+          "start": 452,
+          "end": 462,
+          "lemma": "correction",
+          "pos": "名詞",
+          "meaning": "更正",
+          "sense": "correction.名詞.02"
+        },
+        {
+          "id": "read08-f328",
+          "word": "purchase order",
+          "start": 355,
+          "end": 369,
+          "lemma": "purchase order",
+          "pos": "片語",
+          "meaning": "採購單",
+          "sense": "phrase:purchase order"
+        },
+        {
+          "id": "read08-f329",
+          "word": "purchase order history",
+          "start": 355,
+          "end": 377,
+          "lemma": "purchase order history",
+          "pos": "片語",
+          "meaning": "採購單歷史紀錄",
+          "sense": "phrase:purchase order history"
+        },
+        {
+          "id": "read08-w330",
+          "word": "an",
+          "start": 464,
+          "end": 466,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read08-w331",
+          "word": "unforeseen",
+          "start": 467,
+          "end": 477,
+          "lemma": "unforeseen",
+          "pos": "形容詞",
+          "meaning": "意料之外的",
+          "sense": "unforeseen.形容詞.02"
+        },
+        {
+          "id": "read08-w332",
+          "word": "delay",
+          "start": 478,
+          "end": 483,
+          "lemma": "delay",
+          "pos": "名詞",
+          "meaning": "延誤",
+          "sense": "delay.名詞.02"
+        },
+        {
+          "id": "read08-w333",
+          "word": "at",
+          "start": 484,
+          "end": 486,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read08-w334",
+          "word": "the",
+          "start": 487,
+          "end": 490,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w335",
+          "word": "dock",
+          "start": 491,
+          "end": 495,
+          "lemma": "dock",
+          "pos": "名詞",
+          "meaning": "裝卸區",
+          "sense": "dock.名詞.02"
+        },
+        {
+          "id": "read08-w336",
+          "word": "could",
+          "start": 496,
+          "end": 501,
+          "lemma": "could",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "could.助動詞.02"
+        },
+        {
+          "id": "read08-w337",
+          "word": "leave",
+          "start": 502,
+          "end": 507,
+          "lemma": "leave",
+          "pos": "動詞",
+          "meaning": "讓…處於",
+          "sense": "leave.動詞.讓…處於"
+        },
+        {
+          "id": "read08-w338",
+          "word": "the",
+          "start": 508,
+          "end": 511,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w339",
+          "word": "invoice",
+          "start": 512,
+          "end": 519,
+          "lemma": "invoice",
+          "pos": "名詞",
+          "meaning": "發票",
+          "sense": "invoice.名詞.02"
+        },
+        {
+          "id": "read08-w340",
+          "word": "waiting",
+          "start": 520,
+          "end": 527,
+          "lemma": "wait",
+          "pos": "動詞",
+          "meaning": "等候",
+          "sense": "wait.動詞.02"
+        },
+        {
+          "id": "read08-w341",
+          "word": "even",
+          "start": 528,
+          "end": 532,
+          "lemma": "even",
+          "pos": "副詞",
+          "meaning": "甚至",
+          "sense": "even.副詞.02"
+        },
+        {
+          "id": "read08-w342",
+          "word": "after",
+          "start": 533,
+          "end": 538,
+          "lemma": "after",
+          "pos": "介系詞",
+          "meaning": "在…之後",
+          "sense": "after.介系詞.02"
+        },
+        {
+          "id": "read08-w343",
+          "word": "the",
+          "start": 539,
+          "end": 542,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read08-w344",
+          "word": "goods",
+          "start": 543,
+          "end": 548,
+          "lemma": "goods",
+          "pos": "名詞",
+          "meaning": "貨物",
+          "sense": "goods.名詞.02"
+        },
+        {
+          "id": "read08-w345",
+          "word": "arrive",
+          "start": 549,
+          "end": 555,
+          "lemma": "arrive",
+          "pos": "動詞",
+          "meaning": "抵達",
+          "sense": "arrive.動詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read08-s18",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 104,
+          "text": "During invoice verification, the clerk can compare the invoice with the order and the recorded receipts.",
+          "translation": "進行發票驗證時，經辦人員可以把發票和採購單、收貨紀錄相互比對。",
+          "occurrenceIds": [
+            "read08-w248",
+            "read08-w249",
+            "read08-w250",
+            "read08-w251",
+            "read08-w252",
+            "read08-w253",
+            "read08-w254",
+            "read08-w255",
+            "read08-w256",
+            "read08-w257",
+            "read08-w258",
+            "read08-w259",
+            "read08-w260",
+            "read08-w261",
+            "read08-w262",
+            "read08-w263",
+            "read08-f264"
+          ]
+        },
+        {
+          "id": "read08-s19",
+          "paragraphId": "p5",
+          "start": 105,
+          "end": 197,
+          "text": "Depending on the configuration and tolerance limits, the invoice may be blocked for payment.",
+          "translation": "依系統設定和容差上限而定，這張發票可能會被凍結付款。",
+          "occurrenceIds": [
+            "read08-w265",
+            "read08-w266",
+            "read08-w267",
+            "read08-w268",
+            "read08-w269",
+            "read08-w270",
+            "read08-w271",
+            "read08-w272",
+            "read08-w273",
+            "read08-w274",
+            "read08-w275",
+            "read08-w276",
+            "read08-w277",
+            "read08-w278",
+            "read08-f279",
+            "read08-f280",
+            "read08-f281"
+          ]
+        },
+        {
+          "id": "read08-s20",
+          "paragraphId": "p5",
+          "start": 198,
+          "end": 270,
+          "text": "There is no reason to assume that the remaining twenty filters are lost.",
+          "translation": "目前沒有理由認定剩下的二十個濾芯已經遺失。",
+          "occurrenceIds": [
+            "read08-w282",
+            "read08-w283",
+            "read08-w284",
+            "read08-w285",
+            "read08-w286",
+            "read08-w287",
+            "read08-w288",
+            "read08-w289",
+            "read08-w290",
+            "read08-w291",
+            "read08-w292",
+            "read08-w293",
+            "read08-w294"
+          ]
+        },
+        {
+          "id": "read08-s21",
+          "paragraphId": "p5",
+          "start": 271,
+          "end": 304,
+          "text": "A second truck may be on its way.",
+          "translation": "第二輛貨車可能還在途中。",
+          "occurrenceIds": [
+            "read08-w295",
+            "read08-w296",
+            "read08-w297",
+            "read08-w298",
+            "read08-w299",
+            "read08-w300",
+            "read08-w301",
+            "read08-w302",
+            "read08-f303"
+          ]
+        },
+        {
+          "id": "read08-s22",
+          "paragraphId": "p5",
+          "start": 305,
+          "end": 463,
+          "text": "To reconcile the difference, the clerk checks the purchase order history and asks the warehouse to confirm the second delivery before requesting a correction.",
+          "translation": "為了釐清差異，經辦人員會查採購單歷史，請倉庫確認第二批到貨情況，再決定是否要求更正。",
+          "occurrenceIds": [
+            "read08-w304",
+            "read08-w305",
+            "read08-w306",
+            "read08-w307",
+            "read08-w308",
+            "read08-w309",
+            "read08-w310",
+            "read08-w311",
+            "read08-w312",
+            "read08-w313",
+            "read08-w314",
+            "read08-w315",
+            "read08-w316",
+            "read08-w317",
+            "read08-w318",
+            "read08-w319",
+            "read08-w320",
+            "read08-w321",
+            "read08-w322",
+            "read08-w323",
+            "read08-w324",
+            "read08-w325",
+            "read08-w326",
+            "read08-w327",
+            "read08-f328",
+            "read08-f329"
+          ]
+        },
+        {
+          "id": "read08-s23",
+          "paragraphId": "p5",
+          "start": 464,
+          "end": 556,
+          "text": "An unforeseen delay at the dock could leave the invoice waiting even after the goods arrive.",
+          "translation": "卸貨區若發生意料之外的延誤，即使貨已送達，發票仍可能得等候處理。",
+          "occurrenceIds": [
+            "read08-w330",
+            "read08-w331",
+            "read08-w332",
+            "read08-w333",
+            "read08-w334",
+            "read08-w335",
+            "read08-w336",
+            "read08-w337",
+            "read08-w338",
+            "read08-w339",
+            "read08-w340",
+            "read08-w341",
+            "read08-w342",
+            "read08-w343",
+            "read08-w344",
+            "read08-w345"
+          ]
+        }
+      ]
+    }
+  ]
+}

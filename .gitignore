@@ -1,0 +1,8 @@
+*.env
+.env*
+*backup*.json
+*.pem
+*.key
+*.log
+node_modules/
+dist/

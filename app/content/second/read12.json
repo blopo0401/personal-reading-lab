@@ -1,0 +1,3251 @@
+{
+  "schemaVersion": 2,
+  "id": "read12",
+  "revision": 1,
+  "title": "How to Explain Your Project Experience",
+  "titleZh": "面試時，怎麼說清楚自己的專案經驗？",
+  "category": "商務",
+  "collection": "商務英文",
+  "level": "B1",
+  "wordCount": 261,
+  "estimatedMinutes": 3,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "The STAR method | Get careers information and advice",
+      "url": "https://nationalcareers.service.gov.uk/careers-advice/interview-advice/the-star-method"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "An interviewer asks about your experience with process improvement. You explain that you were responsible for testing a new returns system and that the project was a success. Then comes a harder question. “What did you personally contribute?”",
+      "occurrences": [
+        {
+          "id": "read12-w1",
+          "word": "an",
+          "start": 0,
+          "end": 2,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read12-w2",
+          "word": "interviewer",
+          "start": 3,
+          "end": 14,
+          "lemma": "interviewer",
+          "pos": "名詞",
+          "meaning": "面試官",
+          "sense": "interviewer.名詞.02"
+        },
+        {
+          "id": "read12-w3",
+          "word": "asks",
+          "start": 15,
+          "end": 19,
+          "lemma": "ask",
+          "pos": "動詞",
+          "meaning": "詢問",
+          "sense": "ask.動詞.02"
+        },
+        {
+          "id": "read12-w4",
+          "word": "about",
+          "start": 20,
+          "end": 25,
+          "lemma": "about",
+          "pos": "介系詞",
+          "meaning": "關於",
+          "sense": "about.介系詞.02"
+        },
+        {
+          "id": "read12-w5",
+          "word": "your",
+          "start": 26,
+          "end": 30,
+          "lemma": "your",
+          "pos": "限定詞",
+          "meaning": "你的",
+          "sense": "your.限定詞.02"
+        },
+        {
+          "id": "read12-w6",
+          "word": "experience",
+          "start": 31,
+          "end": 41,
+          "lemma": "experience",
+          "pos": "名詞",
+          "meaning": "經驗",
+          "sense": "experience.名詞.02"
+        },
+        {
+          "id": "read12-w7",
+          "word": "with",
+          "start": 42,
+          "end": 46,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read12-w8",
+          "word": "process",
+          "start": 47,
+          "end": 54,
+          "lemma": "process",
+          "pos": "名詞",
+          "meaning": "流程",
+          "sense": "process.名詞.02"
+        },
+        {
+          "id": "read12-w9",
+          "word": "improvement",
+          "start": 55,
+          "end": 66,
+          "lemma": "improvement",
+          "pos": "名詞",
+          "meaning": "改善",
+          "sense": "improvement.名詞.02"
+        },
+        {
+          "id": "read12-f10",
+          "word": "process improvement",
+          "start": 47,
+          "end": 66,
+          "lemma": "process improvement",
+          "pos": "片語",
+          "meaning": "流程改善",
+          "sense": "phrase:process improvement"
+        },
+        {
+          "id": "read12-w11",
+          "word": "you",
+          "start": 68,
+          "end": 71,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read12-w12",
+          "word": "explain",
+          "start": 72,
+          "end": 79,
+          "lemma": "explain",
+          "pos": "動詞",
+          "meaning": "說明",
+          "sense": "explain.動詞.02"
+        },
+        {
+          "id": "read12-w13",
+          "word": "that",
+          "start": 80,
+          "end": 84,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read12-w14",
+          "word": "you",
+          "start": 85,
+          "end": 88,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read12-w15",
+          "word": "were",
+          "start": 89,
+          "end": 93,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read12-w16",
+          "word": "responsible",
+          "start": 94,
+          "end": 105,
+          "lemma": "responsible",
+          "pos": "形容詞",
+          "meaning": "負責的",
+          "sense": "responsible.形容詞.02"
+        },
+        {
+          "id": "read12-w17",
+          "word": "for",
+          "start": 106,
+          "end": 109,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read12-w18",
+          "word": "testing",
+          "start": 110,
+          "end": 117,
+          "lemma": "testing",
+          "pos": "名詞",
+          "meaning": "測試",
+          "sense": "testing.名詞.02"
+        },
+        {
+          "id": "read12-w19",
+          "word": "a",
+          "start": 118,
+          "end": 119,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read12-w20",
+          "word": "new",
+          "start": 120,
+          "end": 123,
+          "lemma": "new",
+          "pos": "形容詞",
+          "meaning": "新的",
+          "sense": "new.形容詞.02"
+        },
+        {
+          "id": "read12-w21",
+          "word": "returns",
+          "start": 124,
+          "end": 131,
+          "lemma": "return",
+          "pos": "名詞",
+          "meaning": "退貨",
+          "sense": "return.名詞.退貨"
+        },
+        {
+          "id": "read12-w22",
+          "word": "system",
+          "start": 132,
+          "end": 138,
+          "lemma": "system",
+          "pos": "名詞",
+          "meaning": "系統",
+          "sense": "system.名詞.02"
+        },
+        {
+          "id": "read12-w23",
+          "word": "and",
+          "start": 139,
+          "end": 142,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read12-w24",
+          "word": "that",
+          "start": 143,
+          "end": 147,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read12-w25",
+          "word": "the",
+          "start": 148,
+          "end": 151,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w26",
+          "word": "project",
+          "start": 152,
+          "end": 159,
+          "lemma": "project",
+          "pos": "名詞",
+          "meaning": "專案",
+          "sense": "project.名詞.專案"
+        },
+        {
+          "id": "read12-w27",
+          "word": "was",
+          "start": 160,
+          "end": 163,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read12-w28",
+          "word": "a",
+          "start": 164,
+          "end": 165,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read12-w29",
+          "word": "success",
+          "start": 166,
+          "end": 173,
+          "lemma": "success",
+          "pos": "名詞",
+          "meaning": "成功",
+          "sense": "success.名詞.02"
+        },
+        {
+          "id": "read12-f30",
+          "word": "responsible for",
+          "start": 94,
+          "end": 109,
+          "lemma": "responsible for",
+          "pos": "片語",
+          "meaning": "負責",
+          "sense": "phrase:responsible for"
+        },
+        {
+          "id": "read12-w31",
+          "word": "then",
+          "start": 175,
+          "end": 179,
+          "lemma": "then",
+          "pos": "副詞",
+          "meaning": "接著",
+          "sense": "then.副詞.02"
+        },
+        {
+          "id": "read12-w32",
+          "word": "comes",
+          "start": 180,
+          "end": 185,
+          "lemma": "come",
+          "pos": "動詞",
+          "meaning": "來",
+          "sense": "come.動詞.02"
+        },
+        {
+          "id": "read12-w33",
+          "word": "a",
+          "start": 186,
+          "end": 187,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read12-w34",
+          "word": "harder",
+          "start": 188,
+          "end": 194,
+          "lemma": "hard",
+          "pos": "形容詞",
+          "meaning": "困難的",
+          "sense": "hard.形容詞.02"
+        },
+        {
+          "id": "read12-w35",
+          "word": "question",
+          "start": 195,
+          "end": 203,
+          "lemma": "question",
+          "pos": "名詞",
+          "meaning": "問題",
+          "sense": "question.名詞.02"
+        },
+        {
+          "id": "read12-w36",
+          "word": "what",
+          "start": 206,
+          "end": 210,
+          "lemma": "what",
+          "pos": "代名詞",
+          "meaning": "什麼",
+          "sense": "what.代名詞.02"
+        },
+        {
+          "id": "read12-w37",
+          "word": "did",
+          "start": 211,
+          "end": 214,
+          "lemma": "do",
+          "pos": "助動詞",
+          "meaning": "用於疑問或否定",
+          "sense": "do.助動詞.02"
+        },
+        {
+          "id": "read12-w38",
+          "word": "you",
+          "start": 215,
+          "end": 218,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read12-w39",
+          "word": "personally",
+          "start": 219,
+          "end": 229,
+          "lemma": "personally",
+          "pos": "副詞",
+          "meaning": "親自",
+          "sense": "personally.副詞.02"
+        },
+        {
+          "id": "read12-w40",
+          "word": "contribute",
+          "start": 230,
+          "end": 240,
+          "lemma": "contribute",
+          "pos": "動詞",
+          "meaning": "貢獻",
+          "sense": "contribute.動詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read12-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 67,
+          "text": "An interviewer asks about your experience with process improvement.",
+          "translation": "面試官問起你改善流程的經驗。",
+          "occurrenceIds": [
+            "read12-w1",
+            "read12-w2",
+            "read12-w3",
+            "read12-w4",
+            "read12-w5",
+            "read12-w6",
+            "read12-w7",
+            "read12-w8",
+            "read12-w9",
+            "read12-f10"
+          ]
+        },
+        {
+          "id": "read12-s2",
+          "paragraphId": "p1",
+          "start": 68,
+          "end": 174,
+          "text": "You explain that you were responsible for testing a new returns system and that the project was a success.",
+          "translation": "你說自己負責測試一套新的退貨系統，專案也很成功。",
+          "occurrenceIds": [
+            "read12-w11",
+            "read12-w12",
+            "read12-w13",
+            "read12-w14",
+            "read12-w15",
+            "read12-w16",
+            "read12-w17",
+            "read12-w18",
+            "read12-w19",
+            "read12-w20",
+            "read12-w21",
+            "read12-w22",
+            "read12-w23",
+            "read12-w24",
+            "read12-w25",
+            "read12-w26",
+            "read12-w27",
+            "read12-w28",
+            "read12-w29",
+            "read12-f30"
+          ]
+        },
+        {
+          "id": "read12-s3",
+          "paragraphId": "p1",
+          "start": 175,
+          "end": 204,
+          "text": "Then comes a harder question.",
+          "translation": "接下來的問題更難回答。",
+          "occurrenceIds": [
+            "read12-w31",
+            "read12-w32",
+            "read12-w33",
+            "read12-w34",
+            "read12-w35"
+          ]
+        },
+        {
+          "id": "read12-s4",
+          "paragraphId": "p1",
+          "start": 205,
+          "end": 242,
+          "text": "“What did you personally contribute?”",
+          "translation": "「你自己具體做了什麼？」",
+          "occurrenceIds": [
+            "read12-w36",
+            "read12-w37",
+            "read12-w38",
+            "read12-w39",
+            "read12-w40"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Consider a candidate who helped streamline the approval process for refunds. She starts with a detail that the interviewer can picture. Every morning, a manager opened two reports and copied the same order numbers into a third file. The task was slow and prone to human error. Her challenge was to improve the process without removing a required check.",
+      "occurrences": [
+        {
+          "id": "read12-w41",
+          "word": "consider",
+          "start": 0,
+          "end": 8,
+          "lemma": "consider",
+          "pos": "動詞",
+          "meaning": "想想",
+          "sense": "consider.動詞.02"
+        },
+        {
+          "id": "read12-w42",
+          "word": "a",
+          "start": 9,
+          "end": 10,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read12-w43",
+          "word": "candidate",
+          "start": 11,
+          "end": 20,
+          "lemma": "candidate",
+          "pos": "名詞",
+          "meaning": "求職者",
+          "sense": "candidate.名詞.02"
+        },
+        {
+          "id": "read12-w44",
+          "word": "who",
+          "start": 21,
+          "end": 24,
+          "lemma": "who",
+          "pos": "代名詞",
+          "meaning": "誰",
+          "sense": "who.代名詞.02"
+        },
+        {
+          "id": "read12-w45",
+          "word": "helped",
+          "start": 25,
+          "end": 31,
+          "lemma": "help",
+          "pos": "動詞",
+          "meaning": "協助",
+          "sense": "help.動詞.02"
+        },
+        {
+          "id": "read12-w46",
+          "word": "streamline",
+          "start": 32,
+          "end": 42,
+          "lemma": "streamline",
+          "pos": "動詞",
+          "meaning": "簡化",
+          "sense": "streamline.動詞.02"
+        },
+        {
+          "id": "read12-w47",
+          "word": "the",
+          "start": 43,
+          "end": 46,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w48",
+          "word": "approval",
+          "start": 47,
+          "end": 55,
+          "lemma": "approval",
+          "pos": "名詞",
+          "meaning": "核准",
+          "sense": "approval.名詞.02"
+        },
+        {
+          "id": "read12-w49",
+          "word": "process",
+          "start": 56,
+          "end": 63,
+          "lemma": "process",
+          "pos": "名詞",
+          "meaning": "流程",
+          "sense": "process.名詞.02"
+        },
+        {
+          "id": "read12-w50",
+          "word": "for",
+          "start": 64,
+          "end": 67,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read12-w51",
+          "word": "refunds",
+          "start": 68,
+          "end": 75,
+          "lemma": "refund",
+          "pos": "名詞",
+          "meaning": "退款",
+          "sense": "refund.名詞.02"
+        },
+        {
+          "id": "read12-f52",
+          "word": "streamline the approval process",
+          "start": 32,
+          "end": 63,
+          "lemma": "streamline the approval process",
+          "pos": "片語",
+          "meaning": "簡化簽核流程",
+          "sense": "phrase:streamline the approval process"
+        },
+        {
+          "id": "read12-w53",
+          "word": "she",
+          "start": 77,
+          "end": 80,
+          "lemma": "she",
+          "pos": "代名詞",
+          "meaning": "她",
+          "sense": "she.代名詞.02"
+        },
+        {
+          "id": "read12-w54",
+          "word": "starts",
+          "start": 81,
+          "end": 87,
+          "lemma": "start",
+          "pos": "動詞",
+          "meaning": "開始",
+          "sense": "start.動詞.02"
+        },
+        {
+          "id": "read12-w55",
+          "word": "with",
+          "start": 88,
+          "end": 92,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read12-w56",
+          "word": "a",
+          "start": 93,
+          "end": 94,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read12-w57",
+          "word": "detail",
+          "start": 95,
+          "end": 101,
+          "lemma": "detail",
+          "pos": "名詞",
+          "meaning": "細節",
+          "sense": "detail.名詞.02"
+        },
+        {
+          "id": "read12-w58",
+          "word": "that",
+          "start": 102,
+          "end": 106,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read12-w59",
+          "word": "the",
+          "start": 107,
+          "end": 110,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w60",
+          "word": "interviewer",
+          "start": 111,
+          "end": 122,
+          "lemma": "interviewer",
+          "pos": "名詞",
+          "meaning": "面試官",
+          "sense": "interviewer.名詞.02"
+        },
+        {
+          "id": "read12-w61",
+          "word": "can",
+          "start": 123,
+          "end": 126,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read12-w62",
+          "word": "picture",
+          "start": 127,
+          "end": 134,
+          "lemma": "picture",
+          "pos": "動詞",
+          "meaning": "想像",
+          "sense": "picture.動詞.02"
+        },
+        {
+          "id": "read12-w63",
+          "word": "every",
+          "start": 136,
+          "end": 141,
+          "lemma": "every",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "every.限定詞.02"
+        },
+        {
+          "id": "read12-w64",
+          "word": "morning",
+          "start": 142,
+          "end": 149,
+          "lemma": "morning",
+          "pos": "名詞",
+          "meaning": "早上",
+          "sense": "morning.名詞.02"
+        },
+        {
+          "id": "read12-w65",
+          "word": "a",
+          "start": 151,
+          "end": 152,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read12-w66",
+          "word": "manager",
+          "start": 153,
+          "end": 160,
+          "lemma": "manager",
+          "pos": "名詞",
+          "meaning": "主管",
+          "sense": "manager.名詞.02"
+        },
+        {
+          "id": "read12-w67",
+          "word": "opened",
+          "start": 161,
+          "end": 167,
+          "lemma": "open",
+          "pos": "動詞",
+          "meaning": "打開",
+          "sense": "open.動詞.打開"
+        },
+        {
+          "id": "read12-w68",
+          "word": "two",
+          "start": 168,
+          "end": 171,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read12-w69",
+          "word": "reports",
+          "start": 172,
+          "end": 179,
+          "lemma": "report",
+          "pos": "名詞",
+          "meaning": "報表",
+          "sense": "report.名詞.02"
+        },
+        {
+          "id": "read12-w70",
+          "word": "and",
+          "start": 180,
+          "end": 183,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read12-w71",
+          "word": "copied",
+          "start": 184,
+          "end": 190,
+          "lemma": "copy",
+          "pos": "動詞",
+          "meaning": "複製",
+          "sense": "copy.動詞.02"
+        },
+        {
+          "id": "read12-w72",
+          "word": "the",
+          "start": 191,
+          "end": 194,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w73",
+          "word": "same",
+          "start": 195,
+          "end": 199,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read12-w74",
+          "word": "order",
+          "start": 200,
+          "end": 205,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "訂單",
+          "sense": "order.名詞.訂單"
+        },
+        {
+          "id": "read12-w75",
+          "word": "numbers",
+          "start": 206,
+          "end": 213,
+          "lemma": "number",
+          "pos": "名詞",
+          "meaning": "數字",
+          "sense": "number.名詞.02"
+        },
+        {
+          "id": "read12-w76",
+          "word": "into",
+          "start": 214,
+          "end": 218,
+          "lemma": "into",
+          "pos": "介系詞",
+          "meaning": "進入",
+          "sense": "into.介系詞.02"
+        },
+        {
+          "id": "read12-w77",
+          "word": "a",
+          "start": 219,
+          "end": 220,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read12-w78",
+          "word": "third",
+          "start": 221,
+          "end": 226,
+          "lemma": "third",
+          "pos": "數詞",
+          "meaning": "第三",
+          "sense": "third.數詞.02"
+        },
+        {
+          "id": "read12-w79",
+          "word": "file",
+          "start": 227,
+          "end": 231,
+          "lemma": "file",
+          "pos": "名詞",
+          "meaning": "檔案",
+          "sense": "file.名詞.02"
+        },
+        {
+          "id": "read12-w80",
+          "word": "the",
+          "start": 233,
+          "end": 236,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w81",
+          "word": "task",
+          "start": 237,
+          "end": 241,
+          "lemma": "task",
+          "pos": "名詞",
+          "meaning": "工作",
+          "sense": "task.名詞.02"
+        },
+        {
+          "id": "read12-w82",
+          "word": "was",
+          "start": 242,
+          "end": 245,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read12-w83",
+          "word": "slow",
+          "start": 246,
+          "end": 250,
+          "lemma": "slow",
+          "pos": "形容詞",
+          "meaning": "緩慢的",
+          "sense": "slow.形容詞.02"
+        },
+        {
+          "id": "read12-w84",
+          "word": "and",
+          "start": 251,
+          "end": 254,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read12-w85",
+          "word": "prone",
+          "start": 255,
+          "end": 260,
+          "lemma": "prone",
+          "pos": "形容詞",
+          "meaning": "容易遭遇的",
+          "sense": "prone.形容詞.02"
+        },
+        {
+          "id": "read12-w86",
+          "word": "to",
+          "start": 261,
+          "end": 263,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "引出容易遇到的情況",
+          "sense": "to.介系詞.引出容易遇到的情況"
+        },
+        {
+          "id": "read12-w87",
+          "word": "human",
+          "start": 264,
+          "end": 269,
+          "lemma": "human",
+          "pos": "形容詞",
+          "meaning": "人為的",
+          "sense": "human.形容詞.02"
+        },
+        {
+          "id": "read12-w88",
+          "word": "error",
+          "start": 270,
+          "end": 275,
+          "lemma": "error",
+          "pos": "名詞",
+          "meaning": "錯誤",
+          "sense": "error.名詞.02"
+        },
+        {
+          "id": "read12-f89",
+          "word": "prone to",
+          "start": 255,
+          "end": 263,
+          "lemma": "prone to",
+          "pos": "片語",
+          "meaning": "容易發生；易受…影響",
+          "sense": "phrase:prone to"
+        },
+        {
+          "id": "read12-f90",
+          "word": "prone to human error",
+          "start": 255,
+          "end": 275,
+          "lemma": "prone to human error",
+          "pos": "片語",
+          "meaning": "容易出現人為錯誤",
+          "sense": "phrase:prone to human error"
+        },
+        {
+          "id": "read12-w91",
+          "word": "her",
+          "start": 277,
+          "end": 280,
+          "lemma": "her",
+          "pos": "限定詞",
+          "meaning": "她的",
+          "sense": "her.限定詞.02"
+        },
+        {
+          "id": "read12-w92",
+          "word": "challenge",
+          "start": 281,
+          "end": 290,
+          "lemma": "challenge",
+          "pos": "名詞",
+          "meaning": "挑戰",
+          "sense": "challenge.名詞.02"
+        },
+        {
+          "id": "read12-w93",
+          "word": "was",
+          "start": 291,
+          "end": 294,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read12-w94",
+          "word": "to",
+          "start": 295,
+          "end": 297,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read12-w95",
+          "word": "improve",
+          "start": 298,
+          "end": 305,
+          "lemma": "improve",
+          "pos": "動詞",
+          "meaning": "改善",
+          "sense": "improve.動詞.02"
+        },
+        {
+          "id": "read12-w96",
+          "word": "the",
+          "start": 306,
+          "end": 309,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w97",
+          "word": "process",
+          "start": 310,
+          "end": 317,
+          "lemma": "process",
+          "pos": "名詞",
+          "meaning": "流程",
+          "sense": "process.名詞.02"
+        },
+        {
+          "id": "read12-w98",
+          "word": "without",
+          "start": 318,
+          "end": 325,
+          "lemma": "without",
+          "pos": "介系詞",
+          "meaning": "沒有",
+          "sense": "without.介系詞.02"
+        },
+        {
+          "id": "read12-w99",
+          "word": "removing",
+          "start": 326,
+          "end": 334,
+          "lemma": "remove",
+          "pos": "動詞",
+          "meaning": "移除",
+          "sense": "remove.動詞.02"
+        },
+        {
+          "id": "read12-w100",
+          "word": "a",
+          "start": 335,
+          "end": 336,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read12-w101",
+          "word": "required",
+          "start": 337,
+          "end": 345,
+          "lemma": "required",
+          "pos": "形容詞",
+          "meaning": "必要的",
+          "sense": "required.形容詞.02"
+        },
+        {
+          "id": "read12-w102",
+          "word": "check",
+          "start": 346,
+          "end": 351,
+          "lemma": "check",
+          "pos": "名詞",
+          "meaning": "查核",
+          "sense": "check.名詞.查核"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read12-s5",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 76,
+          "text": "Consider a candidate who helped streamline the approval process for refunds.",
+          "translation": "以一位曾協助簡化退款簽核流程的求職者為例。",
+          "occurrenceIds": [
+            "read12-w41",
+            "read12-w42",
+            "read12-w43",
+            "read12-w44",
+            "read12-w45",
+            "read12-w46",
+            "read12-w47",
+            "read12-w48",
+            "read12-w49",
+            "read12-w50",
+            "read12-w51",
+            "read12-f52"
+          ]
+        },
+        {
+          "id": "read12-s6",
+          "paragraphId": "p2",
+          "start": 77,
+          "end": 135,
+          "text": "She starts with a detail that the interviewer can picture.",
+          "translation": "她先描述一個面試官能想像的細節。",
+          "occurrenceIds": [
+            "read12-w53",
+            "read12-w54",
+            "read12-w55",
+            "read12-w56",
+            "read12-w57",
+            "read12-w58",
+            "read12-w59",
+            "read12-w60",
+            "read12-w61",
+            "read12-w62"
+          ]
+        },
+        {
+          "id": "read12-s7",
+          "paragraphId": "p2",
+          "start": 136,
+          "end": 232,
+          "text": "Every morning, a manager opened two reports and copied the same order numbers into a third file.",
+          "translation": "每天早上，主管都得打開兩份報表，把相同的訂單編號抄進第三份檔案。",
+          "occurrenceIds": [
+            "read12-w63",
+            "read12-w64",
+            "read12-w65",
+            "read12-w66",
+            "read12-w67",
+            "read12-w68",
+            "read12-w69",
+            "read12-w70",
+            "read12-w71",
+            "read12-w72",
+            "read12-w73",
+            "read12-w74",
+            "read12-w75",
+            "read12-w76",
+            "read12-w77",
+            "read12-w78",
+            "read12-w79"
+          ]
+        },
+        {
+          "id": "read12-s8",
+          "paragraphId": "p2",
+          "start": 233,
+          "end": 276,
+          "text": "The task was slow and prone to human error.",
+          "translation": "這項工作很耗時，也容易出現人為錯誤。",
+          "occurrenceIds": [
+            "read12-w80",
+            "read12-w81",
+            "read12-w82",
+            "read12-w83",
+            "read12-w84",
+            "read12-w85",
+            "read12-w86",
+            "read12-w87",
+            "read12-w88",
+            "read12-f89",
+            "read12-f90"
+          ]
+        },
+        {
+          "id": "read12-s9",
+          "paragraphId": "p2",
+          "start": 277,
+          "end": 352,
+          "text": "Her challenge was to improve the process without removing a required check.",
+          "translation": "她面臨的挑戰是改善流程，同時保留必要的查核。",
+          "occurrenceIds": [
+            "read12-w91",
+            "read12-w92",
+            "read12-w93",
+            "read12-w94",
+            "read12-w95",
+            "read12-w96",
+            "read12-w97",
+            "read12-w98",
+            "read12-w99",
+            "read12-w100",
+            "read12-w101",
+            "read12-w102"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "She explains how she compared the reports and found that each used a different date. One showed the sale date, while the other showed the date of the return. To assess the impact, she reviewed orders that crossed the end of the month. An automatic match on date alone would have missed those cases.",
+      "occurrences": [
+        {
+          "id": "read12-w103",
+          "word": "she",
+          "start": 0,
+          "end": 3,
+          "lemma": "she",
+          "pos": "代名詞",
+          "meaning": "她",
+          "sense": "she.代名詞.02"
+        },
+        {
+          "id": "read12-w104",
+          "word": "explains",
+          "start": 4,
+          "end": 12,
+          "lemma": "explain",
+          "pos": "動詞",
+          "meaning": "解釋",
+          "sense": "explain.動詞.02"
+        },
+        {
+          "id": "read12-w105",
+          "word": "how",
+          "start": 13,
+          "end": 16,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read12-w106",
+          "word": "she",
+          "start": 17,
+          "end": 20,
+          "lemma": "she",
+          "pos": "代名詞",
+          "meaning": "她",
+          "sense": "she.代名詞.02"
+        },
+        {
+          "id": "read12-w107",
+          "word": "compared",
+          "start": 21,
+          "end": 29,
+          "lemma": "compare",
+          "pos": "動詞",
+          "meaning": "比對",
+          "sense": "compare.動詞.02"
+        },
+        {
+          "id": "read12-w108",
+          "word": "the",
+          "start": 30,
+          "end": 33,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w109",
+          "word": "reports",
+          "start": 34,
+          "end": 41,
+          "lemma": "report",
+          "pos": "名詞",
+          "meaning": "報表",
+          "sense": "report.名詞.02"
+        },
+        {
+          "id": "read12-w110",
+          "word": "and",
+          "start": 42,
+          "end": 45,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read12-w111",
+          "word": "found",
+          "start": 46,
+          "end": 51,
+          "lemma": "find",
+          "pos": "動詞",
+          "meaning": "找到",
+          "sense": "find.動詞.02"
+        },
+        {
+          "id": "read12-w112",
+          "word": "that",
+          "start": 52,
+          "end": 56,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read12-w113",
+          "word": "each",
+          "start": 57,
+          "end": 61,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read12-w114",
+          "word": "used",
+          "start": 62,
+          "end": 66,
+          "lemma": "use",
+          "pos": "動詞",
+          "meaning": "使用",
+          "sense": "use.動詞.02"
+        },
+        {
+          "id": "read12-w115",
+          "word": "a",
+          "start": 67,
+          "end": 68,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read12-w116",
+          "word": "different",
+          "start": 69,
+          "end": 78,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read12-w117",
+          "word": "date",
+          "start": 79,
+          "end": 83,
+          "lemma": "date",
+          "pos": "名詞",
+          "meaning": "日期",
+          "sense": "date.名詞.02"
+        },
+        {
+          "id": "read12-w118",
+          "word": "one",
+          "start": 85,
+          "end": 88,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read12-w119",
+          "word": "showed",
+          "start": 89,
+          "end": 95,
+          "lemma": "show",
+          "pos": "動詞",
+          "meaning": "顯示",
+          "sense": "show.動詞.顯示"
+        },
+        {
+          "id": "read12-w120",
+          "word": "the",
+          "start": 96,
+          "end": 99,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w121",
+          "word": "sale",
+          "start": 100,
+          "end": 104,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read12-w122",
+          "word": "date",
+          "start": 105,
+          "end": 109,
+          "lemma": "date",
+          "pos": "名詞",
+          "meaning": "日期",
+          "sense": "date.名詞.02"
+        },
+        {
+          "id": "read12-w123",
+          "word": "while",
+          "start": 111,
+          "end": 116,
+          "lemma": "while",
+          "pos": "連接詞",
+          "meaning": "而",
+          "sense": "while.連接詞.02"
+        },
+        {
+          "id": "read12-w124",
+          "word": "the",
+          "start": 117,
+          "end": 120,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w125",
+          "word": "other",
+          "start": 121,
+          "end": 126,
+          "lemma": "other",
+          "pos": "形容詞",
+          "meaning": "其他的",
+          "sense": "other.形容詞.02"
+        },
+        {
+          "id": "read12-w126",
+          "word": "showed",
+          "start": 127,
+          "end": 133,
+          "lemma": "show",
+          "pos": "動詞",
+          "meaning": "顯示",
+          "sense": "show.動詞.顯示"
+        },
+        {
+          "id": "read12-w127",
+          "word": "the",
+          "start": 134,
+          "end": 137,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w128",
+          "word": "date",
+          "start": 138,
+          "end": 142,
+          "lemma": "date",
+          "pos": "名詞",
+          "meaning": "日期",
+          "sense": "date.名詞.02"
+        },
+        {
+          "id": "read12-w129",
+          "word": "of",
+          "start": 143,
+          "end": 145,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read12-w130",
+          "word": "the",
+          "start": 146,
+          "end": 149,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w131",
+          "word": "return",
+          "start": 150,
+          "end": 156,
+          "lemma": "return",
+          "pos": "名詞",
+          "meaning": "退貨",
+          "sense": "return.名詞.退貨"
+        },
+        {
+          "id": "read12-w132",
+          "word": "to",
+          "start": 158,
+          "end": 160,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read12-w133",
+          "word": "assess",
+          "start": 161,
+          "end": 167,
+          "lemma": "assess",
+          "pos": "動詞",
+          "meaning": "評估",
+          "sense": "assess.動詞.02"
+        },
+        {
+          "id": "read12-w134",
+          "word": "the",
+          "start": 168,
+          "end": 171,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w135",
+          "word": "impact",
+          "start": 172,
+          "end": 178,
+          "lemma": "impact",
+          "pos": "名詞",
+          "meaning": "影響",
+          "sense": "impact.名詞.02"
+        },
+        {
+          "id": "read12-w136",
+          "word": "she",
+          "start": 180,
+          "end": 183,
+          "lemma": "she",
+          "pos": "代名詞",
+          "meaning": "她",
+          "sense": "she.代名詞.02"
+        },
+        {
+          "id": "read12-w137",
+          "word": "reviewed",
+          "start": 184,
+          "end": 192,
+          "lemma": "review",
+          "pos": "動詞",
+          "meaning": "檢視",
+          "sense": "review.動詞.02"
+        },
+        {
+          "id": "read12-w138",
+          "word": "orders",
+          "start": 193,
+          "end": 199,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "訂單",
+          "sense": "order.名詞.訂單"
+        },
+        {
+          "id": "read12-w139",
+          "word": "that",
+          "start": 200,
+          "end": 204,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read12-w140",
+          "word": "crossed",
+          "start": 205,
+          "end": 212,
+          "lemma": "cross",
+          "pos": "動詞",
+          "meaning": "跨越",
+          "sense": "cross.動詞.02"
+        },
+        {
+          "id": "read12-w141",
+          "word": "the",
+          "start": 213,
+          "end": 216,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w142",
+          "word": "end",
+          "start": 217,
+          "end": 220,
+          "lemma": "end",
+          "pos": "名詞",
+          "meaning": "末尾",
+          "sense": "end.名詞.02"
+        },
+        {
+          "id": "read12-w143",
+          "word": "of",
+          "start": 221,
+          "end": 223,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read12-w144",
+          "word": "the",
+          "start": 224,
+          "end": 227,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w145",
+          "word": "month",
+          "start": 228,
+          "end": 233,
+          "lemma": "month",
+          "pos": "名詞",
+          "meaning": "月",
+          "sense": "month.名詞.02"
+        },
+        {
+          "id": "read12-f146",
+          "word": "assess the impact",
+          "start": 161,
+          "end": 178,
+          "lemma": "assess the impact",
+          "pos": "片語",
+          "meaning": "評估影響",
+          "sense": "phrase:assess the impact"
+        },
+        {
+          "id": "read12-w147",
+          "word": "an",
+          "start": 235,
+          "end": 237,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read12-w148",
+          "word": "automatic",
+          "start": 238,
+          "end": 247,
+          "lemma": "automatic",
+          "pos": "形容詞",
+          "meaning": "自動的",
+          "sense": "automatic.形容詞.02"
+        },
+        {
+          "id": "read12-w149",
+          "word": "match",
+          "start": 248,
+          "end": 253,
+          "lemma": "match",
+          "pos": "名詞",
+          "meaning": "配對",
+          "sense": "match.名詞.配對"
+        },
+        {
+          "id": "read12-w150",
+          "word": "on",
+          "start": 254,
+          "end": 256,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read12-w151",
+          "word": "date",
+          "start": 257,
+          "end": 261,
+          "lemma": "date",
+          "pos": "名詞",
+          "meaning": "日期",
+          "sense": "date.名詞.02"
+        },
+        {
+          "id": "read12-w152",
+          "word": "alone",
+          "start": 262,
+          "end": 267,
+          "lemma": "alone",
+          "pos": "副詞",
+          "meaning": "單獨",
+          "sense": "alone.副詞.02"
+        },
+        {
+          "id": "read12-w153",
+          "word": "would",
+          "start": 268,
+          "end": 273,
+          "lemma": "would",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "would.助動詞.02"
+        },
+        {
+          "id": "read12-w154",
+          "word": "have",
+          "start": 274,
+          "end": 278,
+          "lemma": "have",
+          "pos": "助動詞",
+          "meaning": "表示原本可能",
+          "sense": "have.助動詞.perfect"
+        },
+        {
+          "id": "read12-w155",
+          "word": "missed",
+          "start": 279,
+          "end": 285,
+          "lemma": "miss",
+          "pos": "動詞",
+          "meaning": "漏掉",
+          "sense": "miss.動詞.02"
+        },
+        {
+          "id": "read12-w156",
+          "word": "those",
+          "start": 286,
+          "end": 291,
+          "lemma": "those",
+          "pos": "限定詞",
+          "meaning": "那些",
+          "sense": "those.限定詞.02"
+        },
+        {
+          "id": "read12-w157",
+          "word": "cases",
+          "start": 292,
+          "end": 297,
+          "lemma": "case",
+          "pos": "名詞",
+          "meaning": "案例",
+          "sense": "case.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read12-s10",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 84,
+          "text": "She explains how she compared the reports and found that each used a different date.",
+          "translation": "她說明自己如何比對報表，發現兩份報表採用的日期不同。",
+          "occurrenceIds": [
+            "read12-w103",
+            "read12-w104",
+            "read12-w105",
+            "read12-w106",
+            "read12-w107",
+            "read12-w108",
+            "read12-w109",
+            "read12-w110",
+            "read12-w111",
+            "read12-w112",
+            "read12-w113",
+            "read12-w114",
+            "read12-w115",
+            "read12-w116",
+            "read12-w117"
+          ]
+        },
+        {
+          "id": "read12-s11",
+          "paragraphId": "p3",
+          "start": 85,
+          "end": 157,
+          "text": "One showed the sale date, while the other showed the date of the return.",
+          "translation": "一份顯示銷售日，另一份顯示退貨日。",
+          "occurrenceIds": [
+            "read12-w118",
+            "read12-w119",
+            "read12-w120",
+            "read12-w121",
+            "read12-w122",
+            "read12-w123",
+            "read12-w124",
+            "read12-w125",
+            "read12-w126",
+            "read12-w127",
+            "read12-w128",
+            "read12-w129",
+            "read12-w130",
+            "read12-w131"
+          ]
+        },
+        {
+          "id": "read12-s12",
+          "paragraphId": "p3",
+          "start": 158,
+          "end": 234,
+          "text": "To assess the impact, she reviewed orders that crossed the end of the month.",
+          "translation": "為了評估影響，她檢視了跨月的訂單。",
+          "occurrenceIds": [
+            "read12-w132",
+            "read12-w133",
+            "read12-w134",
+            "read12-w135",
+            "read12-w136",
+            "read12-w137",
+            "read12-w138",
+            "read12-w139",
+            "read12-w140",
+            "read12-w141",
+            "read12-w142",
+            "read12-w143",
+            "read12-w144",
+            "read12-w145",
+            "read12-f146"
+          ]
+        },
+        {
+          "id": "read12-s13",
+          "paragraphId": "p3",
+          "start": 235,
+          "end": 298,
+          "text": "An automatic match on date alone would have missed those cases.",
+          "translation": "如果只按日期自動配對，就會漏掉這些案例。",
+          "occurrenceIds": [
+            "read12-w147",
+            "read12-w148",
+            "read12-w149",
+            "read12-w150",
+            "read12-w151",
+            "read12-w152",
+            "read12-w153",
+            "read12-w154",
+            "read12-w155",
+            "read12-w156",
+            "read12-w157"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Was a different solution feasible? She worked with a developer to match records by order number and flag exceptions for review. The developer wrote the code. She defined the rules and asked store staff to validate the results. Together they checked a sample of completed orders to ensure that each refund appeared only once.",
+      "occurrences": [
+        {
+          "id": "read12-w158",
+          "word": "was",
+          "start": 0,
+          "end": 3,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read12-w159",
+          "word": "a",
+          "start": 4,
+          "end": 5,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read12-w160",
+          "word": "different",
+          "start": 6,
+          "end": 15,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read12-w161",
+          "word": "solution",
+          "start": 16,
+          "end": 24,
+          "lemma": "solution",
+          "pos": "名詞",
+          "meaning": "解決方案",
+          "sense": "solution.名詞.02"
+        },
+        {
+          "id": "read12-w162",
+          "word": "feasible",
+          "start": 25,
+          "end": 33,
+          "lemma": "feasible",
+          "pos": "形容詞",
+          "meaning": "可行的",
+          "sense": "feasible.形容詞.02"
+        },
+        {
+          "id": "read12-w163",
+          "word": "she",
+          "start": 35,
+          "end": 38,
+          "lemma": "she",
+          "pos": "代名詞",
+          "meaning": "她",
+          "sense": "she.代名詞.02"
+        },
+        {
+          "id": "read12-w164",
+          "word": "worked",
+          "start": 39,
+          "end": 45,
+          "lemma": "work",
+          "pos": "動詞",
+          "meaning": "合作",
+          "sense": "work.動詞.合作"
+        },
+        {
+          "id": "read12-w165",
+          "word": "with",
+          "start": 46,
+          "end": 50,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read12-w166",
+          "word": "a",
+          "start": 51,
+          "end": 52,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read12-w167",
+          "word": "developer",
+          "start": 53,
+          "end": 62,
+          "lemma": "developer",
+          "pos": "名詞",
+          "meaning": "開發人員",
+          "sense": "developer.名詞.02"
+        },
+        {
+          "id": "read12-w168",
+          "word": "to",
+          "start": 63,
+          "end": 65,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read12-w169",
+          "word": "match",
+          "start": 66,
+          "end": 71,
+          "lemma": "match",
+          "pos": "動詞",
+          "meaning": "配對",
+          "sense": "match.動詞.配對"
+        },
+        {
+          "id": "read12-w170",
+          "word": "records",
+          "start": 72,
+          "end": 79,
+          "lemma": "record",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "record.名詞.紀錄"
+        },
+        {
+          "id": "read12-w171",
+          "word": "by",
+          "start": 80,
+          "end": 82,
+          "lemma": "by",
+          "pos": "介系詞",
+          "meaning": "由",
+          "sense": "by.介系詞.02"
+        },
+        {
+          "id": "read12-w172",
+          "word": "order",
+          "start": 83,
+          "end": 88,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "訂單",
+          "sense": "order.名詞.訂單"
+        },
+        {
+          "id": "read12-w173",
+          "word": "number",
+          "start": 89,
+          "end": 95,
+          "lemma": "number",
+          "pos": "名詞",
+          "meaning": "數字",
+          "sense": "number.名詞.02"
+        },
+        {
+          "id": "read12-w174",
+          "word": "and",
+          "start": 96,
+          "end": 99,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read12-w175",
+          "word": "flag",
+          "start": 100,
+          "end": 104,
+          "lemma": "flag",
+          "pos": "動詞",
+          "meaning": "標示",
+          "sense": "flag.動詞.02"
+        },
+        {
+          "id": "read12-w176",
+          "word": "exceptions",
+          "start": 105,
+          "end": 115,
+          "lemma": "exception",
+          "pos": "名詞",
+          "meaning": "例外",
+          "sense": "exception.名詞.02"
+        },
+        {
+          "id": "read12-w177",
+          "word": "for",
+          "start": 116,
+          "end": 119,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read12-w178",
+          "word": "review",
+          "start": 120,
+          "end": 126,
+          "lemma": "review",
+          "pos": "名詞",
+          "meaning": "複核",
+          "sense": "review.名詞.複核"
+        },
+        {
+          "id": "read12-f179",
+          "word": "worked with",
+          "start": 39,
+          "end": 50,
+          "lemma": "work with",
+          "pos": "片語",
+          "meaning": "與…合作",
+          "sense": "phrase:work with"
+        },
+        {
+          "id": "read12-f180",
+          "word": "by order number",
+          "start": 80,
+          "end": 95,
+          "lemma": "by order number",
+          "pos": "片語",
+          "meaning": "按訂單編號",
+          "sense": "phrase:by order number"
+        },
+        {
+          "id": "read12-f181",
+          "word": "order number",
+          "start": 83,
+          "end": 95,
+          "lemma": "order number",
+          "pos": "片語",
+          "meaning": "訂單編號",
+          "sense": "phrase:order number"
+        },
+        {
+          "id": "read12-w182",
+          "word": "the",
+          "start": 128,
+          "end": 131,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w183",
+          "word": "developer",
+          "start": 132,
+          "end": 141,
+          "lemma": "developer",
+          "pos": "名詞",
+          "meaning": "開發人員",
+          "sense": "developer.名詞.02"
+        },
+        {
+          "id": "read12-w184",
+          "word": "wrote",
+          "start": 142,
+          "end": 147,
+          "lemma": "write",
+          "pos": "動詞",
+          "meaning": "撰寫",
+          "sense": "write.動詞.02"
+        },
+        {
+          "id": "read12-w185",
+          "word": "the",
+          "start": 148,
+          "end": 151,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w186",
+          "word": "code",
+          "start": 152,
+          "end": 156,
+          "lemma": "code",
+          "pos": "名詞",
+          "meaning": "代碼",
+          "sense": "code.名詞.02"
+        },
+        {
+          "id": "read12-w187",
+          "word": "she",
+          "start": 158,
+          "end": 161,
+          "lemma": "she",
+          "pos": "代名詞",
+          "meaning": "她",
+          "sense": "she.代名詞.02"
+        },
+        {
+          "id": "read12-w188",
+          "word": "defined",
+          "start": 162,
+          "end": 169,
+          "lemma": "define",
+          "pos": "動詞",
+          "meaning": "定義",
+          "sense": "define.動詞.02"
+        },
+        {
+          "id": "read12-w189",
+          "word": "the",
+          "start": 170,
+          "end": 173,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w190",
+          "word": "rules",
+          "start": 174,
+          "end": 179,
+          "lemma": "rule",
+          "pos": "名詞",
+          "meaning": "規則",
+          "sense": "rule.名詞.02"
+        },
+        {
+          "id": "read12-w191",
+          "word": "and",
+          "start": 180,
+          "end": 183,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read12-w192",
+          "word": "asked",
+          "start": 184,
+          "end": 189,
+          "lemma": "ask",
+          "pos": "動詞",
+          "meaning": "請求",
+          "sense": "ask.動詞.請求"
+        },
+        {
+          "id": "read12-w193",
+          "word": "store",
+          "start": 190,
+          "end": 195,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read12-w194",
+          "word": "staff",
+          "start": 196,
+          "end": 201,
+          "lemma": "staff",
+          "pos": "名詞",
+          "meaning": "員工",
+          "sense": "staff.名詞.02"
+        },
+        {
+          "id": "read12-w195",
+          "word": "to",
+          "start": 202,
+          "end": 204,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read12-w196",
+          "word": "validate",
+          "start": 205,
+          "end": 213,
+          "lemma": "validate",
+          "pos": "動詞",
+          "meaning": "驗證",
+          "sense": "validate.動詞.02"
+        },
+        {
+          "id": "read12-w197",
+          "word": "the",
+          "start": 214,
+          "end": 217,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w198",
+          "word": "results",
+          "start": 218,
+          "end": 225,
+          "lemma": "result",
+          "pos": "名詞",
+          "meaning": "結果",
+          "sense": "result.名詞.02"
+        },
+        {
+          "id": "read12-w199",
+          "word": "together",
+          "start": 227,
+          "end": 235,
+          "lemma": "together",
+          "pos": "副詞",
+          "meaning": "一起",
+          "sense": "together.副詞.02"
+        },
+        {
+          "id": "read12-w200",
+          "word": "they",
+          "start": 236,
+          "end": 240,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read12-w201",
+          "word": "checked",
+          "start": 241,
+          "end": 248,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read12-w202",
+          "word": "a",
+          "start": 249,
+          "end": 250,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read12-w203",
+          "word": "sample",
+          "start": 251,
+          "end": 257,
+          "lemma": "sample",
+          "pos": "名詞",
+          "meaning": "樣本",
+          "sense": "sample.名詞.02"
+        },
+        {
+          "id": "read12-w204",
+          "word": "of",
+          "start": 258,
+          "end": 260,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read12-w205",
+          "word": "completed",
+          "start": 261,
+          "end": 270,
+          "lemma": "complete",
+          "pos": "形容詞",
+          "meaning": "完成的",
+          "sense": "complete.形容詞.02"
+        },
+        {
+          "id": "read12-w206",
+          "word": "orders",
+          "start": 271,
+          "end": 277,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "訂單",
+          "sense": "order.名詞.訂單"
+        },
+        {
+          "id": "read12-w207",
+          "word": "to",
+          "start": 278,
+          "end": 280,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read12-w208",
+          "word": "ensure",
+          "start": 281,
+          "end": 287,
+          "lemma": "ensure",
+          "pos": "動詞",
+          "meaning": "確保",
+          "sense": "ensure.動詞.02"
+        },
+        {
+          "id": "read12-w209",
+          "word": "that",
+          "start": 288,
+          "end": 292,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read12-w210",
+          "word": "each",
+          "start": 293,
+          "end": 297,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read12-w211",
+          "word": "refund",
+          "start": 298,
+          "end": 304,
+          "lemma": "refund",
+          "pos": "名詞",
+          "meaning": "退款",
+          "sense": "refund.名詞.02"
+        },
+        {
+          "id": "read12-w212",
+          "word": "appeared",
+          "start": 305,
+          "end": 313,
+          "lemma": "appear",
+          "pos": "動詞",
+          "meaning": "出現",
+          "sense": "appear.動詞.02"
+        },
+        {
+          "id": "read12-w213",
+          "word": "only",
+          "start": 314,
+          "end": 318,
+          "lemma": "only",
+          "pos": "副詞",
+          "meaning": "只有",
+          "sense": "only.副詞.02"
+        },
+        {
+          "id": "read12-w214",
+          "word": "once",
+          "start": 319,
+          "end": 323,
+          "lemma": "once",
+          "pos": "副詞",
+          "meaning": "一次",
+          "sense": "once.副詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read12-s14",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 34,
+          "text": "Was a different solution feasible?",
+          "translation": "另一種解法可行嗎？",
+          "occurrenceIds": [
+            "read12-w158",
+            "read12-w159",
+            "read12-w160",
+            "read12-w161",
+            "read12-w162"
+          ]
+        },
+        {
+          "id": "read12-s15",
+          "paragraphId": "p4",
+          "start": 35,
+          "end": 127,
+          "text": "She worked with a developer to match records by order number and flag exceptions for review.",
+          "translation": "她和開發人員合作，用訂單編號配對紀錄，把例外標示出來供人複核。",
+          "occurrenceIds": [
+            "read12-w163",
+            "read12-w164",
+            "read12-w165",
+            "read12-w166",
+            "read12-w167",
+            "read12-w168",
+            "read12-w169",
+            "read12-w170",
+            "read12-w171",
+            "read12-w172",
+            "read12-w173",
+            "read12-w174",
+            "read12-w175",
+            "read12-w176",
+            "read12-w177",
+            "read12-w178",
+            "read12-f179",
+            "read12-f180",
+            "read12-f181"
+          ]
+        },
+        {
+          "id": "read12-s16",
+          "paragraphId": "p4",
+          "start": 128,
+          "end": 157,
+          "text": "The developer wrote the code.",
+          "translation": "程式是開發人員寫的。",
+          "occurrenceIds": [
+            "read12-w182",
+            "read12-w183",
+            "read12-w184",
+            "read12-w185",
+            "read12-w186"
+          ]
+        },
+        {
+          "id": "read12-s17",
+          "paragraphId": "p4",
+          "start": 158,
+          "end": 226,
+          "text": "She defined the rules and asked store staff to validate the results.",
+          "translation": "她負責定義規則，並請門市人員驗證結果。",
+          "occurrenceIds": [
+            "read12-w187",
+            "read12-w188",
+            "read12-w189",
+            "read12-w190",
+            "read12-w191",
+            "read12-w192",
+            "read12-w193",
+            "read12-w194",
+            "read12-w195",
+            "read12-w196",
+            "read12-w197",
+            "read12-w198"
+          ]
+        },
+        {
+          "id": "read12-s18",
+          "paragraphId": "p4",
+          "start": 227,
+          "end": 324,
+          "text": "Together they checked a sample of completed orders to ensure that each refund appeared only once.",
+          "translation": "他們一起抽查已完成的訂單，確認每筆退款只出現一次。",
+          "occurrenceIds": [
+            "read12-w199",
+            "read12-w200",
+            "read12-w201",
+            "read12-w202",
+            "read12-w203",
+            "read12-w204",
+            "read12-w205",
+            "read12-w206",
+            "read12-w207",
+            "read12-w208",
+            "read12-w209",
+            "read12-w210",
+            "read12-w211",
+            "read12-w212",
+            "read12-w213",
+            "read12-w214"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "For evidence of that achievement, she brings a comparison of the minutes spent on each report before and after the change. She also explains how she checked for missed refunds. The interviewer now has two things to discuss with her. How much time did the team save, and how did she know the check still worked?",
+      "occurrences": [
+        {
+          "id": "read12-w215",
+          "word": "for",
+          "start": 0,
+          "end": 3,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read12-w216",
+          "word": "evidence",
+          "start": 4,
+          "end": 12,
+          "lemma": "evidence",
+          "pos": "名詞",
+          "meaning": "依據",
+          "sense": "evidence.名詞.02"
+        },
+        {
+          "id": "read12-w217",
+          "word": "of",
+          "start": 13,
+          "end": 15,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read12-w218",
+          "word": "that",
+          "start": 16,
+          "end": 20,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read12-w219",
+          "word": "achievement",
+          "start": 21,
+          "end": 32,
+          "lemma": "achievement",
+          "pos": "名詞",
+          "meaning": "成果",
+          "sense": "achievement.名詞.02"
+        },
+        {
+          "id": "read12-w220",
+          "word": "she",
+          "start": 34,
+          "end": 37,
+          "lemma": "she",
+          "pos": "代名詞",
+          "meaning": "她",
+          "sense": "she.代名詞.02"
+        },
+        {
+          "id": "read12-w221",
+          "word": "brings",
+          "start": 38,
+          "end": 44,
+          "lemma": "bring",
+          "pos": "動詞",
+          "meaning": "帶來",
+          "sense": "bring.動詞.02"
+        },
+        {
+          "id": "read12-w222",
+          "word": "a",
+          "start": 45,
+          "end": 46,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read12-w223",
+          "word": "comparison",
+          "start": 47,
+          "end": 57,
+          "lemma": "comparison",
+          "pos": "名詞",
+          "meaning": "比較",
+          "sense": "comparison.名詞.02"
+        },
+        {
+          "id": "read12-w224",
+          "word": "of",
+          "start": 58,
+          "end": 60,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read12-w225",
+          "word": "the",
+          "start": 61,
+          "end": 64,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w226",
+          "word": "minutes",
+          "start": 65,
+          "end": 72,
+          "lemma": "minute",
+          "pos": "名詞",
+          "meaning": "分鐘",
+          "sense": "minute.名詞.02"
+        },
+        {
+          "id": "read12-w227",
+          "word": "spent",
+          "start": 73,
+          "end": 78,
+          "lemma": "spend",
+          "pos": "動詞",
+          "meaning": "花費",
+          "sense": "spend.動詞.02"
+        },
+        {
+          "id": "read12-w228",
+          "word": "on",
+          "start": 79,
+          "end": 81,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read12-w229",
+          "word": "each",
+          "start": 82,
+          "end": 86,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read12-w230",
+          "word": "report",
+          "start": 87,
+          "end": 93,
+          "lemma": "report",
+          "pos": "名詞",
+          "meaning": "報表",
+          "sense": "report.名詞.02"
+        },
+        {
+          "id": "read12-w231",
+          "word": "before",
+          "start": 94,
+          "end": 100,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read12-w232",
+          "word": "and",
+          "start": 101,
+          "end": 104,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read12-w233",
+          "word": "after",
+          "start": 105,
+          "end": 110,
+          "lemma": "after",
+          "pos": "介系詞",
+          "meaning": "在…之後",
+          "sense": "after.介系詞.02"
+        },
+        {
+          "id": "read12-w234",
+          "word": "the",
+          "start": 111,
+          "end": 114,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w235",
+          "word": "change",
+          "start": 115,
+          "end": 121,
+          "lemma": "change",
+          "pos": "名詞",
+          "meaning": "變動",
+          "sense": "change.名詞.02"
+        },
+        {
+          "id": "read12-w236",
+          "word": "she",
+          "start": 123,
+          "end": 126,
+          "lemma": "she",
+          "pos": "代名詞",
+          "meaning": "她",
+          "sense": "she.代名詞.02"
+        },
+        {
+          "id": "read12-w237",
+          "word": "also",
+          "start": 127,
+          "end": 131,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read12-w238",
+          "word": "explains",
+          "start": 132,
+          "end": 140,
+          "lemma": "explain",
+          "pos": "動詞",
+          "meaning": "解釋",
+          "sense": "explain.動詞.02"
+        },
+        {
+          "id": "read12-w239",
+          "word": "how",
+          "start": 141,
+          "end": 144,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read12-w240",
+          "word": "she",
+          "start": 145,
+          "end": 148,
+          "lemma": "she",
+          "pos": "代名詞",
+          "meaning": "她",
+          "sense": "she.代名詞.02"
+        },
+        {
+          "id": "read12-w241",
+          "word": "checked",
+          "start": 149,
+          "end": 156,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read12-w242",
+          "word": "for",
+          "start": 157,
+          "end": 160,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read12-w243",
+          "word": "missed",
+          "start": 161,
+          "end": 167,
+          "lemma": "miss",
+          "pos": "動詞",
+          "meaning": "漏掉",
+          "sense": "miss.動詞.02"
+        },
+        {
+          "id": "read12-w244",
+          "word": "refunds",
+          "start": 168,
+          "end": 175,
+          "lemma": "refund",
+          "pos": "名詞",
+          "meaning": "退款",
+          "sense": "refund.名詞.02"
+        },
+        {
+          "id": "read12-w245",
+          "word": "the",
+          "start": 177,
+          "end": 180,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w246",
+          "word": "interviewer",
+          "start": 181,
+          "end": 192,
+          "lemma": "interviewer",
+          "pos": "名詞",
+          "meaning": "面試官",
+          "sense": "interviewer.名詞.02"
+        },
+        {
+          "id": "read12-w247",
+          "word": "now",
+          "start": 193,
+          "end": 196,
+          "lemma": "now",
+          "pos": "副詞",
+          "meaning": "現在",
+          "sense": "now.副詞.02"
+        },
+        {
+          "id": "read12-w248",
+          "word": "has",
+          "start": 197,
+          "end": 200,
+          "lemma": "have",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "have.動詞.02"
+        },
+        {
+          "id": "read12-w249",
+          "word": "two",
+          "start": 201,
+          "end": 204,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read12-w250",
+          "word": "things",
+          "start": 205,
+          "end": 211,
+          "lemma": "thing",
+          "pos": "名詞",
+          "meaning": "事情",
+          "sense": "thing.名詞.02"
+        },
+        {
+          "id": "read12-w251",
+          "word": "to",
+          "start": 212,
+          "end": 214,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read12-w252",
+          "word": "discuss",
+          "start": 215,
+          "end": 222,
+          "lemma": "discuss",
+          "pos": "動詞",
+          "meaning": "討論",
+          "sense": "discuss.動詞.02"
+        },
+        {
+          "id": "read12-w253",
+          "word": "with",
+          "start": 223,
+          "end": 227,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read12-w254",
+          "word": "her",
+          "start": 228,
+          "end": 231,
+          "lemma": "her",
+          "pos": "限定詞",
+          "meaning": "她的",
+          "sense": "her.限定詞.02"
+        },
+        {
+          "id": "read12-w255",
+          "word": "how",
+          "start": 233,
+          "end": 236,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read12-w256",
+          "word": "much",
+          "start": 237,
+          "end": 241,
+          "lemma": "much",
+          "pos": "限定詞",
+          "meaning": "許多",
+          "sense": "much.限定詞.02"
+        },
+        {
+          "id": "read12-w257",
+          "word": "time",
+          "start": 242,
+          "end": 246,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read12-w258",
+          "word": "did",
+          "start": 247,
+          "end": 250,
+          "lemma": "do",
+          "pos": "助動詞",
+          "meaning": "用於疑問或否定",
+          "sense": "do.助動詞.02"
+        },
+        {
+          "id": "read12-w259",
+          "word": "the",
+          "start": 251,
+          "end": 254,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w260",
+          "word": "team",
+          "start": 255,
+          "end": 259,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read12-w261",
+          "word": "save",
+          "start": 260,
+          "end": 264,
+          "lemma": "save",
+          "pos": "動詞",
+          "meaning": "節省",
+          "sense": "save.動詞.02"
+        },
+        {
+          "id": "read12-w262",
+          "word": "and",
+          "start": 266,
+          "end": 269,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read12-w263",
+          "word": "how",
+          "start": 270,
+          "end": 273,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read12-w264",
+          "word": "did",
+          "start": 274,
+          "end": 277,
+          "lemma": "do",
+          "pos": "助動詞",
+          "meaning": "用於疑問或否定",
+          "sense": "do.助動詞.02"
+        },
+        {
+          "id": "read12-w265",
+          "word": "she",
+          "start": 278,
+          "end": 281,
+          "lemma": "she",
+          "pos": "代名詞",
+          "meaning": "她",
+          "sense": "she.代名詞.02"
+        },
+        {
+          "id": "read12-w266",
+          "word": "know",
+          "start": 282,
+          "end": 286,
+          "lemma": "know",
+          "pos": "動詞",
+          "meaning": "知道",
+          "sense": "know.動詞.02"
+        },
+        {
+          "id": "read12-w267",
+          "word": "the",
+          "start": 287,
+          "end": 290,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read12-w268",
+          "word": "check",
+          "start": 291,
+          "end": 296,
+          "lemma": "check",
+          "pos": "名詞",
+          "meaning": "查核",
+          "sense": "check.名詞.查核"
+        },
+        {
+          "id": "read12-w269",
+          "word": "still",
+          "start": 297,
+          "end": 302,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read12-w270",
+          "word": "worked",
+          "start": 303,
+          "end": 309,
+          "lemma": "work",
+          "pos": "動詞",
+          "meaning": "發揮作用",
+          "sense": "work.動詞.發揮作用"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read12-s19",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 122,
+          "text": "For evidence of that achievement, she brings a comparison of the minutes spent on each report before and after the change.",
+          "translation": "為了佐證這項成果，她帶來改動前後每份報表處理時間的比較，單位是分鐘。",
+          "occurrenceIds": [
+            "read12-w215",
+            "read12-w216",
+            "read12-w217",
+            "read12-w218",
+            "read12-w219",
+            "read12-w220",
+            "read12-w221",
+            "read12-w222",
+            "read12-w223",
+            "read12-w224",
+            "read12-w225",
+            "read12-w226",
+            "read12-w227",
+            "read12-w228",
+            "read12-w229",
+            "read12-w230",
+            "read12-w231",
+            "read12-w232",
+            "read12-w233",
+            "read12-w234",
+            "read12-w235"
+          ]
+        },
+        {
+          "id": "read12-s20",
+          "paragraphId": "p5",
+          "start": 123,
+          "end": 176,
+          "text": "She also explains how she checked for missed refunds.",
+          "translation": "她也解釋自己如何檢查是否漏掉退款。",
+          "occurrenceIds": [
+            "read12-w236",
+            "read12-w237",
+            "read12-w238",
+            "read12-w239",
+            "read12-w240",
+            "read12-w241",
+            "read12-w242",
+            "read12-w243",
+            "read12-w244"
+          ]
+        },
+        {
+          "id": "read12-s21",
+          "paragraphId": "p5",
+          "start": 177,
+          "end": 232,
+          "text": "The interviewer now has two things to discuss with her.",
+          "translation": "現在面試官有兩件事可以和她深入討論。",
+          "occurrenceIds": [
+            "read12-w245",
+            "read12-w246",
+            "read12-w247",
+            "read12-w248",
+            "read12-w249",
+            "read12-w250",
+            "read12-w251",
+            "read12-w252",
+            "read12-w253",
+            "read12-w254"
+          ]
+        },
+        {
+          "id": "read12-s22",
+          "paragraphId": "p5",
+          "start": 233,
+          "end": 310,
+          "text": "How much time did the team save, and how did she know the check still worked?",
+          "translation": "團隊省了多少時間？她又怎麼知道原本的查核仍然有效？",
+          "occurrenceIds": [
+            "read12-w255",
+            "read12-w256",
+            "read12-w257",
+            "read12-w258",
+            "read12-w259",
+            "read12-w260",
+            "read12-w261",
+            "read12-w262",
+            "read12-w263",
+            "read12-w264",
+            "read12-w265",
+            "read12-w266",
+            "read12-w267",
+            "read12-w268",
+            "read12-w269",
+            "read12-w270"
+          ]
+        }
+      ]
+    }
+  ]
+}

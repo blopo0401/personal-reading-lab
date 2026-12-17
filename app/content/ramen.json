@@ -1,0 +1,1775 @@
+{
+  "id": "ramen",
+  "level": "B1",
+  "category": "美食科學",
+  "title": "The Secret of Ramen",
+  "titleZh": "拉麵為什麼這麼有彈性？",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Two bowls of noodles sit on a kitchen table. Both contain flour and water. Yet one noodle hangs from the chopsticks like a wet string, while the other seems to spring back to life. What makes the second noodle so lively?",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 3,
+          "word": "two",
+          "id": "ramen-p1-w1"
+        },
+        {
+          "start": 4,
+          "end": 9,
+          "word": "bowls",
+          "id": "ramen-p1-w2"
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "word": "of",
+          "id": "ramen-p1-w3"
+        },
+        {
+          "start": 13,
+          "end": 20,
+          "word": "noodles",
+          "id": "ramen-p1-w4"
+        },
+        {
+          "start": 21,
+          "end": 24,
+          "word": "sit",
+          "id": "ramen-p1-w5"
+        },
+        {
+          "start": 25,
+          "end": 27,
+          "word": "on",
+          "id": "ramen-p1-w6"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "word": "a",
+          "id": "ramen-p1-w7"
+        },
+        {
+          "start": 30,
+          "end": 37,
+          "word": "kitchen",
+          "id": "ramen-p1-w8"
+        },
+        {
+          "start": 38,
+          "end": 43,
+          "word": "table",
+          "id": "ramen-p1-w9"
+        },
+        {
+          "start": 45,
+          "end": 49,
+          "word": "both",
+          "id": "ramen-p1-w10"
+        },
+        {
+          "start": 50,
+          "end": 57,
+          "word": "contain",
+          "id": "ramen-p1-w11"
+        },
+        {
+          "start": 58,
+          "end": 63,
+          "word": "flour",
+          "id": "ramen-p1-w12"
+        },
+        {
+          "start": 64,
+          "end": 67,
+          "word": "and",
+          "id": "ramen-p1-w13"
+        },
+        {
+          "start": 68,
+          "end": 73,
+          "word": "water",
+          "id": "ramen-p1-w14"
+        },
+        {
+          "start": 75,
+          "end": 78,
+          "word": "yet",
+          "id": "ramen-p1-w15"
+        },
+        {
+          "start": 79,
+          "end": 82,
+          "word": "one",
+          "meaning": "其中一根",
+          "id": "ramen-p1-w16"
+        },
+        {
+          "start": 83,
+          "end": 89,
+          "word": "noodle",
+          "id": "ramen-p1-w17"
+        },
+        {
+          "start": 90,
+          "end": 95,
+          "word": "hangs",
+          "id": "ramen-p1-w18"
+        },
+        {
+          "start": 96,
+          "end": 100,
+          "word": "from",
+          "id": "ramen-p1-w19"
+        },
+        {
+          "start": 101,
+          "end": 104,
+          "word": "the",
+          "id": "ramen-p1-w20"
+        },
+        {
+          "start": 105,
+          "end": 115,
+          "word": "chopsticks",
+          "id": "ramen-p1-w21"
+        },
+        {
+          "start": 116,
+          "end": 120,
+          "word": "like",
+          "id": "ramen-p1-w22"
+        },
+        {
+          "start": 121,
+          "end": 122,
+          "word": "a",
+          "id": "ramen-p1-w23"
+        },
+        {
+          "start": 123,
+          "end": 126,
+          "word": "wet",
+          "id": "ramen-p1-w24"
+        },
+        {
+          "start": 127,
+          "end": 133,
+          "word": "string",
+          "id": "ramen-p1-w25"
+        },
+        {
+          "start": 135,
+          "end": 140,
+          "word": "while",
+          "id": "ramen-p1-w26"
+        },
+        {
+          "start": 141,
+          "end": 144,
+          "word": "the",
+          "id": "ramen-p1-w27"
+        },
+        {
+          "start": 145,
+          "end": 150,
+          "word": "other",
+          "id": "ramen-p1-w28"
+        },
+        {
+          "start": 151,
+          "end": 156,
+          "word": "seems",
+          "id": "ramen-p1-w29"
+        },
+        {
+          "start": 157,
+          "end": 159,
+          "word": "to",
+          "id": "ramen-p1-w30"
+        },
+        {
+          "start": 160,
+          "end": 166,
+          "word": "spring",
+          "id": "ramen-p1-w31"
+        },
+        {
+          "start": 167,
+          "end": 171,
+          "word": "back",
+          "meaning": "回到原來狀態",
+          "sense": "back.副詞.return",
+          "id": "ramen-p1-w32"
+        },
+        {
+          "start": 172,
+          "end": 174,
+          "word": "to",
+          "id": "ramen-p1-w33"
+        },
+        {
+          "start": 175,
+          "end": 179,
+          "word": "life",
+          "meaning": "活力",
+          "id": "ramen-p1-w34"
+        },
+        {
+          "start": 181,
+          "end": 185,
+          "word": "what",
+          "id": "ramen-p1-w35"
+        },
+        {
+          "start": 186,
+          "end": 191,
+          "word": "makes",
+          "meaning": "讓…變得",
+          "id": "ramen-p1-w36"
+        },
+        {
+          "start": 192,
+          "end": 195,
+          "word": "the",
+          "id": "ramen-p1-w37"
+        },
+        {
+          "start": 196,
+          "end": 202,
+          "word": "second",
+          "id": "ramen-p1-w38"
+        },
+        {
+          "start": 203,
+          "end": 209,
+          "word": "noodle",
+          "id": "ramen-p1-w39"
+        },
+        {
+          "start": 210,
+          "end": 212,
+          "word": "so",
+          "id": "ramen-p1-w40"
+        },
+        {
+          "start": 213,
+          "end": 219,
+          "word": "lively",
+          "meaning": "富有彈性的",
+          "id": "ramen-p1-w41"
+        },
+        {
+          "start": 160,
+          "end": 171,
+          "word": "spring back",
+          "meaning": "回彈",
+          "id": "ramen-p1-w42"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "ramen-s001",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 44,
+          "text": "Two bowls of noodles sit on a kitchen table.",
+          "translation": "廚房的桌上擺著兩碗麵。",
+          "occurrenceIds": [
+            "ramen-p1-w1",
+            "ramen-p1-w2",
+            "ramen-p1-w3",
+            "ramen-p1-w4",
+            "ramen-p1-w5",
+            "ramen-p1-w6",
+            "ramen-p1-w7",
+            "ramen-p1-w8",
+            "ramen-p1-w9"
+          ]
+        },
+        {
+          "id": "ramen-s002",
+          "paragraphId": "p1",
+          "start": 45,
+          "end": 74,
+          "text": "Both contain flour and water.",
+          "translation": "兩碗麵的原料都有麵粉和水。",
+          "occurrenceIds": [
+            "ramen-p1-w10",
+            "ramen-p1-w11",
+            "ramen-p1-w12",
+            "ramen-p1-w13",
+            "ramen-p1-w14"
+          ]
+        },
+        {
+          "id": "ramen-s003",
+          "paragraphId": "p1",
+          "start": 75,
+          "end": 180,
+          "text": "Yet one noodle hangs from the chopsticks like a wet string, while the other seems to spring back to life.",
+          "translation": "可是，一碗裡的麵條像濕繩子一樣垂在筷子上，另一碗的麵條卻彷彿一回彈就活了起來。",
+          "occurrenceIds": [
+            "ramen-p1-w15",
+            "ramen-p1-w16",
+            "ramen-p1-w17",
+            "ramen-p1-w18",
+            "ramen-p1-w19",
+            "ramen-p1-w20",
+            "ramen-p1-w21",
+            "ramen-p1-w22",
+            "ramen-p1-w23",
+            "ramen-p1-w24",
+            "ramen-p1-w25",
+            "ramen-p1-w26",
+            "ramen-p1-w27",
+            "ramen-p1-w28",
+            "ramen-p1-w29",
+            "ramen-p1-w30",
+            "ramen-p1-w31",
+            "ramen-p1-w32",
+            "ramen-p1-w33",
+            "ramen-p1-w34",
+            "ramen-p1-w42"
+          ]
+        },
+        {
+          "id": "ramen-s004",
+          "paragraphId": "p1",
+          "start": 181,
+          "end": 220,
+          "text": "What makes the second noodle so lively?",
+          "translation": "第二碗的麵條為什麼這麼有彈性？",
+          "occurrenceIds": [
+            "ramen-p1-w35",
+            "ramen-p1-w36",
+            "ramen-p1-w37",
+            "ramen-p1-w38",
+            "ramen-p1-w39",
+            "ramen-p1-w40",
+            "ramen-p1-w41"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "The answer may be hiding in the water. Many ramen makers use a special type of water called kansui. It contains salts that make the water alkaline. Think of it as the opposite of adding lemon juice, which makes water more acidic.",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 3,
+          "word": "the",
+          "id": "ramen-p2-w1"
+        },
+        {
+          "start": 4,
+          "end": 10,
+          "word": "answer",
+          "id": "ramen-p2-w2"
+        },
+        {
+          "start": 11,
+          "end": 14,
+          "word": "may",
+          "id": "ramen-p2-w3"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "word": "be",
+          "id": "ramen-p2-w4"
+        },
+        {
+          "start": 18,
+          "end": 24,
+          "word": "hiding",
+          "id": "ramen-p2-w5"
+        },
+        {
+          "start": 25,
+          "end": 27,
+          "word": "in",
+          "id": "ramen-p2-w6"
+        },
+        {
+          "start": 28,
+          "end": 31,
+          "word": "the",
+          "id": "ramen-p2-w7"
+        },
+        {
+          "start": 32,
+          "end": 37,
+          "word": "water",
+          "id": "ramen-p2-w8"
+        },
+        {
+          "start": 39,
+          "end": 43,
+          "word": "many",
+          "id": "ramen-p2-w9"
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "word": "ramen",
+          "id": "ramen-p2-w10"
+        },
+        {
+          "start": 50,
+          "end": 56,
+          "word": "makers",
+          "id": "ramen-p2-w11"
+        },
+        {
+          "start": 57,
+          "end": 60,
+          "word": "use",
+          "id": "ramen-p2-w12"
+        },
+        {
+          "start": 61,
+          "end": 62,
+          "word": "a",
+          "id": "ramen-p2-w13"
+        },
+        {
+          "start": 63,
+          "end": 70,
+          "word": "special",
+          "id": "ramen-p2-w14"
+        },
+        {
+          "start": 71,
+          "end": 75,
+          "word": "type",
+          "id": "ramen-p2-w15"
+        },
+        {
+          "start": 76,
+          "end": 78,
+          "word": "of",
+          "id": "ramen-p2-w16"
+        },
+        {
+          "start": 79,
+          "end": 84,
+          "word": "water",
+          "id": "ramen-p2-w17"
+        },
+        {
+          "start": 85,
+          "end": 91,
+          "word": "called",
+          "id": "ramen-p2-w18"
+        },
+        {
+          "start": 92,
+          "end": 98,
+          "word": "kansui",
+          "id": "ramen-p2-w19"
+        },
+        {
+          "start": 100,
+          "end": 102,
+          "word": "it",
+          "id": "ramen-p2-w20"
+        },
+        {
+          "start": 103,
+          "end": 111,
+          "word": "contains",
+          "id": "ramen-p2-w21"
+        },
+        {
+          "start": 112,
+          "end": 117,
+          "word": "salts",
+          "id": "ramen-p2-w22"
+        },
+        {
+          "start": 118,
+          "end": 122,
+          "word": "that",
+          "meaning": "引導修飾鹽類的子句",
+          "sense": "that.代名詞.relative",
+          "id": "ramen-p2-w23"
+        },
+        {
+          "start": 123,
+          "end": 127,
+          "word": "make",
+          "id": "ramen-p2-w24"
+        },
+        {
+          "start": 128,
+          "end": 131,
+          "word": "the",
+          "id": "ramen-p2-w25"
+        },
+        {
+          "start": 132,
+          "end": 137,
+          "word": "water",
+          "id": "ramen-p2-w26"
+        },
+        {
+          "start": 138,
+          "end": 146,
+          "word": "alkaline",
+          "id": "ramen-p2-w27"
+        },
+        {
+          "start": 148,
+          "end": 153,
+          "word": "think",
+          "id": "ramen-p2-w28"
+        },
+        {
+          "start": 154,
+          "end": 156,
+          "word": "of",
+          "id": "ramen-p2-w29"
+        },
+        {
+          "start": 157,
+          "end": 159,
+          "word": "it",
+          "id": "ramen-p2-w30"
+        },
+        {
+          "start": 160,
+          "end": 162,
+          "word": "as",
+          "id": "ramen-p2-w31"
+        },
+        {
+          "start": 163,
+          "end": 166,
+          "word": "the",
+          "id": "ramen-p2-w32"
+        },
+        {
+          "start": 167,
+          "end": 175,
+          "word": "opposite",
+          "id": "ramen-p2-w33"
+        },
+        {
+          "start": 176,
+          "end": 178,
+          "word": "of",
+          "id": "ramen-p2-w34"
+        },
+        {
+          "start": 179,
+          "end": 185,
+          "word": "adding",
+          "id": "ramen-p2-w35"
+        },
+        {
+          "start": 186,
+          "end": 191,
+          "word": "lemon",
+          "id": "ramen-p2-w36"
+        },
+        {
+          "start": 192,
+          "end": 197,
+          "word": "juice",
+          "id": "ramen-p2-w37"
+        },
+        {
+          "start": 199,
+          "end": 204,
+          "word": "which",
+          "id": "ramen-p2-w38"
+        },
+        {
+          "start": 205,
+          "end": 210,
+          "word": "makes",
+          "meaning": "讓…變得",
+          "id": "ramen-p2-w39"
+        },
+        {
+          "start": 211,
+          "end": 216,
+          "word": "water",
+          "id": "ramen-p2-w40"
+        },
+        {
+          "start": 217,
+          "end": 221,
+          "word": "more",
+          "id": "ramen-p2-w41"
+        },
+        {
+          "start": 222,
+          "end": 228,
+          "word": "acidic",
+          "id": "ramen-p2-w42"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "ramen-s005",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 38,
+          "text": "The answer may be hiding in the water.",
+          "translation": "答案或許就藏在水裡。",
+          "occurrenceIds": [
+            "ramen-p2-w1",
+            "ramen-p2-w2",
+            "ramen-p2-w3",
+            "ramen-p2-w4",
+            "ramen-p2-w5",
+            "ramen-p2-w6",
+            "ramen-p2-w7",
+            "ramen-p2-w8"
+          ]
+        },
+        {
+          "id": "ramen-s006",
+          "paragraphId": "p2",
+          "start": 39,
+          "end": 99,
+          "text": "Many ramen makers use a special type of water called kansui.",
+          "translation": "許多拉麵師傅會用一種特殊的水，叫做「鹼水」。",
+          "occurrenceIds": [
+            "ramen-p2-w9",
+            "ramen-p2-w10",
+            "ramen-p2-w11",
+            "ramen-p2-w12",
+            "ramen-p2-w13",
+            "ramen-p2-w14",
+            "ramen-p2-w15",
+            "ramen-p2-w16",
+            "ramen-p2-w17",
+            "ramen-p2-w18",
+            "ramen-p2-w19"
+          ]
+        },
+        {
+          "id": "ramen-s007",
+          "paragraphId": "p2",
+          "start": 100,
+          "end": 147,
+          "text": "It contains salts that make the water alkaline.",
+          "translation": "鹼水中含有能讓水呈鹼性的鹽類。",
+          "occurrenceIds": [
+            "ramen-p2-w20",
+            "ramen-p2-w21",
+            "ramen-p2-w22",
+            "ramen-p2-w23",
+            "ramen-p2-w24",
+            "ramen-p2-w25",
+            "ramen-p2-w26",
+            "ramen-p2-w27"
+          ]
+        },
+        {
+          "id": "ramen-s008",
+          "paragraphId": "p2",
+          "start": 148,
+          "end": 229,
+          "text": "Think of it as the opposite of adding lemon juice, which makes water more acidic.",
+          "translation": "在水裡加檸檬汁會讓水的酸性變強，你可以把鹼水的作用想成正好相反。",
+          "occurrenceIds": [
+            "ramen-p2-w28",
+            "ramen-p2-w29",
+            "ramen-p2-w30",
+            "ramen-p2-w31",
+            "ramen-p2-w32",
+            "ramen-p2-w33",
+            "ramen-p2-w34",
+            "ramen-p2-w35",
+            "ramen-p2-w36",
+            "ramen-p2-w37",
+            "ramen-p2-w38",
+            "ramen-p2-w39",
+            "ramen-p2-w40",
+            "ramen-p2-w41",
+            "ramen-p2-w42"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "When you mix flour with water, proteins in the flour form a network called gluten. Imagine a tiny net that can stretch without falling apart. The salts in kansui change how those proteins work together. The result is a firmer noodle that can keep its shape in hot soup.",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 4,
+          "word": "when",
+          "id": "ramen-p3-w1"
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "word": "you",
+          "id": "ramen-p3-w2"
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "word": "mix",
+          "id": "ramen-p3-w3"
+        },
+        {
+          "start": 13,
+          "end": 18,
+          "word": "flour",
+          "id": "ramen-p3-w4"
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "word": "with",
+          "id": "ramen-p3-w5"
+        },
+        {
+          "start": 24,
+          "end": 29,
+          "word": "water",
+          "id": "ramen-p3-w6"
+        },
+        {
+          "start": 31,
+          "end": 39,
+          "word": "proteins",
+          "id": "ramen-p3-w7"
+        },
+        {
+          "start": 40,
+          "end": 42,
+          "word": "in",
+          "id": "ramen-p3-w8"
+        },
+        {
+          "start": 43,
+          "end": 46,
+          "word": "the",
+          "id": "ramen-p3-w9"
+        },
+        {
+          "start": 47,
+          "end": 52,
+          "word": "flour",
+          "id": "ramen-p3-w10"
+        },
+        {
+          "start": 53,
+          "end": 57,
+          "word": "form",
+          "id": "ramen-p3-w11"
+        },
+        {
+          "start": 58,
+          "end": 59,
+          "word": "a",
+          "id": "ramen-p3-w12"
+        },
+        {
+          "start": 60,
+          "end": 67,
+          "word": "network",
+          "id": "ramen-p3-w13"
+        },
+        {
+          "start": 68,
+          "end": 74,
+          "word": "called",
+          "id": "ramen-p3-w14"
+        },
+        {
+          "start": 75,
+          "end": 81,
+          "word": "gluten",
+          "id": "ramen-p3-w15"
+        },
+        {
+          "start": 83,
+          "end": 90,
+          "word": "imagine",
+          "id": "ramen-p3-w16"
+        },
+        {
+          "start": 91,
+          "end": 92,
+          "word": "a",
+          "id": "ramen-p3-w17"
+        },
+        {
+          "start": 93,
+          "end": 97,
+          "word": "tiny",
+          "id": "ramen-p3-w18"
+        },
+        {
+          "start": 98,
+          "end": 101,
+          "word": "net",
+          "id": "ramen-p3-w19"
+        },
+        {
+          "start": 102,
+          "end": 106,
+          "word": "that",
+          "id": "ramen-p3-w20"
+        },
+        {
+          "start": 107,
+          "end": 110,
+          "word": "can",
+          "id": "ramen-p3-w21"
+        },
+        {
+          "start": 111,
+          "end": 118,
+          "word": "stretch",
+          "id": "ramen-p3-w22"
+        },
+        {
+          "start": 119,
+          "end": 126,
+          "word": "without",
+          "id": "ramen-p3-w23"
+        },
+        {
+          "start": 127,
+          "end": 134,
+          "word": "falling",
+          "id": "ramen-p3-w24"
+        },
+        {
+          "start": 135,
+          "end": 140,
+          "word": "apart",
+          "id": "ramen-p3-w25"
+        },
+        {
+          "start": 142,
+          "end": 145,
+          "word": "the",
+          "id": "ramen-p3-w26"
+        },
+        {
+          "start": 146,
+          "end": 151,
+          "word": "salts",
+          "id": "ramen-p3-w27"
+        },
+        {
+          "start": 152,
+          "end": 154,
+          "word": "in",
+          "id": "ramen-p3-w28"
+        },
+        {
+          "start": 155,
+          "end": 161,
+          "word": "kansui",
+          "id": "ramen-p3-w29"
+        },
+        {
+          "start": 162,
+          "end": 168,
+          "word": "change",
+          "id": "ramen-p3-w30"
+        },
+        {
+          "start": 169,
+          "end": 172,
+          "word": "how",
+          "id": "ramen-p3-w31"
+        },
+        {
+          "start": 173,
+          "end": 178,
+          "word": "those",
+          "id": "ramen-p3-w32"
+        },
+        {
+          "start": 179,
+          "end": 187,
+          "word": "proteins",
+          "id": "ramen-p3-w33"
+        },
+        {
+          "start": 188,
+          "end": 192,
+          "word": "work",
+          "meaning": "發揮作用",
+          "id": "ramen-p3-w34"
+        },
+        {
+          "start": 193,
+          "end": 201,
+          "word": "together",
+          "id": "ramen-p3-w35"
+        },
+        {
+          "start": 203,
+          "end": 206,
+          "word": "the",
+          "id": "ramen-p3-w36"
+        },
+        {
+          "start": 207,
+          "end": 213,
+          "word": "result",
+          "id": "ramen-p3-w37"
+        },
+        {
+          "start": 214,
+          "end": 216,
+          "word": "is",
+          "id": "ramen-p3-w38"
+        },
+        {
+          "start": 217,
+          "end": 218,
+          "word": "a",
+          "id": "ramen-p3-w39"
+        },
+        {
+          "start": 219,
+          "end": 225,
+          "word": "firmer",
+          "id": "ramen-p3-w40"
+        },
+        {
+          "start": 226,
+          "end": 232,
+          "word": "noodle",
+          "id": "ramen-p3-w41"
+        },
+        {
+          "start": 233,
+          "end": 237,
+          "word": "that",
+          "id": "ramen-p3-w42"
+        },
+        {
+          "start": 238,
+          "end": 241,
+          "word": "can",
+          "id": "ramen-p3-w43"
+        },
+        {
+          "start": 242,
+          "end": 246,
+          "word": "keep",
+          "meaning": "維持（形狀）",
+          "sense": "keep.動詞.maintain",
+          "id": "ramen-p3-w44"
+        },
+        {
+          "start": 247,
+          "end": 250,
+          "word": "its",
+          "id": "ramen-p3-w45"
+        },
+        {
+          "start": 251,
+          "end": 256,
+          "word": "shape",
+          "id": "ramen-p3-w46"
+        },
+        {
+          "start": 257,
+          "end": 259,
+          "word": "in",
+          "id": "ramen-p3-w47"
+        },
+        {
+          "start": 260,
+          "end": 263,
+          "word": "hot",
+          "id": "ramen-p3-w48"
+        },
+        {
+          "start": 264,
+          "end": 268,
+          "word": "soup",
+          "id": "ramen-p3-w49"
+        },
+        {
+          "start": 127,
+          "end": 140,
+          "word": "falling apart",
+          "meaning": "散開、失去結構",
+          "id": "ramen-p3-w50"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "ramen-s009",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 82,
+          "text": "When you mix flour with water, proteins in the flour form a network called gluten.",
+          "translation": "把麵粉和水混合時，麵粉裡的蛋白質會形成一種叫做麵筋的網狀結構。",
+          "occurrenceIds": [
+            "ramen-p3-w1",
+            "ramen-p3-w2",
+            "ramen-p3-w3",
+            "ramen-p3-w4",
+            "ramen-p3-w5",
+            "ramen-p3-w6",
+            "ramen-p3-w7",
+            "ramen-p3-w8",
+            "ramen-p3-w9",
+            "ramen-p3-w10",
+            "ramen-p3-w11",
+            "ramen-p3-w12",
+            "ramen-p3-w13",
+            "ramen-p3-w14",
+            "ramen-p3-w15"
+          ]
+        },
+        {
+          "id": "ramen-s010",
+          "paragraphId": "p3",
+          "start": 83,
+          "end": 141,
+          "text": "Imagine a tiny net that can stretch without falling apart.",
+          "translation": "想像有一張細密的小網，拉長了也不會散開。",
+          "occurrenceIds": [
+            "ramen-p3-w16",
+            "ramen-p3-w17",
+            "ramen-p3-w18",
+            "ramen-p3-w19",
+            "ramen-p3-w20",
+            "ramen-p3-w21",
+            "ramen-p3-w22",
+            "ramen-p3-w23",
+            "ramen-p3-w24",
+            "ramen-p3-w25",
+            "ramen-p3-w50"
+          ]
+        },
+        {
+          "id": "ramen-s011",
+          "paragraphId": "p3",
+          "start": 142,
+          "end": 202,
+          "text": "The salts in kansui change how those proteins work together.",
+          "translation": "鹼水裡的鹽類會改變這些蛋白質彼此作用的方式。",
+          "occurrenceIds": [
+            "ramen-p3-w26",
+            "ramen-p3-w27",
+            "ramen-p3-w28",
+            "ramen-p3-w29",
+            "ramen-p3-w30",
+            "ramen-p3-w31",
+            "ramen-p3-w32",
+            "ramen-p3-w33",
+            "ramen-p3-w34",
+            "ramen-p3-w35"
+          ]
+        },
+        {
+          "id": "ramen-s012",
+          "paragraphId": "p3",
+          "start": 203,
+          "end": 269,
+          "text": "The result is a firmer noodle that can keep its shape in hot soup.",
+          "translation": "這樣做出來的麵條更有嚼勁，泡在熱湯裡也能保持形狀。",
+          "occurrenceIds": [
+            "ramen-p3-w36",
+            "ramen-p3-w37",
+            "ramen-p3-w38",
+            "ramen-p3-w39",
+            "ramen-p3-w40",
+            "ramen-p3-w41",
+            "ramen-p3-w42",
+            "ramen-p3-w43",
+            "ramen-p3-w44",
+            "ramen-p3-w45",
+            "ramen-p3-w46",
+            "ramen-p3-w47",
+            "ramen-p3-w48",
+            "ramen-p3-w49"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "There is another surprise. Take a look at the light yellow color of fresh ramen. You might think it comes from eggs. In fact, natural colors in wheat can turn yellow in alkaline water. A noodle can look rich and golden without a single egg in the dough.",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 5,
+          "word": "there",
+          "id": "ramen-p4-w1"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "word": "is",
+          "id": "ramen-p4-w2"
+        },
+        {
+          "start": 9,
+          "end": 16,
+          "word": "another",
+          "id": "ramen-p4-w3"
+        },
+        {
+          "start": 17,
+          "end": 25,
+          "word": "surprise",
+          "id": "ramen-p4-w4"
+        },
+        {
+          "start": 27,
+          "end": 31,
+          "word": "take",
+          "id": "ramen-p4-w5"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "word": "a",
+          "id": "ramen-p4-w6"
+        },
+        {
+          "start": 34,
+          "end": 38,
+          "word": "look",
+          "id": "ramen-p4-w7"
+        },
+        {
+          "start": 39,
+          "end": 41,
+          "word": "at",
+          "id": "ramen-p4-w8"
+        },
+        {
+          "start": 42,
+          "end": 45,
+          "word": "the",
+          "id": "ramen-p4-w9"
+        },
+        {
+          "start": 46,
+          "end": 51,
+          "word": "light",
+          "meaning": "（顏色）淡的",
+          "id": "ramen-p4-w10"
+        },
+        {
+          "start": 52,
+          "end": 58,
+          "word": "yellow",
+          "id": "ramen-p4-w11"
+        },
+        {
+          "start": 59,
+          "end": 64,
+          "word": "color",
+          "id": "ramen-p4-w12"
+        },
+        {
+          "start": 65,
+          "end": 67,
+          "word": "of",
+          "id": "ramen-p4-w13"
+        },
+        {
+          "start": 68,
+          "end": 73,
+          "word": "fresh",
+          "id": "ramen-p4-w14"
+        },
+        {
+          "start": 74,
+          "end": 79,
+          "word": "ramen",
+          "id": "ramen-p4-w15"
+        },
+        {
+          "start": 81,
+          "end": 84,
+          "word": "you",
+          "id": "ramen-p4-w16"
+        },
+        {
+          "start": 85,
+          "end": 90,
+          "word": "might",
+          "id": "ramen-p4-w17"
+        },
+        {
+          "start": 91,
+          "end": 96,
+          "word": "think",
+          "id": "ramen-p4-w18"
+        },
+        {
+          "start": 97,
+          "end": 99,
+          "word": "it",
+          "id": "ramen-p4-w19"
+        },
+        {
+          "start": 100,
+          "end": 105,
+          "word": "comes",
+          "meaning": "來自",
+          "id": "ramen-p4-w20"
+        },
+        {
+          "start": 106,
+          "end": 110,
+          "word": "from",
+          "id": "ramen-p4-w21"
+        },
+        {
+          "start": 111,
+          "end": 115,
+          "word": "eggs",
+          "id": "ramen-p4-w22"
+        },
+        {
+          "start": 117,
+          "end": 119,
+          "word": "in",
+          "id": "ramen-p4-w23"
+        },
+        {
+          "start": 120,
+          "end": 124,
+          "word": "fact",
+          "id": "ramen-p4-w24"
+        },
+        {
+          "start": 126,
+          "end": 133,
+          "word": "natural",
+          "id": "ramen-p4-w25"
+        },
+        {
+          "start": 134,
+          "end": 140,
+          "word": "colors",
+          "meaning": "天然色素",
+          "sense": "color.名詞.pigment",
+          "id": "ramen-p4-w26"
+        },
+        {
+          "start": 141,
+          "end": 143,
+          "word": "in",
+          "id": "ramen-p4-w27"
+        },
+        {
+          "start": 144,
+          "end": 149,
+          "word": "wheat",
+          "id": "ramen-p4-w28"
+        },
+        {
+          "start": 150,
+          "end": 153,
+          "word": "can",
+          "id": "ramen-p4-w29"
+        },
+        {
+          "start": 154,
+          "end": 158,
+          "word": "turn",
+          "id": "ramen-p4-w30"
+        },
+        {
+          "start": 159,
+          "end": 165,
+          "word": "yellow",
+          "id": "ramen-p4-w31"
+        },
+        {
+          "start": 166,
+          "end": 168,
+          "word": "in",
+          "id": "ramen-p4-w32"
+        },
+        {
+          "start": 169,
+          "end": 177,
+          "word": "alkaline",
+          "id": "ramen-p4-w33"
+        },
+        {
+          "start": 178,
+          "end": 183,
+          "word": "water",
+          "id": "ramen-p4-w34"
+        },
+        {
+          "start": 185,
+          "end": 186,
+          "word": "a",
+          "id": "ramen-p4-w35"
+        },
+        {
+          "start": 187,
+          "end": 193,
+          "word": "noodle",
+          "id": "ramen-p4-w36"
+        },
+        {
+          "start": 194,
+          "end": 197,
+          "word": "can",
+          "id": "ramen-p4-w37"
+        },
+        {
+          "start": 198,
+          "end": 202,
+          "word": "look",
+          "id": "ramen-p4-w38"
+        },
+        {
+          "start": 203,
+          "end": 207,
+          "word": "rich",
+          "id": "ramen-p4-w39"
+        },
+        {
+          "start": 208,
+          "end": 211,
+          "word": "and",
+          "id": "ramen-p4-w40"
+        },
+        {
+          "start": 212,
+          "end": 218,
+          "word": "golden",
+          "id": "ramen-p4-w41"
+        },
+        {
+          "start": 219,
+          "end": 226,
+          "word": "without",
+          "id": "ramen-p4-w42"
+        },
+        {
+          "start": 227,
+          "end": 228,
+          "word": "a",
+          "id": "ramen-p4-w43"
+        },
+        {
+          "start": 229,
+          "end": 235,
+          "word": "single",
+          "id": "ramen-p4-w44"
+        },
+        {
+          "start": 236,
+          "end": 239,
+          "word": "egg",
+          "id": "ramen-p4-w45"
+        },
+        {
+          "start": 240,
+          "end": 242,
+          "word": "in",
+          "id": "ramen-p4-w46"
+        },
+        {
+          "start": 243,
+          "end": 246,
+          "word": "the",
+          "id": "ramen-p4-w47"
+        },
+        {
+          "start": 247,
+          "end": 252,
+          "word": "dough",
+          "id": "ramen-p4-w48"
+        },
+        {
+          "start": 27,
+          "end": 41,
+          "word": "take a look at",
+          "meaning": "看一看",
+          "id": "ramen-p4-w49"
+        },
+        {
+          "start": 117,
+          "end": 124,
+          "word": "in fact",
+          "meaning": "事實上",
+          "id": "ramen-p4-w50"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "ramen-s013",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 26,
+          "text": "There is another surprise.",
+          "translation": "還有一件事也讓人意想不到。",
+          "occurrenceIds": [
+            "ramen-p4-w1",
+            "ramen-p4-w2",
+            "ramen-p4-w3",
+            "ramen-p4-w4"
+          ]
+        },
+        {
+          "id": "ramen-s014",
+          "paragraphId": "p4",
+          "start": 27,
+          "end": 80,
+          "text": "Take a look at the light yellow color of fresh ramen.",
+          "translation": "看看新鮮拉麵那淡淡的黃色。",
+          "occurrenceIds": [
+            "ramen-p4-w5",
+            "ramen-p4-w6",
+            "ramen-p4-w7",
+            "ramen-p4-w8",
+            "ramen-p4-w9",
+            "ramen-p4-w10",
+            "ramen-p4-w11",
+            "ramen-p4-w12",
+            "ramen-p4-w13",
+            "ramen-p4-w14",
+            "ramen-p4-w15",
+            "ramen-p4-w49"
+          ]
+        },
+        {
+          "id": "ramen-s015",
+          "paragraphId": "p4",
+          "start": 81,
+          "end": 116,
+          "text": "You might think it comes from eggs.",
+          "translation": "你可能以為這顏色來自雞蛋。",
+          "occurrenceIds": [
+            "ramen-p4-w16",
+            "ramen-p4-w17",
+            "ramen-p4-w18",
+            "ramen-p4-w19",
+            "ramen-p4-w20",
+            "ramen-p4-w21",
+            "ramen-p4-w22"
+          ]
+        },
+        {
+          "id": "ramen-s016",
+          "paragraphId": "p4",
+          "start": 117,
+          "end": 184,
+          "text": "In fact, natural colors in wheat can turn yellow in alkaline water.",
+          "translation": "其實，小麥裡的天然色素碰到鹼水就可能變黃。",
+          "occurrenceIds": [
+            "ramen-p4-w23",
+            "ramen-p4-w24",
+            "ramen-p4-w25",
+            "ramen-p4-w26",
+            "ramen-p4-w27",
+            "ramen-p4-w28",
+            "ramen-p4-w29",
+            "ramen-p4-w30",
+            "ramen-p4-w31",
+            "ramen-p4-w32",
+            "ramen-p4-w33",
+            "ramen-p4-w34",
+            "ramen-p4-w50"
+          ]
+        },
+        {
+          "id": "ramen-s017",
+          "paragraphId": "p4",
+          "start": 185,
+          "end": 253,
+          "text": "A noodle can look rich and golden without a single egg in the dough.",
+          "translation": "即使揉麵糰時一顆蛋也沒加，麵條仍然可以呈現濃郁的金黃色。",
+          "occurrenceIds": [
+            "ramen-p4-w35",
+            "ramen-p4-w36",
+            "ramen-p4-w37",
+            "ramen-p4-w38",
+            "ramen-p4-w39",
+            "ramen-p4-w40",
+            "ramen-p4-w41",
+            "ramen-p4-w42",
+            "ramen-p4-w43",
+            "ramen-p4-w44",
+            "ramen-p4-w45",
+            "ramen-p4-w46",
+            "ramen-p4-w47",
+            "ramen-p4-w48"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "Next time you lift a few noodles out of your bowl, pause for a moment. Before you taste the soup, your fingers may already feel the first clue to the recipe.",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 4,
+          "word": "next",
+          "id": "ramen-p5-w1"
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "word": "time",
+          "id": "ramen-p5-w2"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "word": "you",
+          "id": "ramen-p5-w3"
+        },
+        {
+          "start": 14,
+          "end": 18,
+          "word": "lift",
+          "meaning": "夾起",
+          "id": "ramen-p5-w4"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "word": "a",
+          "id": "ramen-p5-w5"
+        },
+        {
+          "start": 21,
+          "end": 24,
+          "word": "few",
+          "id": "ramen-p5-w6"
+        },
+        {
+          "start": 25,
+          "end": 32,
+          "word": "noodles",
+          "id": "ramen-p5-w7"
+        },
+        {
+          "start": 33,
+          "end": 36,
+          "word": "out",
+          "id": "ramen-p5-w8"
+        },
+        {
+          "start": 37,
+          "end": 39,
+          "word": "of",
+          "id": "ramen-p5-w9"
+        },
+        {
+          "start": 40,
+          "end": 44,
+          "word": "your",
+          "id": "ramen-p5-w10"
+        },
+        {
+          "start": 45,
+          "end": 49,
+          "word": "bowl",
+          "id": "ramen-p5-w11"
+        },
+        {
+          "start": 51,
+          "end": 56,
+          "word": "pause",
+          "id": "ramen-p5-w12"
+        },
+        {
+          "start": 57,
+          "end": 60,
+          "word": "for",
+          "id": "ramen-p5-w13"
+        },
+        {
+          "start": 61,
+          "end": 62,
+          "word": "a",
+          "id": "ramen-p5-w14"
+        },
+        {
+          "start": 63,
+          "end": 69,
+          "word": "moment",
+          "id": "ramen-p5-w15"
+        },
+        {
+          "start": 71,
+          "end": 77,
+          "word": "before",
+          "id": "ramen-p5-w16"
+        },
+        {
+          "start": 78,
+          "end": 81,
+          "word": "you",
+          "id": "ramen-p5-w17"
+        },
+        {
+          "start": 82,
+          "end": 87,
+          "word": "taste",
+          "id": "ramen-p5-w18"
+        },
+        {
+          "start": 88,
+          "end": 91,
+          "word": "the",
+          "id": "ramen-p5-w19"
+        },
+        {
+          "start": 92,
+          "end": 96,
+          "word": "soup",
+          "id": "ramen-p5-w20"
+        },
+        {
+          "start": 98,
+          "end": 102,
+          "word": "your",
+          "id": "ramen-p5-w21"
+        },
+        {
+          "start": 103,
+          "end": 110,
+          "word": "fingers",
+          "id": "ramen-p5-w22"
+        },
+        {
+          "start": 111,
+          "end": 114,
+          "word": "may",
+          "id": "ramen-p5-w23"
+        },
+        {
+          "start": 115,
+          "end": 122,
+          "word": "already",
+          "id": "ramen-p5-w24"
+        },
+        {
+          "start": 123,
+          "end": 127,
+          "word": "feel",
+          "id": "ramen-p5-w25"
+        },
+        {
+          "start": 128,
+          "end": 131,
+          "word": "the",
+          "id": "ramen-p5-w26"
+        },
+        {
+          "start": 132,
+          "end": 137,
+          "word": "first",
+          "id": "ramen-p5-w27"
+        },
+        {
+          "start": 138,
+          "end": 142,
+          "word": "clue",
+          "id": "ramen-p5-w28"
+        },
+        {
+          "start": 143,
+          "end": 145,
+          "word": "to",
+          "id": "ramen-p5-w29"
+        },
+        {
+          "start": 146,
+          "end": 149,
+          "word": "the",
+          "id": "ramen-p5-w30"
+        },
+        {
+          "start": 150,
+          "end": 156,
+          "word": "recipe",
+          "id": "ramen-p5-w31"
+        },
+        {
+          "start": 19,
+          "end": 24,
+          "word": "a few",
+          "meaning": "幾根",
+          "id": "ramen-p5-w32"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "ramen-s018",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 70,
+          "text": "Next time you lift a few noodles out of your bowl, pause for a moment.",
+          "translation": "下次從碗裡夾起幾根麵條時，不妨先停一下。",
+          "occurrenceIds": [
+            "ramen-p5-w1",
+            "ramen-p5-w2",
+            "ramen-p5-w3",
+            "ramen-p5-w4",
+            "ramen-p5-w5",
+            "ramen-p5-w6",
+            "ramen-p5-w7",
+            "ramen-p5-w8",
+            "ramen-p5-w9",
+            "ramen-p5-w10",
+            "ramen-p5-w11",
+            "ramen-p5-w12",
+            "ramen-p5-w13",
+            "ramen-p5-w14",
+            "ramen-p5-w15",
+            "ramen-p5-w32"
+          ]
+        },
+        {
+          "id": "ramen-s019",
+          "paragraphId": "p5",
+          "start": 71,
+          "end": 157,
+          "text": "Before you taste the soup, your fingers may already feel the first clue to the recipe.",
+          "translation": "湯還沒入口，你的手指或許就已經感覺到第一個透露配方的線索了。",
+          "occurrenceIds": [
+            "ramen-p5-w16",
+            "ramen-p5-w17",
+            "ramen-p5-w18",
+            "ramen-p5-w19",
+            "ramen-p5-w20",
+            "ramen-p5-w21",
+            "ramen-p5-w22",
+            "ramen-p5-w23",
+            "ramen-p5-w24",
+            "ramen-p5-w25",
+            "ramen-p5-w26",
+            "ramen-p5-w27",
+            "ramen-p5-w28",
+            "ramen-p5-w29",
+            "ramen-p5-w30",
+            "ramen-p5-w31"
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": 2,
+  "schemaVersion": 2
+}

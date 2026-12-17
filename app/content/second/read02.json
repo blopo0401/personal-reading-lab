@@ -1,0 +1,2846 @@
+{
+  "schemaVersion": 2,
+  "id": "read02",
+  "revision": 1,
+  "title": "The Life of a Purchase Order",
+  "titleZh": "一張採購單的生命週期",
+  "category": "職場",
+  "collection": "工作專業英文",
+  "level": "A2",
+  "wordCount": 220,
+  "estimatedMinutes": 3,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "Exploring the Procure-to-Pay Process",
+      "url": "https://learning.sap.com/courses/explaining-payables-invoice-processing/exploring-the-procure-to-pay-process_d7a4061e-3d6a-44ff-bab5-e548bc258dfc"
+    },
+    {
+      "title": "Working with Logistics Invoice Verification",
+      "url": "https://learning.sap.com/courses/exploring-foundations-of-logistics-invoice-verification-in-sap-s-4hana-cloud-private-edition/working-with-logistics-invoice-verification-1"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "A new shop needs twenty chairs for its opening day. The manager sends a request to the buying team. On Friday the screen still says “pending approval.” Has anyone asked the supplier to send the chairs yet?",
+      "occurrences": [
+        {
+          "id": "read02-w1",
+          "word": "a",
+          "start": 0,
+          "end": 1,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read02-w2",
+          "word": "new",
+          "start": 2,
+          "end": 5,
+          "lemma": "new",
+          "pos": "形容詞",
+          "meaning": "新的",
+          "sense": "new.形容詞.02"
+        },
+        {
+          "id": "read02-w3",
+          "word": "shop",
+          "start": 6,
+          "end": 10,
+          "lemma": "shop",
+          "pos": "名詞",
+          "meaning": "商店",
+          "sense": "shop.名詞.02"
+        },
+        {
+          "id": "read02-w4",
+          "word": "needs",
+          "start": 11,
+          "end": 16,
+          "lemma": "need",
+          "pos": "動詞",
+          "meaning": "需要",
+          "sense": "need.動詞.02"
+        },
+        {
+          "id": "read02-w5",
+          "word": "twenty",
+          "start": 17,
+          "end": 23,
+          "lemma": "twenty",
+          "pos": "數詞",
+          "meaning": "二十",
+          "sense": "twenty.數詞.02"
+        },
+        {
+          "id": "read02-w6",
+          "word": "chairs",
+          "start": 24,
+          "end": 30,
+          "lemma": "chair",
+          "pos": "名詞",
+          "meaning": "椅子",
+          "sense": "chair.名詞.椅子"
+        },
+        {
+          "id": "read02-w7",
+          "word": "for",
+          "start": 31,
+          "end": 34,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read02-w8",
+          "word": "its",
+          "start": 35,
+          "end": 38,
+          "lemma": "its",
+          "pos": "限定詞",
+          "meaning": "它的",
+          "sense": "its.限定詞.02"
+        },
+        {
+          "id": "read02-w9",
+          "word": "opening",
+          "start": 39,
+          "end": 46,
+          "lemma": "opening",
+          "pos": "名詞",
+          "meaning": "開幕",
+          "sense": "opening.名詞.02"
+        },
+        {
+          "id": "read02-w10",
+          "word": "day",
+          "start": 47,
+          "end": 50,
+          "lemma": "day",
+          "pos": "名詞",
+          "meaning": "天",
+          "sense": "day.名詞.02"
+        },
+        {
+          "id": "read02-w11",
+          "word": "the",
+          "start": 52,
+          "end": 55,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w12",
+          "word": "manager",
+          "start": 56,
+          "end": 63,
+          "lemma": "manager",
+          "pos": "名詞",
+          "meaning": "店長",
+          "sense": "manager.名詞.店長"
+        },
+        {
+          "id": "read02-w13",
+          "word": "sends",
+          "start": 64,
+          "end": 69,
+          "lemma": "send",
+          "pos": "動詞",
+          "meaning": "傳送",
+          "sense": "send.動詞.02"
+        },
+        {
+          "id": "read02-w14",
+          "word": "a",
+          "start": 70,
+          "end": 71,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read02-w15",
+          "word": "request",
+          "start": 72,
+          "end": 79,
+          "lemma": "request",
+          "pos": "名詞",
+          "meaning": "請求",
+          "sense": "request.名詞.02"
+        },
+        {
+          "id": "read02-w16",
+          "word": "to",
+          "start": 80,
+          "end": 82,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read02-w17",
+          "word": "the",
+          "start": 83,
+          "end": 86,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w18",
+          "word": "buying",
+          "start": 87,
+          "end": 93,
+          "lemma": "buying",
+          "pos": "名詞",
+          "meaning": "採購",
+          "sense": "buying.名詞.02"
+        },
+        {
+          "id": "read02-w19",
+          "word": "team",
+          "start": 94,
+          "end": 98,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read02-f20",
+          "word": "buying team",
+          "start": 87,
+          "end": 98,
+          "lemma": "buying team",
+          "pos": "片語",
+          "meaning": "採購團隊",
+          "sense": "phrase:buying team"
+        },
+        {
+          "id": "read02-w21",
+          "word": "on",
+          "start": 100,
+          "end": 102,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read02-w22",
+          "word": "friday",
+          "start": 103,
+          "end": 109,
+          "lemma": "friday",
+          "pos": "名詞",
+          "meaning": "星期五",
+          "sense": "friday.名詞.02"
+        },
+        {
+          "id": "read02-w23",
+          "word": "the",
+          "start": 110,
+          "end": 113,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w24",
+          "word": "screen",
+          "start": 114,
+          "end": 120,
+          "lemma": "screen",
+          "pos": "名詞",
+          "meaning": "畫面",
+          "sense": "screen.名詞.02"
+        },
+        {
+          "id": "read02-w25",
+          "word": "still",
+          "start": 121,
+          "end": 126,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read02-w26",
+          "word": "says",
+          "start": 127,
+          "end": 131,
+          "lemma": "say",
+          "pos": "動詞",
+          "meaning": "說",
+          "sense": "say.動詞.02"
+        },
+        {
+          "id": "read02-w27",
+          "word": "pending",
+          "start": 133,
+          "end": 140,
+          "lemma": "pending",
+          "pos": "形容詞",
+          "meaning": "等待中的",
+          "sense": "pending.形容詞.02"
+        },
+        {
+          "id": "read02-w28",
+          "word": "approval",
+          "start": 141,
+          "end": 149,
+          "lemma": "approval",
+          "pos": "名詞",
+          "meaning": "核准",
+          "sense": "approval.名詞.02"
+        },
+        {
+          "id": "read02-f29",
+          "word": "pending approval",
+          "start": 133,
+          "end": 149,
+          "lemma": "pending approval",
+          "pos": "片語",
+          "meaning": "等待核准",
+          "sense": "phrase:pending approval"
+        },
+        {
+          "id": "read02-w30",
+          "word": "has",
+          "start": 152,
+          "end": 155,
+          "lemma": "have",
+          "pos": "助動詞",
+          "meaning": "表示已經完成",
+          "sense": "have.助動詞.perfect"
+        },
+        {
+          "id": "read02-w31",
+          "word": "anyone",
+          "start": 156,
+          "end": 162,
+          "lemma": "anyone",
+          "pos": "代名詞",
+          "meaning": "有人",
+          "sense": "anyone.代名詞.02"
+        },
+        {
+          "id": "read02-w32",
+          "word": "asked",
+          "start": 163,
+          "end": 168,
+          "lemma": "ask",
+          "pos": "動詞",
+          "meaning": "請求",
+          "sense": "ask.動詞.請求"
+        },
+        {
+          "id": "read02-w33",
+          "word": "the",
+          "start": 169,
+          "end": 172,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w34",
+          "word": "supplier",
+          "start": 173,
+          "end": 181,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read02-w35",
+          "word": "to",
+          "start": 182,
+          "end": 184,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read02-w36",
+          "word": "send",
+          "start": 185,
+          "end": 189,
+          "lemma": "send",
+          "pos": "動詞",
+          "meaning": "傳送",
+          "sense": "send.動詞.02"
+        },
+        {
+          "id": "read02-w37",
+          "word": "the",
+          "start": 190,
+          "end": 193,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w38",
+          "word": "chairs",
+          "start": 194,
+          "end": 200,
+          "lemma": "chair",
+          "pos": "名詞",
+          "meaning": "椅子",
+          "sense": "chair.名詞.椅子"
+        },
+        {
+          "id": "read02-w39",
+          "word": "yet",
+          "start": 201,
+          "end": 204,
+          "lemma": "yet",
+          "pos": "副詞",
+          "meaning": "尚",
+          "sense": "yet.副詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read02-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 51,
+          "text": "A new shop needs twenty chairs for its opening day.",
+          "translation": "一家新店開幕當天需要二十張椅子。",
+          "occurrenceIds": [
+            "read02-w1",
+            "read02-w2",
+            "read02-w3",
+            "read02-w4",
+            "read02-w5",
+            "read02-w6",
+            "read02-w7",
+            "read02-w8",
+            "read02-w9",
+            "read02-w10"
+          ]
+        },
+        {
+          "id": "read02-s2",
+          "paragraphId": "p1",
+          "start": 52,
+          "end": 99,
+          "text": "The manager sends a request to the buying team.",
+          "translation": "店長向採購團隊提出申請。",
+          "occurrenceIds": [
+            "read02-w11",
+            "read02-w12",
+            "read02-w13",
+            "read02-w14",
+            "read02-w15",
+            "read02-w16",
+            "read02-w17",
+            "read02-w18",
+            "read02-w19",
+            "read02-f20"
+          ]
+        },
+        {
+          "id": "read02-s3",
+          "paragraphId": "p1",
+          "start": 100,
+          "end": 151,
+          "text": "On Friday the screen still says “pending approval.”",
+          "translation": "星期五，畫面上還顯示「待核准」。",
+          "occurrenceIds": [
+            "read02-w21",
+            "read02-w22",
+            "read02-w23",
+            "read02-w24",
+            "read02-w25",
+            "read02-w26",
+            "read02-w27",
+            "read02-w28",
+            "read02-f29"
+          ]
+        },
+        {
+          "id": "read02-s4",
+          "paragraphId": "p1",
+          "start": 152,
+          "end": 205,
+          "text": "Has anyone asked the supplier to send the chairs yet?",
+          "translation": "這時已經有人請供應商送椅子了嗎？",
+          "occurrenceIds": [
+            "read02-w30",
+            "read02-w31",
+            "read02-w32",
+            "read02-w33",
+            "read02-w34",
+            "read02-w35",
+            "read02-w36",
+            "read02-w37",
+            "read02-w38",
+            "read02-w39"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "At this company, the answer is no. The request is an internal message. After approval, a buyer can issue a purchase order. It gives the price, the quantity and the delivery address. The buyer asks the supplier to confirm the date.",
+      "occurrences": [
+        {
+          "id": "read02-w40",
+          "word": "at",
+          "start": 0,
+          "end": 2,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read02-w41",
+          "word": "this",
+          "start": 3,
+          "end": 7,
+          "lemma": "this",
+          "pos": "限定詞",
+          "meaning": "這個",
+          "sense": "this.限定詞.02"
+        },
+        {
+          "id": "read02-w42",
+          "word": "company",
+          "start": 8,
+          "end": 15,
+          "lemma": "company",
+          "pos": "名詞",
+          "meaning": "公司",
+          "sense": "company.名詞.02"
+        },
+        {
+          "id": "read02-w43",
+          "word": "the",
+          "start": 17,
+          "end": 20,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w44",
+          "word": "answer",
+          "start": 21,
+          "end": 27,
+          "lemma": "answer",
+          "pos": "名詞",
+          "meaning": "答案",
+          "sense": "answer.名詞.02"
+        },
+        {
+          "id": "read02-w45",
+          "word": "is",
+          "start": 28,
+          "end": 30,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read02-w46",
+          "word": "no",
+          "start": 31,
+          "end": 33,
+          "lemma": "no",
+          "pos": "副詞",
+          "meaning": "不",
+          "sense": "no.副詞.02"
+        },
+        {
+          "id": "read02-w47",
+          "word": "the",
+          "start": 35,
+          "end": 38,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w48",
+          "word": "request",
+          "start": 39,
+          "end": 46,
+          "lemma": "request",
+          "pos": "名詞",
+          "meaning": "請求",
+          "sense": "request.名詞.02"
+        },
+        {
+          "id": "read02-w49",
+          "word": "is",
+          "start": 47,
+          "end": 49,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read02-w50",
+          "word": "an",
+          "start": 50,
+          "end": 52,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read02-w51",
+          "word": "internal",
+          "start": 53,
+          "end": 61,
+          "lemma": "internal",
+          "pos": "形容詞",
+          "meaning": "內部的",
+          "sense": "internal.形容詞.02"
+        },
+        {
+          "id": "read02-w52",
+          "word": "message",
+          "start": 62,
+          "end": 69,
+          "lemma": "message",
+          "pos": "名詞",
+          "meaning": "訊息",
+          "sense": "message.名詞.02"
+        },
+        {
+          "id": "read02-w53",
+          "word": "after",
+          "start": 71,
+          "end": 76,
+          "lemma": "after",
+          "pos": "介系詞",
+          "meaning": "在…之後",
+          "sense": "after.介系詞.02"
+        },
+        {
+          "id": "read02-w54",
+          "word": "approval",
+          "start": 77,
+          "end": 85,
+          "lemma": "approval",
+          "pos": "名詞",
+          "meaning": "核准",
+          "sense": "approval.名詞.02"
+        },
+        {
+          "id": "read02-w55",
+          "word": "a",
+          "start": 87,
+          "end": 88,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read02-w56",
+          "word": "buyer",
+          "start": 89,
+          "end": 94,
+          "lemma": "buyer",
+          "pos": "名詞",
+          "meaning": "採購人員",
+          "sense": "buyer.名詞.02"
+        },
+        {
+          "id": "read02-w57",
+          "word": "can",
+          "start": 95,
+          "end": 98,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read02-w58",
+          "word": "issue",
+          "start": 99,
+          "end": 104,
+          "lemma": "issue",
+          "pos": "動詞",
+          "meaning": "開立",
+          "sense": "issue.動詞.開立"
+        },
+        {
+          "id": "read02-w59",
+          "word": "a",
+          "start": 105,
+          "end": 106,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read02-w60",
+          "word": "purchase",
+          "start": 107,
+          "end": 115,
+          "lemma": "purchase",
+          "pos": "名詞",
+          "meaning": "採購",
+          "sense": "purchase.名詞.02"
+        },
+        {
+          "id": "read02-w61",
+          "word": "order",
+          "start": 116,
+          "end": 121,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "採購單",
+          "sense": "order.名詞.採購單"
+        },
+        {
+          "id": "read02-f62",
+          "word": "purchase order",
+          "start": 107,
+          "end": 121,
+          "lemma": "purchase order",
+          "pos": "片語",
+          "meaning": "採購單",
+          "sense": "phrase:purchase order"
+        },
+        {
+          "id": "read02-w63",
+          "word": "it",
+          "start": 123,
+          "end": 125,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read02-w64",
+          "word": "gives",
+          "start": 126,
+          "end": 131,
+          "lemma": "give",
+          "pos": "動詞",
+          "meaning": "提供",
+          "sense": "give.動詞.02"
+        },
+        {
+          "id": "read02-w65",
+          "word": "the",
+          "start": 132,
+          "end": 135,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w66",
+          "word": "price",
+          "start": 136,
+          "end": 141,
+          "lemma": "price",
+          "pos": "名詞",
+          "meaning": "價格",
+          "sense": "price.名詞.價格"
+        },
+        {
+          "id": "read02-w67",
+          "word": "the",
+          "start": 143,
+          "end": 146,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w68",
+          "word": "quantity",
+          "start": 147,
+          "end": 155,
+          "lemma": "quantity",
+          "pos": "名詞",
+          "meaning": "數量",
+          "sense": "quantity.名詞.02"
+        },
+        {
+          "id": "read02-w69",
+          "word": "and",
+          "start": 156,
+          "end": 159,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read02-w70",
+          "word": "the",
+          "start": 160,
+          "end": 163,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w71",
+          "word": "delivery",
+          "start": 164,
+          "end": 172,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read02-w72",
+          "word": "address",
+          "start": 173,
+          "end": 180,
+          "lemma": "address",
+          "pos": "名詞",
+          "meaning": "地址",
+          "sense": "address.名詞.02"
+        },
+        {
+          "id": "read02-f73",
+          "word": "delivery address",
+          "start": 164,
+          "end": 180,
+          "lemma": "delivery address",
+          "pos": "片語",
+          "meaning": "送貨地址",
+          "sense": "phrase:delivery address"
+        },
+        {
+          "id": "read02-w74",
+          "word": "the",
+          "start": 182,
+          "end": 185,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w75",
+          "word": "buyer",
+          "start": 186,
+          "end": 191,
+          "lemma": "buyer",
+          "pos": "名詞",
+          "meaning": "採購人員",
+          "sense": "buyer.名詞.02"
+        },
+        {
+          "id": "read02-w76",
+          "word": "asks",
+          "start": 192,
+          "end": 196,
+          "lemma": "ask",
+          "pos": "動詞",
+          "meaning": "請求",
+          "sense": "ask.動詞.請求"
+        },
+        {
+          "id": "read02-w77",
+          "word": "the",
+          "start": 197,
+          "end": 200,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w78",
+          "word": "supplier",
+          "start": 201,
+          "end": 209,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read02-w79",
+          "word": "to",
+          "start": 210,
+          "end": 212,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read02-w80",
+          "word": "confirm",
+          "start": 213,
+          "end": 220,
+          "lemma": "confirm",
+          "pos": "動詞",
+          "meaning": "確認",
+          "sense": "confirm.動詞.02"
+        },
+        {
+          "id": "read02-w81",
+          "word": "the",
+          "start": 221,
+          "end": 224,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w82",
+          "word": "date",
+          "start": 225,
+          "end": 229,
+          "lemma": "date",
+          "pos": "名詞",
+          "meaning": "日期",
+          "sense": "date.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read02-s5",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 34,
+          "text": "At this company, the answer is no.",
+          "translation": "在這家公司，答案是還沒有。",
+          "occurrenceIds": [
+            "read02-w40",
+            "read02-w41",
+            "read02-w42",
+            "read02-w43",
+            "read02-w44",
+            "read02-w45",
+            "read02-w46"
+          ]
+        },
+        {
+          "id": "read02-s6",
+          "paragraphId": "p2",
+          "start": 35,
+          "end": 70,
+          "text": "The request is an internal message.",
+          "translation": "這份申請是公司內部的訊息。",
+          "occurrenceIds": [
+            "read02-w47",
+            "read02-w48",
+            "read02-w49",
+            "read02-w50",
+            "read02-w51",
+            "read02-w52"
+          ]
+        },
+        {
+          "id": "read02-s7",
+          "paragraphId": "p2",
+          "start": 71,
+          "end": 122,
+          "text": "After approval, a buyer can issue a purchase order.",
+          "translation": "核准後，採購人員才能開立採購單。",
+          "occurrenceIds": [
+            "read02-w53",
+            "read02-w54",
+            "read02-w55",
+            "read02-w56",
+            "read02-w57",
+            "read02-w58",
+            "read02-w59",
+            "read02-w60",
+            "read02-w61",
+            "read02-f62"
+          ]
+        },
+        {
+          "id": "read02-s8",
+          "paragraphId": "p2",
+          "start": 123,
+          "end": 181,
+          "text": "It gives the price, the quantity and the delivery address.",
+          "translation": "上面列有價格、數量和送貨地址。",
+          "occurrenceIds": [
+            "read02-w63",
+            "read02-w64",
+            "read02-w65",
+            "read02-w66",
+            "read02-w67",
+            "read02-w68",
+            "read02-w69",
+            "read02-w70",
+            "read02-w71",
+            "read02-w72",
+            "read02-f73"
+          ]
+        },
+        {
+          "id": "read02-s9",
+          "paragraphId": "p2",
+          "start": 182,
+          "end": 230,
+          "text": "The buyer asks the supplier to confirm the date.",
+          "translation": "採購人員請供應商確認日期。",
+          "occurrenceIds": [
+            "read02-w74",
+            "read02-w75",
+            "read02-w76",
+            "read02-w77",
+            "read02-w78",
+            "read02-w79",
+            "read02-w80",
+            "read02-w81",
+            "read02-w82"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "On Monday a truck arrives with eighteen chairs. The shop team checks them for damage and signs for eighteen. Two chairs are still outstanding. The supplier plans to fulfill the order on Thursday.",
+      "occurrences": [
+        {
+          "id": "read02-w83",
+          "word": "on",
+          "start": 0,
+          "end": 2,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read02-w84",
+          "word": "monday",
+          "start": 3,
+          "end": 9,
+          "lemma": "monday",
+          "pos": "名詞",
+          "meaning": "星期一",
+          "sense": "monday.名詞.02"
+        },
+        {
+          "id": "read02-w85",
+          "word": "a",
+          "start": 10,
+          "end": 11,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read02-w86",
+          "word": "truck",
+          "start": 12,
+          "end": 17,
+          "lemma": "truck",
+          "pos": "名詞",
+          "meaning": "貨車",
+          "sense": "truck.名詞.02"
+        },
+        {
+          "id": "read02-w87",
+          "word": "arrives",
+          "start": 18,
+          "end": 25,
+          "lemma": "arrive",
+          "pos": "動詞",
+          "meaning": "抵達",
+          "sense": "arrive.動詞.02"
+        },
+        {
+          "id": "read02-w88",
+          "word": "with",
+          "start": 26,
+          "end": 30,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read02-w89",
+          "word": "eighteen",
+          "start": 31,
+          "end": 39,
+          "lemma": "eighteen",
+          "pos": "數詞",
+          "meaning": "十八",
+          "sense": "eighteen.數詞.02"
+        },
+        {
+          "id": "read02-w90",
+          "word": "chairs",
+          "start": 40,
+          "end": 46,
+          "lemma": "chair",
+          "pos": "名詞",
+          "meaning": "椅子",
+          "sense": "chair.名詞.椅子"
+        },
+        {
+          "id": "read02-w91",
+          "word": "the",
+          "start": 48,
+          "end": 51,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w92",
+          "word": "shop",
+          "start": 52,
+          "end": 56,
+          "lemma": "shop",
+          "pos": "名詞",
+          "meaning": "商店",
+          "sense": "shop.名詞.02"
+        },
+        {
+          "id": "read02-w93",
+          "word": "team",
+          "start": 57,
+          "end": 61,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read02-w94",
+          "word": "checks",
+          "start": 62,
+          "end": 68,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read02-w95",
+          "word": "them",
+          "start": 69,
+          "end": 73,
+          "lemma": "them",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "them.代名詞.02"
+        },
+        {
+          "id": "read02-w96",
+          "word": "for",
+          "start": 74,
+          "end": 77,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read02-w97",
+          "word": "damage",
+          "start": 78,
+          "end": 84,
+          "lemma": "damage",
+          "pos": "名詞",
+          "meaning": "損壞",
+          "sense": "damage.名詞.02"
+        },
+        {
+          "id": "read02-w98",
+          "word": "and",
+          "start": 85,
+          "end": 88,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read02-w99",
+          "word": "signs",
+          "start": 89,
+          "end": 94,
+          "lemma": "sign",
+          "pos": "動詞",
+          "meaning": "簽收",
+          "sense": "sign.動詞.簽收"
+        },
+        {
+          "id": "read02-w100",
+          "word": "for",
+          "start": 95,
+          "end": 98,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read02-w101",
+          "word": "eighteen",
+          "start": 99,
+          "end": 107,
+          "lemma": "eighteen",
+          "pos": "數詞",
+          "meaning": "十八",
+          "sense": "eighteen.數詞.02"
+        },
+        {
+          "id": "read02-f102",
+          "word": "signs for",
+          "start": 89,
+          "end": 98,
+          "lemma": "sign for",
+          "pos": "片語",
+          "meaning": "簽收",
+          "sense": "phrase:sign for"
+        },
+        {
+          "id": "read02-w103",
+          "word": "two",
+          "start": 109,
+          "end": 112,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read02-w104",
+          "word": "chairs",
+          "start": 113,
+          "end": 119,
+          "lemma": "chair",
+          "pos": "名詞",
+          "meaning": "椅子",
+          "sense": "chair.名詞.椅子"
+        },
+        {
+          "id": "read02-w105",
+          "word": "are",
+          "start": 120,
+          "end": 123,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read02-w106",
+          "word": "still",
+          "start": 124,
+          "end": 129,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read02-w107",
+          "word": "outstanding",
+          "start": 130,
+          "end": 141,
+          "lemma": "outstanding",
+          "pos": "形容詞",
+          "meaning": "尚未交貨的",
+          "sense": "outstanding.形容詞.pending"
+        },
+        {
+          "id": "read02-w108",
+          "word": "the",
+          "start": 143,
+          "end": 146,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w109",
+          "word": "supplier",
+          "start": 147,
+          "end": 155,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read02-w110",
+          "word": "plans",
+          "start": 156,
+          "end": 161,
+          "lemma": "plan",
+          "pos": "動詞",
+          "meaning": "計畫",
+          "sense": "plan.動詞.02"
+        },
+        {
+          "id": "read02-w111",
+          "word": "to",
+          "start": 162,
+          "end": 164,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read02-w112",
+          "word": "fulfill",
+          "start": 165,
+          "end": 172,
+          "lemma": "fulfill",
+          "pos": "動詞",
+          "meaning": "履行",
+          "sense": "fulfill.動詞.02"
+        },
+        {
+          "id": "read02-w113",
+          "word": "the",
+          "start": 173,
+          "end": 176,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w114",
+          "word": "order",
+          "start": 177,
+          "end": 182,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "採購單",
+          "sense": "order.名詞.採購單"
+        },
+        {
+          "id": "read02-w115",
+          "word": "on",
+          "start": 183,
+          "end": 185,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read02-w116",
+          "word": "thursday",
+          "start": 186,
+          "end": 194,
+          "lemma": "thursday",
+          "pos": "名詞",
+          "meaning": "星期四",
+          "sense": "thursday.名詞.02"
+        },
+        {
+          "id": "read02-f117",
+          "word": "fulfill the order",
+          "start": 165,
+          "end": 182,
+          "lemma": "fulfill the order",
+          "pos": "片語",
+          "meaning": "完成訂單交付",
+          "sense": "phrase:fulfill the order"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read02-s10",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 47,
+          "text": "On Monday a truck arrives with eighteen chairs.",
+          "translation": "星期一，貨車送來十八張椅子。",
+          "occurrenceIds": [
+            "read02-w83",
+            "read02-w84",
+            "read02-w85",
+            "read02-w86",
+            "read02-w87",
+            "read02-w88",
+            "read02-w89",
+            "read02-w90"
+          ]
+        },
+        {
+          "id": "read02-s11",
+          "paragraphId": "p3",
+          "start": 48,
+          "end": 108,
+          "text": "The shop team checks them for damage and signs for eighteen.",
+          "translation": "門市人員檢查椅子有沒有損壞，並簽收十八張。",
+          "occurrenceIds": [
+            "read02-w91",
+            "read02-w92",
+            "read02-w93",
+            "read02-w94",
+            "read02-w95",
+            "read02-w96",
+            "read02-w97",
+            "read02-w98",
+            "read02-w99",
+            "read02-w100",
+            "read02-w101",
+            "read02-f102"
+          ]
+        },
+        {
+          "id": "read02-s12",
+          "paragraphId": "p3",
+          "start": 109,
+          "end": 142,
+          "text": "Two chairs are still outstanding.",
+          "translation": "還有兩張尚未交貨。",
+          "occurrenceIds": [
+            "read02-w103",
+            "read02-w104",
+            "read02-w105",
+            "read02-w106",
+            "read02-w107"
+          ]
+        },
+        {
+          "id": "read02-s13",
+          "paragraphId": "p3",
+          "start": 143,
+          "end": 195,
+          "text": "The supplier plans to fulfill the order on Thursday.",
+          "translation": "供應商預計星期四交齊這張訂單的貨。",
+          "occurrenceIds": [
+            "read02-w108",
+            "read02-w109",
+            "read02-w110",
+            "read02-w111",
+            "read02-w112",
+            "read02-w113",
+            "read02-w114",
+            "read02-w115",
+            "read02-w116",
+            "read02-f117"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Then an invoice for twenty chairs arrives by email. The accounts team checks the invoice against the order and the delivery record. The price is right, but the quantities do not match. Under this agreement, payment must wait for the full delivery. The buyer calls the supplier to clarify the payment terms and resolve the issue before Thursday.",
+      "occurrences": [
+        {
+          "id": "read02-w118",
+          "word": "then",
+          "start": 0,
+          "end": 4,
+          "lemma": "then",
+          "pos": "副詞",
+          "meaning": "接著",
+          "sense": "then.副詞.02"
+        },
+        {
+          "id": "read02-w119",
+          "word": "an",
+          "start": 5,
+          "end": 7,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read02-w120",
+          "word": "invoice",
+          "start": 8,
+          "end": 15,
+          "lemma": "invoice",
+          "pos": "名詞",
+          "meaning": "發票",
+          "sense": "invoice.名詞.02"
+        },
+        {
+          "id": "read02-w121",
+          "word": "for",
+          "start": 16,
+          "end": 19,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read02-w122",
+          "word": "twenty",
+          "start": 20,
+          "end": 26,
+          "lemma": "twenty",
+          "pos": "數詞",
+          "meaning": "二十",
+          "sense": "twenty.數詞.02"
+        },
+        {
+          "id": "read02-w123",
+          "word": "chairs",
+          "start": 27,
+          "end": 33,
+          "lemma": "chair",
+          "pos": "名詞",
+          "meaning": "椅子",
+          "sense": "chair.名詞.椅子"
+        },
+        {
+          "id": "read02-w124",
+          "word": "arrives",
+          "start": 34,
+          "end": 41,
+          "lemma": "arrive",
+          "pos": "動詞",
+          "meaning": "抵達",
+          "sense": "arrive.動詞.02"
+        },
+        {
+          "id": "read02-w125",
+          "word": "by",
+          "start": 42,
+          "end": 44,
+          "lemma": "by",
+          "pos": "介系詞",
+          "meaning": "由",
+          "sense": "by.介系詞.02"
+        },
+        {
+          "id": "read02-w126",
+          "word": "email",
+          "start": 45,
+          "end": 50,
+          "lemma": "email",
+          "pos": "名詞",
+          "meaning": "電子郵件",
+          "sense": "email.名詞.02"
+        },
+        {
+          "id": "read02-w127",
+          "word": "the",
+          "start": 52,
+          "end": 55,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w128",
+          "word": "accounts",
+          "start": 56,
+          "end": 64,
+          "lemma": "account",
+          "pos": "名詞",
+          "meaning": "會計",
+          "sense": "account.名詞.會計"
+        },
+        {
+          "id": "read02-w129",
+          "word": "team",
+          "start": 65,
+          "end": 69,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read02-w130",
+          "word": "checks",
+          "start": 70,
+          "end": 76,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read02-w131",
+          "word": "the",
+          "start": 77,
+          "end": 80,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w132",
+          "word": "invoice",
+          "start": 81,
+          "end": 88,
+          "lemma": "invoice",
+          "pos": "名詞",
+          "meaning": "發票",
+          "sense": "invoice.名詞.02"
+        },
+        {
+          "id": "read02-w133",
+          "word": "against",
+          "start": 89,
+          "end": 96,
+          "lemma": "against",
+          "pos": "介系詞",
+          "meaning": "對照",
+          "sense": "against.介系詞.02"
+        },
+        {
+          "id": "read02-w134",
+          "word": "the",
+          "start": 97,
+          "end": 100,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w135",
+          "word": "order",
+          "start": 101,
+          "end": 106,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "採購單",
+          "sense": "order.名詞.採購單"
+        },
+        {
+          "id": "read02-w136",
+          "word": "and",
+          "start": 107,
+          "end": 110,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read02-w137",
+          "word": "the",
+          "start": 111,
+          "end": 114,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w138",
+          "word": "delivery",
+          "start": 115,
+          "end": 123,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read02-w139",
+          "word": "record",
+          "start": 124,
+          "end": 130,
+          "lemma": "record",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "record.名詞.紀錄"
+        },
+        {
+          "id": "read02-w140",
+          "word": "the",
+          "start": 132,
+          "end": 135,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w141",
+          "word": "price",
+          "start": 136,
+          "end": 141,
+          "lemma": "price",
+          "pos": "名詞",
+          "meaning": "價格",
+          "sense": "price.名詞.價格"
+        },
+        {
+          "id": "read02-w142",
+          "word": "is",
+          "start": 142,
+          "end": 144,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read02-w143",
+          "word": "right",
+          "start": 145,
+          "end": 150,
+          "lemma": "right",
+          "pos": "形容詞",
+          "meaning": "正確的",
+          "sense": "right.形容詞.02"
+        },
+        {
+          "id": "read02-w144",
+          "word": "but",
+          "start": 152,
+          "end": 155,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read02-w145",
+          "word": "the",
+          "start": 156,
+          "end": 159,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w146",
+          "word": "quantities",
+          "start": 160,
+          "end": 170,
+          "lemma": "quantity",
+          "pos": "名詞",
+          "meaning": "數量",
+          "sense": "quantity.名詞.02"
+        },
+        {
+          "id": "read02-w147",
+          "word": "do",
+          "start": 171,
+          "end": 173,
+          "lemma": "do",
+          "pos": "助動詞",
+          "meaning": "用於疑問或否定",
+          "sense": "do.助動詞.02"
+        },
+        {
+          "id": "read02-w148",
+          "word": "not",
+          "start": 174,
+          "end": 177,
+          "lemma": "not",
+          "pos": "副詞",
+          "meaning": "不",
+          "sense": "not.副詞.02"
+        },
+        {
+          "id": "read02-w149",
+          "word": "match",
+          "start": 178,
+          "end": 183,
+          "lemma": "match",
+          "pos": "動詞",
+          "meaning": "相符",
+          "sense": "match.動詞.02"
+        },
+        {
+          "id": "read02-w150",
+          "word": "under",
+          "start": 185,
+          "end": 190,
+          "lemma": "under",
+          "pos": "介系詞",
+          "meaning": "依據",
+          "sense": "under.介系詞.02"
+        },
+        {
+          "id": "read02-w151",
+          "word": "this",
+          "start": 191,
+          "end": 195,
+          "lemma": "this",
+          "pos": "限定詞",
+          "meaning": "這個",
+          "sense": "this.限定詞.02"
+        },
+        {
+          "id": "read02-w152",
+          "word": "agreement",
+          "start": 196,
+          "end": 205,
+          "lemma": "agreement",
+          "pos": "名詞",
+          "meaning": "協議",
+          "sense": "agreement.名詞.02"
+        },
+        {
+          "id": "read02-w153",
+          "word": "payment",
+          "start": 207,
+          "end": 214,
+          "lemma": "payment",
+          "pos": "名詞",
+          "meaning": "付款",
+          "sense": "payment.名詞.02"
+        },
+        {
+          "id": "read02-w154",
+          "word": "must",
+          "start": 215,
+          "end": 219,
+          "lemma": "must",
+          "pos": "助動詞",
+          "meaning": "必須",
+          "sense": "must.助動詞.02"
+        },
+        {
+          "id": "read02-w155",
+          "word": "wait",
+          "start": 220,
+          "end": 224,
+          "lemma": "wait",
+          "pos": "動詞",
+          "meaning": "等候",
+          "sense": "wait.動詞.02"
+        },
+        {
+          "id": "read02-w156",
+          "word": "for",
+          "start": 225,
+          "end": 228,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read02-w157",
+          "word": "the",
+          "start": 229,
+          "end": 232,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w158",
+          "word": "full",
+          "start": 233,
+          "end": 237,
+          "lemma": "full",
+          "pos": "形容詞",
+          "meaning": "完整的",
+          "sense": "full.形容詞.02"
+        },
+        {
+          "id": "read02-w159",
+          "word": "delivery",
+          "start": 238,
+          "end": 246,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read02-w160",
+          "word": "the",
+          "start": 248,
+          "end": 251,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w161",
+          "word": "buyer",
+          "start": 252,
+          "end": 257,
+          "lemma": "buyer",
+          "pos": "名詞",
+          "meaning": "採購人員",
+          "sense": "buyer.名詞.02"
+        },
+        {
+          "id": "read02-w162",
+          "word": "calls",
+          "start": 258,
+          "end": 263,
+          "lemma": "call",
+          "pos": "動詞",
+          "meaning": "打電話",
+          "sense": "call.動詞.打電話"
+        },
+        {
+          "id": "read02-w163",
+          "word": "the",
+          "start": 264,
+          "end": 267,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w164",
+          "word": "supplier",
+          "start": 268,
+          "end": 276,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read02-w165",
+          "word": "to",
+          "start": 277,
+          "end": 279,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read02-w166",
+          "word": "clarify",
+          "start": 280,
+          "end": 287,
+          "lemma": "clarify",
+          "pos": "動詞",
+          "meaning": "釐清",
+          "sense": "clarify.動詞.02"
+        },
+        {
+          "id": "read02-w167",
+          "word": "the",
+          "start": 288,
+          "end": 291,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w168",
+          "word": "payment",
+          "start": 292,
+          "end": 299,
+          "lemma": "payment",
+          "pos": "名詞",
+          "meaning": "付款",
+          "sense": "payment.名詞.02"
+        },
+        {
+          "id": "read02-w169",
+          "word": "terms",
+          "start": 300,
+          "end": 305,
+          "lemma": "term",
+          "pos": "名詞",
+          "meaning": "條件",
+          "sense": "term.名詞.02"
+        },
+        {
+          "id": "read02-w170",
+          "word": "and",
+          "start": 306,
+          "end": 309,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read02-w171",
+          "word": "resolve",
+          "start": 310,
+          "end": 317,
+          "lemma": "resolve",
+          "pos": "動詞",
+          "meaning": "解決",
+          "sense": "resolve.動詞.02"
+        },
+        {
+          "id": "read02-w172",
+          "word": "the",
+          "start": 318,
+          "end": 321,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w173",
+          "word": "issue",
+          "start": 322,
+          "end": 327,
+          "lemma": "issue",
+          "pos": "名詞",
+          "meaning": "問題",
+          "sense": "issue.名詞.問題"
+        },
+        {
+          "id": "read02-w174",
+          "word": "before",
+          "start": 328,
+          "end": 334,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read02-w175",
+          "word": "thursday",
+          "start": 335,
+          "end": 343,
+          "lemma": "thursday",
+          "pos": "名詞",
+          "meaning": "星期四",
+          "sense": "thursday.名詞.02"
+        },
+        {
+          "id": "read02-f176",
+          "word": "payment terms",
+          "start": 292,
+          "end": 305,
+          "lemma": "payment terms",
+          "pos": "片語",
+          "meaning": "付款條件",
+          "sense": "phrase:payment terms"
+        },
+        {
+          "id": "read02-f177",
+          "word": "resolve the issue",
+          "start": 310,
+          "end": 327,
+          "lemma": "resolve the issue",
+          "pos": "片語",
+          "meaning": "解決問題",
+          "sense": "phrase:resolve the issue"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read02-s14",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 51,
+          "text": "Then an invoice for twenty chairs arrives by email.",
+          "translation": "接著，電子郵件裡來了一張請款二十張椅子的發票。",
+          "occurrenceIds": [
+            "read02-w118",
+            "read02-w119",
+            "read02-w120",
+            "read02-w121",
+            "read02-w122",
+            "read02-w123",
+            "read02-w124",
+            "read02-w125",
+            "read02-w126"
+          ]
+        },
+        {
+          "id": "read02-s15",
+          "paragraphId": "p4",
+          "start": 52,
+          "end": 131,
+          "text": "The accounts team checks the invoice against the order and the delivery record.",
+          "translation": "會計人員把發票和採購單、收貨紀錄相互核對。",
+          "occurrenceIds": [
+            "read02-w127",
+            "read02-w128",
+            "read02-w129",
+            "read02-w130",
+            "read02-w131",
+            "read02-w132",
+            "read02-w133",
+            "read02-w134",
+            "read02-w135",
+            "read02-w136",
+            "read02-w137",
+            "read02-w138",
+            "read02-w139"
+          ]
+        },
+        {
+          "id": "read02-s16",
+          "paragraphId": "p4",
+          "start": 132,
+          "end": 184,
+          "text": "The price is right, but the quantities do not match.",
+          "translation": "價格正確，數量卻對不上。",
+          "occurrenceIds": [
+            "read02-w140",
+            "read02-w141",
+            "read02-w142",
+            "read02-w143",
+            "read02-w144",
+            "read02-w145",
+            "read02-w146",
+            "read02-w147",
+            "read02-w148",
+            "read02-w149"
+          ]
+        },
+        {
+          "id": "read02-s17",
+          "paragraphId": "p4",
+          "start": 185,
+          "end": 247,
+          "text": "Under this agreement, payment must wait for the full delivery.",
+          "translation": "依這份合約，要等全部到貨後才能付款。",
+          "occurrenceIds": [
+            "read02-w150",
+            "read02-w151",
+            "read02-w152",
+            "read02-w153",
+            "read02-w154",
+            "read02-w155",
+            "read02-w156",
+            "read02-w157",
+            "read02-w158",
+            "read02-w159"
+          ]
+        },
+        {
+          "id": "read02-s18",
+          "paragraphId": "p4",
+          "start": 248,
+          "end": 344,
+          "text": "The buyer calls the supplier to clarify the payment terms and resolve the issue before Thursday.",
+          "translation": "採購人員打電話給供應商，想在星期四前釐清付款條件並解決問題。",
+          "occurrenceIds": [
+            "read02-w160",
+            "read02-w161",
+            "read02-w162",
+            "read02-w163",
+            "read02-w164",
+            "read02-w165",
+            "read02-w166",
+            "read02-w167",
+            "read02-w168",
+            "read02-w169",
+            "read02-w170",
+            "read02-w171",
+            "read02-w172",
+            "read02-w173",
+            "read02-w174",
+            "read02-w175",
+            "read02-f176",
+            "read02-f177"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "On Thursday the shop accepts the last two chairs. The buyer can now confirm that the order is complete. The accounts team can also release the payment. For the store manager, the important date was Thursday. For the supplier, one more date matters. When will the money reach the bank account?",
+      "occurrences": [
+        {
+          "id": "read02-w178",
+          "word": "on",
+          "start": 0,
+          "end": 2,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read02-w179",
+          "word": "thursday",
+          "start": 3,
+          "end": 11,
+          "lemma": "thursday",
+          "pos": "名詞",
+          "meaning": "星期四",
+          "sense": "thursday.名詞.02"
+        },
+        {
+          "id": "read02-w180",
+          "word": "the",
+          "start": 12,
+          "end": 15,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w181",
+          "word": "shop",
+          "start": 16,
+          "end": 20,
+          "lemma": "shop",
+          "pos": "名詞",
+          "meaning": "商店",
+          "sense": "shop.名詞.02"
+        },
+        {
+          "id": "read02-w182",
+          "word": "accepts",
+          "start": 21,
+          "end": 28,
+          "lemma": "accept",
+          "pos": "動詞",
+          "meaning": "驗收",
+          "sense": "accept.動詞.02"
+        },
+        {
+          "id": "read02-w183",
+          "word": "the",
+          "start": 29,
+          "end": 32,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w184",
+          "word": "last",
+          "start": 33,
+          "end": 37,
+          "lemma": "last",
+          "pos": "形容詞",
+          "meaning": "最後的",
+          "sense": "last.形容詞.02"
+        },
+        {
+          "id": "read02-w185",
+          "word": "two",
+          "start": 38,
+          "end": 41,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read02-w186",
+          "word": "chairs",
+          "start": 42,
+          "end": 48,
+          "lemma": "chair",
+          "pos": "名詞",
+          "meaning": "椅子",
+          "sense": "chair.名詞.椅子"
+        },
+        {
+          "id": "read02-w187",
+          "word": "the",
+          "start": 50,
+          "end": 53,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w188",
+          "word": "buyer",
+          "start": 54,
+          "end": 59,
+          "lemma": "buyer",
+          "pos": "名詞",
+          "meaning": "採購人員",
+          "sense": "buyer.名詞.02"
+        },
+        {
+          "id": "read02-w189",
+          "word": "can",
+          "start": 60,
+          "end": 63,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read02-w190",
+          "word": "now",
+          "start": 64,
+          "end": 67,
+          "lemma": "now",
+          "pos": "副詞",
+          "meaning": "現在",
+          "sense": "now.副詞.02"
+        },
+        {
+          "id": "read02-w191",
+          "word": "confirm",
+          "start": 68,
+          "end": 75,
+          "lemma": "confirm",
+          "pos": "動詞",
+          "meaning": "確認",
+          "sense": "confirm.動詞.02"
+        },
+        {
+          "id": "read02-w192",
+          "word": "that",
+          "start": 76,
+          "end": 80,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read02-w193",
+          "word": "the",
+          "start": 81,
+          "end": 84,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w194",
+          "word": "order",
+          "start": 85,
+          "end": 90,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "採購單",
+          "sense": "order.名詞.採購單"
+        },
+        {
+          "id": "read02-w195",
+          "word": "is",
+          "start": 91,
+          "end": 93,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read02-w196",
+          "word": "complete",
+          "start": 94,
+          "end": 102,
+          "lemma": "complete",
+          "pos": "形容詞",
+          "meaning": "完成的",
+          "sense": "complete.形容詞.02"
+        },
+        {
+          "id": "read02-w197",
+          "word": "the",
+          "start": 104,
+          "end": 107,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w198",
+          "word": "accounts",
+          "start": 108,
+          "end": 116,
+          "lemma": "account",
+          "pos": "名詞",
+          "meaning": "會計",
+          "sense": "account.名詞.會計"
+        },
+        {
+          "id": "read02-w199",
+          "word": "team",
+          "start": 117,
+          "end": 121,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read02-w200",
+          "word": "can",
+          "start": 122,
+          "end": 125,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read02-w201",
+          "word": "also",
+          "start": 126,
+          "end": 130,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read02-w202",
+          "word": "release",
+          "start": 131,
+          "end": 138,
+          "lemma": "release",
+          "pos": "動詞",
+          "meaning": "放行",
+          "sense": "release.動詞.放行"
+        },
+        {
+          "id": "read02-w203",
+          "word": "the",
+          "start": 139,
+          "end": 142,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w204",
+          "word": "payment",
+          "start": 143,
+          "end": 150,
+          "lemma": "payment",
+          "pos": "名詞",
+          "meaning": "付款",
+          "sense": "payment.名詞.02"
+        },
+        {
+          "id": "read02-f205",
+          "word": "release the payment",
+          "start": 131,
+          "end": 150,
+          "lemma": "release the payment",
+          "pos": "片語",
+          "meaning": "放行付款",
+          "sense": "phrase:release the payment"
+        },
+        {
+          "id": "read02-w206",
+          "word": "for",
+          "start": 152,
+          "end": 155,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read02-w207",
+          "word": "the",
+          "start": 156,
+          "end": 159,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w208",
+          "word": "store",
+          "start": 160,
+          "end": 165,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read02-w209",
+          "word": "manager",
+          "start": 166,
+          "end": 173,
+          "lemma": "manager",
+          "pos": "名詞",
+          "meaning": "店長",
+          "sense": "manager.名詞.店長"
+        },
+        {
+          "id": "read02-w210",
+          "word": "the",
+          "start": 175,
+          "end": 178,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w211",
+          "word": "important",
+          "start": 179,
+          "end": 188,
+          "lemma": "important",
+          "pos": "形容詞",
+          "meaning": "重要的",
+          "sense": "important.形容詞.02"
+        },
+        {
+          "id": "read02-w212",
+          "word": "date",
+          "start": 189,
+          "end": 193,
+          "lemma": "date",
+          "pos": "名詞",
+          "meaning": "日期",
+          "sense": "date.名詞.02"
+        },
+        {
+          "id": "read02-w213",
+          "word": "was",
+          "start": 194,
+          "end": 197,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read02-w214",
+          "word": "thursday",
+          "start": 198,
+          "end": 206,
+          "lemma": "thursday",
+          "pos": "名詞",
+          "meaning": "星期四",
+          "sense": "thursday.名詞.02"
+        },
+        {
+          "id": "read02-f215",
+          "word": "store manager",
+          "start": 160,
+          "end": 173,
+          "lemma": "store manager",
+          "pos": "片語",
+          "meaning": "店長",
+          "sense": "phrase:store manager"
+        },
+        {
+          "id": "read02-w216",
+          "word": "for",
+          "start": 208,
+          "end": 211,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read02-w217",
+          "word": "the",
+          "start": 212,
+          "end": 215,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w218",
+          "word": "supplier",
+          "start": 216,
+          "end": 224,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read02-w219",
+          "word": "one",
+          "start": 226,
+          "end": 229,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read02-w220",
+          "word": "more",
+          "start": 230,
+          "end": 234,
+          "lemma": "more",
+          "pos": "副詞",
+          "meaning": "更多",
+          "sense": "more.副詞.02"
+        },
+        {
+          "id": "read02-w221",
+          "word": "date",
+          "start": 235,
+          "end": 239,
+          "lemma": "date",
+          "pos": "名詞",
+          "meaning": "日期",
+          "sense": "date.名詞.02"
+        },
+        {
+          "id": "read02-w222",
+          "word": "matters",
+          "start": 240,
+          "end": 247,
+          "lemma": "matter",
+          "pos": "動詞",
+          "meaning": "很重要",
+          "sense": "matter.動詞.02"
+        },
+        {
+          "id": "read02-w223",
+          "word": "when",
+          "start": 249,
+          "end": 253,
+          "lemma": "when",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "when.連接詞.02"
+        },
+        {
+          "id": "read02-w224",
+          "word": "will",
+          "start": 254,
+          "end": 258,
+          "lemma": "will",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "will.助動詞.02"
+        },
+        {
+          "id": "read02-w225",
+          "word": "the",
+          "start": 259,
+          "end": 262,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w226",
+          "word": "money",
+          "start": 263,
+          "end": 268,
+          "lemma": "money",
+          "pos": "名詞",
+          "meaning": "錢",
+          "sense": "money.名詞.01"
+        },
+        {
+          "id": "read02-w227",
+          "word": "reach",
+          "start": 269,
+          "end": 274,
+          "lemma": "reach",
+          "pos": "名詞",
+          "meaning": "可及範圍",
+          "sense": "reach.名詞.02"
+        },
+        {
+          "id": "read02-w228",
+          "word": "the",
+          "start": 275,
+          "end": 278,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read02-w229",
+          "word": "bank",
+          "start": 279,
+          "end": 283,
+          "lemma": "bank",
+          "pos": "名詞",
+          "meaning": "銀行",
+          "sense": "bank.名詞.銀行"
+        },
+        {
+          "id": "read02-w230",
+          "word": "account",
+          "start": 284,
+          "end": 291,
+          "lemma": "account",
+          "pos": "名詞",
+          "meaning": "銀行帳戶",
+          "sense": "account.名詞.balance"
+        },
+        {
+          "id": "read02-f231",
+          "word": "bank account",
+          "start": 279,
+          "end": 291,
+          "lemma": "bank account",
+          "pos": "片語",
+          "meaning": "銀行帳戶",
+          "sense": "phrase:bank account"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read02-s19",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 49,
+          "text": "On Thursday the shop accepts the last two chairs.",
+          "translation": "星期四，門市驗收了最後兩張椅子。",
+          "occurrenceIds": [
+            "read02-w178",
+            "read02-w179",
+            "read02-w180",
+            "read02-w181",
+            "read02-w182",
+            "read02-w183",
+            "read02-w184",
+            "read02-w185",
+            "read02-w186"
+          ]
+        },
+        {
+          "id": "read02-s20",
+          "paragraphId": "p5",
+          "start": 50,
+          "end": 103,
+          "text": "The buyer can now confirm that the order is complete.",
+          "translation": "採購人員現在可以確認訂單已完成。",
+          "occurrenceIds": [
+            "read02-w187",
+            "read02-w188",
+            "read02-w189",
+            "read02-w190",
+            "read02-w191",
+            "read02-w192",
+            "read02-w193",
+            "read02-w194",
+            "read02-w195",
+            "read02-w196"
+          ]
+        },
+        {
+          "id": "read02-s21",
+          "paragraphId": "p5",
+          "start": 104,
+          "end": 151,
+          "text": "The accounts team can also release the payment.",
+          "translation": "會計人員也可以放行付款了。",
+          "occurrenceIds": [
+            "read02-w197",
+            "read02-w198",
+            "read02-w199",
+            "read02-w200",
+            "read02-w201",
+            "read02-w202",
+            "read02-w203",
+            "read02-w204",
+            "read02-f205"
+          ]
+        },
+        {
+          "id": "read02-s22",
+          "paragraphId": "p5",
+          "start": 152,
+          "end": 207,
+          "text": "For the store manager, the important date was Thursday.",
+          "translation": "對店長來說，關鍵日期是星期四。",
+          "occurrenceIds": [
+            "read02-w206",
+            "read02-w207",
+            "read02-w208",
+            "read02-w209",
+            "read02-w210",
+            "read02-w211",
+            "read02-w212",
+            "read02-w213",
+            "read02-w214",
+            "read02-f215"
+          ]
+        },
+        {
+          "id": "read02-s23",
+          "paragraphId": "p5",
+          "start": 208,
+          "end": 248,
+          "text": "For the supplier, one more date matters.",
+          "translation": "對供應商來說，還有一個日期很重要。",
+          "occurrenceIds": [
+            "read02-w216",
+            "read02-w217",
+            "read02-w218",
+            "read02-w219",
+            "read02-w220",
+            "read02-w221",
+            "read02-w222"
+          ]
+        },
+        {
+          "id": "read02-s24",
+          "paragraphId": "p5",
+          "start": 249,
+          "end": 292,
+          "text": "When will the money reach the bank account?",
+          "translation": "款項什麼時候會匯入銀行帳戶？",
+          "occurrenceIds": [
+            "read02-w223",
+            "read02-w224",
+            "read02-w225",
+            "read02-w226",
+            "read02-w227",
+            "read02-w228",
+            "read02-w229",
+            "read02-w230",
+            "read02-f231"
+          ]
+        }
+      ]
+    }
+  ]
+}

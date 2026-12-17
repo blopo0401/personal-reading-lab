@@ -1,0 +1,3213 @@
+{
+  "schemaVersion": 2,
+  "id": "read07",
+  "revision": 1,
+  "title": "When Master Data Goes Wrong",
+  "titleZh": "主檔資料錯誤如何影響整間公司？",
+  "category": "職場",
+  "collection": "工作專業英文",
+  "level": "B1",
+  "wordCount": 254,
+  "estimatedMinutes": 3,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "What Is Master Data Management? | SAP",
+      "url": "https://www.sap.com/products/data-cloud/master-data-governance/what-is-mdm.html"
+    },
+    {
+      "title": "Creating a Material",
+      "url": "https://learning.sap.com/courses/exploring-basic-data-for-manufacturing-and-product-management-in-sap-s-4hana/creating-a-material_a2aa4f6d-2026-4014-883e-c0d157d18d93"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "Two boxes of the same drink sit on a loading dock. One holds twelve bottles and the other holds ten. The supplier has changed the packaging, but the product code on each bottle is still the same. Which number should the warehouse enter for a box?",
+      "occurrences": [
+        {
+          "id": "read07-w1",
+          "word": "two",
+          "start": 0,
+          "end": 3,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read07-w2",
+          "word": "boxes",
+          "start": 4,
+          "end": 9,
+          "lemma": "box",
+          "pos": "名詞",
+          "meaning": "箱子",
+          "sense": "box.名詞.02"
+        },
+        {
+          "id": "read07-w3",
+          "word": "of",
+          "start": 10,
+          "end": 12,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read07-w4",
+          "word": "the",
+          "start": 13,
+          "end": 16,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w5",
+          "word": "same",
+          "start": 17,
+          "end": 21,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read07-w6",
+          "word": "drink",
+          "start": 22,
+          "end": 27,
+          "lemma": "drink",
+          "pos": "名詞",
+          "meaning": "飲料",
+          "sense": "drink.名詞.02"
+        },
+        {
+          "id": "read07-w7",
+          "word": "sit",
+          "start": 28,
+          "end": 31,
+          "lemma": "sit",
+          "pos": "動詞",
+          "meaning": "擺放著",
+          "sense": "sit.動詞.01"
+        },
+        {
+          "id": "read07-w8",
+          "word": "on",
+          "start": 32,
+          "end": 34,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read07-w9",
+          "word": "a",
+          "start": 35,
+          "end": 36,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w10",
+          "word": "loading",
+          "start": 37,
+          "end": 44,
+          "lemma": "loading",
+          "pos": "名詞",
+          "meaning": "裝卸",
+          "sense": "loading.名詞.02"
+        },
+        {
+          "id": "read07-w11",
+          "word": "dock",
+          "start": 45,
+          "end": 49,
+          "lemma": "dock",
+          "pos": "名詞",
+          "meaning": "裝卸區",
+          "sense": "dock.名詞.02"
+        },
+        {
+          "id": "read07-f12",
+          "word": "loading dock",
+          "start": 37,
+          "end": 49,
+          "lemma": "loading dock",
+          "pos": "片語",
+          "meaning": "裝卸區",
+          "sense": "phrase:loading dock"
+        },
+        {
+          "id": "read07-w13",
+          "word": "one",
+          "start": 51,
+          "end": 54,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read07-w14",
+          "word": "holds",
+          "start": 55,
+          "end": 60,
+          "lemma": "hold",
+          "pos": "動詞",
+          "meaning": "容納",
+          "sense": "hold.動詞.容納"
+        },
+        {
+          "id": "read07-w15",
+          "word": "twelve",
+          "start": 61,
+          "end": 67,
+          "lemma": "twelve",
+          "pos": "數詞",
+          "meaning": "十二",
+          "sense": "twelve.數詞.02"
+        },
+        {
+          "id": "read07-w16",
+          "word": "bottles",
+          "start": 68,
+          "end": 75,
+          "lemma": "bottle",
+          "pos": "名詞",
+          "meaning": "瓶",
+          "sense": "bottle.名詞.02"
+        },
+        {
+          "id": "read07-w17",
+          "word": "and",
+          "start": 76,
+          "end": 79,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read07-w18",
+          "word": "the",
+          "start": 80,
+          "end": 83,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w19",
+          "word": "other",
+          "start": 84,
+          "end": 89,
+          "lemma": "other",
+          "pos": "形容詞",
+          "meaning": "其他的",
+          "sense": "other.形容詞.02"
+        },
+        {
+          "id": "read07-w20",
+          "word": "holds",
+          "start": 90,
+          "end": 95,
+          "lemma": "hold",
+          "pos": "動詞",
+          "meaning": "容納",
+          "sense": "hold.動詞.容納"
+        },
+        {
+          "id": "read07-w21",
+          "word": "ten",
+          "start": 96,
+          "end": 99,
+          "lemma": "ten",
+          "pos": "數詞",
+          "meaning": "十",
+          "sense": "ten.數詞.02"
+        },
+        {
+          "id": "read07-w22",
+          "word": "the",
+          "start": 101,
+          "end": 104,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w23",
+          "word": "supplier",
+          "start": 105,
+          "end": 113,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read07-w24",
+          "word": "has",
+          "start": 114,
+          "end": 117,
+          "lemma": "have",
+          "pos": "助動詞",
+          "meaning": "表示已經完成",
+          "sense": "have.助動詞.perfect"
+        },
+        {
+          "id": "read07-w25",
+          "word": "changed",
+          "start": 118,
+          "end": 125,
+          "lemma": "change",
+          "pos": "動詞",
+          "meaning": "改變",
+          "sense": "change.動詞.02"
+        },
+        {
+          "id": "read07-w26",
+          "word": "the",
+          "start": 126,
+          "end": 129,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w27",
+          "word": "packaging",
+          "start": 130,
+          "end": 139,
+          "lemma": "packaging",
+          "pos": "名詞",
+          "meaning": "包裝規格",
+          "sense": "packaging.名詞.02"
+        },
+        {
+          "id": "read07-w28",
+          "word": "but",
+          "start": 141,
+          "end": 144,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read07-w29",
+          "word": "the",
+          "start": 145,
+          "end": 148,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w30",
+          "word": "product",
+          "start": 149,
+          "end": 156,
+          "lemma": "product",
+          "pos": "名詞",
+          "meaning": "商品",
+          "sense": "product.名詞.02"
+        },
+        {
+          "id": "read07-w31",
+          "word": "code",
+          "start": 157,
+          "end": 161,
+          "lemma": "code",
+          "pos": "名詞",
+          "meaning": "代碼",
+          "sense": "code.名詞.02"
+        },
+        {
+          "id": "read07-w32",
+          "word": "on",
+          "start": 162,
+          "end": 164,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read07-w33",
+          "word": "each",
+          "start": 165,
+          "end": 169,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read07-w34",
+          "word": "bottle",
+          "start": 170,
+          "end": 176,
+          "lemma": "bottle",
+          "pos": "名詞",
+          "meaning": "瓶",
+          "sense": "bottle.名詞.02"
+        },
+        {
+          "id": "read07-w35",
+          "word": "is",
+          "start": 177,
+          "end": 179,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read07-w36",
+          "word": "still",
+          "start": 180,
+          "end": 185,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read07-w37",
+          "word": "the",
+          "start": 186,
+          "end": 189,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w38",
+          "word": "same",
+          "start": 190,
+          "end": 194,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read07-w39",
+          "word": "which",
+          "start": 196,
+          "end": 201,
+          "lemma": "which",
+          "pos": "代名詞",
+          "meaning": "哪一個；引導關係子句時指前述事物",
+          "sense": "which.代名詞.02"
+        },
+        {
+          "id": "read07-w40",
+          "word": "number",
+          "start": 202,
+          "end": 208,
+          "lemma": "number",
+          "pos": "名詞",
+          "meaning": "數字",
+          "sense": "number.名詞.02"
+        },
+        {
+          "id": "read07-w41",
+          "word": "should",
+          "start": 209,
+          "end": 215,
+          "lemma": "should",
+          "pos": "助動詞",
+          "meaning": "應該",
+          "sense": "should.助動詞.02"
+        },
+        {
+          "id": "read07-w42",
+          "word": "the",
+          "start": 216,
+          "end": 219,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w43",
+          "word": "warehouse",
+          "start": 220,
+          "end": 229,
+          "lemma": "warehouse",
+          "pos": "名詞",
+          "meaning": "倉庫",
+          "sense": "warehouse.名詞.02"
+        },
+        {
+          "id": "read07-w44",
+          "word": "enter",
+          "start": 230,
+          "end": 235,
+          "lemma": "enter",
+          "pos": "動詞",
+          "meaning": "登錄",
+          "sense": "enter.動詞.02"
+        },
+        {
+          "id": "read07-w45",
+          "word": "for",
+          "start": 236,
+          "end": 239,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read07-w46",
+          "word": "a",
+          "start": 240,
+          "end": 241,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w47",
+          "word": "box",
+          "start": 242,
+          "end": 245,
+          "lemma": "box",
+          "pos": "名詞",
+          "meaning": "箱子",
+          "sense": "box.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read07-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 50,
+          "text": "Two boxes of the same drink sit on a loading dock.",
+          "translation": "卸貨區放著兩箱同款飲料。",
+          "occurrenceIds": [
+            "read07-w1",
+            "read07-w2",
+            "read07-w3",
+            "read07-w4",
+            "read07-w5",
+            "read07-w6",
+            "read07-w7",
+            "read07-w8",
+            "read07-w9",
+            "read07-w10",
+            "read07-w11",
+            "read07-f12"
+          ]
+        },
+        {
+          "id": "read07-s2",
+          "paragraphId": "p1",
+          "start": 51,
+          "end": 100,
+          "text": "One holds twelve bottles and the other holds ten.",
+          "translation": "一箱裝十二瓶，另一箱裝十瓶。",
+          "occurrenceIds": [
+            "read07-w13",
+            "read07-w14",
+            "read07-w15",
+            "read07-w16",
+            "read07-w17",
+            "read07-w18",
+            "read07-w19",
+            "read07-w20",
+            "read07-w21"
+          ]
+        },
+        {
+          "id": "read07-s3",
+          "paragraphId": "p1",
+          "start": 101,
+          "end": 195,
+          "text": "The supplier has changed the packaging, but the product code on each bottle is still the same.",
+          "translation": "供應商換了包裝，每瓶飲料上的商品代碼卻沒變。",
+          "occurrenceIds": [
+            "read07-w22",
+            "read07-w23",
+            "read07-w24",
+            "read07-w25",
+            "read07-w26",
+            "read07-w27",
+            "read07-w28",
+            "read07-w29",
+            "read07-w30",
+            "read07-w31",
+            "read07-w32",
+            "read07-w33",
+            "read07-w34",
+            "read07-w35",
+            "read07-w36",
+            "read07-w37",
+            "read07-w38"
+          ]
+        },
+        {
+          "id": "read07-s4",
+          "paragraphId": "p1",
+          "start": 196,
+          "end": 246,
+          "text": "Which number should the warehouse enter for a box?",
+          "translation": "倉庫該把每箱數量登記成多少？",
+          "occurrenceIds": [
+            "read07-w39",
+            "read07-w40",
+            "read07-w41",
+            "read07-w42",
+            "read07-w43",
+            "read07-w44",
+            "read07-w45",
+            "read07-w46",
+            "read07-w47"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "The answer depends on the master data behind the order. A material record can link a buying unit, such as a box, to a base unit, such as a bottle. That link is an important attribute of the product. A supplier record may also contain the address for returns and the agreed payment terms.",
+      "occurrences": [
+        {
+          "id": "read07-w48",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w49",
+          "word": "answer",
+          "start": 4,
+          "end": 10,
+          "lemma": "answer",
+          "pos": "名詞",
+          "meaning": "答案",
+          "sense": "answer.名詞.02"
+        },
+        {
+          "id": "read07-w50",
+          "word": "depends",
+          "start": 11,
+          "end": 18,
+          "lemma": "depend",
+          "pos": "動詞",
+          "meaning": "取決於",
+          "sense": "depend.動詞.02"
+        },
+        {
+          "id": "read07-w51",
+          "word": "on",
+          "start": 19,
+          "end": 21,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read07-w52",
+          "word": "the",
+          "start": 22,
+          "end": 25,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w53",
+          "word": "master",
+          "start": 26,
+          "end": 32,
+          "lemma": "master",
+          "pos": "形容詞",
+          "meaning": "主檔的",
+          "sense": "master.形容詞.主檔的"
+        },
+        {
+          "id": "read07-w54",
+          "word": "data",
+          "start": 33,
+          "end": 37,
+          "lemma": "data",
+          "pos": "名詞",
+          "meaning": "資料",
+          "sense": "data.名詞.02"
+        },
+        {
+          "id": "read07-w55",
+          "word": "behind",
+          "start": 38,
+          "end": 44,
+          "lemma": "behind",
+          "pos": "副詞",
+          "meaning": "落後",
+          "sense": "behind.副詞.02"
+        },
+        {
+          "id": "read07-w56",
+          "word": "the",
+          "start": 45,
+          "end": 48,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w57",
+          "word": "order",
+          "start": 49,
+          "end": 54,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "採購單",
+          "sense": "order.名詞.採購單"
+        },
+        {
+          "id": "read07-f58",
+          "word": "master data",
+          "start": 26,
+          "end": 37,
+          "lemma": "master data",
+          "pos": "片語",
+          "meaning": "主檔資料",
+          "sense": "phrase:master data"
+        },
+        {
+          "id": "read07-f59",
+          "word": "depends on",
+          "start": 11,
+          "end": 21,
+          "lemma": "depend on",
+          "pos": "片語",
+          "meaning": "取決於",
+          "sense": "phrase:depend on"
+        },
+        {
+          "id": "read07-w60",
+          "word": "a",
+          "start": 56,
+          "end": 57,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w61",
+          "word": "material",
+          "start": 58,
+          "end": 66,
+          "lemma": "material",
+          "pos": "名詞",
+          "meaning": "物料",
+          "sense": "material.名詞.02"
+        },
+        {
+          "id": "read07-w62",
+          "word": "record",
+          "start": 67,
+          "end": 73,
+          "lemma": "record",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "record.名詞.紀錄"
+        },
+        {
+          "id": "read07-w63",
+          "word": "can",
+          "start": 74,
+          "end": 77,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read07-w64",
+          "word": "link",
+          "start": 78,
+          "end": 82,
+          "lemma": "link",
+          "pos": "動詞",
+          "meaning": "連結",
+          "sense": "link.動詞.連結"
+        },
+        {
+          "id": "read07-w65",
+          "word": "a",
+          "start": 83,
+          "end": 84,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w66",
+          "word": "buying",
+          "start": 85,
+          "end": 91,
+          "lemma": "buying",
+          "pos": "名詞",
+          "meaning": "採購",
+          "sense": "buying.名詞.02"
+        },
+        {
+          "id": "read07-w67",
+          "word": "unit",
+          "start": 92,
+          "end": 96,
+          "lemma": "unit",
+          "pos": "名詞",
+          "meaning": "單位",
+          "sense": "unit.名詞.02"
+        },
+        {
+          "id": "read07-w68",
+          "word": "such",
+          "start": 98,
+          "end": 102,
+          "lemma": "such",
+          "pos": "限定詞",
+          "meaning": "這樣的",
+          "sense": "such.限定詞.02"
+        },
+        {
+          "id": "read07-w69",
+          "word": "as",
+          "start": 103,
+          "end": 105,
+          "lemma": "as",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "as.連接詞.02"
+        },
+        {
+          "id": "read07-w70",
+          "word": "a",
+          "start": 106,
+          "end": 107,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w71",
+          "word": "box",
+          "start": 108,
+          "end": 111,
+          "lemma": "box",
+          "pos": "名詞",
+          "meaning": "箱",
+          "sense": "box.名詞.02"
+        },
+        {
+          "id": "read07-w72",
+          "word": "to",
+          "start": 113,
+          "end": 115,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read07-w73",
+          "word": "a",
+          "start": 116,
+          "end": 117,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w74",
+          "word": "base",
+          "start": 118,
+          "end": 122,
+          "lemma": "base",
+          "pos": "形容詞",
+          "meaning": "基本的",
+          "sense": "base.形容詞.基本的"
+        },
+        {
+          "id": "read07-w75",
+          "word": "unit",
+          "start": 123,
+          "end": 127,
+          "lemma": "unit",
+          "pos": "名詞",
+          "meaning": "單位",
+          "sense": "unit.名詞.02"
+        },
+        {
+          "id": "read07-w76",
+          "word": "such",
+          "start": 129,
+          "end": 133,
+          "lemma": "such",
+          "pos": "限定詞",
+          "meaning": "這樣的",
+          "sense": "such.限定詞.02"
+        },
+        {
+          "id": "read07-w77",
+          "word": "as",
+          "start": 134,
+          "end": 136,
+          "lemma": "as",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "as.連接詞.02"
+        },
+        {
+          "id": "read07-w78",
+          "word": "a",
+          "start": 137,
+          "end": 138,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w79",
+          "word": "bottle",
+          "start": 139,
+          "end": 145,
+          "lemma": "bottle",
+          "pos": "名詞",
+          "meaning": "瓶",
+          "sense": "bottle.名詞.02"
+        },
+        {
+          "id": "read07-f80",
+          "word": "base unit",
+          "start": 118,
+          "end": 127,
+          "lemma": "base unit",
+          "pos": "片語",
+          "meaning": "基本單位",
+          "sense": "phrase:base unit"
+        },
+        {
+          "id": "read07-w81",
+          "word": "that",
+          "start": 147,
+          "end": 151,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read07-w82",
+          "word": "link",
+          "start": 152,
+          "end": 156,
+          "lemma": "link",
+          "pos": "動詞",
+          "meaning": "連結",
+          "sense": "link.動詞.連結"
+        },
+        {
+          "id": "read07-w83",
+          "word": "is",
+          "start": 157,
+          "end": 159,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read07-w84",
+          "word": "an",
+          "start": 160,
+          "end": 162,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read07-w85",
+          "word": "important",
+          "start": 163,
+          "end": 172,
+          "lemma": "important",
+          "pos": "形容詞",
+          "meaning": "重要的",
+          "sense": "important.形容詞.02"
+        },
+        {
+          "id": "read07-w86",
+          "word": "attribute",
+          "start": 173,
+          "end": 182,
+          "lemma": "attribute",
+          "pos": "名詞",
+          "meaning": "屬性",
+          "sense": "attribute.名詞.02"
+        },
+        {
+          "id": "read07-w87",
+          "word": "of",
+          "start": 183,
+          "end": 185,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read07-w88",
+          "word": "the",
+          "start": 186,
+          "end": 189,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w89",
+          "word": "product",
+          "start": 190,
+          "end": 197,
+          "lemma": "product",
+          "pos": "名詞",
+          "meaning": "商品",
+          "sense": "product.名詞.02"
+        },
+        {
+          "id": "read07-w90",
+          "word": "a",
+          "start": 199,
+          "end": 200,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w91",
+          "word": "supplier",
+          "start": 201,
+          "end": 209,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read07-w92",
+          "word": "record",
+          "start": 210,
+          "end": 216,
+          "lemma": "record",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "record.名詞.紀錄"
+        },
+        {
+          "id": "read07-w93",
+          "word": "may",
+          "start": 217,
+          "end": 220,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read07-w94",
+          "word": "also",
+          "start": 221,
+          "end": 225,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read07-w95",
+          "word": "contain",
+          "start": 226,
+          "end": 233,
+          "lemma": "contain",
+          "pos": "動詞",
+          "meaning": "包含",
+          "sense": "contain.動詞.02"
+        },
+        {
+          "id": "read07-w96",
+          "word": "the",
+          "start": 234,
+          "end": 237,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w97",
+          "word": "address",
+          "start": 238,
+          "end": 245,
+          "lemma": "address",
+          "pos": "名詞",
+          "meaning": "地址",
+          "sense": "address.名詞.02"
+        },
+        {
+          "id": "read07-w98",
+          "word": "for",
+          "start": 246,
+          "end": 249,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read07-w99",
+          "word": "returns",
+          "start": 250,
+          "end": 257,
+          "lemma": "return",
+          "pos": "名詞",
+          "meaning": "退貨",
+          "sense": "return.名詞.退貨"
+        },
+        {
+          "id": "read07-w100",
+          "word": "and",
+          "start": 258,
+          "end": 261,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read07-w101",
+          "word": "the",
+          "start": 262,
+          "end": 265,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w102",
+          "word": "agreed",
+          "start": 266,
+          "end": 272,
+          "lemma": "agreed",
+          "pos": "形容詞",
+          "meaning": "議定的",
+          "sense": "agreed.形容詞.議定的"
+        },
+        {
+          "id": "read07-w103",
+          "word": "payment",
+          "start": 273,
+          "end": 280,
+          "lemma": "payment",
+          "pos": "名詞",
+          "meaning": "付款",
+          "sense": "payment.名詞.02"
+        },
+        {
+          "id": "read07-w104",
+          "word": "terms",
+          "start": 281,
+          "end": 286,
+          "lemma": "term",
+          "pos": "名詞",
+          "meaning": "條件",
+          "sense": "term.名詞.02"
+        },
+        {
+          "id": "read07-f105",
+          "word": "payment terms",
+          "start": 273,
+          "end": 286,
+          "lemma": "payment terms",
+          "pos": "片語",
+          "meaning": "付款條件",
+          "sense": "phrase:payment terms"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read07-s5",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 55,
+          "text": "The answer depends on the master data behind the order.",
+          "translation": "答案取決於訂單背後的主檔資料。",
+          "occurrenceIds": [
+            "read07-w48",
+            "read07-w49",
+            "read07-w50",
+            "read07-w51",
+            "read07-w52",
+            "read07-w53",
+            "read07-w54",
+            "read07-w55",
+            "read07-w56",
+            "read07-w57",
+            "read07-f58",
+            "read07-f59"
+          ]
+        },
+        {
+          "id": "read07-s6",
+          "paragraphId": "p2",
+          "start": 56,
+          "end": 146,
+          "text": "A material record can link a buying unit, such as a box, to a base unit, such as a bottle.",
+          "translation": "物料紀錄可以把箱這樣的採購單位，對應到瓶這樣的基本單位。",
+          "occurrenceIds": [
+            "read07-w60",
+            "read07-w61",
+            "read07-w62",
+            "read07-w63",
+            "read07-w64",
+            "read07-w65",
+            "read07-w66",
+            "read07-w67",
+            "read07-w68",
+            "read07-w69",
+            "read07-w70",
+            "read07-w71",
+            "read07-w72",
+            "read07-w73",
+            "read07-w74",
+            "read07-w75",
+            "read07-w76",
+            "read07-w77",
+            "read07-w78",
+            "read07-w79",
+            "read07-f80"
+          ]
+        },
+        {
+          "id": "read07-s7",
+          "paragraphId": "p2",
+          "start": 147,
+          "end": 198,
+          "text": "That link is an important attribute of the product.",
+          "translation": "這個換算關係是商品的重要屬性。",
+          "occurrenceIds": [
+            "read07-w81",
+            "read07-w82",
+            "read07-w83",
+            "read07-w84",
+            "read07-w85",
+            "read07-w86",
+            "read07-w87",
+            "read07-w88",
+            "read07-w89"
+          ]
+        },
+        {
+          "id": "read07-s8",
+          "paragraphId": "p2",
+          "start": 199,
+          "end": 287,
+          "text": "A supplier record may also contain the address for returns and the agreed payment terms.",
+          "translation": "供應商紀錄還可能包含退貨地址和約定的付款條件。",
+          "occurrenceIds": [
+            "read07-w90",
+            "read07-w91",
+            "read07-w92",
+            "read07-w93",
+            "read07-w94",
+            "read07-w95",
+            "read07-w96",
+            "read07-w97",
+            "read07-w98",
+            "read07-w99",
+            "read07-w100",
+            "read07-w101",
+            "read07-w102",
+            "read07-w103",
+            "read07-w104",
+            "read07-f105"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Imagine that a buyer orders ten boxes of the new size. The warehouse receives a hundred bottles, but the system adds a hundred and twenty to inventory. The delivery was accurate. The discrepancy can stem from incorrect master data even when nobody makes a mistake during receiving.",
+      "occurrences": [
+        {
+          "id": "read07-w106",
+          "word": "imagine",
+          "start": 0,
+          "end": 7,
+          "lemma": "imagine",
+          "pos": "動詞",
+          "meaning": "想像",
+          "sense": "imagine.動詞.01"
+        },
+        {
+          "id": "read07-w107",
+          "word": "that",
+          "start": 8,
+          "end": 12,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read07-w108",
+          "word": "a",
+          "start": 13,
+          "end": 14,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w109",
+          "word": "buyer",
+          "start": 15,
+          "end": 20,
+          "lemma": "buyer",
+          "pos": "名詞",
+          "meaning": "採購人員",
+          "sense": "buyer.名詞.02"
+        },
+        {
+          "id": "read07-w110",
+          "word": "orders",
+          "start": 21,
+          "end": 27,
+          "lemma": "order",
+          "pos": "動詞",
+          "meaning": "訂購",
+          "sense": "order.動詞.訂購"
+        },
+        {
+          "id": "read07-w111",
+          "word": "ten",
+          "start": 28,
+          "end": 31,
+          "lemma": "ten",
+          "pos": "數詞",
+          "meaning": "十",
+          "sense": "ten.數詞.02"
+        },
+        {
+          "id": "read07-w112",
+          "word": "boxes",
+          "start": 32,
+          "end": 37,
+          "lemma": "box",
+          "pos": "名詞",
+          "meaning": "箱子",
+          "sense": "box.名詞.02"
+        },
+        {
+          "id": "read07-w113",
+          "word": "of",
+          "start": 38,
+          "end": 40,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read07-w114",
+          "word": "the",
+          "start": 41,
+          "end": 44,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w115",
+          "word": "new",
+          "start": 45,
+          "end": 48,
+          "lemma": "new",
+          "pos": "形容詞",
+          "meaning": "新的",
+          "sense": "new.形容詞.02"
+        },
+        {
+          "id": "read07-w116",
+          "word": "size",
+          "start": 49,
+          "end": 53,
+          "lemma": "size",
+          "pos": "名詞",
+          "meaning": "規格",
+          "sense": "size.名詞.02"
+        },
+        {
+          "id": "read07-w117",
+          "word": "the",
+          "start": 55,
+          "end": 58,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w118",
+          "word": "warehouse",
+          "start": 59,
+          "end": 68,
+          "lemma": "warehouse",
+          "pos": "名詞",
+          "meaning": "倉庫",
+          "sense": "warehouse.名詞.02"
+        },
+        {
+          "id": "read07-w119",
+          "word": "receives",
+          "start": 69,
+          "end": 77,
+          "lemma": "receive",
+          "pos": "動詞",
+          "meaning": "收到",
+          "sense": "receive.動詞.02"
+        },
+        {
+          "id": "read07-w120",
+          "word": "a",
+          "start": 78,
+          "end": 79,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w121",
+          "word": "hundred",
+          "start": 80,
+          "end": 87,
+          "lemma": "hundred",
+          "pos": "數詞",
+          "meaning": "百",
+          "sense": "hundred.數詞.02"
+        },
+        {
+          "id": "read07-w122",
+          "word": "bottles",
+          "start": 88,
+          "end": 95,
+          "lemma": "bottle",
+          "pos": "名詞",
+          "meaning": "瓶",
+          "sense": "bottle.名詞.02"
+        },
+        {
+          "id": "read07-w123",
+          "word": "but",
+          "start": 97,
+          "end": 100,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read07-w124",
+          "word": "the",
+          "start": 101,
+          "end": 104,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w125",
+          "word": "system",
+          "start": 105,
+          "end": 111,
+          "lemma": "system",
+          "pos": "名詞",
+          "meaning": "系統",
+          "sense": "system.名詞.02"
+        },
+        {
+          "id": "read07-w126",
+          "word": "adds",
+          "start": 112,
+          "end": 116,
+          "lemma": "add",
+          "pos": "動詞",
+          "meaning": "加入",
+          "sense": "add.動詞.02"
+        },
+        {
+          "id": "read07-w127",
+          "word": "a",
+          "start": 117,
+          "end": 118,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w128",
+          "word": "hundred",
+          "start": 119,
+          "end": 126,
+          "lemma": "hundred",
+          "pos": "數詞",
+          "meaning": "百",
+          "sense": "hundred.數詞.02"
+        },
+        {
+          "id": "read07-w129",
+          "word": "and",
+          "start": 127,
+          "end": 130,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read07-w130",
+          "word": "twenty",
+          "start": 131,
+          "end": 137,
+          "lemma": "twenty",
+          "pos": "數詞",
+          "meaning": "二十",
+          "sense": "twenty.數詞.02"
+        },
+        {
+          "id": "read07-w131",
+          "word": "to",
+          "start": 138,
+          "end": 140,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read07-w132",
+          "word": "inventory",
+          "start": 141,
+          "end": 150,
+          "lemma": "inventory",
+          "pos": "名詞",
+          "meaning": "庫存",
+          "sense": "inventory.名詞.02"
+        },
+        {
+          "id": "read07-w133",
+          "word": "the",
+          "start": 152,
+          "end": 155,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w134",
+          "word": "delivery",
+          "start": 156,
+          "end": 164,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read07-w135",
+          "word": "was",
+          "start": 165,
+          "end": 168,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read07-w136",
+          "word": "accurate",
+          "start": 169,
+          "end": 177,
+          "lemma": "accurate",
+          "pos": "形容詞",
+          "meaning": "正確的",
+          "sense": "accurate.形容詞.02"
+        },
+        {
+          "id": "read07-w137",
+          "word": "the",
+          "start": 179,
+          "end": 182,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w138",
+          "word": "discrepancy",
+          "start": 183,
+          "end": 194,
+          "lemma": "discrepancy",
+          "pos": "名詞",
+          "meaning": "差異",
+          "sense": "discrepancy.名詞.02"
+        },
+        {
+          "id": "read07-w139",
+          "word": "can",
+          "start": 195,
+          "end": 198,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read07-w140",
+          "word": "stem",
+          "start": 199,
+          "end": 203,
+          "lemma": "stem",
+          "pos": "動詞",
+          "meaning": "起源",
+          "sense": "stem.動詞.02"
+        },
+        {
+          "id": "read07-w141",
+          "word": "from",
+          "start": 204,
+          "end": 208,
+          "lemma": "from",
+          "pos": "介系詞",
+          "meaning": "從",
+          "sense": "from.介系詞.02"
+        },
+        {
+          "id": "read07-w142",
+          "word": "incorrect",
+          "start": 209,
+          "end": 218,
+          "lemma": "incorrect",
+          "pos": "形容詞",
+          "meaning": "錯誤的",
+          "sense": "incorrect.形容詞.02"
+        },
+        {
+          "id": "read07-w143",
+          "word": "master",
+          "start": 219,
+          "end": 225,
+          "lemma": "master",
+          "pos": "形容詞",
+          "meaning": "主檔的",
+          "sense": "master.形容詞.主檔的"
+        },
+        {
+          "id": "read07-w144",
+          "word": "data",
+          "start": 226,
+          "end": 230,
+          "lemma": "data",
+          "pos": "名詞",
+          "meaning": "資料",
+          "sense": "data.名詞.02"
+        },
+        {
+          "id": "read07-w145",
+          "word": "even",
+          "start": 231,
+          "end": 235,
+          "lemma": "even",
+          "pos": "副詞",
+          "meaning": "甚至",
+          "sense": "even.副詞.02"
+        },
+        {
+          "id": "read07-w146",
+          "word": "when",
+          "start": 236,
+          "end": 240,
+          "lemma": "when",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "when.連接詞.02"
+        },
+        {
+          "id": "read07-w147",
+          "word": "nobody",
+          "start": 241,
+          "end": 247,
+          "lemma": "nobody",
+          "pos": "代名詞",
+          "meaning": "沒有人",
+          "sense": "nobody.代名詞.02"
+        },
+        {
+          "id": "read07-w148",
+          "word": "makes",
+          "start": 248,
+          "end": 253,
+          "lemma": "make",
+          "pos": "動詞",
+          "meaning": "造成",
+          "sense": "make.動詞.02"
+        },
+        {
+          "id": "read07-w149",
+          "word": "a",
+          "start": 254,
+          "end": 255,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w150",
+          "word": "mistake",
+          "start": 256,
+          "end": 263,
+          "lemma": "mistake",
+          "pos": "名詞",
+          "meaning": "錯誤",
+          "sense": "mistake.名詞.02"
+        },
+        {
+          "id": "read07-w151",
+          "word": "during",
+          "start": 264,
+          "end": 270,
+          "lemma": "during",
+          "pos": "介系詞",
+          "meaning": "在…期間",
+          "sense": "during.介系詞.02"
+        },
+        {
+          "id": "read07-w152",
+          "word": "receiving",
+          "start": 271,
+          "end": 280,
+          "lemma": "receive",
+          "pos": "名詞",
+          "meaning": "收貨",
+          "sense": "receive.名詞.02"
+        },
+        {
+          "id": "read07-f153",
+          "word": "stem from incorrect master data",
+          "start": 199,
+          "end": 230,
+          "lemma": "stem from incorrect master data",
+          "pos": "片語",
+          "meaning": "源自主檔資料錯誤",
+          "sense": "phrase:stem from incorrect master data"
+        },
+        {
+          "id": "read07-f154",
+          "word": "master data",
+          "start": 219,
+          "end": 230,
+          "lemma": "master data",
+          "pos": "片語",
+          "meaning": "主檔資料",
+          "sense": "phrase:master data"
+        },
+        {
+          "id": "read07-f155",
+          "word": "stem from",
+          "start": 199,
+          "end": 208,
+          "lemma": "stem from",
+          "pos": "片語",
+          "meaning": "源自",
+          "sense": "phrase:stem from"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read07-s9",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 54,
+          "text": "Imagine that a buyer orders ten boxes of the new size.",
+          "translation": "假設採購人員訂了十箱新規格的飲料。",
+          "occurrenceIds": [
+            "read07-w106",
+            "read07-w107",
+            "read07-w108",
+            "read07-w109",
+            "read07-w110",
+            "read07-w111",
+            "read07-w112",
+            "read07-w113",
+            "read07-w114",
+            "read07-w115",
+            "read07-w116"
+          ]
+        },
+        {
+          "id": "read07-s10",
+          "paragraphId": "p3",
+          "start": 55,
+          "end": 151,
+          "text": "The warehouse receives a hundred bottles, but the system adds a hundred and twenty to inventory.",
+          "translation": "倉庫收到一百瓶，系統卻把庫存增加了一百二十瓶。",
+          "occurrenceIds": [
+            "read07-w117",
+            "read07-w118",
+            "read07-w119",
+            "read07-w120",
+            "read07-w121",
+            "read07-w122",
+            "read07-w123",
+            "read07-w124",
+            "read07-w125",
+            "read07-w126",
+            "read07-w127",
+            "read07-w128",
+            "read07-w129",
+            "read07-w130",
+            "read07-w131",
+            "read07-w132"
+          ]
+        },
+        {
+          "id": "read07-s11",
+          "paragraphId": "p3",
+          "start": 152,
+          "end": 178,
+          "text": "The delivery was accurate.",
+          "translation": "這次交貨的數量是對的。",
+          "occurrenceIds": [
+            "read07-w133",
+            "read07-w134",
+            "read07-w135",
+            "read07-w136"
+          ]
+        },
+        {
+          "id": "read07-s12",
+          "paragraphId": "p3",
+          "start": 179,
+          "end": 281,
+          "text": "The discrepancy can stem from incorrect master data even when nobody makes a mistake during receiving.",
+          "translation": "即使收貨時沒有人出錯，差異仍可能源自主檔資料有誤。",
+          "occurrenceIds": [
+            "read07-w137",
+            "read07-w138",
+            "read07-w139",
+            "read07-w140",
+            "read07-w141",
+            "read07-w142",
+            "read07-w143",
+            "read07-w144",
+            "read07-w145",
+            "read07-w146",
+            "read07-w147",
+            "read07-w148",
+            "read07-w149",
+            "read07-w150",
+            "read07-w151",
+            "read07-w152",
+            "read07-f153",
+            "read07-f154",
+            "read07-f155"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "To assess the downstream impact, the analyst follows those extra twenty bottles. Sales may promise stock that does not exist. Finance may need to reconcile the value of the receipt with the invoice. Creating a duplicate product record could split the sales history in two.",
+      "occurrences": [
+        {
+          "id": "read07-w156",
+          "word": "to",
+          "start": 0,
+          "end": 2,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read07-w157",
+          "word": "assess",
+          "start": 3,
+          "end": 9,
+          "lemma": "assess",
+          "pos": "動詞",
+          "meaning": "評估",
+          "sense": "assess.動詞.02"
+        },
+        {
+          "id": "read07-w158",
+          "word": "the",
+          "start": 10,
+          "end": 13,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w159",
+          "word": "downstream",
+          "start": 14,
+          "end": 24,
+          "lemma": "downstream",
+          "pos": "形容詞",
+          "meaning": "下游的",
+          "sense": "downstream.形容詞.02"
+        },
+        {
+          "id": "read07-w160",
+          "word": "impact",
+          "start": 25,
+          "end": 31,
+          "lemma": "impact",
+          "pos": "名詞",
+          "meaning": "影響",
+          "sense": "impact.名詞.02"
+        },
+        {
+          "id": "read07-w161",
+          "word": "the",
+          "start": 33,
+          "end": 36,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w162",
+          "word": "analyst",
+          "start": 37,
+          "end": 44,
+          "lemma": "analyst",
+          "pos": "名詞",
+          "meaning": "分析師",
+          "sense": "analyst.名詞.02"
+        },
+        {
+          "id": "read07-w163",
+          "word": "follows",
+          "start": 45,
+          "end": 52,
+          "lemma": "follow",
+          "pos": "動詞",
+          "meaning": "追查",
+          "sense": "follow.動詞.追查"
+        },
+        {
+          "id": "read07-w164",
+          "word": "those",
+          "start": 53,
+          "end": 58,
+          "lemma": "those",
+          "pos": "限定詞",
+          "meaning": "那些",
+          "sense": "those.限定詞.02"
+        },
+        {
+          "id": "read07-w165",
+          "word": "extra",
+          "start": 59,
+          "end": 64,
+          "lemma": "extra",
+          "pos": "形容詞",
+          "meaning": "多出的",
+          "sense": "extra.形容詞.02"
+        },
+        {
+          "id": "read07-w166",
+          "word": "twenty",
+          "start": 65,
+          "end": 71,
+          "lemma": "twenty",
+          "pos": "數詞",
+          "meaning": "二十",
+          "sense": "twenty.數詞.02"
+        },
+        {
+          "id": "read07-w167",
+          "word": "bottles",
+          "start": 72,
+          "end": 79,
+          "lemma": "bottle",
+          "pos": "名詞",
+          "meaning": "瓶",
+          "sense": "bottle.名詞.02"
+        },
+        {
+          "id": "read07-f168",
+          "word": "assess the downstream impact",
+          "start": 3,
+          "end": 31,
+          "lemma": "assess the downstream impact",
+          "pos": "片語",
+          "meaning": "評估對下游的影響",
+          "sense": "phrase:assess the downstream impact"
+        },
+        {
+          "id": "read07-w169",
+          "word": "sales",
+          "start": 81,
+          "end": 86,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "業務部門",
+          "sense": "sale.名詞.業務部門"
+        },
+        {
+          "id": "read07-w170",
+          "word": "may",
+          "start": 87,
+          "end": 90,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read07-w171",
+          "word": "promise",
+          "start": 91,
+          "end": 98,
+          "lemma": "promise",
+          "pos": "動詞",
+          "meaning": "承諾",
+          "sense": "promise.動詞.承諾"
+        },
+        {
+          "id": "read07-w172",
+          "word": "stock",
+          "start": 99,
+          "end": 104,
+          "lemma": "stock",
+          "pos": "名詞",
+          "meaning": "庫存",
+          "sense": "stock.名詞.02"
+        },
+        {
+          "id": "read07-w173",
+          "word": "that",
+          "start": 105,
+          "end": 109,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read07-w174",
+          "word": "does",
+          "start": 110,
+          "end": 114,
+          "lemma": "do",
+          "pos": "助動詞",
+          "meaning": "用於疑問或否定",
+          "sense": "do.助動詞.02"
+        },
+        {
+          "id": "read07-w175",
+          "word": "not",
+          "start": 115,
+          "end": 118,
+          "lemma": "not",
+          "pos": "副詞",
+          "meaning": "不",
+          "sense": "not.副詞.02"
+        },
+        {
+          "id": "read07-w176",
+          "word": "exist",
+          "start": 119,
+          "end": 124,
+          "lemma": "exist",
+          "pos": "動詞",
+          "meaning": "存在",
+          "sense": "exist.動詞.02"
+        },
+        {
+          "id": "read07-w177",
+          "word": "finance",
+          "start": 126,
+          "end": 133,
+          "lemma": "finance",
+          "pos": "名詞",
+          "meaning": "財務部門",
+          "sense": "finance.名詞.02"
+        },
+        {
+          "id": "read07-w178",
+          "word": "may",
+          "start": 134,
+          "end": 137,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read07-w179",
+          "word": "need",
+          "start": 138,
+          "end": 142,
+          "lemma": "need",
+          "pos": "動詞",
+          "meaning": "需要",
+          "sense": "need.動詞.02"
+        },
+        {
+          "id": "read07-w180",
+          "word": "to",
+          "start": 143,
+          "end": 145,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read07-w181",
+          "word": "reconcile",
+          "start": 146,
+          "end": 155,
+          "lemma": "reconcile",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "reconcile.動詞.02"
+        },
+        {
+          "id": "read07-w182",
+          "word": "the",
+          "start": 156,
+          "end": 159,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w183",
+          "word": "value",
+          "start": 160,
+          "end": 165,
+          "lemma": "value",
+          "pos": "名詞",
+          "meaning": "金額",
+          "sense": "value.名詞.金額"
+        },
+        {
+          "id": "read07-w184",
+          "word": "of",
+          "start": 166,
+          "end": 168,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read07-w185",
+          "word": "the",
+          "start": 169,
+          "end": 172,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w186",
+          "word": "receipt",
+          "start": 173,
+          "end": 180,
+          "lemma": "receipt",
+          "pos": "名詞",
+          "meaning": "收貨",
+          "sense": "receipt.名詞.收貨"
+        },
+        {
+          "id": "read07-w187",
+          "word": "with",
+          "start": 181,
+          "end": 185,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read07-w188",
+          "word": "the",
+          "start": 186,
+          "end": 189,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w189",
+          "word": "invoice",
+          "start": 190,
+          "end": 197,
+          "lemma": "invoice",
+          "pos": "名詞",
+          "meaning": "發票",
+          "sense": "invoice.名詞.02"
+        },
+        {
+          "id": "read07-w190",
+          "word": "creating",
+          "start": 199,
+          "end": 207,
+          "lemma": "create",
+          "pos": "動詞",
+          "meaning": "建立",
+          "sense": "create.動詞.02"
+        },
+        {
+          "id": "read07-w191",
+          "word": "a",
+          "start": 208,
+          "end": 209,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w192",
+          "word": "duplicate",
+          "start": 210,
+          "end": 219,
+          "lemma": "duplicate",
+          "pos": "形容詞",
+          "meaning": "重複的",
+          "sense": "duplicate.形容詞.02"
+        },
+        {
+          "id": "read07-w193",
+          "word": "product",
+          "start": 220,
+          "end": 227,
+          "lemma": "product",
+          "pos": "名詞",
+          "meaning": "商品",
+          "sense": "product.名詞.02"
+        },
+        {
+          "id": "read07-w194",
+          "word": "record",
+          "start": 228,
+          "end": 234,
+          "lemma": "record",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "record.名詞.紀錄"
+        },
+        {
+          "id": "read07-w195",
+          "word": "could",
+          "start": 235,
+          "end": 240,
+          "lemma": "could",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "could.助動詞.02"
+        },
+        {
+          "id": "read07-w196",
+          "word": "split",
+          "start": 241,
+          "end": 246,
+          "lemma": "split",
+          "pos": "動詞",
+          "meaning": "分開",
+          "sense": "split.動詞.02"
+        },
+        {
+          "id": "read07-w197",
+          "word": "the",
+          "start": 247,
+          "end": 250,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w198",
+          "word": "sales",
+          "start": 251,
+          "end": 256,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read07-w199",
+          "word": "history",
+          "start": 257,
+          "end": 264,
+          "lemma": "history",
+          "pos": "名詞",
+          "meaning": "歷史紀錄",
+          "sense": "history.名詞.02"
+        },
+        {
+          "id": "read07-w200",
+          "word": "in",
+          "start": 265,
+          "end": 267,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read07-w201",
+          "word": "two",
+          "start": 268,
+          "end": 271,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read07-s13",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 80,
+          "text": "To assess the downstream impact, the analyst follows those extra twenty bottles.",
+          "translation": "為了評估下游影響，分析師追查帳上多出的二十瓶。",
+          "occurrenceIds": [
+            "read07-w156",
+            "read07-w157",
+            "read07-w158",
+            "read07-w159",
+            "read07-w160",
+            "read07-w161",
+            "read07-w162",
+            "read07-w163",
+            "read07-w164",
+            "read07-w165",
+            "read07-w166",
+            "read07-w167",
+            "read07-f168"
+          ]
+        },
+        {
+          "id": "read07-s14",
+          "paragraphId": "p4",
+          "start": 81,
+          "end": 125,
+          "text": "Sales may promise stock that does not exist.",
+          "translation": "業務可能承諾交付根本不存在的存貨。",
+          "occurrenceIds": [
+            "read07-w169",
+            "read07-w170",
+            "read07-w171",
+            "read07-w172",
+            "read07-w173",
+            "read07-w174",
+            "read07-w175",
+            "read07-w176"
+          ]
+        },
+        {
+          "id": "read07-s15",
+          "paragraphId": "p4",
+          "start": 126,
+          "end": 198,
+          "text": "Finance may need to reconcile the value of the receipt with the invoice.",
+          "translation": "財務人員可能得核對收貨金額和發票金額。",
+          "occurrenceIds": [
+            "read07-w177",
+            "read07-w178",
+            "read07-w179",
+            "read07-w180",
+            "read07-w181",
+            "read07-w182",
+            "read07-w183",
+            "read07-w184",
+            "read07-w185",
+            "read07-w186",
+            "read07-w187",
+            "read07-w188",
+            "read07-w189"
+          ]
+        },
+        {
+          "id": "read07-s16",
+          "paragraphId": "p4",
+          "start": 199,
+          "end": 272,
+          "text": "Creating a duplicate product record could split the sales history in two.",
+          "translation": "建立重複的商品紀錄，還可能讓銷售歷史一分為二。",
+          "occurrenceIds": [
+            "read07-w190",
+            "read07-w191",
+            "read07-w192",
+            "read07-w193",
+            "read07-w194",
+            "read07-w195",
+            "read07-w196",
+            "read07-w197",
+            "read07-w198",
+            "read07-w199",
+            "read07-w200",
+            "read07-w201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "The people who maintain the data face a harder question. How can they keep records consistent while both sizes are still in use? Before changing the conversion, they check open orders and identify which boxes are still on the shelf. They also ask the supplier to confirm the first shipment date for the new size so that receiving staff can identify it.",
+      "occurrences": [
+        {
+          "id": "read07-w202",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w203",
+          "word": "people",
+          "start": 4,
+          "end": 10,
+          "lemma": "people",
+          "pos": "名詞",
+          "meaning": "人員",
+          "sense": "people.名詞.02"
+        },
+        {
+          "id": "read07-w204",
+          "word": "who",
+          "start": 11,
+          "end": 14,
+          "lemma": "who",
+          "pos": "代名詞",
+          "meaning": "誰",
+          "sense": "who.代名詞.02"
+        },
+        {
+          "id": "read07-w205",
+          "word": "maintain",
+          "start": 15,
+          "end": 23,
+          "lemma": "maintain",
+          "pos": "動詞",
+          "meaning": "維護",
+          "sense": "maintain.動詞.data"
+        },
+        {
+          "id": "read07-w206",
+          "word": "the",
+          "start": 24,
+          "end": 27,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w207",
+          "word": "data",
+          "start": 28,
+          "end": 32,
+          "lemma": "data",
+          "pos": "名詞",
+          "meaning": "資料",
+          "sense": "data.名詞.02"
+        },
+        {
+          "id": "read07-w208",
+          "word": "face",
+          "start": 33,
+          "end": 37,
+          "lemma": "face",
+          "pos": "動詞",
+          "meaning": "面臨",
+          "sense": "face.動詞.面臨"
+        },
+        {
+          "id": "read07-w209",
+          "word": "a",
+          "start": 38,
+          "end": 39,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read07-w210",
+          "word": "harder",
+          "start": 40,
+          "end": 46,
+          "lemma": "hard",
+          "pos": "形容詞",
+          "meaning": "困難的",
+          "sense": "hard.形容詞.02"
+        },
+        {
+          "id": "read07-w211",
+          "word": "question",
+          "start": 47,
+          "end": 55,
+          "lemma": "question",
+          "pos": "名詞",
+          "meaning": "問題",
+          "sense": "question.名詞.02"
+        },
+        {
+          "id": "read07-w212",
+          "word": "how",
+          "start": 57,
+          "end": 60,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read07-w213",
+          "word": "can",
+          "start": 61,
+          "end": 64,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read07-w214",
+          "word": "they",
+          "start": 65,
+          "end": 69,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read07-w215",
+          "word": "keep",
+          "start": 70,
+          "end": 74,
+          "lemma": "keep",
+          "pos": "動詞",
+          "meaning": "維持",
+          "sense": "keep.動詞.維持"
+        },
+        {
+          "id": "read07-w216",
+          "word": "records",
+          "start": 75,
+          "end": 82,
+          "lemma": "record",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "record.名詞.紀錄"
+        },
+        {
+          "id": "read07-w217",
+          "word": "consistent",
+          "start": 83,
+          "end": 93,
+          "lemma": "consistent",
+          "pos": "形容詞",
+          "meaning": "一致的",
+          "sense": "consistent.形容詞.02"
+        },
+        {
+          "id": "read07-w218",
+          "word": "while",
+          "start": 94,
+          "end": 99,
+          "lemma": "while",
+          "pos": "連接詞",
+          "meaning": "而",
+          "sense": "while.連接詞.02"
+        },
+        {
+          "id": "read07-w219",
+          "word": "both",
+          "start": 100,
+          "end": 104,
+          "lemma": "both",
+          "pos": "限定詞",
+          "meaning": "兩者",
+          "sense": "both.限定詞.02"
+        },
+        {
+          "id": "read07-w220",
+          "word": "sizes",
+          "start": 105,
+          "end": 110,
+          "lemma": "size",
+          "pos": "名詞",
+          "meaning": "規格",
+          "sense": "size.名詞.02"
+        },
+        {
+          "id": "read07-w221",
+          "word": "are",
+          "start": 111,
+          "end": 114,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read07-w222",
+          "word": "still",
+          "start": 115,
+          "end": 120,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read07-w223",
+          "word": "in",
+          "start": 121,
+          "end": 123,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read07-w224",
+          "word": "use",
+          "start": 124,
+          "end": 127,
+          "lemma": "use",
+          "pos": "名詞",
+          "meaning": "使用",
+          "sense": "use.名詞.02"
+        },
+        {
+          "id": "read07-f225",
+          "word": "in use",
+          "start": 121,
+          "end": 127,
+          "lemma": "in use",
+          "pos": "片語",
+          "meaning": "使用中",
+          "sense": "phrase:in use"
+        },
+        {
+          "id": "read07-f226",
+          "word": "keep records consistent",
+          "start": 70,
+          "end": 93,
+          "lemma": "keep records consistent",
+          "pos": "片語",
+          "meaning": "維持紀錄一致",
+          "sense": "phrase:keep records consistent"
+        },
+        {
+          "id": "read07-w227",
+          "word": "before",
+          "start": 129,
+          "end": 135,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read07-w228",
+          "word": "changing",
+          "start": 136,
+          "end": 144,
+          "lemma": "change",
+          "pos": "動詞",
+          "meaning": "改變",
+          "sense": "change.動詞.02"
+        },
+        {
+          "id": "read07-w229",
+          "word": "the",
+          "start": 145,
+          "end": 148,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w230",
+          "word": "conversion",
+          "start": 149,
+          "end": 159,
+          "lemma": "conversion",
+          "pos": "名詞",
+          "meaning": "單位換算",
+          "sense": "conversion.名詞.02"
+        },
+        {
+          "id": "read07-w231",
+          "word": "they",
+          "start": 161,
+          "end": 165,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read07-w232",
+          "word": "check",
+          "start": 166,
+          "end": 171,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read07-w233",
+          "word": "open",
+          "start": 172,
+          "end": 176,
+          "lemma": "open",
+          "pos": "形容詞",
+          "meaning": "未結的",
+          "sense": "open.形容詞.未結的"
+        },
+        {
+          "id": "read07-w234",
+          "word": "orders",
+          "start": 177,
+          "end": 183,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "採購單",
+          "sense": "order.名詞.採購單"
+        },
+        {
+          "id": "read07-w235",
+          "word": "and",
+          "start": 184,
+          "end": 187,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read07-w236",
+          "word": "identify",
+          "start": 188,
+          "end": 196,
+          "lemma": "identify",
+          "pos": "動詞",
+          "meaning": "辨識",
+          "sense": "identify.動詞.02"
+        },
+        {
+          "id": "read07-w237",
+          "word": "which",
+          "start": 197,
+          "end": 202,
+          "lemma": "which",
+          "pos": "代名詞",
+          "meaning": "哪一個；引導關係子句時指前述事物",
+          "sense": "which.代名詞.02"
+        },
+        {
+          "id": "read07-w238",
+          "word": "boxes",
+          "start": 203,
+          "end": 208,
+          "lemma": "box",
+          "pos": "名詞",
+          "meaning": "箱子",
+          "sense": "box.名詞.02"
+        },
+        {
+          "id": "read07-w239",
+          "word": "are",
+          "start": 209,
+          "end": 212,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read07-w240",
+          "word": "still",
+          "start": 213,
+          "end": 218,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read07-w241",
+          "word": "on",
+          "start": 219,
+          "end": 221,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read07-w242",
+          "word": "the",
+          "start": 222,
+          "end": 225,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w243",
+          "word": "shelf",
+          "start": 226,
+          "end": 231,
+          "lemma": "shelf",
+          "pos": "名詞",
+          "meaning": "貨架",
+          "sense": "shelf.名詞.02"
+        },
+        {
+          "id": "read07-f244",
+          "word": "open orders",
+          "start": 172,
+          "end": 183,
+          "lemma": "open orders",
+          "pos": "片語",
+          "meaning": "未結訂單",
+          "sense": "phrase:open orders"
+        },
+        {
+          "id": "read07-f245",
+          "word": "on the shelf",
+          "start": 219,
+          "end": 231,
+          "lemma": "on the shelf",
+          "pos": "片語",
+          "meaning": "在架上",
+          "sense": "phrase:on the shelf"
+        },
+        {
+          "id": "read07-w246",
+          "word": "they",
+          "start": 233,
+          "end": 237,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read07-w247",
+          "word": "also",
+          "start": 238,
+          "end": 242,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read07-w248",
+          "word": "ask",
+          "start": 243,
+          "end": 246,
+          "lemma": "ask",
+          "pos": "動詞",
+          "meaning": "請求",
+          "sense": "ask.動詞.請求"
+        },
+        {
+          "id": "read07-w249",
+          "word": "the",
+          "start": 247,
+          "end": 250,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w250",
+          "word": "supplier",
+          "start": 251,
+          "end": 259,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read07-w251",
+          "word": "to",
+          "start": 260,
+          "end": 262,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read07-w252",
+          "word": "confirm",
+          "start": 263,
+          "end": 270,
+          "lemma": "confirm",
+          "pos": "動詞",
+          "meaning": "確認",
+          "sense": "confirm.動詞.02"
+        },
+        {
+          "id": "read07-w253",
+          "word": "the",
+          "start": 271,
+          "end": 274,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w254",
+          "word": "first",
+          "start": 275,
+          "end": 280,
+          "lemma": "first",
+          "pos": "數詞",
+          "meaning": "第一",
+          "sense": "first.數詞.02"
+        },
+        {
+          "id": "read07-w255",
+          "word": "shipment",
+          "start": 281,
+          "end": 289,
+          "lemma": "shipment",
+          "pos": "名詞",
+          "meaning": "出貨",
+          "sense": "shipment.名詞.02"
+        },
+        {
+          "id": "read07-w256",
+          "word": "date",
+          "start": 290,
+          "end": 294,
+          "lemma": "date",
+          "pos": "名詞",
+          "meaning": "日期",
+          "sense": "date.名詞.02"
+        },
+        {
+          "id": "read07-w257",
+          "word": "for",
+          "start": 295,
+          "end": 298,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read07-w258",
+          "word": "the",
+          "start": 299,
+          "end": 302,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read07-w259",
+          "word": "new",
+          "start": 303,
+          "end": 306,
+          "lemma": "new",
+          "pos": "形容詞",
+          "meaning": "新的",
+          "sense": "new.形容詞.02"
+        },
+        {
+          "id": "read07-w260",
+          "word": "size",
+          "start": 307,
+          "end": 311,
+          "lemma": "size",
+          "pos": "名詞",
+          "meaning": "規格",
+          "sense": "size.名詞.02"
+        },
+        {
+          "id": "read07-w261",
+          "word": "so",
+          "start": 312,
+          "end": 314,
+          "lemma": "so",
+          "pos": "連接詞",
+          "meaning": "所以",
+          "sense": "so.連接詞.02"
+        },
+        {
+          "id": "read07-w262",
+          "word": "that",
+          "start": 315,
+          "end": 319,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read07-w263",
+          "word": "receiving",
+          "start": 320,
+          "end": 329,
+          "lemma": "receive",
+          "pos": "名詞",
+          "meaning": "收貨",
+          "sense": "receive.名詞.02"
+        },
+        {
+          "id": "read07-w264",
+          "word": "staff",
+          "start": 330,
+          "end": 335,
+          "lemma": "staff",
+          "pos": "名詞",
+          "meaning": "員工",
+          "sense": "staff.名詞.02"
+        },
+        {
+          "id": "read07-w265",
+          "word": "can",
+          "start": 336,
+          "end": 339,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read07-w266",
+          "word": "identify",
+          "start": 340,
+          "end": 348,
+          "lemma": "identify",
+          "pos": "動詞",
+          "meaning": "辨識",
+          "sense": "identify.動詞.02"
+        },
+        {
+          "id": "read07-w267",
+          "word": "it",
+          "start": 349,
+          "end": 351,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read07-f268",
+          "word": "so that",
+          "start": 312,
+          "end": 319,
+          "lemma": "so that",
+          "pos": "片語",
+          "meaning": "以便",
+          "sense": "phrase:so that"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read07-s17",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 56,
+          "text": "The people who maintain the data face a harder question.",
+          "translation": "維護資料的人面臨一個更難的問題。",
+          "occurrenceIds": [
+            "read07-w202",
+            "read07-w203",
+            "read07-w204",
+            "read07-w205",
+            "read07-w206",
+            "read07-w207",
+            "read07-w208",
+            "read07-w209",
+            "read07-w210",
+            "read07-w211"
+          ]
+        },
+        {
+          "id": "read07-s18",
+          "paragraphId": "p5",
+          "start": 57,
+          "end": 128,
+          "text": "How can they keep records consistent while both sizes are still in use?",
+          "translation": "兩種規格還在同時使用，要怎麼維持紀錄一致？",
+          "occurrenceIds": [
+            "read07-w212",
+            "read07-w213",
+            "read07-w214",
+            "read07-w215",
+            "read07-w216",
+            "read07-w217",
+            "read07-w218",
+            "read07-w219",
+            "read07-w220",
+            "read07-w221",
+            "read07-w222",
+            "read07-w223",
+            "read07-w224",
+            "read07-f225",
+            "read07-f226"
+          ]
+        },
+        {
+          "id": "read07-s19",
+          "paragraphId": "p5",
+          "start": 129,
+          "end": 232,
+          "text": "Before changing the conversion, they check open orders and identify which boxes are still on the shelf.",
+          "translation": "修改換算關係前，他們先查未結訂單，並確認架上還有哪些規格的箱子。",
+          "occurrenceIds": [
+            "read07-w227",
+            "read07-w228",
+            "read07-w229",
+            "read07-w230",
+            "read07-w231",
+            "read07-w232",
+            "read07-w233",
+            "read07-w234",
+            "read07-w235",
+            "read07-w236",
+            "read07-w237",
+            "read07-w238",
+            "read07-w239",
+            "read07-w240",
+            "read07-w241",
+            "read07-w242",
+            "read07-w243",
+            "read07-f244",
+            "read07-f245"
+          ]
+        },
+        {
+          "id": "read07-s20",
+          "paragraphId": "p5",
+          "start": 233,
+          "end": 352,
+          "text": "They also ask the supplier to confirm the first shipment date for the new size so that receiving staff can identify it.",
+          "translation": "他們也請供應商確認新規格第一次出貨的日期，讓收貨人員能辨識這批貨。",
+          "occurrenceIds": [
+            "read07-w246",
+            "read07-w247",
+            "read07-w248",
+            "read07-w249",
+            "read07-w250",
+            "read07-w251",
+            "read07-w252",
+            "read07-w253",
+            "read07-w254",
+            "read07-w255",
+            "read07-w256",
+            "read07-w257",
+            "read07-w258",
+            "read07-w259",
+            "read07-w260",
+            "read07-w261",
+            "read07-w262",
+            "read07-w263",
+            "read07-w264",
+            "read07-w265",
+            "read07-w266",
+            "read07-w267",
+            "read07-f268"
+          ]
+        }
+      ]
+    }
+  ]
+}

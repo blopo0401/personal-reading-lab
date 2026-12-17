@@ -1,0 +1,3596 @@
+{
+  "schemaVersion": 2,
+  "id": "read11",
+  "revision": 1,
+  "title": "What Makes a Cross-Functional Meeting Effective?",
+  "titleZh": "如何開一場有效的跨部門會議？",
+  "category": "商務",
+  "collection": "商務英文",
+  "level": "B1",
+  "wordCount": 286,
+  "estimatedMinutes": 3,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "The Project Tracking Meeting - a Recommended Agenda | PMI",
+      "url": "https://www.pmi.org/learning/library/project-tracking-meeting-recommended-agenda-4630"
+    },
+    {
+      "title": "4 Techniques to Facilitate Effective Project Meetings",
+      "url": "https://www.pmi.org/learning/library/four-techniques-facilitate-project-meetings-7249"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "The agenda says “warehouse update,” and everyone has brought a different report. Operations wants a second shift, finance wants a cost estimate, and the systems team wants to know when it can install an update. Half an hour later, everyone knows more about the problem. The loading dock is still fully booked.",
+      "occurrences": [
+        {
+          "id": "read11-w1",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w2",
+          "word": "agenda",
+          "start": 4,
+          "end": 10,
+          "lemma": "agenda",
+          "pos": "名詞",
+          "meaning": "議程",
+          "sense": "agenda.名詞.02"
+        },
+        {
+          "id": "read11-w3",
+          "word": "says",
+          "start": 11,
+          "end": 15,
+          "lemma": "say",
+          "pos": "動詞",
+          "meaning": "說",
+          "sense": "say.動詞.02"
+        },
+        {
+          "id": "read11-w4",
+          "word": "warehouse",
+          "start": 17,
+          "end": 26,
+          "lemma": "warehouse",
+          "pos": "名詞",
+          "meaning": "倉庫",
+          "sense": "warehouse.名詞.02"
+        },
+        {
+          "id": "read11-w5",
+          "word": "update",
+          "start": 27,
+          "end": 33,
+          "lemma": "update",
+          "pos": "名詞",
+          "meaning": "更新",
+          "sense": "update.名詞.更新"
+        },
+        {
+          "id": "read11-w6",
+          "word": "and",
+          "start": 36,
+          "end": 39,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read11-w7",
+          "word": "everyone",
+          "start": 40,
+          "end": 48,
+          "lemma": "everyone",
+          "pos": "代名詞",
+          "meaning": "每個人",
+          "sense": "everyone.代名詞.02"
+        },
+        {
+          "id": "read11-w8",
+          "word": "has",
+          "start": 49,
+          "end": 52,
+          "lemma": "have",
+          "pos": "助動詞",
+          "meaning": "表示已經完成",
+          "sense": "have.助動詞.perfect"
+        },
+        {
+          "id": "read11-w9",
+          "word": "brought",
+          "start": 53,
+          "end": 60,
+          "lemma": "bring",
+          "pos": "動詞",
+          "meaning": "帶來",
+          "sense": "bring.動詞.02"
+        },
+        {
+          "id": "read11-w10",
+          "word": "a",
+          "start": 61,
+          "end": 62,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read11-w11",
+          "word": "different",
+          "start": 63,
+          "end": 72,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read11-w12",
+          "word": "report",
+          "start": 73,
+          "end": 79,
+          "lemma": "report",
+          "pos": "名詞",
+          "meaning": "報表",
+          "sense": "report.名詞.02"
+        },
+        {
+          "id": "read11-w13",
+          "word": "operations",
+          "start": 81,
+          "end": 91,
+          "lemma": "operation",
+          "pos": "名詞",
+          "meaning": "作業",
+          "sense": "operation.名詞.02"
+        },
+        {
+          "id": "read11-w14",
+          "word": "wants",
+          "start": 92,
+          "end": 97,
+          "lemma": "want",
+          "pos": "動詞",
+          "meaning": "想要",
+          "sense": "want.動詞.02"
+        },
+        {
+          "id": "read11-w15",
+          "word": "a",
+          "start": 98,
+          "end": 99,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read11-w16",
+          "word": "second",
+          "start": 100,
+          "end": 106,
+          "lemma": "second",
+          "pos": "數詞",
+          "meaning": "第二",
+          "sense": "second.數詞.第二"
+        },
+        {
+          "id": "read11-w17",
+          "word": "shift",
+          "start": 107,
+          "end": 112,
+          "lemma": "shift",
+          "pos": "名詞",
+          "meaning": "班次",
+          "sense": "shift.名詞.02"
+        },
+        {
+          "id": "read11-w18",
+          "word": "finance",
+          "start": 114,
+          "end": 121,
+          "lemma": "finance",
+          "pos": "名詞",
+          "meaning": "財務部門",
+          "sense": "finance.名詞.02"
+        },
+        {
+          "id": "read11-w19",
+          "word": "wants",
+          "start": 122,
+          "end": 127,
+          "lemma": "want",
+          "pos": "動詞",
+          "meaning": "想要",
+          "sense": "want.動詞.02"
+        },
+        {
+          "id": "read11-w20",
+          "word": "a",
+          "start": 128,
+          "end": 129,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read11-w21",
+          "word": "cost",
+          "start": 130,
+          "end": 134,
+          "lemma": "cost",
+          "pos": "名詞",
+          "meaning": "成本",
+          "sense": "cost.名詞.成本"
+        },
+        {
+          "id": "read11-w22",
+          "word": "estimate",
+          "start": 135,
+          "end": 143,
+          "lemma": "estimate",
+          "pos": "名詞",
+          "meaning": "估算",
+          "sense": "estimate.名詞.02"
+        },
+        {
+          "id": "read11-w23",
+          "word": "and",
+          "start": 145,
+          "end": 148,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read11-w24",
+          "word": "the",
+          "start": 149,
+          "end": 152,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w25",
+          "word": "systems",
+          "start": 153,
+          "end": 160,
+          "lemma": "system",
+          "pos": "名詞",
+          "meaning": "系統",
+          "sense": "system.名詞.02"
+        },
+        {
+          "id": "read11-w26",
+          "word": "team",
+          "start": 161,
+          "end": 165,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read11-w27",
+          "word": "wants",
+          "start": 166,
+          "end": 171,
+          "lemma": "want",
+          "pos": "動詞",
+          "meaning": "想要",
+          "sense": "want.動詞.02"
+        },
+        {
+          "id": "read11-w28",
+          "word": "to",
+          "start": 172,
+          "end": 174,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w29",
+          "word": "know",
+          "start": 175,
+          "end": 179,
+          "lemma": "know",
+          "pos": "動詞",
+          "meaning": "知道",
+          "sense": "know.動詞.02"
+        },
+        {
+          "id": "read11-w30",
+          "word": "when",
+          "start": 180,
+          "end": 184,
+          "lemma": "when",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "when.連接詞.02"
+        },
+        {
+          "id": "read11-w31",
+          "word": "it",
+          "start": 185,
+          "end": 187,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read11-w32",
+          "word": "can",
+          "start": 188,
+          "end": 191,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read11-w33",
+          "word": "install",
+          "start": 192,
+          "end": 199,
+          "lemma": "install",
+          "pos": "動詞",
+          "meaning": "安裝",
+          "sense": "install.動詞.02"
+        },
+        {
+          "id": "read11-w34",
+          "word": "an",
+          "start": 200,
+          "end": 202,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read11-w35",
+          "word": "update",
+          "start": 203,
+          "end": 209,
+          "lemma": "update",
+          "pos": "名詞",
+          "meaning": "軟體更新",
+          "sense": "update.名詞.軟體更新"
+        },
+        {
+          "id": "read11-f36",
+          "word": "a cost estimate",
+          "start": 128,
+          "end": 143,
+          "lemma": "a cost estimate",
+          "pos": "片語",
+          "meaning": "成本估算",
+          "sense": "phrase:a cost estimate"
+        },
+        {
+          "id": "read11-w37",
+          "word": "half",
+          "start": 211,
+          "end": 215,
+          "lemma": "half",
+          "pos": "限定詞",
+          "meaning": "一半",
+          "sense": "half.限定詞.02"
+        },
+        {
+          "id": "read11-w38",
+          "word": "an",
+          "start": 216,
+          "end": 218,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read11-w39",
+          "word": "hour",
+          "start": 219,
+          "end": 223,
+          "lemma": "hour",
+          "pos": "名詞",
+          "meaning": "小時",
+          "sense": "hour.名詞.02"
+        },
+        {
+          "id": "read11-w40",
+          "word": "later",
+          "start": 224,
+          "end": 229,
+          "lemma": "later",
+          "pos": "副詞",
+          "meaning": "稍後",
+          "sense": "later.副詞.02"
+        },
+        {
+          "id": "read11-w41",
+          "word": "everyone",
+          "start": 231,
+          "end": 239,
+          "lemma": "everyone",
+          "pos": "代名詞",
+          "meaning": "每個人",
+          "sense": "everyone.代名詞.02"
+        },
+        {
+          "id": "read11-w42",
+          "word": "knows",
+          "start": 240,
+          "end": 245,
+          "lemma": "know",
+          "pos": "動詞",
+          "meaning": "知道",
+          "sense": "know.動詞.02"
+        },
+        {
+          "id": "read11-w43",
+          "word": "more",
+          "start": 246,
+          "end": 250,
+          "lemma": "more",
+          "pos": "副詞",
+          "meaning": "更多",
+          "sense": "more.副詞.02"
+        },
+        {
+          "id": "read11-w44",
+          "word": "about",
+          "start": 251,
+          "end": 256,
+          "lemma": "about",
+          "pos": "介系詞",
+          "meaning": "關於",
+          "sense": "about.介系詞.02"
+        },
+        {
+          "id": "read11-w45",
+          "word": "the",
+          "start": 257,
+          "end": 260,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w46",
+          "word": "problem",
+          "start": 261,
+          "end": 268,
+          "lemma": "problem",
+          "pos": "名詞",
+          "meaning": "問題",
+          "sense": "problem.名詞.02"
+        },
+        {
+          "id": "read11-w47",
+          "word": "the",
+          "start": 270,
+          "end": 273,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w48",
+          "word": "loading",
+          "start": 274,
+          "end": 281,
+          "lemma": "loading",
+          "pos": "名詞",
+          "meaning": "裝卸",
+          "sense": "loading.名詞.02"
+        },
+        {
+          "id": "read11-w49",
+          "word": "dock",
+          "start": 282,
+          "end": 286,
+          "lemma": "dock",
+          "pos": "名詞",
+          "meaning": "裝卸區",
+          "sense": "dock.名詞.02"
+        },
+        {
+          "id": "read11-w50",
+          "word": "is",
+          "start": 287,
+          "end": 289,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read11-w51",
+          "word": "still",
+          "start": 290,
+          "end": 295,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read11-w52",
+          "word": "fully",
+          "start": 296,
+          "end": 301,
+          "lemma": "fully",
+          "pos": "副詞",
+          "meaning": "完全地",
+          "sense": "fully.副詞.02"
+        },
+        {
+          "id": "read11-w53",
+          "word": "booked",
+          "start": 302,
+          "end": 308,
+          "lemma": "booked",
+          "pos": "形容詞",
+          "meaning": "已預訂的",
+          "sense": "booked.形容詞.02"
+        },
+        {
+          "id": "read11-f54",
+          "word": "loading dock",
+          "start": 274,
+          "end": 286,
+          "lemma": "loading dock",
+          "pos": "片語",
+          "meaning": "裝卸區",
+          "sense": "phrase:loading dock"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read11-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 80,
+          "text": "The agenda says “warehouse update,” and everyone has brought a different report.",
+          "translation": "議程上寫著「倉庫近況」，每個人都帶來不同的報表。",
+          "occurrenceIds": [
+            "read11-w1",
+            "read11-w2",
+            "read11-w3",
+            "read11-w4",
+            "read11-w5",
+            "read11-w6",
+            "read11-w7",
+            "read11-w8",
+            "read11-w9",
+            "read11-w10",
+            "read11-w11",
+            "read11-w12"
+          ]
+        },
+        {
+          "id": "read11-s2",
+          "paragraphId": "p1",
+          "start": 81,
+          "end": 210,
+          "text": "Operations wants a second shift, finance wants a cost estimate, and the systems team wants to know when it can install an update.",
+          "translation": "營運部門想多開一個班，財務部門想看成本估算，系統團隊則想知道什麼時候能安裝更新。",
+          "occurrenceIds": [
+            "read11-w13",
+            "read11-w14",
+            "read11-w15",
+            "read11-w16",
+            "read11-w17",
+            "read11-w18",
+            "read11-w19",
+            "read11-w20",
+            "read11-w21",
+            "read11-w22",
+            "read11-w23",
+            "read11-w24",
+            "read11-w25",
+            "read11-w26",
+            "read11-w27",
+            "read11-w28",
+            "read11-w29",
+            "read11-w30",
+            "read11-w31",
+            "read11-w32",
+            "read11-w33",
+            "read11-w34",
+            "read11-w35",
+            "read11-f36"
+          ]
+        },
+        {
+          "id": "read11-s3",
+          "paragraphId": "p1",
+          "start": 211,
+          "end": 269,
+          "text": "Half an hour later, everyone knows more about the problem.",
+          "translation": "半小時後，大家對問題多了些了解。",
+          "occurrenceIds": [
+            "read11-w37",
+            "read11-w38",
+            "read11-w39",
+            "read11-w40",
+            "read11-w41",
+            "read11-w42",
+            "read11-w43",
+            "read11-w44",
+            "read11-w45",
+            "read11-w46"
+          ]
+        },
+        {
+          "id": "read11-s4",
+          "paragraphId": "p1",
+          "start": 270,
+          "end": 309,
+          "text": "The loading dock is still fully booked.",
+          "translation": "可是卸貨區的時段還是全滿。",
+          "occurrenceIds": [
+            "read11-w47",
+            "read11-w48",
+            "read11-w49",
+            "read11-w50",
+            "read11-w51",
+            "read11-w52",
+            "read11-w53",
+            "read11-f54"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "For the next meeting, the chair sets a single objective. Can the warehouse release one loading bay for testing on Friday without missing a delivery? Each participant now knows which information to bring. The transport planner brings arrival times, and the test lead explains how long the equipment will be offline. One requirement is already clear. To ensure a fair test, the team must use the same equipment that drivers use on a normal shift.",
+      "occurrences": [
+        {
+          "id": "read11-w55",
+          "word": "for",
+          "start": 0,
+          "end": 3,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read11-w56",
+          "word": "the",
+          "start": 4,
+          "end": 7,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w57",
+          "word": "next",
+          "start": 8,
+          "end": 12,
+          "lemma": "next",
+          "pos": "形容詞",
+          "meaning": "下一個的",
+          "sense": "next.形容詞.02"
+        },
+        {
+          "id": "read11-w58",
+          "word": "meeting",
+          "start": 13,
+          "end": 20,
+          "lemma": "meeting",
+          "pos": "名詞",
+          "meaning": "會議",
+          "sense": "meeting.名詞.02"
+        },
+        {
+          "id": "read11-w59",
+          "word": "the",
+          "start": 22,
+          "end": 25,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w60",
+          "word": "chair",
+          "start": 26,
+          "end": 31,
+          "lemma": "chair",
+          "pos": "名詞",
+          "meaning": "會議主席",
+          "sense": "chair.名詞.主持人"
+        },
+        {
+          "id": "read11-w61",
+          "word": "sets",
+          "start": 32,
+          "end": 36,
+          "lemma": "set",
+          "pos": "動詞",
+          "meaning": "設定",
+          "sense": "set.動詞.02"
+        },
+        {
+          "id": "read11-w62",
+          "word": "a",
+          "start": 37,
+          "end": 38,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read11-w63",
+          "word": "single",
+          "start": 39,
+          "end": 45,
+          "lemma": "single",
+          "pos": "形容詞",
+          "meaning": "單一的",
+          "sense": "single.形容詞.02"
+        },
+        {
+          "id": "read11-w64",
+          "word": "objective",
+          "start": 46,
+          "end": 55,
+          "lemma": "objective",
+          "pos": "名詞",
+          "meaning": "目標",
+          "sense": "objective.名詞.02"
+        },
+        {
+          "id": "read11-f65",
+          "word": "a single",
+          "start": 37,
+          "end": 45,
+          "lemma": "a single",
+          "pos": "片語",
+          "meaning": "單一的",
+          "sense": "phrase:a single"
+        },
+        {
+          "id": "read11-w66",
+          "word": "can",
+          "start": 57,
+          "end": 60,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read11-w67",
+          "word": "the",
+          "start": 61,
+          "end": 64,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w68",
+          "word": "warehouse",
+          "start": 65,
+          "end": 74,
+          "lemma": "warehouse",
+          "pos": "名詞",
+          "meaning": "倉庫",
+          "sense": "warehouse.名詞.02"
+        },
+        {
+          "id": "read11-w69",
+          "word": "release",
+          "start": 75,
+          "end": 82,
+          "lemma": "release",
+          "pos": "動詞",
+          "meaning": "騰出",
+          "sense": "release.動詞.騰出"
+        },
+        {
+          "id": "read11-w70",
+          "word": "one",
+          "start": 83,
+          "end": 86,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一個",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read11-w71",
+          "word": "loading",
+          "start": 87,
+          "end": 94,
+          "lemma": "loading",
+          "pos": "名詞",
+          "meaning": "裝卸",
+          "sense": "loading.名詞.02"
+        },
+        {
+          "id": "read11-w72",
+          "word": "bay",
+          "start": 95,
+          "end": 98,
+          "lemma": "bay",
+          "pos": "名詞",
+          "meaning": "裝卸月台",
+          "sense": "bay.名詞.02"
+        },
+        {
+          "id": "read11-w73",
+          "word": "for",
+          "start": 99,
+          "end": 102,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read11-w74",
+          "word": "testing",
+          "start": 103,
+          "end": 110,
+          "lemma": "testing",
+          "pos": "名詞",
+          "meaning": "測試",
+          "sense": "testing.名詞.02"
+        },
+        {
+          "id": "read11-w75",
+          "word": "on",
+          "start": 111,
+          "end": 113,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read11-w76",
+          "word": "friday",
+          "start": 114,
+          "end": 120,
+          "lemma": "friday",
+          "pos": "名詞",
+          "meaning": "星期五",
+          "sense": "friday.名詞.02"
+        },
+        {
+          "id": "read11-w77",
+          "word": "without",
+          "start": 121,
+          "end": 128,
+          "lemma": "without",
+          "pos": "介系詞",
+          "meaning": "沒有",
+          "sense": "without.介系詞.02"
+        },
+        {
+          "id": "read11-w78",
+          "word": "missing",
+          "start": 129,
+          "end": 136,
+          "lemma": "miss",
+          "pos": "動詞",
+          "meaning": "漏掉",
+          "sense": "miss.動詞.02"
+        },
+        {
+          "id": "read11-w79",
+          "word": "a",
+          "start": 137,
+          "end": 138,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read11-w80",
+          "word": "delivery",
+          "start": 139,
+          "end": 147,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read11-w81",
+          "word": "each",
+          "start": 149,
+          "end": 153,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read11-w82",
+          "word": "participant",
+          "start": 154,
+          "end": 165,
+          "lemma": "participant",
+          "pos": "名詞",
+          "meaning": "與會者",
+          "sense": "participant.名詞.02"
+        },
+        {
+          "id": "read11-w83",
+          "word": "now",
+          "start": 166,
+          "end": 169,
+          "lemma": "now",
+          "pos": "副詞",
+          "meaning": "現在",
+          "sense": "now.副詞.02"
+        },
+        {
+          "id": "read11-w84",
+          "word": "knows",
+          "start": 170,
+          "end": 175,
+          "lemma": "know",
+          "pos": "動詞",
+          "meaning": "知道",
+          "sense": "know.動詞.02"
+        },
+        {
+          "id": "read11-w85",
+          "word": "which",
+          "start": 176,
+          "end": 181,
+          "lemma": "which",
+          "pos": "代名詞",
+          "meaning": "哪一個；引導關係子句時指前述事物",
+          "sense": "which.代名詞.02"
+        },
+        {
+          "id": "read11-w86",
+          "word": "information",
+          "start": 182,
+          "end": 193,
+          "lemma": "information",
+          "pos": "名詞",
+          "meaning": "資訊",
+          "sense": "information.名詞.02"
+        },
+        {
+          "id": "read11-w87",
+          "word": "to",
+          "start": 194,
+          "end": 196,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w88",
+          "word": "bring",
+          "start": 197,
+          "end": 202,
+          "lemma": "bring",
+          "pos": "動詞",
+          "meaning": "帶來",
+          "sense": "bring.動詞.02"
+        },
+        {
+          "id": "read11-w89",
+          "word": "the",
+          "start": 204,
+          "end": 207,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w90",
+          "word": "transport",
+          "start": 208,
+          "end": 217,
+          "lemma": "transport",
+          "pos": "名詞",
+          "meaning": "運輸",
+          "sense": "transport.名詞.02"
+        },
+        {
+          "id": "read11-w91",
+          "word": "planner",
+          "start": 218,
+          "end": 225,
+          "lemma": "planner",
+          "pos": "名詞",
+          "meaning": "規劃人員",
+          "sense": "planner.名詞.02"
+        },
+        {
+          "id": "read11-w92",
+          "word": "brings",
+          "start": 226,
+          "end": 232,
+          "lemma": "bring",
+          "pos": "動詞",
+          "meaning": "帶來",
+          "sense": "bring.動詞.02"
+        },
+        {
+          "id": "read11-w93",
+          "word": "arrival",
+          "start": 233,
+          "end": 240,
+          "lemma": "arrival",
+          "pos": "名詞",
+          "meaning": "抵達",
+          "sense": "arrival.名詞.02"
+        },
+        {
+          "id": "read11-w94",
+          "word": "times",
+          "start": 241,
+          "end": 246,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read11-w95",
+          "word": "and",
+          "start": 248,
+          "end": 251,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read11-w96",
+          "word": "the",
+          "start": 252,
+          "end": 255,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w97",
+          "word": "test",
+          "start": 256,
+          "end": 260,
+          "lemma": "test",
+          "pos": "名詞",
+          "meaning": "測試",
+          "sense": "test.名詞.測試"
+        },
+        {
+          "id": "read11-w98",
+          "word": "lead",
+          "start": 261,
+          "end": 265,
+          "lemma": "lead",
+          "pos": "名詞",
+          "meaning": "負責人",
+          "sense": "lead.名詞.負責人"
+        },
+        {
+          "id": "read11-w99",
+          "word": "explains",
+          "start": 266,
+          "end": 274,
+          "lemma": "explain",
+          "pos": "動詞",
+          "meaning": "解釋",
+          "sense": "explain.動詞.02"
+        },
+        {
+          "id": "read11-w100",
+          "word": "how",
+          "start": 275,
+          "end": 278,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read11-w101",
+          "word": "long",
+          "start": 279,
+          "end": 283,
+          "lemma": "long",
+          "pos": "副詞",
+          "meaning": "多久",
+          "sense": "long.副詞.多久"
+        },
+        {
+          "id": "read11-w102",
+          "word": "the",
+          "start": 284,
+          "end": 287,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w103",
+          "word": "equipment",
+          "start": 288,
+          "end": 297,
+          "lemma": "equipment",
+          "pos": "名詞",
+          "meaning": "設備",
+          "sense": "equipment.名詞.02"
+        },
+        {
+          "id": "read11-w104",
+          "word": "will",
+          "start": 298,
+          "end": 302,
+          "lemma": "will",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "will.助動詞.02"
+        },
+        {
+          "id": "read11-w105",
+          "word": "be",
+          "start": 303,
+          "end": 305,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read11-w106",
+          "word": "offline",
+          "start": 306,
+          "end": 313,
+          "lemma": "offline",
+          "pos": "形容詞",
+          "meaning": "離線的",
+          "sense": "offline.形容詞.02"
+        },
+        {
+          "id": "read11-f107",
+          "word": "how long",
+          "start": 275,
+          "end": 283,
+          "lemma": "how long",
+          "pos": "片語",
+          "meaning": "多久",
+          "sense": "phrase:how long"
+        },
+        {
+          "id": "read11-w108",
+          "word": "one",
+          "start": 315,
+          "end": 318,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read11-w109",
+          "word": "requirement",
+          "start": 319,
+          "end": 330,
+          "lemma": "requirement",
+          "pos": "名詞",
+          "meaning": "需求",
+          "sense": "requirement.名詞.02"
+        },
+        {
+          "id": "read11-w110",
+          "word": "is",
+          "start": 331,
+          "end": 333,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read11-w111",
+          "word": "already",
+          "start": 334,
+          "end": 341,
+          "lemma": "already",
+          "pos": "副詞",
+          "meaning": "已經",
+          "sense": "already.副詞.02"
+        },
+        {
+          "id": "read11-w112",
+          "word": "clear",
+          "start": 342,
+          "end": 347,
+          "lemma": "clear",
+          "pos": "形容詞",
+          "meaning": "明確的",
+          "sense": "clear.形容詞.02"
+        },
+        {
+          "id": "read11-w113",
+          "word": "to",
+          "start": 349,
+          "end": 351,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w114",
+          "word": "ensure",
+          "start": 352,
+          "end": 358,
+          "lemma": "ensure",
+          "pos": "動詞",
+          "meaning": "確保",
+          "sense": "ensure.動詞.02"
+        },
+        {
+          "id": "read11-w115",
+          "word": "a",
+          "start": 359,
+          "end": 360,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read11-w116",
+          "word": "fair",
+          "start": 361,
+          "end": 365,
+          "lemma": "fair",
+          "pos": "形容詞",
+          "meaning": "公平的",
+          "sense": "fair.形容詞.02"
+        },
+        {
+          "id": "read11-w117",
+          "word": "test",
+          "start": 366,
+          "end": 370,
+          "lemma": "test",
+          "pos": "名詞",
+          "meaning": "測試",
+          "sense": "test.名詞.測試"
+        },
+        {
+          "id": "read11-w118",
+          "word": "the",
+          "start": 372,
+          "end": 375,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w119",
+          "word": "team",
+          "start": 376,
+          "end": 380,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read11-w120",
+          "word": "must",
+          "start": 381,
+          "end": 385,
+          "lemma": "must",
+          "pos": "助動詞",
+          "meaning": "必須",
+          "sense": "must.助動詞.02"
+        },
+        {
+          "id": "read11-w121",
+          "word": "use",
+          "start": 386,
+          "end": 389,
+          "lemma": "use",
+          "pos": "動詞",
+          "meaning": "使用",
+          "sense": "use.動詞.02"
+        },
+        {
+          "id": "read11-w122",
+          "word": "the",
+          "start": 390,
+          "end": 393,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w123",
+          "word": "same",
+          "start": 394,
+          "end": 398,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read11-w124",
+          "word": "equipment",
+          "start": 399,
+          "end": 408,
+          "lemma": "equipment",
+          "pos": "名詞",
+          "meaning": "設備",
+          "sense": "equipment.名詞.02"
+        },
+        {
+          "id": "read11-w125",
+          "word": "that",
+          "start": 409,
+          "end": 413,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read11-w126",
+          "word": "drivers",
+          "start": 414,
+          "end": 421,
+          "lemma": "driver",
+          "pos": "名詞",
+          "meaning": "司機",
+          "sense": "driver.名詞.02"
+        },
+        {
+          "id": "read11-w127",
+          "word": "use",
+          "start": 422,
+          "end": 425,
+          "lemma": "use",
+          "pos": "動詞",
+          "meaning": "使用",
+          "sense": "use.動詞.02"
+        },
+        {
+          "id": "read11-w128",
+          "word": "on",
+          "start": 426,
+          "end": 428,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read11-w129",
+          "word": "a",
+          "start": 429,
+          "end": 430,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read11-w130",
+          "word": "normal",
+          "start": 431,
+          "end": 437,
+          "lemma": "normal",
+          "pos": "形容詞",
+          "meaning": "平常的",
+          "sense": "normal.形容詞.02"
+        },
+        {
+          "id": "read11-w131",
+          "word": "shift",
+          "start": 438,
+          "end": 443,
+          "lemma": "shift",
+          "pos": "名詞",
+          "meaning": "班次",
+          "sense": "shift.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read11-s5",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 56,
+          "text": "For the next meeting, the chair sets a single objective.",
+          "translation": "下次開會時，主席只訂了一個目標。",
+          "occurrenceIds": [
+            "read11-w55",
+            "read11-w56",
+            "read11-w57",
+            "read11-w58",
+            "read11-w59",
+            "read11-w60",
+            "read11-w61",
+            "read11-w62",
+            "read11-w63",
+            "read11-w64",
+            "read11-f65"
+          ]
+        },
+        {
+          "id": "read11-s6",
+          "paragraphId": "p2",
+          "start": 57,
+          "end": 148,
+          "text": "Can the warehouse release one loading bay for testing on Friday without missing a delivery?",
+          "translation": "倉庫能不能在星期五騰出一個裝卸月台做測試，同時不耽誤任何交貨？",
+          "occurrenceIds": [
+            "read11-w66",
+            "read11-w67",
+            "read11-w68",
+            "read11-w69",
+            "read11-w70",
+            "read11-w71",
+            "read11-w72",
+            "read11-w73",
+            "read11-w74",
+            "read11-w75",
+            "read11-w76",
+            "read11-w77",
+            "read11-w78",
+            "read11-w79",
+            "read11-w80"
+          ]
+        },
+        {
+          "id": "read11-s7",
+          "paragraphId": "p2",
+          "start": 149,
+          "end": 203,
+          "text": "Each participant now knows which information to bring.",
+          "translation": "每位與會者現在都知道該帶什麼資料。",
+          "occurrenceIds": [
+            "read11-w81",
+            "read11-w82",
+            "read11-w83",
+            "read11-w84",
+            "read11-w85",
+            "read11-w86",
+            "read11-w87",
+            "read11-w88"
+          ]
+        },
+        {
+          "id": "read11-s8",
+          "paragraphId": "p2",
+          "start": 204,
+          "end": 314,
+          "text": "The transport planner brings arrival times, and the test lead explains how long the equipment will be offline.",
+          "translation": "運輸規劃人員帶來到車時間，測試負責人則說明設備會停用多久。",
+          "occurrenceIds": [
+            "read11-w89",
+            "read11-w90",
+            "read11-w91",
+            "read11-w92",
+            "read11-w93",
+            "read11-w94",
+            "read11-w95",
+            "read11-w96",
+            "read11-w97",
+            "read11-w98",
+            "read11-w99",
+            "read11-w100",
+            "read11-w101",
+            "read11-w102",
+            "read11-w103",
+            "read11-w104",
+            "read11-w105",
+            "read11-w106",
+            "read11-f107"
+          ]
+        },
+        {
+          "id": "read11-s9",
+          "paragraphId": "p2",
+          "start": 315,
+          "end": 348,
+          "text": "One requirement is already clear.",
+          "translation": "有一項需求已經很明確。",
+          "occurrenceIds": [
+            "read11-w108",
+            "read11-w109",
+            "read11-w110",
+            "read11-w111",
+            "read11-w112"
+          ]
+        },
+        {
+          "id": "read11-s10",
+          "paragraphId": "p2",
+          "start": 349,
+          "end": 444,
+          "text": "To ensure a fair test, the team must use the same equipment that drivers use on a normal shift.",
+          "translation": "為了讓測試條件公平，團隊得使用司機平常值班時用的同款設備。",
+          "occurrenceIds": [
+            "read11-w113",
+            "read11-w114",
+            "read11-w115",
+            "read11-w116",
+            "read11-w117",
+            "read11-w118",
+            "read11-w119",
+            "read11-w120",
+            "read11-w121",
+            "read11-w122",
+            "read11-w123",
+            "read11-w124",
+            "read11-w125",
+            "read11-w126",
+            "read11-w127",
+            "read11-w128",
+            "read11-w129",
+            "read11-w130",
+            "read11-w131"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "The first proposal is to allocate additional resources to the evening shift. It sounds like a feasible solution until the planner points out that the last truck leaves before that shift begins. A second proposal moves one delivery to the morning. To accommodate the change, a supplier must agree to an earlier start.",
+      "occurrences": [
+        {
+          "id": "read11-w132",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w133",
+          "word": "first",
+          "start": 4,
+          "end": 9,
+          "lemma": "first",
+          "pos": "數詞",
+          "meaning": "第一",
+          "sense": "first.數詞.02"
+        },
+        {
+          "id": "read11-w134",
+          "word": "proposal",
+          "start": 10,
+          "end": 18,
+          "lemma": "proposal",
+          "pos": "名詞",
+          "meaning": "提案",
+          "sense": "proposal.名詞.02"
+        },
+        {
+          "id": "read11-w135",
+          "word": "is",
+          "start": 19,
+          "end": 21,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read11-w136",
+          "word": "to",
+          "start": 22,
+          "end": 24,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w137",
+          "word": "allocate",
+          "start": 25,
+          "end": 33,
+          "lemma": "allocate",
+          "pos": "動詞",
+          "meaning": "分配",
+          "sense": "allocate.動詞.02"
+        },
+        {
+          "id": "read11-w138",
+          "word": "additional",
+          "start": 34,
+          "end": 44,
+          "lemma": "additional",
+          "pos": "形容詞",
+          "meaning": "額外的",
+          "sense": "additional.形容詞.02"
+        },
+        {
+          "id": "read11-w139",
+          "word": "resources",
+          "start": 45,
+          "end": 54,
+          "lemma": "resource",
+          "pos": "名詞",
+          "meaning": "資源",
+          "sense": "resource.名詞.02"
+        },
+        {
+          "id": "read11-w140",
+          "word": "to",
+          "start": 55,
+          "end": 57,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w141",
+          "word": "the",
+          "start": 58,
+          "end": 61,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w142",
+          "word": "evening",
+          "start": 62,
+          "end": 69,
+          "lemma": "evening",
+          "pos": "名詞",
+          "meaning": "傍晚",
+          "sense": "evening.名詞.02"
+        },
+        {
+          "id": "read11-w143",
+          "word": "shift",
+          "start": 70,
+          "end": 75,
+          "lemma": "shift",
+          "pos": "名詞",
+          "meaning": "班次",
+          "sense": "shift.名詞.02"
+        },
+        {
+          "id": "read11-f144",
+          "word": "allocate additional resources",
+          "start": 25,
+          "end": 54,
+          "lemma": "allocate additional resources",
+          "pos": "片語",
+          "meaning": "分配額外資源",
+          "sense": "phrase:allocate additional resources"
+        },
+        {
+          "id": "read11-w145",
+          "word": "it",
+          "start": 77,
+          "end": 79,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read11-w146",
+          "word": "sounds",
+          "start": 80,
+          "end": 86,
+          "lemma": "sound",
+          "pos": "動詞",
+          "meaning": "聽起來",
+          "sense": "sound.動詞.02"
+        },
+        {
+          "id": "read11-w147",
+          "word": "like",
+          "start": 87,
+          "end": 91,
+          "lemma": "like",
+          "pos": "介系詞",
+          "meaning": "像",
+          "sense": "like.介系詞.02"
+        },
+        {
+          "id": "read11-w148",
+          "word": "a",
+          "start": 92,
+          "end": 93,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read11-w149",
+          "word": "feasible",
+          "start": 94,
+          "end": 102,
+          "lemma": "feasible",
+          "pos": "形容詞",
+          "meaning": "可行的",
+          "sense": "feasible.形容詞.02"
+        },
+        {
+          "id": "read11-w150",
+          "word": "solution",
+          "start": 103,
+          "end": 111,
+          "lemma": "solution",
+          "pos": "名詞",
+          "meaning": "解決方案",
+          "sense": "solution.名詞.02"
+        },
+        {
+          "id": "read11-w151",
+          "word": "until",
+          "start": 112,
+          "end": 117,
+          "lemma": "until",
+          "pos": "連接詞",
+          "meaning": "直到",
+          "sense": "until.連接詞.02"
+        },
+        {
+          "id": "read11-w152",
+          "word": "the",
+          "start": 118,
+          "end": 121,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w153",
+          "word": "planner",
+          "start": 122,
+          "end": 129,
+          "lemma": "planner",
+          "pos": "名詞",
+          "meaning": "規劃人員",
+          "sense": "planner.名詞.02"
+        },
+        {
+          "id": "read11-w154",
+          "word": "points",
+          "start": 130,
+          "end": 136,
+          "lemma": "point",
+          "pos": "動詞",
+          "meaning": "指出",
+          "sense": "point.動詞.02"
+        },
+        {
+          "id": "read11-w155",
+          "word": "out",
+          "start": 137,
+          "end": 140,
+          "lemma": "out",
+          "pos": "副詞",
+          "meaning": "向外",
+          "sense": "out.副詞.02"
+        },
+        {
+          "id": "read11-w156",
+          "word": "that",
+          "start": 141,
+          "end": 145,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read11-w157",
+          "word": "the",
+          "start": 146,
+          "end": 149,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w158",
+          "word": "last",
+          "start": 150,
+          "end": 154,
+          "lemma": "last",
+          "pos": "形容詞",
+          "meaning": "最後的",
+          "sense": "last.形容詞.02"
+        },
+        {
+          "id": "read11-w159",
+          "word": "truck",
+          "start": 155,
+          "end": 160,
+          "lemma": "truck",
+          "pos": "名詞",
+          "meaning": "貨車",
+          "sense": "truck.名詞.02"
+        },
+        {
+          "id": "read11-w160",
+          "word": "leaves",
+          "start": 161,
+          "end": 167,
+          "lemma": "leave",
+          "pos": "動詞",
+          "meaning": "離開",
+          "sense": "leave.動詞.02"
+        },
+        {
+          "id": "read11-w161",
+          "word": "before",
+          "start": 168,
+          "end": 174,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read11-w162",
+          "word": "that",
+          "start": 175,
+          "end": 179,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read11-w163",
+          "word": "shift",
+          "start": 180,
+          "end": 185,
+          "lemma": "shift",
+          "pos": "名詞",
+          "meaning": "班次",
+          "sense": "shift.名詞.02"
+        },
+        {
+          "id": "read11-w164",
+          "word": "begins",
+          "start": 186,
+          "end": 192,
+          "lemma": "begin",
+          "pos": "動詞",
+          "meaning": "開始",
+          "sense": "begin.動詞.02"
+        },
+        {
+          "id": "read11-f165",
+          "word": "feasible solution",
+          "start": 94,
+          "end": 111,
+          "lemma": "feasible solution",
+          "pos": "片語",
+          "meaning": "可行的解決方案",
+          "sense": "phrase:feasible solution"
+        },
+        {
+          "id": "read11-f166",
+          "word": "points out",
+          "start": 130,
+          "end": 140,
+          "lemma": "point out",
+          "pos": "片語",
+          "meaning": "指出",
+          "sense": "phrase:point out"
+        },
+        {
+          "id": "read11-w167",
+          "word": "a",
+          "start": 194,
+          "end": 195,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read11-w168",
+          "word": "second",
+          "start": 196,
+          "end": 202,
+          "lemma": "second",
+          "pos": "數詞",
+          "meaning": "第二",
+          "sense": "second.數詞.第二"
+        },
+        {
+          "id": "read11-w169",
+          "word": "proposal",
+          "start": 203,
+          "end": 211,
+          "lemma": "proposal",
+          "pos": "名詞",
+          "meaning": "提案",
+          "sense": "proposal.名詞.02"
+        },
+        {
+          "id": "read11-w170",
+          "word": "moves",
+          "start": 212,
+          "end": 217,
+          "lemma": "move",
+          "pos": "動詞",
+          "meaning": "移動",
+          "sense": "move.動詞.02"
+        },
+        {
+          "id": "read11-w171",
+          "word": "one",
+          "start": 218,
+          "end": 221,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read11-w172",
+          "word": "delivery",
+          "start": 222,
+          "end": 230,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        },
+        {
+          "id": "read11-w173",
+          "word": "to",
+          "start": 231,
+          "end": 233,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w174",
+          "word": "the",
+          "start": 234,
+          "end": 237,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w175",
+          "word": "morning",
+          "start": 238,
+          "end": 245,
+          "lemma": "morning",
+          "pos": "名詞",
+          "meaning": "早上",
+          "sense": "morning.名詞.02"
+        },
+        {
+          "id": "read11-w176",
+          "word": "to",
+          "start": 247,
+          "end": 249,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w177",
+          "word": "accommodate",
+          "start": 250,
+          "end": 261,
+          "lemma": "accommodate",
+          "pos": "動詞",
+          "meaning": "配合",
+          "sense": "accommodate.動詞.02"
+        },
+        {
+          "id": "read11-w178",
+          "word": "the",
+          "start": 262,
+          "end": 265,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w179",
+          "word": "change",
+          "start": 266,
+          "end": 272,
+          "lemma": "change",
+          "pos": "名詞",
+          "meaning": "變動",
+          "sense": "change.名詞.02"
+        },
+        {
+          "id": "read11-w180",
+          "word": "a",
+          "start": 274,
+          "end": 275,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read11-w181",
+          "word": "supplier",
+          "start": 276,
+          "end": 284,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read11-w182",
+          "word": "must",
+          "start": 285,
+          "end": 289,
+          "lemma": "must",
+          "pos": "助動詞",
+          "meaning": "必須",
+          "sense": "must.助動詞.02"
+        },
+        {
+          "id": "read11-w183",
+          "word": "agree",
+          "start": 290,
+          "end": 295,
+          "lemma": "agree",
+          "pos": "動詞",
+          "meaning": "同意",
+          "sense": "agree.動詞.02"
+        },
+        {
+          "id": "read11-w184",
+          "word": "to",
+          "start": 296,
+          "end": 298,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w185",
+          "word": "an",
+          "start": 299,
+          "end": 301,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read11-w186",
+          "word": "earlier",
+          "start": 302,
+          "end": 309,
+          "lemma": "earlier",
+          "pos": "形容詞",
+          "meaning": "較早的",
+          "sense": "earlier.形容詞.02"
+        },
+        {
+          "id": "read11-w187",
+          "word": "start",
+          "start": 310,
+          "end": 315,
+          "lemma": "start",
+          "pos": "名詞",
+          "meaning": "出發",
+          "sense": "start.名詞.出發"
+        },
+        {
+          "id": "read11-f188",
+          "word": "agree to",
+          "start": 290,
+          "end": 298,
+          "lemma": "agree to",
+          "pos": "片語",
+          "meaning": "同意",
+          "sense": "phrase:agree to"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read11-s11",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 76,
+          "text": "The first proposal is to allocate additional resources to the evening shift.",
+          "translation": "第一個提案是把更多資源分配給晚班。",
+          "occurrenceIds": [
+            "read11-w132",
+            "read11-w133",
+            "read11-w134",
+            "read11-w135",
+            "read11-w136",
+            "read11-w137",
+            "read11-w138",
+            "read11-w139",
+            "read11-w140",
+            "read11-w141",
+            "read11-w142",
+            "read11-w143",
+            "read11-f144"
+          ]
+        },
+        {
+          "id": "read11-s12",
+          "paragraphId": "p3",
+          "start": 77,
+          "end": 193,
+          "text": "It sounds like a feasible solution until the planner points out that the last truck leaves before that shift begins.",
+          "translation": "這聽來是個可行的解法，直到規劃人員指出，晚班開始前最後一班車就開走了。",
+          "occurrenceIds": [
+            "read11-w145",
+            "read11-w146",
+            "read11-w147",
+            "read11-w148",
+            "read11-w149",
+            "read11-w150",
+            "read11-w151",
+            "read11-w152",
+            "read11-w153",
+            "read11-w154",
+            "read11-w155",
+            "read11-w156",
+            "read11-w157",
+            "read11-w158",
+            "read11-w159",
+            "read11-w160",
+            "read11-w161",
+            "read11-w162",
+            "read11-w163",
+            "read11-w164",
+            "read11-f165",
+            "read11-f166"
+          ]
+        },
+        {
+          "id": "read11-s13",
+          "paragraphId": "p3",
+          "start": 194,
+          "end": 246,
+          "text": "A second proposal moves one delivery to the morning.",
+          "translation": "第二個提案把其中一批貨改到上午送達。",
+          "occurrenceIds": [
+            "read11-w167",
+            "read11-w168",
+            "read11-w169",
+            "read11-w170",
+            "read11-w171",
+            "read11-w172",
+            "read11-w173",
+            "read11-w174",
+            "read11-w175"
+          ]
+        },
+        {
+          "id": "read11-s14",
+          "paragraphId": "p3",
+          "start": 247,
+          "end": 316,
+          "text": "To accommodate the change, a supplier must agree to an earlier start.",
+          "translation": "為了配合這項調整，供應商得同意提早出發。",
+          "occurrenceIds": [
+            "read11-w176",
+            "read11-w177",
+            "read11-w178",
+            "read11-w179",
+            "read11-w180",
+            "read11-w181",
+            "read11-w182",
+            "read11-w183",
+            "read11-w184",
+            "read11-w185",
+            "read11-w186",
+            "read11-w187",
+            "read11-f188"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Who will follow up with the supplier? The chair gives that responsibility to the buyer and records the call as an action item due by noon. The decision is subject to change if the supplier says no. In that case, the test lead will move the test to Monday. To streamline communication, the buyer will update the shared notes instead of sending separate messages to each department. The chair also names a backup in case an unforeseen absence leaves the buyer unable to make the call.",
+      "occurrences": [
+        {
+          "id": "read11-w189",
+          "word": "who",
+          "start": 0,
+          "end": 3,
+          "lemma": "who",
+          "pos": "代名詞",
+          "meaning": "誰",
+          "sense": "who.代名詞.02"
+        },
+        {
+          "id": "read11-w190",
+          "word": "will",
+          "start": 4,
+          "end": 8,
+          "lemma": "will",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "will.助動詞.02"
+        },
+        {
+          "id": "read11-w191",
+          "word": "follow",
+          "start": 9,
+          "end": 15,
+          "lemma": "follow",
+          "pos": "動詞",
+          "meaning": "追蹤",
+          "sense": "follow.動詞.追蹤"
+        },
+        {
+          "id": "read11-w192",
+          "word": "up",
+          "start": 16,
+          "end": 18,
+          "lemma": "up",
+          "pos": "副詞",
+          "meaning": "與前詞連用表示後續追蹤",
+          "sense": "up.副詞.與前詞連用表示後續追蹤"
+        },
+        {
+          "id": "read11-w193",
+          "word": "with",
+          "start": 19,
+          "end": 23,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read11-w194",
+          "word": "the",
+          "start": 24,
+          "end": 27,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w195",
+          "word": "supplier",
+          "start": 28,
+          "end": 36,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read11-f196",
+          "word": "follow up",
+          "start": 9,
+          "end": 18,
+          "lemma": "follow up",
+          "pos": "片語",
+          "meaning": "追蹤後續進度",
+          "sense": "phrase:follow up"
+        },
+        {
+          "id": "read11-w197",
+          "word": "the",
+          "start": 38,
+          "end": 41,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w198",
+          "word": "chair",
+          "start": 42,
+          "end": 47,
+          "lemma": "chair",
+          "pos": "名詞",
+          "meaning": "會議主席",
+          "sense": "chair.名詞.主持人"
+        },
+        {
+          "id": "read11-w199",
+          "word": "gives",
+          "start": 48,
+          "end": 53,
+          "lemma": "give",
+          "pos": "動詞",
+          "meaning": "提供",
+          "sense": "give.動詞.02"
+        },
+        {
+          "id": "read11-w200",
+          "word": "that",
+          "start": 54,
+          "end": 58,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read11-w201",
+          "word": "responsibility",
+          "start": 59,
+          "end": 73,
+          "lemma": "responsibility",
+          "pos": "名詞",
+          "meaning": "職責",
+          "sense": "responsibility.名詞.02"
+        },
+        {
+          "id": "read11-w202",
+          "word": "to",
+          "start": 74,
+          "end": 76,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w203",
+          "word": "the",
+          "start": 77,
+          "end": 80,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w204",
+          "word": "buyer",
+          "start": 81,
+          "end": 86,
+          "lemma": "buyer",
+          "pos": "名詞",
+          "meaning": "採購人員",
+          "sense": "buyer.名詞.02"
+        },
+        {
+          "id": "read11-w205",
+          "word": "and",
+          "start": 87,
+          "end": 90,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read11-w206",
+          "word": "records",
+          "start": 91,
+          "end": 98,
+          "lemma": "record",
+          "pos": "動詞",
+          "meaning": "記下",
+          "sense": "record.動詞.記錄"
+        },
+        {
+          "id": "read11-w207",
+          "word": "the",
+          "start": 99,
+          "end": 102,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w208",
+          "word": "call",
+          "start": 103,
+          "end": 107,
+          "lemma": "call",
+          "pos": "名詞",
+          "meaning": "電話",
+          "sense": "call.名詞.電話"
+        },
+        {
+          "id": "read11-w209",
+          "word": "as",
+          "start": 108,
+          "end": 110,
+          "lemma": "as",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "as.連接詞.02"
+        },
+        {
+          "id": "read11-w210",
+          "word": "an",
+          "start": 111,
+          "end": 113,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read11-w211",
+          "word": "action",
+          "start": 114,
+          "end": 120,
+          "lemma": "action",
+          "pos": "名詞",
+          "meaning": "行動",
+          "sense": "action.名詞.02"
+        },
+        {
+          "id": "read11-w212",
+          "word": "item",
+          "start": 121,
+          "end": 125,
+          "lemma": "item",
+          "pos": "名詞",
+          "meaning": "項目",
+          "sense": "item.名詞.02"
+        },
+        {
+          "id": "read11-w213",
+          "word": "due",
+          "start": 126,
+          "end": 129,
+          "lemma": "due",
+          "pos": "形容詞",
+          "meaning": "到期的",
+          "sense": "due.形容詞.02"
+        },
+        {
+          "id": "read11-w214",
+          "word": "by",
+          "start": 130,
+          "end": 132,
+          "lemma": "by",
+          "pos": "介系詞",
+          "meaning": "由",
+          "sense": "by.介系詞.02"
+        },
+        {
+          "id": "read11-w215",
+          "word": "noon",
+          "start": 133,
+          "end": 137,
+          "lemma": "noon",
+          "pos": "名詞",
+          "meaning": "中午",
+          "sense": "noon.名詞.02"
+        },
+        {
+          "id": "read11-f216",
+          "word": "action item",
+          "start": 114,
+          "end": 125,
+          "lemma": "action item",
+          "pos": "片語",
+          "meaning": "待辦事項",
+          "sense": "phrase:action item"
+        },
+        {
+          "id": "read11-f217",
+          "word": "by noon",
+          "start": 130,
+          "end": 137,
+          "lemma": "by noon",
+          "pos": "片語",
+          "meaning": "中午以前",
+          "sense": "phrase:by noon"
+        },
+        {
+          "id": "read11-w218",
+          "word": "the",
+          "start": 139,
+          "end": 142,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w219",
+          "word": "decision",
+          "start": 143,
+          "end": 151,
+          "lemma": "decision",
+          "pos": "名詞",
+          "meaning": "決定",
+          "sense": "decision.名詞.02"
+        },
+        {
+          "id": "read11-w220",
+          "word": "is",
+          "start": 152,
+          "end": 154,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read11-w221",
+          "word": "subject",
+          "start": 155,
+          "end": 162,
+          "lemma": "subject",
+          "pos": "形容詞",
+          "meaning": "可能受到…影響",
+          "sense": "subject.形容詞.可能受到…影響"
+        },
+        {
+          "id": "read11-w222",
+          "word": "to",
+          "start": 163,
+          "end": 165,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w223",
+          "word": "change",
+          "start": 166,
+          "end": 172,
+          "lemma": "change",
+          "pos": "名詞",
+          "meaning": "變動",
+          "sense": "change.名詞.02"
+        },
+        {
+          "id": "read11-w224",
+          "word": "if",
+          "start": 173,
+          "end": 175,
+          "lemma": "if",
+          "pos": "連接詞",
+          "meaning": "如果",
+          "sense": "if.連接詞.02"
+        },
+        {
+          "id": "read11-w225",
+          "word": "the",
+          "start": 176,
+          "end": 179,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w226",
+          "word": "supplier",
+          "start": 180,
+          "end": 188,
+          "lemma": "supplier",
+          "pos": "名詞",
+          "meaning": "供應商",
+          "sense": "supplier.名詞.02"
+        },
+        {
+          "id": "read11-w227",
+          "word": "says",
+          "start": 189,
+          "end": 193,
+          "lemma": "say",
+          "pos": "動詞",
+          "meaning": "說",
+          "sense": "say.動詞.02"
+        },
+        {
+          "id": "read11-w228",
+          "word": "no",
+          "start": 194,
+          "end": 196,
+          "lemma": "no",
+          "pos": "副詞",
+          "meaning": "不",
+          "sense": "no.副詞.02"
+        },
+        {
+          "id": "read11-f229",
+          "word": "subject to change",
+          "start": 155,
+          "end": 172,
+          "lemma": "subject to change",
+          "pos": "片語",
+          "meaning": "可能變動",
+          "sense": "phrase:subject to change"
+        },
+        {
+          "id": "read11-w230",
+          "word": "in",
+          "start": 198,
+          "end": 200,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read11-w231",
+          "word": "that",
+          "start": 201,
+          "end": 205,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read11-w232",
+          "word": "case",
+          "start": 206,
+          "end": 210,
+          "lemma": "case",
+          "pos": "名詞",
+          "meaning": "情況",
+          "sense": "case.名詞.02"
+        },
+        {
+          "id": "read11-w233",
+          "word": "the",
+          "start": 212,
+          "end": 215,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w234",
+          "word": "test",
+          "start": 216,
+          "end": 220,
+          "lemma": "test",
+          "pos": "名詞",
+          "meaning": "測試",
+          "sense": "test.名詞.測試"
+        },
+        {
+          "id": "read11-w235",
+          "word": "lead",
+          "start": 221,
+          "end": 225,
+          "lemma": "lead",
+          "pos": "名詞",
+          "meaning": "負責人",
+          "sense": "lead.名詞.負責人"
+        },
+        {
+          "id": "read11-w236",
+          "word": "will",
+          "start": 226,
+          "end": 230,
+          "lemma": "will",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "will.助動詞.02"
+        },
+        {
+          "id": "read11-w237",
+          "word": "move",
+          "start": 231,
+          "end": 235,
+          "lemma": "move",
+          "pos": "動詞",
+          "meaning": "移動",
+          "sense": "move.動詞.02"
+        },
+        {
+          "id": "read11-w238",
+          "word": "the",
+          "start": 236,
+          "end": 239,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w239",
+          "word": "test",
+          "start": 240,
+          "end": 244,
+          "lemma": "test",
+          "pos": "名詞",
+          "meaning": "測試",
+          "sense": "test.名詞.測試"
+        },
+        {
+          "id": "read11-w240",
+          "word": "to",
+          "start": 245,
+          "end": 247,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w241",
+          "word": "monday",
+          "start": 248,
+          "end": 254,
+          "lemma": "monday",
+          "pos": "名詞",
+          "meaning": "星期一",
+          "sense": "monday.名詞.02"
+        },
+        {
+          "id": "read11-w242",
+          "word": "to",
+          "start": 256,
+          "end": 258,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w243",
+          "word": "streamline",
+          "start": 259,
+          "end": 269,
+          "lemma": "streamline",
+          "pos": "動詞",
+          "meaning": "簡化",
+          "sense": "streamline.動詞.02"
+        },
+        {
+          "id": "read11-w244",
+          "word": "communication",
+          "start": 270,
+          "end": 283,
+          "lemma": "communication",
+          "pos": "名詞",
+          "meaning": "溝通",
+          "sense": "communication.名詞.02"
+        },
+        {
+          "id": "read11-w245",
+          "word": "the",
+          "start": 285,
+          "end": 288,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w246",
+          "word": "buyer",
+          "start": 289,
+          "end": 294,
+          "lemma": "buyer",
+          "pos": "名詞",
+          "meaning": "採購人員",
+          "sense": "buyer.名詞.02"
+        },
+        {
+          "id": "read11-w247",
+          "word": "will",
+          "start": 295,
+          "end": 299,
+          "lemma": "will",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "will.助動詞.02"
+        },
+        {
+          "id": "read11-w248",
+          "word": "update",
+          "start": 300,
+          "end": 306,
+          "lemma": "update",
+          "pos": "動詞",
+          "meaning": "更新",
+          "sense": "update.動詞.更新"
+        },
+        {
+          "id": "read11-w249",
+          "word": "the",
+          "start": 307,
+          "end": 310,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w250",
+          "word": "shared",
+          "start": 311,
+          "end": 317,
+          "lemma": "share",
+          "pos": "形容詞",
+          "meaning": "共用的",
+          "sense": "share.形容詞.共用的"
+        },
+        {
+          "id": "read11-w251",
+          "word": "notes",
+          "start": 318,
+          "end": 323,
+          "lemma": "note",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "note.名詞.紀錄"
+        },
+        {
+          "id": "read11-w252",
+          "word": "instead",
+          "start": 324,
+          "end": 331,
+          "lemma": "instead",
+          "pos": "副詞",
+          "meaning": "改為",
+          "sense": "instead.副詞.02"
+        },
+        {
+          "id": "read11-w253",
+          "word": "of",
+          "start": 332,
+          "end": 334,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read11-w254",
+          "word": "sending",
+          "start": 335,
+          "end": 342,
+          "lemma": "send",
+          "pos": "動詞",
+          "meaning": "傳送",
+          "sense": "send.動詞.02"
+        },
+        {
+          "id": "read11-w255",
+          "word": "separate",
+          "start": 343,
+          "end": 351,
+          "lemma": "separate",
+          "pos": "形容詞",
+          "meaning": "獨立的",
+          "sense": "separate.形容詞.02"
+        },
+        {
+          "id": "read11-w256",
+          "word": "messages",
+          "start": 352,
+          "end": 360,
+          "lemma": "message",
+          "pos": "名詞",
+          "meaning": "訊息",
+          "sense": "message.名詞.02"
+        },
+        {
+          "id": "read11-w257",
+          "word": "to",
+          "start": 361,
+          "end": 363,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w258",
+          "word": "each",
+          "start": 364,
+          "end": 368,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read11-w259",
+          "word": "department",
+          "start": 369,
+          "end": 379,
+          "lemma": "department",
+          "pos": "名詞",
+          "meaning": "部門",
+          "sense": "department.名詞.02"
+        },
+        {
+          "id": "read11-f260",
+          "word": "streamline communication",
+          "start": 259,
+          "end": 283,
+          "lemma": "streamline communication",
+          "pos": "片語",
+          "meaning": "簡化溝通",
+          "sense": "phrase:streamline communication"
+        },
+        {
+          "id": "read11-w261",
+          "word": "the",
+          "start": 381,
+          "end": 384,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w262",
+          "word": "chair",
+          "start": 385,
+          "end": 390,
+          "lemma": "chair",
+          "pos": "名詞",
+          "meaning": "會議主席",
+          "sense": "chair.名詞.主持人"
+        },
+        {
+          "id": "read11-w263",
+          "word": "also",
+          "start": 391,
+          "end": 395,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read11-w264",
+          "word": "names",
+          "start": 396,
+          "end": 401,
+          "lemma": "name",
+          "pos": "動詞",
+          "meaning": "指定",
+          "sense": "name.動詞.02"
+        },
+        {
+          "id": "read11-w265",
+          "word": "a",
+          "start": 402,
+          "end": 403,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read11-w266",
+          "word": "backup",
+          "start": 404,
+          "end": 410,
+          "lemma": "backup",
+          "pos": "名詞",
+          "meaning": "代理人",
+          "sense": "backup.名詞.02"
+        },
+        {
+          "id": "read11-w267",
+          "word": "in",
+          "start": 411,
+          "end": 413,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read11-w268",
+          "word": "case",
+          "start": 414,
+          "end": 418,
+          "lemma": "case",
+          "pos": "名詞",
+          "meaning": "情況",
+          "sense": "case.名詞.02"
+        },
+        {
+          "id": "read11-w269",
+          "word": "an",
+          "start": 419,
+          "end": 421,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read11-w270",
+          "word": "unforeseen",
+          "start": 422,
+          "end": 432,
+          "lemma": "unforeseen",
+          "pos": "形容詞",
+          "meaning": "意料之外的",
+          "sense": "unforeseen.形容詞.02"
+        },
+        {
+          "id": "read11-w271",
+          "word": "absence",
+          "start": 433,
+          "end": 440,
+          "lemma": "absence",
+          "pos": "名詞",
+          "meaning": "缺席",
+          "sense": "absence.名詞.02"
+        },
+        {
+          "id": "read11-w272",
+          "word": "leaves",
+          "start": 441,
+          "end": 447,
+          "lemma": "leave",
+          "pos": "動詞",
+          "meaning": "離開",
+          "sense": "leave.動詞.02"
+        },
+        {
+          "id": "read11-w273",
+          "word": "the",
+          "start": 448,
+          "end": 451,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w274",
+          "word": "buyer",
+          "start": 452,
+          "end": 457,
+          "lemma": "buyer",
+          "pos": "名詞",
+          "meaning": "採購人員",
+          "sense": "buyer.名詞.02"
+        },
+        {
+          "id": "read11-w275",
+          "word": "unable",
+          "start": 458,
+          "end": 464,
+          "lemma": "unable",
+          "pos": "形容詞",
+          "meaning": "無法的",
+          "sense": "unable.形容詞.02"
+        },
+        {
+          "id": "read11-w276",
+          "word": "to",
+          "start": 465,
+          "end": 467,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w277",
+          "word": "make",
+          "start": 468,
+          "end": 472,
+          "lemma": "make",
+          "pos": "動詞",
+          "meaning": "造成",
+          "sense": "make.動詞.02"
+        },
+        {
+          "id": "read11-w278",
+          "word": "the",
+          "start": 473,
+          "end": 476,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w279",
+          "word": "call",
+          "start": 477,
+          "end": 481,
+          "lemma": "call",
+          "pos": "名詞",
+          "meaning": "電話",
+          "sense": "call.名詞.電話"
+        },
+        {
+          "id": "read11-f280",
+          "word": "in case",
+          "start": 411,
+          "end": 418,
+          "lemma": "in case",
+          "pos": "片語",
+          "meaning": "以防",
+          "sense": "phrase:in case"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read11-s15",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 37,
+          "text": "Who will follow up with the supplier?",
+          "translation": "誰來跟供應商追蹤這件事？",
+          "occurrenceIds": [
+            "read11-w189",
+            "read11-w190",
+            "read11-w191",
+            "read11-w192",
+            "read11-w193",
+            "read11-w194",
+            "read11-w195",
+            "read11-f196"
+          ]
+        },
+        {
+          "id": "read11-s16",
+          "paragraphId": "p4",
+          "start": 38,
+          "end": 138,
+          "text": "The chair gives that responsibility to the buyer and records the call as an action item due by noon.",
+          "translation": "主席把責任交給採購人員，並將這通電話列為中午前要完成的待辦事項。",
+          "occurrenceIds": [
+            "read11-w197",
+            "read11-w198",
+            "read11-w199",
+            "read11-w200",
+            "read11-w201",
+            "read11-w202",
+            "read11-w203",
+            "read11-w204",
+            "read11-w205",
+            "read11-w206",
+            "read11-w207",
+            "read11-w208",
+            "read11-w209",
+            "read11-w210",
+            "read11-w211",
+            "read11-w212",
+            "read11-w213",
+            "read11-w214",
+            "read11-w215",
+            "read11-f216",
+            "read11-f217"
+          ]
+        },
+        {
+          "id": "read11-s17",
+          "paragraphId": "p4",
+          "start": 139,
+          "end": 197,
+          "text": "The decision is subject to change if the supplier says no.",
+          "translation": "如果供應商不同意，決議就可能要調整。",
+          "occurrenceIds": [
+            "read11-w218",
+            "read11-w219",
+            "read11-w220",
+            "read11-w221",
+            "read11-w222",
+            "read11-w223",
+            "read11-w224",
+            "read11-w225",
+            "read11-w226",
+            "read11-w227",
+            "read11-w228",
+            "read11-f229"
+          ]
+        },
+        {
+          "id": "read11-s18",
+          "paragraphId": "p4",
+          "start": 198,
+          "end": 255,
+          "text": "In that case, the test lead will move the test to Monday.",
+          "translation": "若是如此，測試負責人會把測試移到星期一。",
+          "occurrenceIds": [
+            "read11-w230",
+            "read11-w231",
+            "read11-w232",
+            "read11-w233",
+            "read11-w234",
+            "read11-w235",
+            "read11-w236",
+            "read11-w237",
+            "read11-w238",
+            "read11-w239",
+            "read11-w240",
+            "read11-w241"
+          ]
+        },
+        {
+          "id": "read11-s19",
+          "paragraphId": "p4",
+          "start": 256,
+          "end": 380,
+          "text": "To streamline communication, the buyer will update the shared notes instead of sending separate messages to each department.",
+          "translation": "為了簡化溝通，採購人員會更新共用紀錄，不再分別傳訊息給各部門。",
+          "occurrenceIds": [
+            "read11-w242",
+            "read11-w243",
+            "read11-w244",
+            "read11-w245",
+            "read11-w246",
+            "read11-w247",
+            "read11-w248",
+            "read11-w249",
+            "read11-w250",
+            "read11-w251",
+            "read11-w252",
+            "read11-w253",
+            "read11-w254",
+            "read11-w255",
+            "read11-w256",
+            "read11-w257",
+            "read11-w258",
+            "read11-w259",
+            "read11-f260"
+          ]
+        },
+        {
+          "id": "read11-s20",
+          "paragraphId": "p4",
+          "start": 381,
+          "end": 482,
+          "text": "The chair also names a backup in case an unforeseen absence leaves the buyer unable to make the call.",
+          "translation": "主席也指定了代理人，以免採購人員臨時缺席，無法打這通電話。",
+          "occurrenceIds": [
+            "read11-w261",
+            "read11-w262",
+            "read11-w263",
+            "read11-w264",
+            "read11-w265",
+            "read11-w266",
+            "read11-w267",
+            "read11-w268",
+            "read11-w269",
+            "read11-w270",
+            "read11-w271",
+            "read11-w272",
+            "read11-w273",
+            "read11-w274",
+            "read11-w275",
+            "read11-w276",
+            "read11-w277",
+            "read11-w278",
+            "read11-w279",
+            "read11-f280"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "The meeting ends ten minutes early. At noon, one line in the meeting notes tells everyone which plan to follow.",
+      "occurrences": [
+        {
+          "id": "read11-w281",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w282",
+          "word": "meeting",
+          "start": 4,
+          "end": 11,
+          "lemma": "meeting",
+          "pos": "名詞",
+          "meaning": "會議",
+          "sense": "meeting.名詞.02"
+        },
+        {
+          "id": "read11-w283",
+          "word": "ends",
+          "start": 12,
+          "end": 16,
+          "lemma": "end",
+          "pos": "動詞",
+          "meaning": "結束",
+          "sense": "end.動詞.02"
+        },
+        {
+          "id": "read11-w284",
+          "word": "ten",
+          "start": 17,
+          "end": 20,
+          "lemma": "ten",
+          "pos": "數詞",
+          "meaning": "十",
+          "sense": "ten.數詞.02"
+        },
+        {
+          "id": "read11-w285",
+          "word": "minutes",
+          "start": 21,
+          "end": 28,
+          "lemma": "minute",
+          "pos": "名詞",
+          "meaning": "分鐘",
+          "sense": "minute.名詞.02"
+        },
+        {
+          "id": "read11-w286",
+          "word": "early",
+          "start": 29,
+          "end": 34,
+          "lemma": "early",
+          "pos": "副詞",
+          "meaning": "提早",
+          "sense": "early.副詞.02"
+        },
+        {
+          "id": "read11-w287",
+          "word": "at",
+          "start": 36,
+          "end": 38,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read11-w288",
+          "word": "noon",
+          "start": 39,
+          "end": 43,
+          "lemma": "noon",
+          "pos": "名詞",
+          "meaning": "中午",
+          "sense": "noon.名詞.02"
+        },
+        {
+          "id": "read11-w289",
+          "word": "one",
+          "start": 45,
+          "end": 48,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read11-w290",
+          "word": "line",
+          "start": 49,
+          "end": 53,
+          "lemma": "line",
+          "pos": "名詞",
+          "meaning": "線",
+          "sense": "line.名詞.02"
+        },
+        {
+          "id": "read11-w291",
+          "word": "in",
+          "start": 54,
+          "end": 56,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read11-w292",
+          "word": "the",
+          "start": 57,
+          "end": 60,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read11-w293",
+          "word": "meeting",
+          "start": 61,
+          "end": 68,
+          "lemma": "meeting",
+          "pos": "名詞",
+          "meaning": "會議",
+          "sense": "meeting.名詞.02"
+        },
+        {
+          "id": "read11-w294",
+          "word": "notes",
+          "start": 69,
+          "end": 74,
+          "lemma": "note",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "note.名詞.紀錄"
+        },
+        {
+          "id": "read11-w295",
+          "word": "tells",
+          "start": 75,
+          "end": 80,
+          "lemma": "tell",
+          "pos": "動詞",
+          "meaning": "告訴",
+          "sense": "tell.動詞.02"
+        },
+        {
+          "id": "read11-w296",
+          "word": "everyone",
+          "start": 81,
+          "end": 89,
+          "lemma": "everyone",
+          "pos": "代名詞",
+          "meaning": "每個人",
+          "sense": "everyone.代名詞.02"
+        },
+        {
+          "id": "read11-w297",
+          "word": "which",
+          "start": 90,
+          "end": 95,
+          "lemma": "which",
+          "pos": "代名詞",
+          "meaning": "哪一個；引導關係子句時指前述事物",
+          "sense": "which.代名詞.02"
+        },
+        {
+          "id": "read11-w298",
+          "word": "plan",
+          "start": 96,
+          "end": 100,
+          "lemma": "plan",
+          "pos": "名詞",
+          "meaning": "方案",
+          "sense": "plan.名詞.02"
+        },
+        {
+          "id": "read11-w299",
+          "word": "to",
+          "start": 101,
+          "end": 103,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read11-w300",
+          "word": "follow",
+          "start": 104,
+          "end": 110,
+          "lemma": "follow",
+          "pos": "動詞",
+          "meaning": "跟隨",
+          "sense": "follow.動詞.02"
+        },
+        {
+          "id": "read11-f301",
+          "word": "at noon",
+          "start": 36,
+          "end": 43,
+          "lemma": "at noon",
+          "pos": "片語",
+          "meaning": "中午",
+          "sense": "phrase:at noon"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read11-s21",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 35,
+          "text": "The meeting ends ten minutes early.",
+          "translation": "會議提早十分鐘結束。",
+          "occurrenceIds": [
+            "read11-w281",
+            "read11-w282",
+            "read11-w283",
+            "read11-w284",
+            "read11-w285",
+            "read11-w286"
+          ]
+        },
+        {
+          "id": "read11-s22",
+          "paragraphId": "p5",
+          "start": 36,
+          "end": 111,
+          "text": "At noon, one line in the meeting notes tells everyone which plan to follow.",
+          "translation": "到了中午，會議紀錄裡的一行字就能讓大家知道該執行哪個方案。",
+          "occurrenceIds": [
+            "read11-w287",
+            "read11-w288",
+            "read11-w289",
+            "read11-w290",
+            "read11-w291",
+            "read11-w292",
+            "read11-w293",
+            "read11-w294",
+            "read11-w295",
+            "read11-w296",
+            "read11-w297",
+            "read11-w298",
+            "read11-w299",
+            "read11-w300",
+            "read11-f301"
+          ]
+        }
+      ]
+    }
+  ]
+}

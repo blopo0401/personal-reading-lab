@@ -1,0 +1,2778 @@
+{
+  "schemaVersion": 2,
+  "id": "read03",
+  "revision": 1,
+  "title": "Why Stores Run Out of Stock",
+  "titleZh": "為什麼倉庫有貨，門市卻缺貨？",
+  "category": "職場",
+  "collection": "工作專業英文",
+  "level": "A2",
+  "wordCount": 218,
+  "estimatedMinutes": 3,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "Functional Design",
+      "url": "https://docs.oracle.com/cd/E76467_01/alloc/pdf/141/html/operations_guide/alloc-og_func-design.htm"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "A cold drink sells out at a station shop before lunch. Across town, the warehouse has a full supply. The next truck leaves at four. Even a very fast driver cannot bring back the lunch crowd.",
+      "occurrences": [
+        {
+          "id": "read03-w1",
+          "word": "a",
+          "start": 0,
+          "end": 1,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read03-w2",
+          "word": "cold",
+          "start": 2,
+          "end": 6,
+          "lemma": "cold",
+          "pos": "形容詞",
+          "meaning": "冰涼的",
+          "sense": "cold.形容詞.02"
+        },
+        {
+          "id": "read03-w3",
+          "word": "drink",
+          "start": 7,
+          "end": 12,
+          "lemma": "drink",
+          "pos": "名詞",
+          "meaning": "飲料",
+          "sense": "drink.名詞.02"
+        },
+        {
+          "id": "read03-w4",
+          "word": "sells",
+          "start": 13,
+          "end": 18,
+          "lemma": "sell",
+          "pos": "動詞",
+          "meaning": "銷售",
+          "sense": "sell.動詞.02"
+        },
+        {
+          "id": "read03-w5",
+          "word": "out",
+          "start": 19,
+          "end": 22,
+          "lemma": "out",
+          "pos": "副詞",
+          "meaning": "向外",
+          "sense": "out.副詞.02"
+        },
+        {
+          "id": "read03-w6",
+          "word": "at",
+          "start": 23,
+          "end": 25,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read03-w7",
+          "word": "a",
+          "start": 26,
+          "end": 27,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read03-w8",
+          "word": "station",
+          "start": 28,
+          "end": 35,
+          "lemma": "station",
+          "pos": "名詞",
+          "meaning": "車站",
+          "sense": "station.名詞.02"
+        },
+        {
+          "id": "read03-w9",
+          "word": "shop",
+          "start": 36,
+          "end": 40,
+          "lemma": "shop",
+          "pos": "名詞",
+          "meaning": "商店",
+          "sense": "shop.名詞.02"
+        },
+        {
+          "id": "read03-w10",
+          "word": "before",
+          "start": 41,
+          "end": 47,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read03-w11",
+          "word": "lunch",
+          "start": 48,
+          "end": 53,
+          "lemma": "lunch",
+          "pos": "名詞",
+          "meaning": "午餐時段",
+          "sense": "lunch.名詞.午餐時段"
+        },
+        {
+          "id": "read03-f12",
+          "word": "sells out",
+          "start": 13,
+          "end": 22,
+          "lemma": "sell out",
+          "pos": "片語",
+          "meaning": "售罄",
+          "sense": "phrase:sell out"
+        },
+        {
+          "id": "read03-w13",
+          "word": "across",
+          "start": 55,
+          "end": 61,
+          "lemma": "across",
+          "pos": "介系詞",
+          "meaning": "跨越",
+          "sense": "across.介系詞.02"
+        },
+        {
+          "id": "read03-w14",
+          "word": "town",
+          "start": 62,
+          "end": 66,
+          "lemma": "town",
+          "pos": "名詞",
+          "meaning": "城鎮",
+          "sense": "town.名詞.02"
+        },
+        {
+          "id": "read03-w15",
+          "word": "the",
+          "start": 68,
+          "end": 71,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w16",
+          "word": "warehouse",
+          "start": 72,
+          "end": 81,
+          "lemma": "warehouse",
+          "pos": "名詞",
+          "meaning": "倉庫",
+          "sense": "warehouse.名詞.02"
+        },
+        {
+          "id": "read03-w17",
+          "word": "has",
+          "start": 82,
+          "end": 85,
+          "lemma": "have",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "have.動詞.02"
+        },
+        {
+          "id": "read03-w18",
+          "word": "a",
+          "start": 86,
+          "end": 87,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read03-w19",
+          "word": "full",
+          "start": 88,
+          "end": 92,
+          "lemma": "full",
+          "pos": "形容詞",
+          "meaning": "全部的",
+          "sense": "full.形容詞.02"
+        },
+        {
+          "id": "read03-w20",
+          "word": "supply",
+          "start": 93,
+          "end": 99,
+          "lemma": "supply",
+          "pos": "名詞",
+          "meaning": "物資",
+          "sense": "supply.名詞.02"
+        },
+        {
+          "id": "read03-w21",
+          "word": "the",
+          "start": 101,
+          "end": 104,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w22",
+          "word": "next",
+          "start": 105,
+          "end": 109,
+          "lemma": "next",
+          "pos": "形容詞",
+          "meaning": "下一個的",
+          "sense": "next.形容詞.02"
+        },
+        {
+          "id": "read03-w23",
+          "word": "truck",
+          "start": 110,
+          "end": 115,
+          "lemma": "truck",
+          "pos": "名詞",
+          "meaning": "貨車",
+          "sense": "truck.名詞.02"
+        },
+        {
+          "id": "read03-w24",
+          "word": "leaves",
+          "start": 116,
+          "end": 122,
+          "lemma": "leave",
+          "pos": "動詞",
+          "meaning": "離開",
+          "sense": "leave.動詞.02"
+        },
+        {
+          "id": "read03-w25",
+          "word": "at",
+          "start": 123,
+          "end": 125,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read03-w26",
+          "word": "four",
+          "start": 126,
+          "end": 130,
+          "lemma": "four",
+          "pos": "數詞",
+          "meaning": "四",
+          "sense": "four.數詞.02"
+        },
+        {
+          "id": "read03-w27",
+          "word": "even",
+          "start": 132,
+          "end": 136,
+          "lemma": "even",
+          "pos": "副詞",
+          "meaning": "甚至",
+          "sense": "even.副詞.02"
+        },
+        {
+          "id": "read03-w28",
+          "word": "a",
+          "start": 137,
+          "end": 138,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read03-w29",
+          "word": "very",
+          "start": 139,
+          "end": 143,
+          "lemma": "very",
+          "pos": "副詞",
+          "meaning": "很",
+          "sense": "very.副詞.02"
+        },
+        {
+          "id": "read03-w30",
+          "word": "fast",
+          "start": 144,
+          "end": 148,
+          "lemma": "fast",
+          "pos": "形容詞",
+          "meaning": "快的",
+          "sense": "fast.形容詞.02"
+        },
+        {
+          "id": "read03-w31",
+          "word": "driver",
+          "start": 149,
+          "end": 155,
+          "lemma": "driver",
+          "pos": "名詞",
+          "meaning": "司機",
+          "sense": "driver.名詞.02"
+        },
+        {
+          "id": "read03-w32",
+          "word": "cannot",
+          "start": 156,
+          "end": 162,
+          "lemma": "cannot",
+          "pos": "助動詞",
+          "meaning": "無法",
+          "sense": "cannot.助動詞.02"
+        },
+        {
+          "id": "read03-w33",
+          "word": "bring",
+          "start": 163,
+          "end": 168,
+          "lemma": "bring",
+          "pos": "動詞",
+          "meaning": "帶來",
+          "sense": "bring.動詞.02"
+        },
+        {
+          "id": "read03-w34",
+          "word": "back",
+          "start": 169,
+          "end": 173,
+          "lemma": "back",
+          "pos": "副詞",
+          "meaning": "回去",
+          "sense": "back.副詞.02"
+        },
+        {
+          "id": "read03-w35",
+          "word": "the",
+          "start": 174,
+          "end": 177,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w36",
+          "word": "lunch",
+          "start": 178,
+          "end": 183,
+          "lemma": "lunch",
+          "pos": "名詞",
+          "meaning": "午餐時段",
+          "sense": "lunch.名詞.午餐時段"
+        },
+        {
+          "id": "read03-w37",
+          "word": "crowd",
+          "start": 184,
+          "end": 189,
+          "lemma": "crowd",
+          "pos": "名詞",
+          "meaning": "人群",
+          "sense": "crowd.名詞.02"
+        },
+        {
+          "id": "read03-f38",
+          "word": "bring back",
+          "start": 163,
+          "end": 173,
+          "lemma": "bring back",
+          "pos": "片語",
+          "meaning": "帶回",
+          "sense": "phrase:bring back"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read03-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 54,
+          "text": "A cold drink sells out at a station shop before lunch.",
+          "translation": "車站裡的一家商店還沒到中午就賣光了某款冷飲。",
+          "occurrenceIds": [
+            "read03-w1",
+            "read03-w2",
+            "read03-w3",
+            "read03-w4",
+            "read03-w5",
+            "read03-w6",
+            "read03-w7",
+            "read03-w8",
+            "read03-w9",
+            "read03-w10",
+            "read03-w11",
+            "read03-f12"
+          ]
+        },
+        {
+          "id": "read03-s2",
+          "paragraphId": "p1",
+          "start": 55,
+          "end": 100,
+          "text": "Across town, the warehouse has a full supply.",
+          "translation": "城另一頭的倉庫卻有充足的存貨。",
+          "occurrenceIds": [
+            "read03-w13",
+            "read03-w14",
+            "read03-w15",
+            "read03-w16",
+            "read03-w17",
+            "read03-w18",
+            "read03-w19",
+            "read03-w20"
+          ]
+        },
+        {
+          "id": "read03-s3",
+          "paragraphId": "p1",
+          "start": 101,
+          "end": 131,
+          "text": "The next truck leaves at four.",
+          "translation": "下一班貨車四點才出發。",
+          "occurrenceIds": [
+            "read03-w21",
+            "read03-w22",
+            "read03-w23",
+            "read03-w24",
+            "read03-w25",
+            "read03-w26"
+          ]
+        },
+        {
+          "id": "read03-s4",
+          "paragraphId": "p1",
+          "start": 132,
+          "end": 190,
+          "text": "Even a very fast driver cannot bring back the lunch crowd.",
+          "translation": "司機就算開得再快，也留不住午餐時段的客人。",
+          "occurrenceIds": [
+            "read03-w27",
+            "read03-w28",
+            "read03-w29",
+            "read03-w30",
+            "read03-w31",
+            "read03-w32",
+            "read03-w33",
+            "read03-w34",
+            "read03-w35",
+            "read03-w36",
+            "read03-w37",
+            "read03-f38"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "The shop usually sells ten bottles a day. Its sales forecast for Friday was ten. But a big trade show opened near the station that morning. The shop had only ten bottles to sell. What will the sales report show? Ten again.",
+      "occurrences": [
+        {
+          "id": "read03-w39",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w40",
+          "word": "shop",
+          "start": 4,
+          "end": 8,
+          "lemma": "shop",
+          "pos": "名詞",
+          "meaning": "商店",
+          "sense": "shop.名詞.02"
+        },
+        {
+          "id": "read03-w41",
+          "word": "usually",
+          "start": 9,
+          "end": 16,
+          "lemma": "usually",
+          "pos": "副詞",
+          "meaning": "通常",
+          "sense": "usually.副詞.02"
+        },
+        {
+          "id": "read03-w42",
+          "word": "sells",
+          "start": 17,
+          "end": 22,
+          "lemma": "sell",
+          "pos": "動詞",
+          "meaning": "銷售",
+          "sense": "sell.動詞.02"
+        },
+        {
+          "id": "read03-w43",
+          "word": "ten",
+          "start": 23,
+          "end": 26,
+          "lemma": "ten",
+          "pos": "數詞",
+          "meaning": "十",
+          "sense": "ten.數詞.02"
+        },
+        {
+          "id": "read03-w44",
+          "word": "bottles",
+          "start": 27,
+          "end": 34,
+          "lemma": "bottle",
+          "pos": "名詞",
+          "meaning": "瓶",
+          "sense": "bottle.名詞.02"
+        },
+        {
+          "id": "read03-w45",
+          "word": "a",
+          "start": 35,
+          "end": 36,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read03-w46",
+          "word": "day",
+          "start": 37,
+          "end": 40,
+          "lemma": "day",
+          "pos": "名詞",
+          "meaning": "天",
+          "sense": "day.名詞.02"
+        },
+        {
+          "id": "read03-w47",
+          "word": "its",
+          "start": 42,
+          "end": 45,
+          "lemma": "its",
+          "pos": "限定詞",
+          "meaning": "它的",
+          "sense": "its.限定詞.02"
+        },
+        {
+          "id": "read03-w48",
+          "word": "sales",
+          "start": 46,
+          "end": 51,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read03-w49",
+          "word": "forecast",
+          "start": 52,
+          "end": 60,
+          "lemma": "forecast",
+          "pos": "名詞",
+          "meaning": "預測",
+          "sense": "forecast.名詞.02"
+        },
+        {
+          "id": "read03-w50",
+          "word": "for",
+          "start": 61,
+          "end": 64,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read03-w51",
+          "word": "friday",
+          "start": 65,
+          "end": 71,
+          "lemma": "friday",
+          "pos": "名詞",
+          "meaning": "星期五",
+          "sense": "friday.名詞.02"
+        },
+        {
+          "id": "read03-w52",
+          "word": "was",
+          "start": 72,
+          "end": 75,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read03-w53",
+          "word": "ten",
+          "start": 76,
+          "end": 79,
+          "lemma": "ten",
+          "pos": "數詞",
+          "meaning": "十",
+          "sense": "ten.數詞.02"
+        },
+        {
+          "id": "read03-f54",
+          "word": "sales forecast",
+          "start": 46,
+          "end": 60,
+          "lemma": "sales forecast",
+          "pos": "片語",
+          "meaning": "銷售預測",
+          "sense": "phrase:sales forecast"
+        },
+        {
+          "id": "read03-w55",
+          "word": "but",
+          "start": 81,
+          "end": 84,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read03-w56",
+          "word": "a",
+          "start": 85,
+          "end": 86,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read03-w57",
+          "word": "big",
+          "start": 87,
+          "end": 90,
+          "lemma": "big",
+          "pos": "形容詞",
+          "meaning": "大的",
+          "sense": "big.形容詞.02"
+        },
+        {
+          "id": "read03-w58",
+          "word": "trade",
+          "start": 91,
+          "end": 96,
+          "lemma": "trade",
+          "pos": "名詞",
+          "meaning": "貿易",
+          "sense": "trade.名詞.01"
+        },
+        {
+          "id": "read03-w59",
+          "word": "show",
+          "start": 97,
+          "end": 101,
+          "lemma": "show",
+          "pos": "名詞",
+          "meaning": "展覽",
+          "sense": "show.名詞.展覽"
+        },
+        {
+          "id": "read03-w60",
+          "word": "opened",
+          "start": 102,
+          "end": 108,
+          "lemma": "open",
+          "pos": "動詞",
+          "meaning": "開幕",
+          "sense": "open.動詞.開幕"
+        },
+        {
+          "id": "read03-w61",
+          "word": "near",
+          "start": 109,
+          "end": 113,
+          "lemma": "near",
+          "pos": "介系詞",
+          "meaning": "靠近",
+          "sense": "near.介系詞.02"
+        },
+        {
+          "id": "read03-w62",
+          "word": "the",
+          "start": 114,
+          "end": 117,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w63",
+          "word": "station",
+          "start": 118,
+          "end": 125,
+          "lemma": "station",
+          "pos": "名詞",
+          "meaning": "車站",
+          "sense": "station.名詞.02"
+        },
+        {
+          "id": "read03-w64",
+          "word": "that",
+          "start": 126,
+          "end": 130,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read03-w65",
+          "word": "morning",
+          "start": 131,
+          "end": 138,
+          "lemma": "morning",
+          "pos": "名詞",
+          "meaning": "早上",
+          "sense": "morning.名詞.02"
+        },
+        {
+          "id": "read03-f66",
+          "word": "trade show",
+          "start": 91,
+          "end": 101,
+          "lemma": "trade show",
+          "pos": "片語",
+          "meaning": "商展",
+          "sense": "phrase:trade show"
+        },
+        {
+          "id": "read03-w67",
+          "word": "the",
+          "start": 140,
+          "end": 143,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w68",
+          "word": "shop",
+          "start": 144,
+          "end": 148,
+          "lemma": "shop",
+          "pos": "名詞",
+          "meaning": "商店",
+          "sense": "shop.名詞.02"
+        },
+        {
+          "id": "read03-w69",
+          "word": "had",
+          "start": 149,
+          "end": 152,
+          "lemma": "have",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "have.動詞.02"
+        },
+        {
+          "id": "read03-w70",
+          "word": "only",
+          "start": 153,
+          "end": 157,
+          "lemma": "only",
+          "pos": "副詞",
+          "meaning": "只有",
+          "sense": "only.副詞.02"
+        },
+        {
+          "id": "read03-w71",
+          "word": "ten",
+          "start": 158,
+          "end": 161,
+          "lemma": "ten",
+          "pos": "數詞",
+          "meaning": "十",
+          "sense": "ten.數詞.02"
+        },
+        {
+          "id": "read03-w72",
+          "word": "bottles",
+          "start": 162,
+          "end": 169,
+          "lemma": "bottle",
+          "pos": "名詞",
+          "meaning": "瓶",
+          "sense": "bottle.名詞.02"
+        },
+        {
+          "id": "read03-w73",
+          "word": "to",
+          "start": 170,
+          "end": 172,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read03-w74",
+          "word": "sell",
+          "start": 173,
+          "end": 177,
+          "lemma": "sell",
+          "pos": "動詞",
+          "meaning": "銷售",
+          "sense": "sell.動詞.02"
+        },
+        {
+          "id": "read03-w75",
+          "word": "what",
+          "start": 179,
+          "end": 183,
+          "lemma": "what",
+          "pos": "代名詞",
+          "meaning": "什麼",
+          "sense": "what.代名詞.02"
+        },
+        {
+          "id": "read03-w76",
+          "word": "will",
+          "start": 184,
+          "end": 188,
+          "lemma": "will",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "will.助動詞.02"
+        },
+        {
+          "id": "read03-w77",
+          "word": "the",
+          "start": 189,
+          "end": 192,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w78",
+          "word": "sales",
+          "start": 193,
+          "end": 198,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read03-w79",
+          "word": "report",
+          "start": 199,
+          "end": 205,
+          "lemma": "report",
+          "pos": "名詞",
+          "meaning": "報表",
+          "sense": "report.名詞.02"
+        },
+        {
+          "id": "read03-w80",
+          "word": "show",
+          "start": 206,
+          "end": 210,
+          "lemma": "show",
+          "pos": "動詞",
+          "meaning": "顯示",
+          "sense": "show.動詞.顯示"
+        },
+        {
+          "id": "read03-w81",
+          "word": "ten",
+          "start": 212,
+          "end": 215,
+          "lemma": "ten",
+          "pos": "數詞",
+          "meaning": "十",
+          "sense": "ten.數詞.02"
+        },
+        {
+          "id": "read03-w82",
+          "word": "again",
+          "start": 216,
+          "end": 221,
+          "lemma": "again",
+          "pos": "副詞",
+          "meaning": "再一次",
+          "sense": "again.副詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read03-s5",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 41,
+          "text": "The shop usually sells ten bottles a day.",
+          "translation": "這家店平常一天賣十瓶。",
+          "occurrenceIds": [
+            "read03-w39",
+            "read03-w40",
+            "read03-w41",
+            "read03-w42",
+            "read03-w43",
+            "read03-w44",
+            "read03-w45",
+            "read03-w46"
+          ]
+        },
+        {
+          "id": "read03-s6",
+          "paragraphId": "p2",
+          "start": 42,
+          "end": 80,
+          "text": "Its sales forecast for Friday was ten.",
+          "translation": "星期五的銷售預測也是十瓶。",
+          "occurrenceIds": [
+            "read03-w47",
+            "read03-w48",
+            "read03-w49",
+            "read03-w50",
+            "read03-w51",
+            "read03-w52",
+            "read03-w53",
+            "read03-f54"
+          ]
+        },
+        {
+          "id": "read03-s7",
+          "paragraphId": "p2",
+          "start": 81,
+          "end": 139,
+          "text": "But a big trade show opened near the station that morning.",
+          "translation": "可是，當天早上車站附近有一場大型商展開幕。",
+          "occurrenceIds": [
+            "read03-w55",
+            "read03-w56",
+            "read03-w57",
+            "read03-w58",
+            "read03-w59",
+            "read03-w60",
+            "read03-w61",
+            "read03-w62",
+            "read03-w63",
+            "read03-w64",
+            "read03-w65",
+            "read03-f66"
+          ]
+        },
+        {
+          "id": "read03-s8",
+          "paragraphId": "p2",
+          "start": 140,
+          "end": 178,
+          "text": "The shop had only ten bottles to sell.",
+          "translation": "店裡只有十瓶可賣。",
+          "occurrenceIds": [
+            "read03-w67",
+            "read03-w68",
+            "read03-w69",
+            "read03-w70",
+            "read03-w71",
+            "read03-w72",
+            "read03-w73",
+            "read03-w74"
+          ]
+        },
+        {
+          "id": "read03-s9",
+          "paragraphId": "p2",
+          "start": 179,
+          "end": 211,
+          "text": "What will the sales report show?",
+          "translation": "銷售報表會怎麼寫？",
+          "occurrenceIds": [
+            "read03-w75",
+            "read03-w76",
+            "read03-w77",
+            "read03-w78",
+            "read03-w79",
+            "read03-w80"
+          ]
+        },
+        {
+          "id": "read03-s10",
+          "paragraphId": "p2",
+          "start": 212,
+          "end": 222,
+          "text": "Ten again.",
+          "translation": "又是十瓶。",
+          "occurrenceIds": [
+            "read03-w81",
+            "read03-w82"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Here is the problem with that number. It tells us about sales, but it cannot tell us the full demand. How many people saw the empty shelf and left? To adjust the forecast, the planner needs to know when the shelf was empty.",
+      "occurrences": [
+        {
+          "id": "read03-w83",
+          "word": "here",
+          "start": 0,
+          "end": 4,
+          "lemma": "here",
+          "pos": "副詞",
+          "meaning": "這裡",
+          "sense": "here.副詞.02"
+        },
+        {
+          "id": "read03-w84",
+          "word": "is",
+          "start": 5,
+          "end": 7,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read03-w85",
+          "word": "the",
+          "start": 8,
+          "end": 11,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w86",
+          "word": "problem",
+          "start": 12,
+          "end": 19,
+          "lemma": "problem",
+          "pos": "名詞",
+          "meaning": "問題",
+          "sense": "problem.名詞.02"
+        },
+        {
+          "id": "read03-w87",
+          "word": "with",
+          "start": 20,
+          "end": 24,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read03-w88",
+          "word": "that",
+          "start": 25,
+          "end": 29,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read03-w89",
+          "word": "number",
+          "start": 30,
+          "end": 36,
+          "lemma": "number",
+          "pos": "名詞",
+          "meaning": "數字",
+          "sense": "number.名詞.02"
+        },
+        {
+          "id": "read03-w90",
+          "word": "it",
+          "start": 38,
+          "end": 40,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read03-w91",
+          "word": "tells",
+          "start": 41,
+          "end": 46,
+          "lemma": "tell",
+          "pos": "動詞",
+          "meaning": "告訴",
+          "sense": "tell.動詞.02"
+        },
+        {
+          "id": "read03-w92",
+          "word": "us",
+          "start": 47,
+          "end": 49,
+          "lemma": "us",
+          "pos": "代名詞",
+          "meaning": "我們",
+          "sense": "us.代名詞.02"
+        },
+        {
+          "id": "read03-w93",
+          "word": "about",
+          "start": 50,
+          "end": 55,
+          "lemma": "about",
+          "pos": "介系詞",
+          "meaning": "關於",
+          "sense": "about.介系詞.02"
+        },
+        {
+          "id": "read03-w94",
+          "word": "sales",
+          "start": 56,
+          "end": 61,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read03-w95",
+          "word": "but",
+          "start": 63,
+          "end": 66,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read03-w96",
+          "word": "it",
+          "start": 67,
+          "end": 69,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read03-w97",
+          "word": "cannot",
+          "start": 70,
+          "end": 76,
+          "lemma": "cannot",
+          "pos": "助動詞",
+          "meaning": "無法",
+          "sense": "cannot.助動詞.02"
+        },
+        {
+          "id": "read03-w98",
+          "word": "tell",
+          "start": 77,
+          "end": 81,
+          "lemma": "tell",
+          "pos": "動詞",
+          "meaning": "告訴",
+          "sense": "tell.動詞.02"
+        },
+        {
+          "id": "read03-w99",
+          "word": "us",
+          "start": 82,
+          "end": 84,
+          "lemma": "us",
+          "pos": "代名詞",
+          "meaning": "我們",
+          "sense": "us.代名詞.02"
+        },
+        {
+          "id": "read03-w100",
+          "word": "the",
+          "start": 85,
+          "end": 88,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w101",
+          "word": "full",
+          "start": 89,
+          "end": 93,
+          "lemma": "full",
+          "pos": "形容詞",
+          "meaning": "全部的",
+          "sense": "full.形容詞.02"
+        },
+        {
+          "id": "read03-w102",
+          "word": "demand",
+          "start": 94,
+          "end": 100,
+          "lemma": "demand",
+          "pos": "名詞",
+          "meaning": "需求量",
+          "sense": "demand.名詞.02"
+        },
+        {
+          "id": "read03-w103",
+          "word": "how",
+          "start": 102,
+          "end": 105,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read03-w104",
+          "word": "many",
+          "start": 106,
+          "end": 110,
+          "lemma": "many",
+          "pos": "限定詞",
+          "meaning": "許多",
+          "sense": "many.限定詞.02"
+        },
+        {
+          "id": "read03-w105",
+          "word": "people",
+          "start": 111,
+          "end": 117,
+          "lemma": "people",
+          "pos": "名詞",
+          "meaning": "人員",
+          "sense": "people.名詞.02"
+        },
+        {
+          "id": "read03-w106",
+          "word": "saw",
+          "start": 118,
+          "end": 121,
+          "lemma": "see",
+          "pos": "動詞",
+          "meaning": "看見",
+          "sense": "see.動詞.02"
+        },
+        {
+          "id": "read03-w107",
+          "word": "the",
+          "start": 122,
+          "end": 125,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w108",
+          "word": "empty",
+          "start": 126,
+          "end": 131,
+          "lemma": "empty",
+          "pos": "形容詞",
+          "meaning": "空的",
+          "sense": "empty.形容詞.02"
+        },
+        {
+          "id": "read03-w109",
+          "word": "shelf",
+          "start": 132,
+          "end": 137,
+          "lemma": "shelf",
+          "pos": "名詞",
+          "meaning": "貨架",
+          "sense": "shelf.名詞.02"
+        },
+        {
+          "id": "read03-w110",
+          "word": "and",
+          "start": 138,
+          "end": 141,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read03-w111",
+          "word": "left",
+          "start": 142,
+          "end": 146,
+          "lemma": "leave",
+          "pos": "動詞",
+          "meaning": "離開",
+          "sense": "leave.動詞.02"
+        },
+        {
+          "id": "read03-w112",
+          "word": "to",
+          "start": 148,
+          "end": 150,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read03-w113",
+          "word": "adjust",
+          "start": 151,
+          "end": 157,
+          "lemma": "adjust",
+          "pos": "動詞",
+          "meaning": "調整",
+          "sense": "adjust.動詞.02"
+        },
+        {
+          "id": "read03-w114",
+          "word": "the",
+          "start": 158,
+          "end": 161,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w115",
+          "word": "forecast",
+          "start": 162,
+          "end": 170,
+          "lemma": "forecast",
+          "pos": "名詞",
+          "meaning": "預測",
+          "sense": "forecast.名詞.02"
+        },
+        {
+          "id": "read03-w116",
+          "word": "the",
+          "start": 172,
+          "end": 175,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w117",
+          "word": "planner",
+          "start": 176,
+          "end": 183,
+          "lemma": "planner",
+          "pos": "名詞",
+          "meaning": "規劃人員",
+          "sense": "planner.名詞.02"
+        },
+        {
+          "id": "read03-w118",
+          "word": "needs",
+          "start": 184,
+          "end": 189,
+          "lemma": "need",
+          "pos": "動詞",
+          "meaning": "需要",
+          "sense": "need.動詞.02"
+        },
+        {
+          "id": "read03-w119",
+          "word": "to",
+          "start": 190,
+          "end": 192,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read03-w120",
+          "word": "know",
+          "start": 193,
+          "end": 197,
+          "lemma": "know",
+          "pos": "動詞",
+          "meaning": "知道",
+          "sense": "know.動詞.02"
+        },
+        {
+          "id": "read03-w121",
+          "word": "when",
+          "start": 198,
+          "end": 202,
+          "lemma": "when",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "when.連接詞.02"
+        },
+        {
+          "id": "read03-w122",
+          "word": "the",
+          "start": 203,
+          "end": 206,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w123",
+          "word": "shelf",
+          "start": 207,
+          "end": 212,
+          "lemma": "shelf",
+          "pos": "名詞",
+          "meaning": "貨架",
+          "sense": "shelf.名詞.02"
+        },
+        {
+          "id": "read03-w124",
+          "word": "was",
+          "start": 213,
+          "end": 216,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read03-w125",
+          "word": "empty",
+          "start": 217,
+          "end": 222,
+          "lemma": "empty",
+          "pos": "形容詞",
+          "meaning": "空的",
+          "sense": "empty.形容詞.02"
+        },
+        {
+          "id": "read03-f126",
+          "word": "adjust the forecast",
+          "start": 151,
+          "end": 170,
+          "lemma": "adjust the forecast",
+          "pos": "片語",
+          "meaning": "調整預測",
+          "sense": "phrase:adjust the forecast"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read03-s11",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 37,
+          "text": "Here is the problem with that number.",
+          "translation": "這個數字的問題就在這裡。",
+          "occurrenceIds": [
+            "read03-w83",
+            "read03-w84",
+            "read03-w85",
+            "read03-w86",
+            "read03-w87",
+            "read03-w88",
+            "read03-w89"
+          ]
+        },
+        {
+          "id": "read03-s12",
+          "paragraphId": "p3",
+          "start": 38,
+          "end": 101,
+          "text": "It tells us about sales, but it cannot tell us the full demand.",
+          "translation": "它能告訴我們賣了多少，卻無法呈現全部需求。",
+          "occurrenceIds": [
+            "read03-w90",
+            "read03-w91",
+            "read03-w92",
+            "read03-w93",
+            "read03-w94",
+            "read03-w95",
+            "read03-w96",
+            "read03-w97",
+            "read03-w98",
+            "read03-w99",
+            "read03-w100",
+            "read03-w101",
+            "read03-w102"
+          ]
+        },
+        {
+          "id": "read03-s13",
+          "paragraphId": "p3",
+          "start": 102,
+          "end": 147,
+          "text": "How many people saw the empty shelf and left?",
+          "translation": "有多少人看到空貨架就走了？",
+          "occurrenceIds": [
+            "read03-w103",
+            "read03-w104",
+            "read03-w105",
+            "read03-w106",
+            "read03-w107",
+            "read03-w108",
+            "read03-w109",
+            "read03-w110",
+            "read03-w111"
+          ]
+        },
+        {
+          "id": "read03-s14",
+          "paragraphId": "p3",
+          "start": 148,
+          "end": 223,
+          "text": "To adjust the forecast, the planner needs to know when the shelf was empty.",
+          "translation": "要調整預測，規劃人員得知道貨架是什麼時候空的。",
+          "occurrenceIds": [
+            "read03-w112",
+            "read03-w113",
+            "read03-w114",
+            "read03-w115",
+            "read03-w116",
+            "read03-w117",
+            "read03-w118",
+            "read03-w119",
+            "read03-w120",
+            "read03-w121",
+            "read03-w122",
+            "read03-w123",
+            "read03-w124",
+            "read03-w125",
+            "read03-f126"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "The team must decide how to allocate the available stock for Saturday. Another shop still has enough for two days. The planner gives the station shop more bottles on the first truck. This small change can prevent a shortage downstream at the shop. The driver also needs a little extra time for unforeseen delays on the road.",
+      "occurrences": [
+        {
+          "id": "read03-w127",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w128",
+          "word": "team",
+          "start": 4,
+          "end": 8,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read03-w129",
+          "word": "must",
+          "start": 9,
+          "end": 13,
+          "lemma": "must",
+          "pos": "助動詞",
+          "meaning": "必須",
+          "sense": "must.助動詞.02"
+        },
+        {
+          "id": "read03-w130",
+          "word": "decide",
+          "start": 14,
+          "end": 20,
+          "lemma": "decide",
+          "pos": "動詞",
+          "meaning": "決定",
+          "sense": "decide.動詞.02"
+        },
+        {
+          "id": "read03-w131",
+          "word": "how",
+          "start": 21,
+          "end": 24,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read03-w132",
+          "word": "to",
+          "start": 25,
+          "end": 27,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read03-w133",
+          "word": "allocate",
+          "start": 28,
+          "end": 36,
+          "lemma": "allocate",
+          "pos": "動詞",
+          "meaning": "分配",
+          "sense": "allocate.動詞.02"
+        },
+        {
+          "id": "read03-w134",
+          "word": "the",
+          "start": 37,
+          "end": 40,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w135",
+          "word": "available",
+          "start": 41,
+          "end": 50,
+          "lemma": "available",
+          "pos": "形容詞",
+          "meaning": "可用的",
+          "sense": "available.形容詞.02"
+        },
+        {
+          "id": "read03-w136",
+          "word": "stock",
+          "start": 51,
+          "end": 56,
+          "lemma": "stock",
+          "pos": "名詞",
+          "meaning": "庫存",
+          "sense": "stock.名詞.02"
+        },
+        {
+          "id": "read03-w137",
+          "word": "for",
+          "start": 57,
+          "end": 60,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read03-w138",
+          "word": "saturday",
+          "start": 61,
+          "end": 69,
+          "lemma": "saturday",
+          "pos": "名詞",
+          "meaning": "星期六",
+          "sense": "saturday.名詞.02"
+        },
+        {
+          "id": "read03-f139",
+          "word": "allocate the available stock",
+          "start": 28,
+          "end": 56,
+          "lemma": "allocate the available stock",
+          "pos": "片語",
+          "meaning": "分配可用庫存",
+          "sense": "phrase:allocate the available stock"
+        },
+        {
+          "id": "read03-w140",
+          "word": "another",
+          "start": 71,
+          "end": 78,
+          "lemma": "another",
+          "pos": "限定詞",
+          "meaning": "另一個",
+          "sense": "another.限定詞.02"
+        },
+        {
+          "id": "read03-w141",
+          "word": "shop",
+          "start": 79,
+          "end": 83,
+          "lemma": "shop",
+          "pos": "名詞",
+          "meaning": "商店",
+          "sense": "shop.名詞.02"
+        },
+        {
+          "id": "read03-w142",
+          "word": "still",
+          "start": 84,
+          "end": 89,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read03-w143",
+          "word": "has",
+          "start": 90,
+          "end": 93,
+          "lemma": "have",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "have.動詞.02"
+        },
+        {
+          "id": "read03-w144",
+          "word": "enough",
+          "start": 94,
+          "end": 100,
+          "lemma": "enough",
+          "pos": "限定詞",
+          "meaning": "足夠的",
+          "sense": "enough.限定詞.02"
+        },
+        {
+          "id": "read03-w145",
+          "word": "for",
+          "start": 101,
+          "end": 104,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read03-w146",
+          "word": "two",
+          "start": 105,
+          "end": 108,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read03-w147",
+          "word": "days",
+          "start": 109,
+          "end": 113,
+          "lemma": "day",
+          "pos": "名詞",
+          "meaning": "天",
+          "sense": "day.名詞.02"
+        },
+        {
+          "id": "read03-w148",
+          "word": "the",
+          "start": 115,
+          "end": 118,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w149",
+          "word": "planner",
+          "start": 119,
+          "end": 126,
+          "lemma": "planner",
+          "pos": "名詞",
+          "meaning": "規劃人員",
+          "sense": "planner.名詞.02"
+        },
+        {
+          "id": "read03-w150",
+          "word": "gives",
+          "start": 127,
+          "end": 132,
+          "lemma": "give",
+          "pos": "動詞",
+          "meaning": "提供",
+          "sense": "give.動詞.02"
+        },
+        {
+          "id": "read03-w151",
+          "word": "the",
+          "start": 133,
+          "end": 136,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w152",
+          "word": "station",
+          "start": 137,
+          "end": 144,
+          "lemma": "station",
+          "pos": "名詞",
+          "meaning": "車站",
+          "sense": "station.名詞.02"
+        },
+        {
+          "id": "read03-w153",
+          "word": "shop",
+          "start": 145,
+          "end": 149,
+          "lemma": "shop",
+          "pos": "名詞",
+          "meaning": "商店",
+          "sense": "shop.名詞.02"
+        },
+        {
+          "id": "read03-w154",
+          "word": "more",
+          "start": 150,
+          "end": 154,
+          "lemma": "more",
+          "pos": "副詞",
+          "meaning": "更多",
+          "sense": "more.副詞.02"
+        },
+        {
+          "id": "read03-w155",
+          "word": "bottles",
+          "start": 155,
+          "end": 162,
+          "lemma": "bottle",
+          "pos": "名詞",
+          "meaning": "瓶",
+          "sense": "bottle.名詞.02"
+        },
+        {
+          "id": "read03-w156",
+          "word": "on",
+          "start": 163,
+          "end": 165,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read03-w157",
+          "word": "the",
+          "start": 166,
+          "end": 169,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w158",
+          "word": "first",
+          "start": 170,
+          "end": 175,
+          "lemma": "first",
+          "pos": "數詞",
+          "meaning": "第一",
+          "sense": "first.數詞.02"
+        },
+        {
+          "id": "read03-w159",
+          "word": "truck",
+          "start": 176,
+          "end": 181,
+          "lemma": "truck",
+          "pos": "名詞",
+          "meaning": "貨車",
+          "sense": "truck.名詞.02"
+        },
+        {
+          "id": "read03-w160",
+          "word": "this",
+          "start": 183,
+          "end": 187,
+          "lemma": "this",
+          "pos": "限定詞",
+          "meaning": "這個",
+          "sense": "this.限定詞.02"
+        },
+        {
+          "id": "read03-w161",
+          "word": "small",
+          "start": 188,
+          "end": 193,
+          "lemma": "small",
+          "pos": "形容詞",
+          "meaning": "小的",
+          "sense": "small.形容詞.02"
+        },
+        {
+          "id": "read03-w162",
+          "word": "change",
+          "start": 194,
+          "end": 200,
+          "lemma": "change",
+          "pos": "名詞",
+          "meaning": "變動",
+          "sense": "change.名詞.02"
+        },
+        {
+          "id": "read03-w163",
+          "word": "can",
+          "start": 201,
+          "end": 204,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read03-w164",
+          "word": "prevent",
+          "start": 205,
+          "end": 212,
+          "lemma": "prevent",
+          "pos": "動詞",
+          "meaning": "避免",
+          "sense": "prevent.動詞.02"
+        },
+        {
+          "id": "read03-w165",
+          "word": "a",
+          "start": 213,
+          "end": 214,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read03-w166",
+          "word": "shortage",
+          "start": 215,
+          "end": 223,
+          "lemma": "shortage",
+          "pos": "名詞",
+          "meaning": "缺貨",
+          "sense": "shortage.名詞.02"
+        },
+        {
+          "id": "read03-w167",
+          "word": "downstream",
+          "start": 224,
+          "end": 234,
+          "lemma": "downstream",
+          "pos": "形容詞",
+          "meaning": "下游的",
+          "sense": "downstream.形容詞.02"
+        },
+        {
+          "id": "read03-w168",
+          "word": "at",
+          "start": 235,
+          "end": 237,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read03-w169",
+          "word": "the",
+          "start": 238,
+          "end": 241,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w170",
+          "word": "shop",
+          "start": 242,
+          "end": 246,
+          "lemma": "shop",
+          "pos": "名詞",
+          "meaning": "商店",
+          "sense": "shop.名詞.02"
+        },
+        {
+          "id": "read03-w171",
+          "word": "the",
+          "start": 248,
+          "end": 251,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w172",
+          "word": "driver",
+          "start": 252,
+          "end": 258,
+          "lemma": "driver",
+          "pos": "名詞",
+          "meaning": "司機",
+          "sense": "driver.名詞.02"
+        },
+        {
+          "id": "read03-w173",
+          "word": "also",
+          "start": 259,
+          "end": 263,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read03-w174",
+          "word": "needs",
+          "start": 264,
+          "end": 269,
+          "lemma": "need",
+          "pos": "動詞",
+          "meaning": "需要",
+          "sense": "need.動詞.02"
+        },
+        {
+          "id": "read03-w175",
+          "word": "a",
+          "start": 270,
+          "end": 271,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read03-w176",
+          "word": "little",
+          "start": 272,
+          "end": 278,
+          "lemma": "little",
+          "pos": "形容詞",
+          "meaning": "少量的",
+          "sense": "little.形容詞.02"
+        },
+        {
+          "id": "read03-w177",
+          "word": "extra",
+          "start": 279,
+          "end": 284,
+          "lemma": "extra",
+          "pos": "形容詞",
+          "meaning": "額外的",
+          "sense": "extra.形容詞.02"
+        },
+        {
+          "id": "read03-w178",
+          "word": "time",
+          "start": 285,
+          "end": 289,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read03-w179",
+          "word": "for",
+          "start": 290,
+          "end": 293,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read03-w180",
+          "word": "unforeseen",
+          "start": 294,
+          "end": 304,
+          "lemma": "unforeseen",
+          "pos": "形容詞",
+          "meaning": "未預見的",
+          "sense": "unforeseen.形容詞.02"
+        },
+        {
+          "id": "read03-w181",
+          "word": "delays",
+          "start": 305,
+          "end": 311,
+          "lemma": "delay",
+          "pos": "名詞",
+          "meaning": "延誤",
+          "sense": "delay.名詞.02"
+        },
+        {
+          "id": "read03-w182",
+          "word": "on",
+          "start": 312,
+          "end": 314,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read03-w183",
+          "word": "the",
+          "start": 315,
+          "end": 318,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w184",
+          "word": "road",
+          "start": 319,
+          "end": 323,
+          "lemma": "road",
+          "pos": "名詞",
+          "meaning": "道路",
+          "sense": "road.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read03-s15",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 70,
+          "text": "The team must decide how to allocate the available stock for Saturday.",
+          "translation": "團隊得決定星期六要怎麼分配可用庫存。",
+          "occurrenceIds": [
+            "read03-w127",
+            "read03-w128",
+            "read03-w129",
+            "read03-w130",
+            "read03-w131",
+            "read03-w132",
+            "read03-w133",
+            "read03-w134",
+            "read03-w135",
+            "read03-w136",
+            "read03-w137",
+            "read03-w138",
+            "read03-f139"
+          ]
+        },
+        {
+          "id": "read03-s16",
+          "paragraphId": "p4",
+          "start": 71,
+          "end": 114,
+          "text": "Another shop still has enough for two days.",
+          "translation": "另一家店的貨還夠賣兩天。",
+          "occurrenceIds": [
+            "read03-w140",
+            "read03-w141",
+            "read03-w142",
+            "read03-w143",
+            "read03-w144",
+            "read03-w145",
+            "read03-w146",
+            "read03-w147"
+          ]
+        },
+        {
+          "id": "read03-s17",
+          "paragraphId": "p4",
+          "start": 115,
+          "end": 182,
+          "text": "The planner gives the station shop more bottles on the first truck.",
+          "translation": "規劃人員把首班車上更多的飲料分給車站門市。",
+          "occurrenceIds": [
+            "read03-w148",
+            "read03-w149",
+            "read03-w150",
+            "read03-w151",
+            "read03-w152",
+            "read03-w153",
+            "read03-w154",
+            "read03-w155",
+            "read03-w156",
+            "read03-w157",
+            "read03-w158",
+            "read03-w159"
+          ]
+        },
+        {
+          "id": "read03-s18",
+          "paragraphId": "p4",
+          "start": 183,
+          "end": 247,
+          "text": "This small change can prevent a shortage downstream at the shop.",
+          "translation": "這個小調整有機會避免下游門市缺貨。",
+          "occurrenceIds": [
+            "read03-w160",
+            "read03-w161",
+            "read03-w162",
+            "read03-w163",
+            "read03-w164",
+            "read03-w165",
+            "read03-w166",
+            "read03-w167",
+            "read03-w168",
+            "read03-w169",
+            "read03-w170"
+          ]
+        },
+        {
+          "id": "read03-s19",
+          "paragraphId": "p4",
+          "start": 248,
+          "end": 324,
+          "text": "The driver also needs a little extra time for unforeseen delays on the road.",
+          "translation": "司機還需要預留一點時間，因應路上難以預見的延誤。",
+          "occurrenceIds": [
+            "read03-w171",
+            "read03-w172",
+            "read03-w173",
+            "read03-w174",
+            "read03-w175",
+            "read03-w176",
+            "read03-w177",
+            "read03-w178",
+            "read03-w179",
+            "read03-w180",
+            "read03-w181",
+            "read03-w182",
+            "read03-w183",
+            "read03-w184"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "The team also asks each shop to record the time of the last sale. Did the stock last until closing time? That simple question helps the planner decide when to replenish the shelf and when to check the forecast again.",
+      "occurrences": [
+        {
+          "id": "read03-w185",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w186",
+          "word": "team",
+          "start": 4,
+          "end": 8,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read03-w187",
+          "word": "also",
+          "start": 9,
+          "end": 13,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read03-w188",
+          "word": "asks",
+          "start": 14,
+          "end": 18,
+          "lemma": "ask",
+          "pos": "動詞",
+          "meaning": "請求",
+          "sense": "ask.動詞.請求"
+        },
+        {
+          "id": "read03-w189",
+          "word": "each",
+          "start": 19,
+          "end": 23,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read03-w190",
+          "word": "shop",
+          "start": 24,
+          "end": 28,
+          "lemma": "shop",
+          "pos": "名詞",
+          "meaning": "商店",
+          "sense": "shop.名詞.02"
+        },
+        {
+          "id": "read03-w191",
+          "word": "to",
+          "start": 29,
+          "end": 31,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read03-w192",
+          "word": "record",
+          "start": 32,
+          "end": 38,
+          "lemma": "record",
+          "pos": "動詞",
+          "meaning": "記錄",
+          "sense": "record.動詞.記錄"
+        },
+        {
+          "id": "read03-w193",
+          "word": "the",
+          "start": 39,
+          "end": 42,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w194",
+          "word": "time",
+          "start": 43,
+          "end": 47,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read03-w195",
+          "word": "of",
+          "start": 48,
+          "end": 50,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read03-w196",
+          "word": "the",
+          "start": 51,
+          "end": 54,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w197",
+          "word": "last",
+          "start": 55,
+          "end": 59,
+          "lemma": "last",
+          "pos": "形容詞",
+          "meaning": "最後的",
+          "sense": "last.形容詞.02"
+        },
+        {
+          "id": "read03-w198",
+          "word": "sale",
+          "start": 60,
+          "end": 64,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read03-f199",
+          "word": "record the time",
+          "start": 32,
+          "end": 47,
+          "lemma": "record the time",
+          "pos": "片語",
+          "meaning": "記錄時間",
+          "sense": "phrase:record the time"
+        },
+        {
+          "id": "read03-f200",
+          "word": "last sale",
+          "start": 55,
+          "end": 64,
+          "lemma": "last sale",
+          "pos": "片語",
+          "meaning": "最後一筆銷售",
+          "sense": "phrase:last sale"
+        },
+        {
+          "id": "read03-w201",
+          "word": "did",
+          "start": 66,
+          "end": 69,
+          "lemma": "do",
+          "pos": "助動詞",
+          "meaning": "用於疑問或否定",
+          "sense": "do.助動詞.02"
+        },
+        {
+          "id": "read03-w202",
+          "word": "the",
+          "start": 70,
+          "end": 73,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w203",
+          "word": "stock",
+          "start": 74,
+          "end": 79,
+          "lemma": "stock",
+          "pos": "名詞",
+          "meaning": "庫存",
+          "sense": "stock.名詞.02"
+        },
+        {
+          "id": "read03-w204",
+          "word": "last",
+          "start": 80,
+          "end": 84,
+          "lemma": "last",
+          "pos": "動詞",
+          "meaning": "持續",
+          "sense": "last.動詞.02"
+        },
+        {
+          "id": "read03-w205",
+          "word": "until",
+          "start": 85,
+          "end": 90,
+          "lemma": "until",
+          "pos": "連接詞",
+          "meaning": "直到",
+          "sense": "until.連接詞.02"
+        },
+        {
+          "id": "read03-w206",
+          "word": "closing",
+          "start": 91,
+          "end": 98,
+          "lemma": "closing",
+          "pos": "名詞",
+          "meaning": "打烊",
+          "sense": "closing.名詞.02"
+        },
+        {
+          "id": "read03-w207",
+          "word": "time",
+          "start": 99,
+          "end": 103,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read03-f208",
+          "word": "closing time",
+          "start": 91,
+          "end": 103,
+          "lemma": "closing time",
+          "pos": "片語",
+          "meaning": "打烊時間",
+          "sense": "phrase:closing time"
+        },
+        {
+          "id": "read03-w209",
+          "word": "that",
+          "start": 105,
+          "end": 109,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read03-w210",
+          "word": "simple",
+          "start": 110,
+          "end": 116,
+          "lemma": "simple",
+          "pos": "形容詞",
+          "meaning": "簡單的",
+          "sense": "simple.形容詞.02"
+        },
+        {
+          "id": "read03-w211",
+          "word": "question",
+          "start": 117,
+          "end": 125,
+          "lemma": "question",
+          "pos": "名詞",
+          "meaning": "問題",
+          "sense": "question.名詞.02"
+        },
+        {
+          "id": "read03-w212",
+          "word": "helps",
+          "start": 126,
+          "end": 131,
+          "lemma": "help",
+          "pos": "動詞",
+          "meaning": "協助",
+          "sense": "help.動詞.02"
+        },
+        {
+          "id": "read03-w213",
+          "word": "the",
+          "start": 132,
+          "end": 135,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w214",
+          "word": "planner",
+          "start": 136,
+          "end": 143,
+          "lemma": "planner",
+          "pos": "名詞",
+          "meaning": "規劃人員",
+          "sense": "planner.名詞.02"
+        },
+        {
+          "id": "read03-w215",
+          "word": "decide",
+          "start": 144,
+          "end": 150,
+          "lemma": "decide",
+          "pos": "動詞",
+          "meaning": "決定",
+          "sense": "decide.動詞.02"
+        },
+        {
+          "id": "read03-w216",
+          "word": "when",
+          "start": 151,
+          "end": 155,
+          "lemma": "when",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "when.連接詞.02"
+        },
+        {
+          "id": "read03-w217",
+          "word": "to",
+          "start": 156,
+          "end": 158,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read03-w218",
+          "word": "replenish",
+          "start": 159,
+          "end": 168,
+          "lemma": "replenish",
+          "pos": "動詞",
+          "meaning": "補貨",
+          "sense": "replenish.動詞.02"
+        },
+        {
+          "id": "read03-w219",
+          "word": "the",
+          "start": 169,
+          "end": 172,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w220",
+          "word": "shelf",
+          "start": 173,
+          "end": 178,
+          "lemma": "shelf",
+          "pos": "名詞",
+          "meaning": "貨架",
+          "sense": "shelf.名詞.02"
+        },
+        {
+          "id": "read03-w221",
+          "word": "and",
+          "start": 179,
+          "end": 182,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read03-w222",
+          "word": "when",
+          "start": 183,
+          "end": 187,
+          "lemma": "when",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "when.連接詞.02"
+        },
+        {
+          "id": "read03-w223",
+          "word": "to",
+          "start": 188,
+          "end": 190,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read03-w224",
+          "word": "check",
+          "start": 191,
+          "end": 196,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read03-w225",
+          "word": "the",
+          "start": 197,
+          "end": 200,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read03-w226",
+          "word": "forecast",
+          "start": 201,
+          "end": 209,
+          "lemma": "forecast",
+          "pos": "名詞",
+          "meaning": "預測",
+          "sense": "forecast.名詞.02"
+        },
+        {
+          "id": "read03-w227",
+          "word": "again",
+          "start": 210,
+          "end": 215,
+          "lemma": "again",
+          "pos": "副詞",
+          "meaning": "再一次",
+          "sense": "again.副詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read03-s20",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 65,
+          "text": "The team also asks each shop to record the time of the last sale.",
+          "translation": "團隊也請各店記下最後一筆銷售的時間。",
+          "occurrenceIds": [
+            "read03-w185",
+            "read03-w186",
+            "read03-w187",
+            "read03-w188",
+            "read03-w189",
+            "read03-w190",
+            "read03-w191",
+            "read03-w192",
+            "read03-w193",
+            "read03-w194",
+            "read03-w195",
+            "read03-w196",
+            "read03-w197",
+            "read03-w198",
+            "read03-f199",
+            "read03-f200"
+          ]
+        },
+        {
+          "id": "read03-s21",
+          "paragraphId": "p5",
+          "start": 66,
+          "end": 104,
+          "text": "Did the stock last until closing time?",
+          "translation": "庫存有撐到打烊嗎？",
+          "occurrenceIds": [
+            "read03-w201",
+            "read03-w202",
+            "read03-w203",
+            "read03-w204",
+            "read03-w205",
+            "read03-w206",
+            "read03-w207",
+            "read03-f208"
+          ]
+        },
+        {
+          "id": "read03-s22",
+          "paragraphId": "p5",
+          "start": 105,
+          "end": 216,
+          "text": "That simple question helps the planner decide when to replenish the shelf and when to check the forecast again.",
+          "translation": "只問這個問題，就能幫規劃人員判斷何時該補貨、何時該重新檢視預測。",
+          "occurrenceIds": [
+            "read03-w209",
+            "read03-w210",
+            "read03-w211",
+            "read03-w212",
+            "read03-w213",
+            "read03-w214",
+            "read03-w215",
+            "read03-w216",
+            "read03-w217",
+            "read03-w218",
+            "read03-w219",
+            "read03-w220",
+            "read03-w221",
+            "read03-w222",
+            "read03-w223",
+            "read03-w224",
+            "read03-w225",
+            "read03-w226",
+            "read03-w227"
+          ]
+        }
+      ]
+    }
+  ]
+}

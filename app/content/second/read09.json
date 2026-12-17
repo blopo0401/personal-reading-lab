@@ -1,0 +1,3871 @@
+{
+  "schemaVersion": 2,
+  "id": "read09",
+  "revision": 1,
+  "title": "What Makes SAP HANA Different?",
+  "titleZh": "SAP HANA 與傳統資料庫有什麼不同？",
+  "category": "職場",
+  "collection": "工作專業英文",
+  "level": "B2",
+  "wordCount": 305,
+  "estimatedMinutes": 4,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "What Is SAP HANA? | SAP Help Portal",
+      "url": "https://help.sap.com/docs/SAP_HANA_PLATFORM/eb3777d5495d46c5b2fa773206bbfb46/d3b1adcdbb571014a93eff11ad9a1d89.html"
+    },
+    {
+      "title": "Choosing the Appropriate Table Type | SAP Help Portal",
+      "url": "https://help.sap.com/docs/hana-cloud-database/sap-hana-cloud-sap-hana-database-performance-guide-for-developers/choosing-appropriate-table-type"
+    },
+    {
+      "title": "Data and Log Volumes | SAP Help Portal",
+      "url": "https://help.sap.com/docs/SAP_HANA_PLATFORM/6b94445c94ae495c83a19646e7c3fd56/4a9a3970fb634a319f32bb76e1c59dd5.html"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "A sales director opens a dashboard at noon and sees yesterday’s stock figures. The report appears in less than a second. Is there a performance problem? Before recommending a faster database, an analyst should distinguish between the time a query takes and the age of the data it reads.",
+      "occurrences": [
+        {
+          "id": "read09-w1",
+          "word": "a",
+          "start": 0,
+          "end": 1,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w2",
+          "word": "sales",
+          "start": 2,
+          "end": 7,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read09-w3",
+          "word": "director",
+          "start": 8,
+          "end": 16,
+          "lemma": "director",
+          "pos": "名詞",
+          "meaning": "主管",
+          "sense": "director.名詞.02"
+        },
+        {
+          "id": "read09-w4",
+          "word": "opens",
+          "start": 17,
+          "end": 22,
+          "lemma": "open",
+          "pos": "動詞",
+          "meaning": "打開",
+          "sense": "open.動詞.打開"
+        },
+        {
+          "id": "read09-w5",
+          "word": "a",
+          "start": 23,
+          "end": 24,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w6",
+          "word": "dashboard",
+          "start": 25,
+          "end": 34,
+          "lemma": "dashboard",
+          "pos": "名詞",
+          "meaning": "儀表板",
+          "sense": "dashboard.名詞.02"
+        },
+        {
+          "id": "read09-w7",
+          "word": "at",
+          "start": 35,
+          "end": 37,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read09-w8",
+          "word": "noon",
+          "start": 38,
+          "end": 42,
+          "lemma": "noon",
+          "pos": "名詞",
+          "meaning": "中午",
+          "sense": "noon.名詞.02"
+        },
+        {
+          "id": "read09-w9",
+          "word": "and",
+          "start": 43,
+          "end": 46,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read09-w10",
+          "word": "sees",
+          "start": 47,
+          "end": 51,
+          "lemma": "see",
+          "pos": "動詞",
+          "meaning": "看見",
+          "sense": "see.動詞.02"
+        },
+        {
+          "id": "read09-w11",
+          "word": "yesterday’s",
+          "start": 52,
+          "end": 63,
+          "lemma": "yesterday",
+          "pos": "限定詞",
+          "meaning": "昨天的",
+          "sense": "yesterday.限定詞.昨天的"
+        },
+        {
+          "id": "read09-w12",
+          "word": "stock",
+          "start": 64,
+          "end": 69,
+          "lemma": "stock",
+          "pos": "名詞",
+          "meaning": "庫存",
+          "sense": "stock.名詞.02"
+        },
+        {
+          "id": "read09-w13",
+          "word": "figures",
+          "start": 70,
+          "end": 77,
+          "lemma": "figure",
+          "pos": "名詞",
+          "meaning": "數據",
+          "sense": "figure.名詞.02"
+        },
+        {
+          "id": "read09-f14",
+          "word": "sales director",
+          "start": 2,
+          "end": 16,
+          "lemma": "sales director",
+          "pos": "片語",
+          "meaning": "業務主管",
+          "sense": "phrase:sales director"
+        },
+        {
+          "id": "read09-f15",
+          "word": "at noon",
+          "start": 35,
+          "end": 42,
+          "lemma": "at noon",
+          "pos": "片語",
+          "meaning": "中午",
+          "sense": "phrase:at noon"
+        },
+        {
+          "id": "read09-w16",
+          "word": "the",
+          "start": 79,
+          "end": 82,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w17",
+          "word": "report",
+          "start": 83,
+          "end": 89,
+          "lemma": "report",
+          "pos": "名詞",
+          "meaning": "報表",
+          "sense": "report.名詞.02"
+        },
+        {
+          "id": "read09-w18",
+          "word": "appears",
+          "start": 90,
+          "end": 97,
+          "lemma": "appear",
+          "pos": "動詞",
+          "meaning": "出現",
+          "sense": "appear.動詞.02"
+        },
+        {
+          "id": "read09-w19",
+          "word": "in",
+          "start": 98,
+          "end": 100,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read09-w20",
+          "word": "less",
+          "start": 101,
+          "end": 105,
+          "lemma": "less",
+          "pos": "副詞",
+          "meaning": "較少",
+          "sense": "less.副詞.02"
+        },
+        {
+          "id": "read09-w21",
+          "word": "than",
+          "start": 106,
+          "end": 110,
+          "lemma": "than",
+          "pos": "介系詞",
+          "meaning": "比",
+          "sense": "than.介系詞.02"
+        },
+        {
+          "id": "read09-w22",
+          "word": "a",
+          "start": 111,
+          "end": 112,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w23",
+          "word": "second",
+          "start": 113,
+          "end": 119,
+          "lemma": "second",
+          "pos": "名詞",
+          "meaning": "秒",
+          "sense": "second.名詞.秒"
+        },
+        {
+          "id": "read09-w24",
+          "word": "is",
+          "start": 121,
+          "end": 123,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read09-w25",
+          "word": "there",
+          "start": 124,
+          "end": 129,
+          "lemma": "there",
+          "pos": "副詞",
+          "meaning": "那裡",
+          "sense": "there.副詞.02"
+        },
+        {
+          "id": "read09-w26",
+          "word": "a",
+          "start": 130,
+          "end": 131,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w27",
+          "word": "performance",
+          "start": 132,
+          "end": 143,
+          "lemma": "performance",
+          "pos": "名詞",
+          "meaning": "效能",
+          "sense": "performance.名詞.02"
+        },
+        {
+          "id": "read09-w28",
+          "word": "problem",
+          "start": 144,
+          "end": 151,
+          "lemma": "problem",
+          "pos": "名詞",
+          "meaning": "問題",
+          "sense": "problem.名詞.02"
+        },
+        {
+          "id": "read09-w29",
+          "word": "before",
+          "start": 153,
+          "end": 159,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read09-w30",
+          "word": "recommending",
+          "start": 160,
+          "end": 172,
+          "lemma": "recommend",
+          "pos": "動詞",
+          "meaning": "建議",
+          "sense": "recommend.動詞.02"
+        },
+        {
+          "id": "read09-w31",
+          "word": "a",
+          "start": 173,
+          "end": 174,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w32",
+          "word": "faster",
+          "start": 175,
+          "end": 181,
+          "lemma": "fast",
+          "pos": "形容詞",
+          "meaning": "快的",
+          "sense": "fast.形容詞.02"
+        },
+        {
+          "id": "read09-w33",
+          "word": "database",
+          "start": 182,
+          "end": 190,
+          "lemma": "database",
+          "pos": "名詞",
+          "meaning": "資料庫",
+          "sense": "database.名詞.02"
+        },
+        {
+          "id": "read09-w34",
+          "word": "an",
+          "start": 192,
+          "end": 194,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read09-w35",
+          "word": "analyst",
+          "start": 195,
+          "end": 202,
+          "lemma": "analyst",
+          "pos": "名詞",
+          "meaning": "分析師",
+          "sense": "analyst.名詞.02"
+        },
+        {
+          "id": "read09-w36",
+          "word": "should",
+          "start": 203,
+          "end": 209,
+          "lemma": "should",
+          "pos": "助動詞",
+          "meaning": "應該",
+          "sense": "should.助動詞.02"
+        },
+        {
+          "id": "read09-w37",
+          "word": "distinguish",
+          "start": 210,
+          "end": 221,
+          "lemma": "distinguish",
+          "pos": "動詞",
+          "meaning": "區分",
+          "sense": "distinguish.動詞.02"
+        },
+        {
+          "id": "read09-w38",
+          "word": "between",
+          "start": 222,
+          "end": 229,
+          "lemma": "between",
+          "pos": "介系詞",
+          "meaning": "在…之間",
+          "sense": "between.介系詞.02"
+        },
+        {
+          "id": "read09-w39",
+          "word": "the",
+          "start": 230,
+          "end": 233,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w40",
+          "word": "time",
+          "start": 234,
+          "end": 238,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read09-w41",
+          "word": "a",
+          "start": 239,
+          "end": 240,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w42",
+          "word": "query",
+          "start": 241,
+          "end": 246,
+          "lemma": "query",
+          "pos": "名詞",
+          "meaning": "查詢",
+          "sense": "query.名詞.02"
+        },
+        {
+          "id": "read09-w43",
+          "word": "takes",
+          "start": 247,
+          "end": 252,
+          "lemma": "take",
+          "pos": "動詞",
+          "meaning": "耗時",
+          "sense": "take.動詞.耗時"
+        },
+        {
+          "id": "read09-w44",
+          "word": "and",
+          "start": 253,
+          "end": 256,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read09-w45",
+          "word": "the",
+          "start": 257,
+          "end": 260,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w46",
+          "word": "age",
+          "start": 261,
+          "end": 264,
+          "lemma": "age",
+          "pos": "名詞",
+          "meaning": "資料距今多久",
+          "sense": "age.名詞.資料距今多久"
+        },
+        {
+          "id": "read09-w47",
+          "word": "of",
+          "start": 265,
+          "end": 267,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read09-w48",
+          "word": "the",
+          "start": 268,
+          "end": 271,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w49",
+          "word": "data",
+          "start": 272,
+          "end": 276,
+          "lemma": "data",
+          "pos": "名詞",
+          "meaning": "資料",
+          "sense": "data.名詞.02"
+        },
+        {
+          "id": "read09-w50",
+          "word": "it",
+          "start": 277,
+          "end": 279,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read09-w51",
+          "word": "reads",
+          "start": 280,
+          "end": 285,
+          "lemma": "read",
+          "pos": "動詞",
+          "meaning": "讀取",
+          "sense": "read.動詞.02"
+        },
+        {
+          "id": "read09-f52",
+          "word": "distinguish between",
+          "start": 210,
+          "end": 229,
+          "lemma": "distinguish between",
+          "pos": "片語",
+          "meaning": "區分",
+          "sense": "phrase:distinguish between"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read09-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 78,
+          "text": "A sales director opens a dashboard at noon and sees yesterday’s stock figures.",
+          "translation": "業務主管中午打開儀表板，看到的卻是昨天的庫存數字。",
+          "occurrenceIds": [
+            "read09-w1",
+            "read09-w2",
+            "read09-w3",
+            "read09-w4",
+            "read09-w5",
+            "read09-w6",
+            "read09-w7",
+            "read09-w8",
+            "read09-w9",
+            "read09-w10",
+            "read09-w11",
+            "read09-w12",
+            "read09-w13",
+            "read09-f14",
+            "read09-f15"
+          ]
+        },
+        {
+          "id": "read09-s2",
+          "paragraphId": "p1",
+          "start": 79,
+          "end": 120,
+          "text": "The report appears in less than a second.",
+          "translation": "報表不到一秒就顯示出來。",
+          "occurrenceIds": [
+            "read09-w16",
+            "read09-w17",
+            "read09-w18",
+            "read09-w19",
+            "read09-w20",
+            "read09-w21",
+            "read09-w22",
+            "read09-w23"
+          ]
+        },
+        {
+          "id": "read09-s3",
+          "paragraphId": "p1",
+          "start": 121,
+          "end": 152,
+          "text": "Is there a performance problem?",
+          "translation": "這算是效能問題嗎？",
+          "occurrenceIds": [
+            "read09-w24",
+            "read09-w25",
+            "read09-w26",
+            "read09-w27",
+            "read09-w28"
+          ]
+        },
+        {
+          "id": "read09-s4",
+          "paragraphId": "p1",
+          "start": 153,
+          "end": 286,
+          "text": "Before recommending a faster database, an analyst should distinguish between the time a query takes and the age of the data it reads.",
+          "translation": "分析師在建議換用更快的資料庫之前，應先區分查詢花了多久，以及讀到的資料距今多久。",
+          "occurrenceIds": [
+            "read09-w29",
+            "read09-w30",
+            "read09-w31",
+            "read09-w32",
+            "read09-w33",
+            "read09-w34",
+            "read09-w35",
+            "read09-w36",
+            "read09-w37",
+            "read09-w38",
+            "read09-w39",
+            "read09-w40",
+            "read09-w41",
+            "read09-w42",
+            "read09-w43",
+            "read09-w44",
+            "read09-w45",
+            "read09-w46",
+            "read09-w47",
+            "read09-w48",
+            "read09-w49",
+            "read09-w50",
+            "read09-w51",
+            "read09-f52"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "In one common architecture, stores record sales in a transaction system. A separate process copies those records into a reporting database every night. This arrangement can protect daily operations from heavy analytical work, but the copy starts falling behind as soon as the next sale takes place. A faster query would still return yesterday’s answer.",
+      "occurrences": [
+        {
+          "id": "read09-w53",
+          "word": "in",
+          "start": 0,
+          "end": 2,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read09-w54",
+          "word": "one",
+          "start": 3,
+          "end": 6,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read09-w55",
+          "word": "common",
+          "start": 7,
+          "end": 13,
+          "lemma": "common",
+          "pos": "形容詞",
+          "meaning": "常見的",
+          "sense": "common.形容詞.02"
+        },
+        {
+          "id": "read09-w56",
+          "word": "architecture",
+          "start": 14,
+          "end": 26,
+          "lemma": "architecture",
+          "pos": "名詞",
+          "meaning": "架構",
+          "sense": "architecture.名詞.02"
+        },
+        {
+          "id": "read09-w57",
+          "word": "stores",
+          "start": 28,
+          "end": 34,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read09-w58",
+          "word": "record",
+          "start": 35,
+          "end": 41,
+          "lemma": "record",
+          "pos": "動詞",
+          "meaning": "記錄",
+          "sense": "record.動詞.記錄"
+        },
+        {
+          "id": "read09-w59",
+          "word": "sales",
+          "start": 42,
+          "end": 47,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read09-w60",
+          "word": "in",
+          "start": 48,
+          "end": 50,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read09-w61",
+          "word": "a",
+          "start": 51,
+          "end": 52,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w62",
+          "word": "transaction",
+          "start": 53,
+          "end": 64,
+          "lemma": "transaction",
+          "pos": "名詞",
+          "meaning": "交易",
+          "sense": "transaction.名詞.02"
+        },
+        {
+          "id": "read09-w63",
+          "word": "system",
+          "start": 65,
+          "end": 71,
+          "lemma": "system",
+          "pos": "名詞",
+          "meaning": "系統",
+          "sense": "system.名詞.02"
+        },
+        {
+          "id": "read09-w64",
+          "word": "a",
+          "start": 73,
+          "end": 74,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w65",
+          "word": "separate",
+          "start": 75,
+          "end": 83,
+          "lemma": "separate",
+          "pos": "形容詞",
+          "meaning": "獨立的",
+          "sense": "separate.形容詞.02"
+        },
+        {
+          "id": "read09-w66",
+          "word": "process",
+          "start": 84,
+          "end": 91,
+          "lemma": "process",
+          "pos": "名詞",
+          "meaning": "流程",
+          "sense": "process.名詞.02"
+        },
+        {
+          "id": "read09-w67",
+          "word": "copies",
+          "start": 92,
+          "end": 98,
+          "lemma": "copy",
+          "pos": "動詞",
+          "meaning": "複製",
+          "sense": "copy.動詞.02"
+        },
+        {
+          "id": "read09-w68",
+          "word": "those",
+          "start": 99,
+          "end": 104,
+          "lemma": "those",
+          "pos": "限定詞",
+          "meaning": "那些",
+          "sense": "those.限定詞.02"
+        },
+        {
+          "id": "read09-w69",
+          "word": "records",
+          "start": 105,
+          "end": 112,
+          "lemma": "record",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "record.名詞.紀錄"
+        },
+        {
+          "id": "read09-w70",
+          "word": "into",
+          "start": 113,
+          "end": 117,
+          "lemma": "into",
+          "pos": "介系詞",
+          "meaning": "進入",
+          "sense": "into.介系詞.02"
+        },
+        {
+          "id": "read09-w71",
+          "word": "a",
+          "start": 118,
+          "end": 119,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w72",
+          "word": "reporting",
+          "start": 120,
+          "end": 129,
+          "lemma": "reporting",
+          "pos": "名詞",
+          "meaning": "報表作業",
+          "sense": "reporting.名詞.02"
+        },
+        {
+          "id": "read09-w73",
+          "word": "database",
+          "start": 130,
+          "end": 138,
+          "lemma": "database",
+          "pos": "名詞",
+          "meaning": "資料庫",
+          "sense": "database.名詞.02"
+        },
+        {
+          "id": "read09-w74",
+          "word": "every",
+          "start": 139,
+          "end": 144,
+          "lemma": "every",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "every.限定詞.02"
+        },
+        {
+          "id": "read09-w75",
+          "word": "night",
+          "start": 145,
+          "end": 150,
+          "lemma": "night",
+          "pos": "名詞",
+          "meaning": "夜間",
+          "sense": "night.名詞.02"
+        },
+        {
+          "id": "read09-w76",
+          "word": "this",
+          "start": 152,
+          "end": 156,
+          "lemma": "this",
+          "pos": "限定詞",
+          "meaning": "這個",
+          "sense": "this.限定詞.02"
+        },
+        {
+          "id": "read09-w77",
+          "word": "arrangement",
+          "start": 157,
+          "end": 168,
+          "lemma": "arrangement",
+          "pos": "名詞",
+          "meaning": "安排",
+          "sense": "arrangement.名詞.02"
+        },
+        {
+          "id": "read09-w78",
+          "word": "can",
+          "start": 169,
+          "end": 172,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read09-w79",
+          "word": "protect",
+          "start": 173,
+          "end": 180,
+          "lemma": "protect",
+          "pos": "動詞",
+          "meaning": "保護",
+          "sense": "protect.動詞.02"
+        },
+        {
+          "id": "read09-w80",
+          "word": "daily",
+          "start": 181,
+          "end": 186,
+          "lemma": "daily",
+          "pos": "形容詞",
+          "meaning": "日常的",
+          "sense": "daily.形容詞.02"
+        },
+        {
+          "id": "read09-w81",
+          "word": "operations",
+          "start": 187,
+          "end": 197,
+          "lemma": "operation",
+          "pos": "名詞",
+          "meaning": "作業",
+          "sense": "operation.名詞.02"
+        },
+        {
+          "id": "read09-w82",
+          "word": "from",
+          "start": 198,
+          "end": 202,
+          "lemma": "from",
+          "pos": "介系詞",
+          "meaning": "從",
+          "sense": "from.介系詞.02"
+        },
+        {
+          "id": "read09-w83",
+          "word": "heavy",
+          "start": 203,
+          "end": 208,
+          "lemma": "heavy",
+          "pos": "形容詞",
+          "meaning": "繁重的",
+          "sense": "heavy.形容詞.02"
+        },
+        {
+          "id": "read09-w84",
+          "word": "analytical",
+          "start": 209,
+          "end": 219,
+          "lemma": "analytical",
+          "pos": "形容詞",
+          "meaning": "分析的",
+          "sense": "analytical.形容詞.02"
+        },
+        {
+          "id": "read09-w85",
+          "word": "work",
+          "start": 220,
+          "end": 224,
+          "lemma": "work",
+          "pos": "名詞",
+          "meaning": "工作",
+          "sense": "work.名詞.工作"
+        },
+        {
+          "id": "read09-w86",
+          "word": "but",
+          "start": 226,
+          "end": 229,
+          "lemma": "but",
+          "pos": "連接詞",
+          "meaning": "但是",
+          "sense": "but.連接詞.02"
+        },
+        {
+          "id": "read09-w87",
+          "word": "the",
+          "start": 230,
+          "end": 233,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w88",
+          "word": "copy",
+          "start": 234,
+          "end": 238,
+          "lemma": "copy",
+          "pos": "名詞",
+          "meaning": "副本",
+          "sense": "copy.名詞.副本"
+        },
+        {
+          "id": "read09-w89",
+          "word": "starts",
+          "start": 239,
+          "end": 245,
+          "lemma": "start",
+          "pos": "動詞",
+          "meaning": "開始",
+          "sense": "start.動詞.02"
+        },
+        {
+          "id": "read09-w90",
+          "word": "falling",
+          "start": 246,
+          "end": 253,
+          "lemma": "fall",
+          "pos": "動詞",
+          "meaning": "逐漸落後",
+          "sense": "fall.動詞.逐漸落後"
+        },
+        {
+          "id": "read09-w91",
+          "word": "behind",
+          "start": 254,
+          "end": 260,
+          "lemma": "behind",
+          "pos": "副詞",
+          "meaning": "落後",
+          "sense": "behind.副詞.02"
+        },
+        {
+          "id": "read09-w92",
+          "word": "as",
+          "start": 261,
+          "end": 263,
+          "lemma": "as",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "as.連接詞.02"
+        },
+        {
+          "id": "read09-w93",
+          "word": "soon",
+          "start": 264,
+          "end": 268,
+          "lemma": "soon",
+          "pos": "副詞",
+          "meaning": "很快",
+          "sense": "soon.副詞.02"
+        },
+        {
+          "id": "read09-w94",
+          "word": "as",
+          "start": 269,
+          "end": 271,
+          "lemma": "as",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "as.連接詞.02"
+        },
+        {
+          "id": "read09-w95",
+          "word": "the",
+          "start": 272,
+          "end": 275,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w96",
+          "word": "next",
+          "start": 276,
+          "end": 280,
+          "lemma": "next",
+          "pos": "形容詞",
+          "meaning": "下一個的",
+          "sense": "next.形容詞.02"
+        },
+        {
+          "id": "read09-w97",
+          "word": "sale",
+          "start": 281,
+          "end": 285,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read09-w98",
+          "word": "takes",
+          "start": 286,
+          "end": 291,
+          "lemma": "take",
+          "pos": "動詞",
+          "meaning": "與 place 連用表示發生",
+          "sense": "take.動詞.與 place 連用表示發生"
+        },
+        {
+          "id": "read09-w99",
+          "word": "place",
+          "start": 292,
+          "end": 297,
+          "lemma": "place",
+          "pos": "名詞",
+          "meaning": "地方",
+          "sense": "place.名詞.02"
+        },
+        {
+          "id": "read09-f100",
+          "word": "daily operations",
+          "start": 181,
+          "end": 197,
+          "lemma": "daily operations",
+          "pos": "片語",
+          "meaning": "日常營運",
+          "sense": "phrase:daily operations"
+        },
+        {
+          "id": "read09-f101",
+          "word": "as soon as",
+          "start": 261,
+          "end": 271,
+          "lemma": "as soon as",
+          "pos": "片語",
+          "meaning": "一…就…",
+          "sense": "phrase:as soon as"
+        },
+        {
+          "id": "read09-f102",
+          "word": "falling behind",
+          "start": 246,
+          "end": 260,
+          "lemma": "fall behind",
+          "pos": "片語",
+          "meaning": "逐漸落後",
+          "sense": "phrase:fall behind"
+        },
+        {
+          "id": "read09-f103",
+          "word": "takes place",
+          "start": 286,
+          "end": 297,
+          "lemma": "take place",
+          "pos": "片語",
+          "meaning": "發生",
+          "sense": "phrase:take place"
+        },
+        {
+          "id": "read09-w104",
+          "word": "a",
+          "start": 299,
+          "end": 300,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w105",
+          "word": "faster",
+          "start": 301,
+          "end": 307,
+          "lemma": "fast",
+          "pos": "形容詞",
+          "meaning": "快的",
+          "sense": "fast.形容詞.02"
+        },
+        {
+          "id": "read09-w106",
+          "word": "query",
+          "start": 308,
+          "end": 313,
+          "lemma": "query",
+          "pos": "名詞",
+          "meaning": "查詢",
+          "sense": "query.名詞.02"
+        },
+        {
+          "id": "read09-w107",
+          "word": "would",
+          "start": 314,
+          "end": 319,
+          "lemma": "would",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "would.助動詞.02"
+        },
+        {
+          "id": "read09-w108",
+          "word": "still",
+          "start": 320,
+          "end": 325,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read09-w109",
+          "word": "return",
+          "start": 326,
+          "end": 332,
+          "lemma": "return",
+          "pos": "動詞",
+          "meaning": "傳回",
+          "sense": "return.動詞.傳回"
+        },
+        {
+          "id": "read09-w110",
+          "word": "yesterday’s",
+          "start": 333,
+          "end": 344,
+          "lemma": "yesterday",
+          "pos": "限定詞",
+          "meaning": "昨天的",
+          "sense": "yesterday.限定詞.昨天的"
+        },
+        {
+          "id": "read09-w111",
+          "word": "answer",
+          "start": 345,
+          "end": 351,
+          "lemma": "answer",
+          "pos": "名詞",
+          "meaning": "答案",
+          "sense": "answer.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read09-s5",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 72,
+          "text": "In one common architecture, stores record sales in a transaction system.",
+          "translation": "在一種常見的架構裡，門市會在交易系統記錄銷售。",
+          "occurrenceIds": [
+            "read09-w53",
+            "read09-w54",
+            "read09-w55",
+            "read09-w56",
+            "read09-w57",
+            "read09-w58",
+            "read09-w59",
+            "read09-w60",
+            "read09-w61",
+            "read09-w62",
+            "read09-w63"
+          ]
+        },
+        {
+          "id": "read09-s6",
+          "paragraphId": "p2",
+          "start": 73,
+          "end": 151,
+          "text": "A separate process copies those records into a reporting database every night.",
+          "translation": "另一道程序每晚會把這些紀錄複製到報表資料庫。",
+          "occurrenceIds": [
+            "read09-w64",
+            "read09-w65",
+            "read09-w66",
+            "read09-w67",
+            "read09-w68",
+            "read09-w69",
+            "read09-w70",
+            "read09-w71",
+            "read09-w72",
+            "read09-w73",
+            "read09-w74",
+            "read09-w75"
+          ]
+        },
+        {
+          "id": "read09-s7",
+          "paragraphId": "p2",
+          "start": 152,
+          "end": 298,
+          "text": "This arrangement can protect daily operations from heavy analytical work, but the copy starts falling behind as soon as the next sale takes place.",
+          "translation": "這種安排能減少繁重的分析工作對日常營運的干擾，但下一筆交易一發生，副本就開始落後。",
+          "occurrenceIds": [
+            "read09-w76",
+            "read09-w77",
+            "read09-w78",
+            "read09-w79",
+            "read09-w80",
+            "read09-w81",
+            "read09-w82",
+            "read09-w83",
+            "read09-w84",
+            "read09-w85",
+            "read09-w86",
+            "read09-w87",
+            "read09-w88",
+            "read09-w89",
+            "read09-w90",
+            "read09-w91",
+            "read09-w92",
+            "read09-w93",
+            "read09-w94",
+            "read09-w95",
+            "read09-w96",
+            "read09-w97",
+            "read09-w98",
+            "read09-w99",
+            "read09-f100",
+            "read09-f101",
+            "read09-f102",
+            "read09-f103"
+          ]
+        },
+        {
+          "id": "read09-s8",
+          "paragraphId": "p2",
+          "start": 299,
+          "end": 352,
+          "text": "A faster query would still return yesterday’s answer.",
+          "translation": "即使查得更快，拿到的還是昨天的答案。",
+          "occurrenceIds": [
+            "read09-w104",
+            "read09-w105",
+            "read09-w106",
+            "read09-w107",
+            "read09-w108",
+            "read09-w109",
+            "read09-w110",
+            "read09-w111"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "SAP HANA is a database platform that supports both transaction processing and analytical queries on the same system. SAP S/4HANA is an enterprise application suite that runs on this platform. The distinction matters when a project team has to decide where to investigate a delay.",
+      "occurrences": [
+        {
+          "id": "read09-w112",
+          "word": "sap",
+          "start": 0,
+          "end": 3,
+          "lemma": "SAP",
+          "pos": "專有名詞",
+          "meaning": "企業軟體品牌",
+          "sense": "SAP.專有名詞.企業軟體品牌"
+        },
+        {
+          "id": "read09-w113",
+          "word": "hana",
+          "start": 4,
+          "end": 8,
+          "lemma": "HANA",
+          "pos": "名詞",
+          "meaning": "資料庫平台",
+          "sense": "HANA.名詞.資料庫平台"
+        },
+        {
+          "id": "read09-w114",
+          "word": "is",
+          "start": 9,
+          "end": 11,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read09-w115",
+          "word": "a",
+          "start": 12,
+          "end": 13,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w116",
+          "word": "database",
+          "start": 14,
+          "end": 22,
+          "lemma": "database",
+          "pos": "名詞",
+          "meaning": "資料庫",
+          "sense": "database.名詞.02"
+        },
+        {
+          "id": "read09-w117",
+          "word": "platform",
+          "start": 23,
+          "end": 31,
+          "lemma": "platform",
+          "pos": "名詞",
+          "meaning": "平台",
+          "sense": "platform.名詞.02"
+        },
+        {
+          "id": "read09-w118",
+          "word": "that",
+          "start": 32,
+          "end": 36,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read09-w119",
+          "word": "supports",
+          "start": 37,
+          "end": 45,
+          "lemma": "support",
+          "pos": "動詞",
+          "meaning": "支援",
+          "sense": "support.動詞.02"
+        },
+        {
+          "id": "read09-w120",
+          "word": "both",
+          "start": 46,
+          "end": 50,
+          "lemma": "both",
+          "pos": "限定詞",
+          "meaning": "兩者",
+          "sense": "both.限定詞.02"
+        },
+        {
+          "id": "read09-w121",
+          "word": "transaction",
+          "start": 51,
+          "end": 62,
+          "lemma": "transaction",
+          "pos": "名詞",
+          "meaning": "交易",
+          "sense": "transaction.名詞.02"
+        },
+        {
+          "id": "read09-w122",
+          "word": "processing",
+          "start": 63,
+          "end": 73,
+          "lemma": "processing",
+          "pos": "名詞",
+          "meaning": "處理",
+          "sense": "processing.名詞.02"
+        },
+        {
+          "id": "read09-w123",
+          "word": "and",
+          "start": 74,
+          "end": 77,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read09-w124",
+          "word": "analytical",
+          "start": 78,
+          "end": 88,
+          "lemma": "analytical",
+          "pos": "形容詞",
+          "meaning": "分析的",
+          "sense": "analytical.形容詞.02"
+        },
+        {
+          "id": "read09-w125",
+          "word": "queries",
+          "start": 89,
+          "end": 96,
+          "lemma": "query",
+          "pos": "名詞",
+          "meaning": "查詢",
+          "sense": "query.名詞.02"
+        },
+        {
+          "id": "read09-w126",
+          "word": "on",
+          "start": 97,
+          "end": 99,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read09-w127",
+          "word": "the",
+          "start": 100,
+          "end": 103,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w128",
+          "word": "same",
+          "start": 104,
+          "end": 108,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read09-w129",
+          "word": "system",
+          "start": 109,
+          "end": 115,
+          "lemma": "system",
+          "pos": "名詞",
+          "meaning": "系統",
+          "sense": "system.名詞.02"
+        },
+        {
+          "id": "read09-f130",
+          "word": "sap hana",
+          "start": 0,
+          "end": 8,
+          "lemma": "sap hana",
+          "pos": "片語",
+          "meaning": "SAP 記憶體資料庫平台",
+          "sense": "phrase:sap hana"
+        },
+        {
+          "id": "read09-f131",
+          "word": "transaction processing",
+          "start": 51,
+          "end": 73,
+          "lemma": "transaction processing",
+          "pos": "片語",
+          "meaning": "交易處理",
+          "sense": "phrase:transaction processing"
+        },
+        {
+          "id": "read09-w132",
+          "word": "sap",
+          "start": 117,
+          "end": 120,
+          "lemma": "SAP",
+          "pos": "專有名詞",
+          "meaning": "企業軟體品牌",
+          "sense": "SAP.專有名詞.企業軟體品牌"
+        },
+        {
+          "id": "read09-w133",
+          "word": "s/4hana",
+          "start": 121,
+          "end": 128,
+          "lemma": "S/4HANA",
+          "pos": "專有名詞",
+          "meaning": "企業應用軟體套件",
+          "sense": "S/4HANA.專有名詞.企業應用軟體套件"
+        },
+        {
+          "id": "read09-w134",
+          "word": "is",
+          "start": 129,
+          "end": 131,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read09-w135",
+          "word": "an",
+          "start": 132,
+          "end": 134,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read09-w136",
+          "word": "enterprise",
+          "start": 135,
+          "end": 145,
+          "lemma": "enterprise",
+          "pos": "名詞",
+          "meaning": "企業",
+          "sense": "enterprise.名詞.02"
+        },
+        {
+          "id": "read09-w137",
+          "word": "application",
+          "start": 146,
+          "end": 157,
+          "lemma": "application",
+          "pos": "名詞",
+          "meaning": "應用軟體",
+          "sense": "application.名詞.02"
+        },
+        {
+          "id": "read09-w138",
+          "word": "suite",
+          "start": 158,
+          "end": 163,
+          "lemma": "suite",
+          "pos": "名詞",
+          "meaning": "套件",
+          "sense": "suite.名詞.02"
+        },
+        {
+          "id": "read09-w139",
+          "word": "that",
+          "start": 164,
+          "end": 168,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read09-w140",
+          "word": "runs",
+          "start": 169,
+          "end": 173,
+          "lemma": "run",
+          "pos": "動詞",
+          "meaning": "運作",
+          "sense": "run.動詞.運作"
+        },
+        {
+          "id": "read09-w141",
+          "word": "on",
+          "start": 174,
+          "end": 176,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read09-w142",
+          "word": "this",
+          "start": 177,
+          "end": 181,
+          "lemma": "this",
+          "pos": "限定詞",
+          "meaning": "這個",
+          "sense": "this.限定詞.02"
+        },
+        {
+          "id": "read09-w143",
+          "word": "platform",
+          "start": 182,
+          "end": 190,
+          "lemma": "platform",
+          "pos": "名詞",
+          "meaning": "平台",
+          "sense": "platform.名詞.02"
+        },
+        {
+          "id": "read09-w144",
+          "word": "the",
+          "start": 192,
+          "end": 195,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w145",
+          "word": "distinction",
+          "start": 196,
+          "end": 207,
+          "lemma": "distinction",
+          "pos": "名詞",
+          "meaning": "區別",
+          "sense": "distinction.名詞.02"
+        },
+        {
+          "id": "read09-w146",
+          "word": "matters",
+          "start": 208,
+          "end": 215,
+          "lemma": "matter",
+          "pos": "動詞",
+          "meaning": "很重要",
+          "sense": "matter.動詞.02"
+        },
+        {
+          "id": "read09-w147",
+          "word": "when",
+          "start": 216,
+          "end": 220,
+          "lemma": "when",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "when.連接詞.02"
+        },
+        {
+          "id": "read09-w148",
+          "word": "a",
+          "start": 221,
+          "end": 222,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w149",
+          "word": "project",
+          "start": 223,
+          "end": 230,
+          "lemma": "project",
+          "pos": "名詞",
+          "meaning": "專案",
+          "sense": "project.名詞.專案"
+        },
+        {
+          "id": "read09-w150",
+          "word": "team",
+          "start": 231,
+          "end": 235,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read09-w151",
+          "word": "has",
+          "start": 236,
+          "end": 239,
+          "lemma": "have",
+          "pos": "助動詞",
+          "meaning": "必須",
+          "sense": "have.助動詞.必須"
+        },
+        {
+          "id": "read09-w152",
+          "word": "to",
+          "start": 240,
+          "end": 242,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read09-w153",
+          "word": "decide",
+          "start": 243,
+          "end": 249,
+          "lemma": "decide",
+          "pos": "動詞",
+          "meaning": "決定",
+          "sense": "decide.動詞.02"
+        },
+        {
+          "id": "read09-w154",
+          "word": "where",
+          "start": 250,
+          "end": 255,
+          "lemma": "where",
+          "pos": "副詞",
+          "meaning": "哪裡",
+          "sense": "where.副詞.02"
+        },
+        {
+          "id": "read09-w155",
+          "word": "to",
+          "start": 256,
+          "end": 258,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read09-w156",
+          "word": "investigate",
+          "start": 259,
+          "end": 270,
+          "lemma": "investigate",
+          "pos": "動詞",
+          "meaning": "調查",
+          "sense": "investigate.動詞.02"
+        },
+        {
+          "id": "read09-w157",
+          "word": "a",
+          "start": 271,
+          "end": 272,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w158",
+          "word": "delay",
+          "start": 273,
+          "end": 278,
+          "lemma": "delay",
+          "pos": "名詞",
+          "meaning": "延誤",
+          "sense": "delay.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read09-s9",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 116,
+          "text": "SAP HANA is a database platform that supports both transaction processing and analytical queries on the same system.",
+          "translation": "SAP HANA 是資料庫平台，能在同一套系統上支援交易處理和分析查詢。",
+          "occurrenceIds": [
+            "read09-w112",
+            "read09-w113",
+            "read09-w114",
+            "read09-w115",
+            "read09-w116",
+            "read09-w117",
+            "read09-w118",
+            "read09-w119",
+            "read09-w120",
+            "read09-w121",
+            "read09-w122",
+            "read09-w123",
+            "read09-w124",
+            "read09-w125",
+            "read09-w126",
+            "read09-w127",
+            "read09-w128",
+            "read09-w129",
+            "read09-f130",
+            "read09-f131"
+          ]
+        },
+        {
+          "id": "read09-s10",
+          "paragraphId": "p3",
+          "start": 117,
+          "end": 191,
+          "text": "SAP S/4HANA is an enterprise application suite that runs on this platform.",
+          "translation": "SAP S/4HANA 則是在這個平台上運作的企業應用軟體套件。",
+          "occurrenceIds": [
+            "read09-w132",
+            "read09-w133",
+            "read09-w134",
+            "read09-w135",
+            "read09-w136",
+            "read09-w137",
+            "read09-w138",
+            "read09-w139",
+            "read09-w140",
+            "read09-w141",
+            "read09-w142",
+            "read09-w143"
+          ]
+        },
+        {
+          "id": "read09-s11",
+          "paragraphId": "p3",
+          "start": 192,
+          "end": 279,
+          "text": "The distinction matters when a project team has to decide where to investigate a delay.",
+          "translation": "專案團隊要決定從哪裡開始追查延遲時，這項區別很重要。",
+          "occurrenceIds": [
+            "read09-w144",
+            "read09-w145",
+            "read09-w146",
+            "read09-w147",
+            "read09-w148",
+            "read09-w149",
+            "read09-w150",
+            "read09-w151",
+            "read09-w152",
+            "read09-w153",
+            "read09-w154",
+            "read09-w155",
+            "read09-w156",
+            "read09-w157",
+            "read09-w158"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Many traditional databases already keep frequently used data in memory. The design of SAP HANA puts in-memory processing at the center of the architecture. It supports both row and column storage. To calculate total sales by store, a query may need only a few columns from a wide table. Storing values from each column together can reduce the amount of data the system has to read.",
+      "occurrences": [
+        {
+          "id": "read09-w159",
+          "word": "many",
+          "start": 0,
+          "end": 4,
+          "lemma": "many",
+          "pos": "限定詞",
+          "meaning": "許多",
+          "sense": "many.限定詞.02"
+        },
+        {
+          "id": "read09-w160",
+          "word": "traditional",
+          "start": 5,
+          "end": 16,
+          "lemma": "traditional",
+          "pos": "形容詞",
+          "meaning": "傳統的",
+          "sense": "traditional.形容詞.02"
+        },
+        {
+          "id": "read09-w161",
+          "word": "databases",
+          "start": 17,
+          "end": 26,
+          "lemma": "database",
+          "pos": "名詞",
+          "meaning": "資料庫",
+          "sense": "database.名詞.02"
+        },
+        {
+          "id": "read09-w162",
+          "word": "already",
+          "start": 27,
+          "end": 34,
+          "lemma": "already",
+          "pos": "副詞",
+          "meaning": "已經",
+          "sense": "already.副詞.02"
+        },
+        {
+          "id": "read09-w163",
+          "word": "keep",
+          "start": 35,
+          "end": 39,
+          "lemma": "keep",
+          "pos": "動詞",
+          "meaning": "保留",
+          "sense": "keep.動詞.保留"
+        },
+        {
+          "id": "read09-w164",
+          "word": "frequently",
+          "start": 40,
+          "end": 50,
+          "lemma": "frequently",
+          "pos": "副詞",
+          "meaning": "經常",
+          "sense": "frequently.副詞.02"
+        },
+        {
+          "id": "read09-w165",
+          "word": "used",
+          "start": 51,
+          "end": 55,
+          "lemma": "use",
+          "pos": "動詞",
+          "meaning": "使用",
+          "sense": "use.動詞.02"
+        },
+        {
+          "id": "read09-w166",
+          "word": "data",
+          "start": 56,
+          "end": 60,
+          "lemma": "data",
+          "pos": "名詞",
+          "meaning": "資料",
+          "sense": "data.名詞.02"
+        },
+        {
+          "id": "read09-w167",
+          "word": "in",
+          "start": 61,
+          "end": 63,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read09-w168",
+          "word": "memory",
+          "start": 64,
+          "end": 70,
+          "lemma": "memory",
+          "pos": "名詞",
+          "meaning": "記憶體",
+          "sense": "memory.名詞.02"
+        },
+        {
+          "id": "read09-f169",
+          "word": "in memory",
+          "start": 61,
+          "end": 70,
+          "lemma": "in memory",
+          "pos": "片語",
+          "meaning": "在記憶體中",
+          "sense": "phrase:in memory"
+        },
+        {
+          "id": "read09-w170",
+          "word": "the",
+          "start": 72,
+          "end": 75,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w171",
+          "word": "design",
+          "start": 76,
+          "end": 82,
+          "lemma": "design",
+          "pos": "名詞",
+          "meaning": "設計",
+          "sense": "design.名詞.02"
+        },
+        {
+          "id": "read09-w172",
+          "word": "of",
+          "start": 83,
+          "end": 85,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read09-w173",
+          "word": "sap",
+          "start": 86,
+          "end": 89,
+          "lemma": "SAP",
+          "pos": "專有名詞",
+          "meaning": "企業軟體品牌",
+          "sense": "SAP.專有名詞.企業軟體品牌"
+        },
+        {
+          "id": "read09-w174",
+          "word": "hana",
+          "start": 90,
+          "end": 94,
+          "lemma": "HANA",
+          "pos": "名詞",
+          "meaning": "資料庫平台",
+          "sense": "HANA.名詞.資料庫平台"
+        },
+        {
+          "id": "read09-w175",
+          "word": "puts",
+          "start": 95,
+          "end": 99,
+          "lemma": "put",
+          "pos": "動詞",
+          "meaning": "放置",
+          "sense": "put.動詞.02"
+        },
+        {
+          "id": "read09-w176",
+          "word": "in-memory",
+          "start": 100,
+          "end": 109,
+          "lemma": "in-memory",
+          "pos": "形容詞",
+          "meaning": "在記憶體內進行的",
+          "sense": "in-memory.形容詞.在記憶體內進行的"
+        },
+        {
+          "id": "read09-w177",
+          "word": "processing",
+          "start": 110,
+          "end": 120,
+          "lemma": "processing",
+          "pos": "名詞",
+          "meaning": "處理",
+          "sense": "processing.名詞.02"
+        },
+        {
+          "id": "read09-w178",
+          "word": "at",
+          "start": 121,
+          "end": 123,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read09-w179",
+          "word": "the",
+          "start": 124,
+          "end": 127,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w180",
+          "word": "center",
+          "start": 128,
+          "end": 134,
+          "lemma": "center",
+          "pos": "名詞",
+          "meaning": "中心",
+          "sense": "center.名詞.02"
+        },
+        {
+          "id": "read09-w181",
+          "word": "of",
+          "start": 135,
+          "end": 137,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read09-w182",
+          "word": "the",
+          "start": 138,
+          "end": 141,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w183",
+          "word": "architecture",
+          "start": 142,
+          "end": 154,
+          "lemma": "architecture",
+          "pos": "名詞",
+          "meaning": "架構",
+          "sense": "architecture.名詞.02"
+        },
+        {
+          "id": "read09-f184",
+          "word": "sap hana",
+          "start": 86,
+          "end": 94,
+          "lemma": "sap hana",
+          "pos": "片語",
+          "meaning": "SAP 記憶體資料庫平台",
+          "sense": "phrase:sap hana"
+        },
+        {
+          "id": "read09-f185",
+          "word": "in-memory processing",
+          "start": 100,
+          "end": 120,
+          "lemma": "in-memory processing",
+          "pos": "片語",
+          "meaning": "記憶體內運算",
+          "sense": "phrase:in-memory processing"
+        },
+        {
+          "id": "read09-w186",
+          "word": "it",
+          "start": 156,
+          "end": 158,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read09-w187",
+          "word": "supports",
+          "start": 159,
+          "end": 167,
+          "lemma": "support",
+          "pos": "動詞",
+          "meaning": "支援",
+          "sense": "support.動詞.02"
+        },
+        {
+          "id": "read09-w188",
+          "word": "both",
+          "start": 168,
+          "end": 172,
+          "lemma": "both",
+          "pos": "限定詞",
+          "meaning": "兩者",
+          "sense": "both.限定詞.02"
+        },
+        {
+          "id": "read09-w189",
+          "word": "row",
+          "start": 173,
+          "end": 176,
+          "lemma": "row",
+          "pos": "名詞",
+          "meaning": "列",
+          "sense": "row.名詞.02"
+        },
+        {
+          "id": "read09-w190",
+          "word": "and",
+          "start": 177,
+          "end": 180,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read09-w191",
+          "word": "column",
+          "start": 181,
+          "end": 187,
+          "lemma": "column",
+          "pos": "名詞",
+          "meaning": "欄位",
+          "sense": "column.名詞.02"
+        },
+        {
+          "id": "read09-w192",
+          "word": "storage",
+          "start": 188,
+          "end": 195,
+          "lemma": "storage",
+          "pos": "名詞",
+          "meaning": "儲存空間",
+          "sense": "storage.名詞.儲存空間"
+        },
+        {
+          "id": "read09-w193",
+          "word": "to",
+          "start": 197,
+          "end": 199,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read09-w194",
+          "word": "calculate",
+          "start": 200,
+          "end": 209,
+          "lemma": "calculate",
+          "pos": "動詞",
+          "meaning": "計算",
+          "sense": "calculate.動詞.02"
+        },
+        {
+          "id": "read09-w195",
+          "word": "total",
+          "start": 210,
+          "end": 215,
+          "lemma": "total",
+          "pos": "形容詞",
+          "meaning": "總計的",
+          "sense": "total.形容詞.02"
+        },
+        {
+          "id": "read09-w196",
+          "word": "sales",
+          "start": 216,
+          "end": 221,
+          "lemma": "sale",
+          "pos": "名詞",
+          "meaning": "銷售",
+          "sense": "sale.名詞.02"
+        },
+        {
+          "id": "read09-w197",
+          "word": "by",
+          "start": 222,
+          "end": 224,
+          "lemma": "by",
+          "pos": "介系詞",
+          "meaning": "由",
+          "sense": "by.介系詞.02"
+        },
+        {
+          "id": "read09-w198",
+          "word": "store",
+          "start": 225,
+          "end": 230,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read09-w199",
+          "word": "a",
+          "start": 232,
+          "end": 233,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w200",
+          "word": "query",
+          "start": 234,
+          "end": 239,
+          "lemma": "query",
+          "pos": "名詞",
+          "meaning": "查詢",
+          "sense": "query.名詞.02"
+        },
+        {
+          "id": "read09-w201",
+          "word": "may",
+          "start": 240,
+          "end": 243,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read09-w202",
+          "word": "need",
+          "start": 244,
+          "end": 248,
+          "lemma": "need",
+          "pos": "動詞",
+          "meaning": "需要",
+          "sense": "need.動詞.02"
+        },
+        {
+          "id": "read09-w203",
+          "word": "only",
+          "start": 249,
+          "end": 253,
+          "lemma": "only",
+          "pos": "副詞",
+          "meaning": "只有",
+          "sense": "only.副詞.02"
+        },
+        {
+          "id": "read09-w204",
+          "word": "a",
+          "start": 254,
+          "end": 255,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w205",
+          "word": "few",
+          "start": 256,
+          "end": 259,
+          "lemma": "few",
+          "pos": "限定詞",
+          "meaning": "少數的",
+          "sense": "few.限定詞.02"
+        },
+        {
+          "id": "read09-w206",
+          "word": "columns",
+          "start": 260,
+          "end": 267,
+          "lemma": "column",
+          "pos": "名詞",
+          "meaning": "欄位",
+          "sense": "column.名詞.02"
+        },
+        {
+          "id": "read09-w207",
+          "word": "from",
+          "start": 268,
+          "end": 272,
+          "lemma": "from",
+          "pos": "介系詞",
+          "meaning": "從",
+          "sense": "from.介系詞.02"
+        },
+        {
+          "id": "read09-w208",
+          "word": "a",
+          "start": 273,
+          "end": 274,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w209",
+          "word": "wide",
+          "start": 275,
+          "end": 279,
+          "lemma": "wide",
+          "pos": "形容詞",
+          "meaning": "寬的",
+          "sense": "wide.形容詞.02"
+        },
+        {
+          "id": "read09-w210",
+          "word": "table",
+          "start": 280,
+          "end": 285,
+          "lemma": "table",
+          "pos": "名詞",
+          "meaning": "資料表",
+          "sense": "table.名詞.資料表"
+        },
+        {
+          "id": "read09-w211",
+          "word": "storing",
+          "start": 287,
+          "end": 294,
+          "lemma": "store",
+          "pos": "動詞",
+          "meaning": "儲存",
+          "sense": "store.動詞.儲存"
+        },
+        {
+          "id": "read09-w212",
+          "word": "values",
+          "start": 295,
+          "end": 301,
+          "lemma": "value",
+          "pos": "名詞",
+          "meaning": "資料值",
+          "sense": "value.名詞.資料值"
+        },
+        {
+          "id": "read09-w213",
+          "word": "from",
+          "start": 302,
+          "end": 306,
+          "lemma": "from",
+          "pos": "介系詞",
+          "meaning": "從",
+          "sense": "from.介系詞.02"
+        },
+        {
+          "id": "read09-w214",
+          "word": "each",
+          "start": 307,
+          "end": 311,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read09-w215",
+          "word": "column",
+          "start": 312,
+          "end": 318,
+          "lemma": "column",
+          "pos": "名詞",
+          "meaning": "欄位",
+          "sense": "column.名詞.02"
+        },
+        {
+          "id": "read09-w216",
+          "word": "together",
+          "start": 319,
+          "end": 327,
+          "lemma": "together",
+          "pos": "副詞",
+          "meaning": "一起",
+          "sense": "together.副詞.02"
+        },
+        {
+          "id": "read09-w217",
+          "word": "can",
+          "start": 328,
+          "end": 331,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read09-w218",
+          "word": "reduce",
+          "start": 332,
+          "end": 338,
+          "lemma": "reduce",
+          "pos": "動詞",
+          "meaning": "減少",
+          "sense": "reduce.動詞.02"
+        },
+        {
+          "id": "read09-w219",
+          "word": "the",
+          "start": 339,
+          "end": 342,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w220",
+          "word": "amount",
+          "start": 343,
+          "end": 349,
+          "lemma": "amount",
+          "pos": "名詞",
+          "meaning": "數量",
+          "sense": "amount.名詞.02"
+        },
+        {
+          "id": "read09-w221",
+          "word": "of",
+          "start": 350,
+          "end": 352,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read09-w222",
+          "word": "data",
+          "start": 353,
+          "end": 357,
+          "lemma": "data",
+          "pos": "名詞",
+          "meaning": "資料",
+          "sense": "data.名詞.02"
+        },
+        {
+          "id": "read09-w223",
+          "word": "the",
+          "start": 358,
+          "end": 361,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w224",
+          "word": "system",
+          "start": 362,
+          "end": 368,
+          "lemma": "system",
+          "pos": "名詞",
+          "meaning": "系統",
+          "sense": "system.名詞.02"
+        },
+        {
+          "id": "read09-w225",
+          "word": "has",
+          "start": 369,
+          "end": 372,
+          "lemma": "have",
+          "pos": "助動詞",
+          "meaning": "必須",
+          "sense": "have.助動詞.必須"
+        },
+        {
+          "id": "read09-w226",
+          "word": "to",
+          "start": 373,
+          "end": 375,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read09-w227",
+          "word": "read",
+          "start": 376,
+          "end": 380,
+          "lemma": "read",
+          "pos": "動詞",
+          "meaning": "讀取",
+          "sense": "read.動詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read09-s12",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 71,
+          "text": "Many traditional databases already keep frequently used data in memory.",
+          "translation": "許多傳統資料庫本來就會把常用資料放在記憶體裡。",
+          "occurrenceIds": [
+            "read09-w159",
+            "read09-w160",
+            "read09-w161",
+            "read09-w162",
+            "read09-w163",
+            "read09-w164",
+            "read09-w165",
+            "read09-w166",
+            "read09-w167",
+            "read09-w168",
+            "read09-f169"
+          ]
+        },
+        {
+          "id": "read09-s13",
+          "paragraphId": "p4",
+          "start": 72,
+          "end": 155,
+          "text": "The design of SAP HANA puts in-memory processing at the center of the architecture.",
+          "translation": "SAP HANA 則以記憶體內運算為架構核心。",
+          "occurrenceIds": [
+            "read09-w170",
+            "read09-w171",
+            "read09-w172",
+            "read09-w173",
+            "read09-w174",
+            "read09-w175",
+            "read09-w176",
+            "read09-w177",
+            "read09-w178",
+            "read09-w179",
+            "read09-w180",
+            "read09-w181",
+            "read09-w182",
+            "read09-w183",
+            "read09-f184",
+            "read09-f185"
+          ]
+        },
+        {
+          "id": "read09-s14",
+          "paragraphId": "p4",
+          "start": 156,
+          "end": 196,
+          "text": "It supports both row and column storage.",
+          "translation": "它同時支援列式與欄式儲存。",
+          "occurrenceIds": [
+            "read09-w186",
+            "read09-w187",
+            "read09-w188",
+            "read09-w189",
+            "read09-w190",
+            "read09-w191",
+            "read09-w192"
+          ]
+        },
+        {
+          "id": "read09-s15",
+          "paragraphId": "p4",
+          "start": 197,
+          "end": 286,
+          "text": "To calculate total sales by store, a query may need only a few columns from a wide table.",
+          "translation": "要計算各店銷售總額，查詢可能只需要從欄位很多的資料表讀取幾個欄位。",
+          "occurrenceIds": [
+            "read09-w193",
+            "read09-w194",
+            "read09-w195",
+            "read09-w196",
+            "read09-w197",
+            "read09-w198",
+            "read09-w199",
+            "read09-w200",
+            "read09-w201",
+            "read09-w202",
+            "read09-w203",
+            "read09-w204",
+            "read09-w205",
+            "read09-w206",
+            "read09-w207",
+            "read09-w208",
+            "read09-w209",
+            "read09-w210"
+          ]
+        },
+        {
+          "id": "read09-s16",
+          "paragraphId": "p4",
+          "start": 287,
+          "end": 381,
+          "text": "Storing values from each column together can reduce the amount of data the system has to read.",
+          "translation": "把同一欄的值集中儲存，可以減少系統需要讀取的資料量。",
+          "occurrenceIds": [
+            "read09-w211",
+            "read09-w212",
+            "read09-w213",
+            "read09-w214",
+            "read09-w215",
+            "read09-w216",
+            "read09-w217",
+            "read09-w218",
+            "read09-w219",
+            "read09-w220",
+            "read09-w221",
+            "read09-w222",
+            "read09-w223",
+            "read09-w224",
+            "read09-w225",
+            "read09-w226",
+            "read09-w227"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "What happens if the power fails? The database periodically writes changed data to persistent storage at savepoints. During recovery, it can use the last completed savepoint and replay subsequent redo log entries to recover committed changes. A separate policy determines how long to retain historical transaction records. A backup serves a different purpose, especially if the storage device itself is damaged.",
+      "occurrences": [
+        {
+          "id": "read09-w228",
+          "word": "what",
+          "start": 0,
+          "end": 4,
+          "lemma": "what",
+          "pos": "代名詞",
+          "meaning": "什麼",
+          "sense": "what.代名詞.02"
+        },
+        {
+          "id": "read09-w229",
+          "word": "happens",
+          "start": 5,
+          "end": 12,
+          "lemma": "happen",
+          "pos": "動詞",
+          "meaning": "發生",
+          "sense": "happen.動詞.02"
+        },
+        {
+          "id": "read09-w230",
+          "word": "if",
+          "start": 13,
+          "end": 15,
+          "lemma": "if",
+          "pos": "連接詞",
+          "meaning": "如果",
+          "sense": "if.連接詞.02"
+        },
+        {
+          "id": "read09-w231",
+          "word": "the",
+          "start": 16,
+          "end": 19,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w232",
+          "word": "power",
+          "start": 20,
+          "end": 25,
+          "lemma": "power",
+          "pos": "名詞",
+          "meaning": "電力",
+          "sense": "power.名詞.02"
+        },
+        {
+          "id": "read09-w233",
+          "word": "fails",
+          "start": 26,
+          "end": 31,
+          "lemma": "fail",
+          "pos": "動詞",
+          "meaning": "中斷",
+          "sense": "fail.動詞.中斷"
+        },
+        {
+          "id": "read09-w234",
+          "word": "the",
+          "start": 33,
+          "end": 36,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w235",
+          "word": "database",
+          "start": 37,
+          "end": 45,
+          "lemma": "database",
+          "pos": "名詞",
+          "meaning": "資料庫",
+          "sense": "database.名詞.02"
+        },
+        {
+          "id": "read09-w236",
+          "word": "periodically",
+          "start": 46,
+          "end": 58,
+          "lemma": "periodically",
+          "pos": "副詞",
+          "meaning": "定期",
+          "sense": "periodically.副詞.02"
+        },
+        {
+          "id": "read09-w237",
+          "word": "writes",
+          "start": 59,
+          "end": 65,
+          "lemma": "write",
+          "pos": "動詞",
+          "meaning": "寫入",
+          "sense": "write.動詞.寫入"
+        },
+        {
+          "id": "read09-w238",
+          "word": "changed",
+          "start": 66,
+          "end": 73,
+          "lemma": "change",
+          "pos": "形容詞",
+          "meaning": "變更過的",
+          "sense": "change.形容詞.02"
+        },
+        {
+          "id": "read09-w239",
+          "word": "data",
+          "start": 74,
+          "end": 78,
+          "lemma": "data",
+          "pos": "名詞",
+          "meaning": "資料",
+          "sense": "data.名詞.02"
+        },
+        {
+          "id": "read09-w240",
+          "word": "to",
+          "start": 79,
+          "end": 81,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read09-w241",
+          "word": "persistent",
+          "start": 82,
+          "end": 92,
+          "lemma": "persistent",
+          "pos": "形容詞",
+          "meaning": "持久的",
+          "sense": "persistent.形容詞.02"
+        },
+        {
+          "id": "read09-w242",
+          "word": "storage",
+          "start": 93,
+          "end": 100,
+          "lemma": "storage",
+          "pos": "名詞",
+          "meaning": "儲存空間",
+          "sense": "storage.名詞.儲存空間"
+        },
+        {
+          "id": "read09-w243",
+          "word": "at",
+          "start": 101,
+          "end": 103,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read09-w244",
+          "word": "savepoints",
+          "start": 104,
+          "end": 114,
+          "lemma": "savepoint",
+          "pos": "名詞",
+          "meaning": "儲存點",
+          "sense": "savepoint.名詞.02"
+        },
+        {
+          "id": "read09-f245",
+          "word": "persistent storage",
+          "start": 82,
+          "end": 100,
+          "lemma": "persistent storage",
+          "pos": "片語",
+          "meaning": "持久性儲存空間",
+          "sense": "phrase:persistent storage"
+        },
+        {
+          "id": "read09-w246",
+          "word": "during",
+          "start": 116,
+          "end": 122,
+          "lemma": "during",
+          "pos": "介系詞",
+          "meaning": "在…期間",
+          "sense": "during.介系詞.02"
+        },
+        {
+          "id": "read09-w247",
+          "word": "recovery",
+          "start": 123,
+          "end": 131,
+          "lemma": "recovery",
+          "pos": "名詞",
+          "meaning": "復原",
+          "sense": "recovery.名詞.02"
+        },
+        {
+          "id": "read09-w248",
+          "word": "it",
+          "start": 133,
+          "end": 135,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read09-w249",
+          "word": "can",
+          "start": 136,
+          "end": 139,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read09-w250",
+          "word": "use",
+          "start": 140,
+          "end": 143,
+          "lemma": "use",
+          "pos": "動詞",
+          "meaning": "使用",
+          "sense": "use.動詞.02"
+        },
+        {
+          "id": "read09-w251",
+          "word": "the",
+          "start": 144,
+          "end": 147,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w252",
+          "word": "last",
+          "start": 148,
+          "end": 152,
+          "lemma": "last",
+          "pos": "形容詞",
+          "meaning": "最後的",
+          "sense": "last.形容詞.02"
+        },
+        {
+          "id": "read09-w253",
+          "word": "completed",
+          "start": 153,
+          "end": 162,
+          "lemma": "complete",
+          "pos": "形容詞",
+          "meaning": "已完成的",
+          "sense": "complete.形容詞.02"
+        },
+        {
+          "id": "read09-w254",
+          "word": "savepoint",
+          "start": 163,
+          "end": 172,
+          "lemma": "savepoint",
+          "pos": "名詞",
+          "meaning": "儲存點",
+          "sense": "savepoint.名詞.02"
+        },
+        {
+          "id": "read09-w255",
+          "word": "and",
+          "start": 173,
+          "end": 176,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read09-w256",
+          "word": "replay",
+          "start": 177,
+          "end": 183,
+          "lemma": "replay",
+          "pos": "動詞",
+          "meaning": "重播",
+          "sense": "replay.動詞.02"
+        },
+        {
+          "id": "read09-w257",
+          "word": "subsequent",
+          "start": 184,
+          "end": 194,
+          "lemma": "subsequent",
+          "pos": "形容詞",
+          "meaning": "後續的",
+          "sense": "subsequent.形容詞.02"
+        },
+        {
+          "id": "read09-w258",
+          "word": "redo",
+          "start": 195,
+          "end": 199,
+          "lemma": "redo",
+          "pos": "名詞",
+          "meaning": "重做",
+          "sense": "redo.名詞.02"
+        },
+        {
+          "id": "read09-w259",
+          "word": "log",
+          "start": 200,
+          "end": 203,
+          "lemma": "log",
+          "pos": "名詞",
+          "meaning": "日誌",
+          "sense": "log.名詞.02"
+        },
+        {
+          "id": "read09-w260",
+          "word": "entries",
+          "start": 204,
+          "end": 211,
+          "lemma": "entry",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "entry.名詞.02"
+        },
+        {
+          "id": "read09-w261",
+          "word": "to",
+          "start": 212,
+          "end": 214,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read09-w262",
+          "word": "recover",
+          "start": 215,
+          "end": 222,
+          "lemma": "recover",
+          "pos": "動詞",
+          "meaning": "還原",
+          "sense": "recover.動詞.02"
+        },
+        {
+          "id": "read09-w263",
+          "word": "committed",
+          "start": 223,
+          "end": 232,
+          "lemma": "committed",
+          "pos": "形容詞",
+          "meaning": "已提交的",
+          "sense": "committed.形容詞.02"
+        },
+        {
+          "id": "read09-w264",
+          "word": "changes",
+          "start": 233,
+          "end": 240,
+          "lemma": "change",
+          "pos": "名詞",
+          "meaning": "變更",
+          "sense": "change.名詞.02"
+        },
+        {
+          "id": "read09-f265",
+          "word": "redo log",
+          "start": 195,
+          "end": 203,
+          "lemma": "redo log",
+          "pos": "片語",
+          "meaning": "重做日誌",
+          "sense": "phrase:redo log"
+        },
+        {
+          "id": "read09-w266",
+          "word": "a",
+          "start": 242,
+          "end": 243,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w267",
+          "word": "separate",
+          "start": 244,
+          "end": 252,
+          "lemma": "separate",
+          "pos": "形容詞",
+          "meaning": "獨立的",
+          "sense": "separate.形容詞.02"
+        },
+        {
+          "id": "read09-w268",
+          "word": "policy",
+          "start": 253,
+          "end": 259,
+          "lemma": "policy",
+          "pos": "名詞",
+          "meaning": "政策",
+          "sense": "policy.名詞.02"
+        },
+        {
+          "id": "read09-w269",
+          "word": "determines",
+          "start": 260,
+          "end": 270,
+          "lemma": "determine",
+          "pos": "動詞",
+          "meaning": "決定",
+          "sense": "determine.動詞.02"
+        },
+        {
+          "id": "read09-w270",
+          "word": "how",
+          "start": 271,
+          "end": 274,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read09-w271",
+          "word": "long",
+          "start": 275,
+          "end": 279,
+          "lemma": "long",
+          "pos": "副詞",
+          "meaning": "多久",
+          "sense": "long.副詞.多久"
+        },
+        {
+          "id": "read09-w272",
+          "word": "to",
+          "start": 280,
+          "end": 282,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read09-w273",
+          "word": "retain",
+          "start": 283,
+          "end": 289,
+          "lemma": "retain",
+          "pos": "動詞",
+          "meaning": "保留",
+          "sense": "retain.動詞.data"
+        },
+        {
+          "id": "read09-w274",
+          "word": "historical",
+          "start": 290,
+          "end": 300,
+          "lemma": "historical",
+          "pos": "形容詞",
+          "meaning": "歷史的",
+          "sense": "historical.形容詞.02"
+        },
+        {
+          "id": "read09-w275",
+          "word": "transaction",
+          "start": 301,
+          "end": 312,
+          "lemma": "transaction",
+          "pos": "名詞",
+          "meaning": "交易",
+          "sense": "transaction.名詞.02"
+        },
+        {
+          "id": "read09-w276",
+          "word": "records",
+          "start": 313,
+          "end": 320,
+          "lemma": "record",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "record.名詞.紀錄"
+        },
+        {
+          "id": "read09-f277",
+          "word": "retain historical transaction records",
+          "start": 283,
+          "end": 320,
+          "lemma": "retain historical transaction records",
+          "pos": "片語",
+          "meaning": "保存歷史交易紀錄",
+          "sense": "phrase:retain historical transaction records"
+        },
+        {
+          "id": "read09-f278",
+          "word": "how long",
+          "start": 271,
+          "end": 279,
+          "lemma": "how long",
+          "pos": "片語",
+          "meaning": "多久",
+          "sense": "phrase:how long"
+        },
+        {
+          "id": "read09-f279",
+          "word": "historical transaction records",
+          "start": 290,
+          "end": 320,
+          "lemma": "historical transaction records",
+          "pos": "片語",
+          "meaning": "歷史交易紀錄",
+          "sense": "phrase:historical transaction records"
+        },
+        {
+          "id": "read09-w280",
+          "word": "a",
+          "start": 322,
+          "end": 323,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w281",
+          "word": "backup",
+          "start": 324,
+          "end": 330,
+          "lemma": "backup",
+          "pos": "名詞",
+          "meaning": "備份",
+          "sense": "backup.名詞.備份"
+        },
+        {
+          "id": "read09-w282",
+          "word": "serves",
+          "start": 331,
+          "end": 337,
+          "lemma": "serve",
+          "pos": "動詞",
+          "meaning": "有…用途",
+          "sense": "serve.動詞.02"
+        },
+        {
+          "id": "read09-w283",
+          "word": "a",
+          "start": 338,
+          "end": 339,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read09-w284",
+          "word": "different",
+          "start": 340,
+          "end": 349,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read09-w285",
+          "word": "purpose",
+          "start": 350,
+          "end": 357,
+          "lemma": "purpose",
+          "pos": "名詞",
+          "meaning": "用途",
+          "sense": "purpose.名詞.02"
+        },
+        {
+          "id": "read09-w286",
+          "word": "especially",
+          "start": 359,
+          "end": 369,
+          "lemma": "especially",
+          "pos": "副詞",
+          "meaning": "尤其",
+          "sense": "especially.副詞.02"
+        },
+        {
+          "id": "read09-w287",
+          "word": "if",
+          "start": 370,
+          "end": 372,
+          "lemma": "if",
+          "pos": "連接詞",
+          "meaning": "如果",
+          "sense": "if.連接詞.02"
+        },
+        {
+          "id": "read09-w288",
+          "word": "the",
+          "start": 373,
+          "end": 376,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w289",
+          "word": "storage",
+          "start": 377,
+          "end": 384,
+          "lemma": "storage",
+          "pos": "名詞",
+          "meaning": "儲存空間",
+          "sense": "storage.名詞.儲存空間"
+        },
+        {
+          "id": "read09-w290",
+          "word": "device",
+          "start": 385,
+          "end": 391,
+          "lemma": "device",
+          "pos": "名詞",
+          "meaning": "裝置",
+          "sense": "device.名詞.02"
+        },
+        {
+          "id": "read09-w291",
+          "word": "itself",
+          "start": 392,
+          "end": 398,
+          "lemma": "itself",
+          "pos": "代名詞",
+          "meaning": "本身",
+          "sense": "itself.代名詞.02"
+        },
+        {
+          "id": "read09-w292",
+          "word": "is",
+          "start": 399,
+          "end": 401,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read09-w293",
+          "word": "damaged",
+          "start": 402,
+          "end": 409,
+          "lemma": "damaged",
+          "pos": "形容詞",
+          "meaning": "損壞的",
+          "sense": "damaged.形容詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read09-s17",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 32,
+          "text": "What happens if the power fails?",
+          "translation": "如果突然斷電呢？",
+          "occurrenceIds": [
+            "read09-w228",
+            "read09-w229",
+            "read09-w230",
+            "read09-w231",
+            "read09-w232",
+            "read09-w233"
+          ]
+        },
+        {
+          "id": "read09-s18",
+          "paragraphId": "p5",
+          "start": 33,
+          "end": 115,
+          "text": "The database periodically writes changed data to persistent storage at savepoints.",
+          "translation": "資料庫會定期在儲存點將變更過的資料寫入持久性儲存空間。",
+          "occurrenceIds": [
+            "read09-w234",
+            "read09-w235",
+            "read09-w236",
+            "read09-w237",
+            "read09-w238",
+            "read09-w239",
+            "read09-w240",
+            "read09-w241",
+            "read09-w242",
+            "read09-w243",
+            "read09-w244",
+            "read09-f245"
+          ]
+        },
+        {
+          "id": "read09-s19",
+          "paragraphId": "p5",
+          "start": 116,
+          "end": 241,
+          "text": "During recovery, it can use the last completed savepoint and replay subsequent redo log entries to recover committed changes.",
+          "translation": "復原時，它可以利用最後一個完成的儲存點，重播之後的重做日誌紀錄，以還原已提交的變更。",
+          "occurrenceIds": [
+            "read09-w246",
+            "read09-w247",
+            "read09-w248",
+            "read09-w249",
+            "read09-w250",
+            "read09-w251",
+            "read09-w252",
+            "read09-w253",
+            "read09-w254",
+            "read09-w255",
+            "read09-w256",
+            "read09-w257",
+            "read09-w258",
+            "read09-w259",
+            "read09-w260",
+            "read09-w261",
+            "read09-w262",
+            "read09-w263",
+            "read09-w264",
+            "read09-f265"
+          ]
+        },
+        {
+          "id": "read09-s20",
+          "paragraphId": "p5",
+          "start": 242,
+          "end": 321,
+          "text": "A separate policy determines how long to retain historical transaction records.",
+          "translation": "至於歷史交易紀錄要保存多久，則由另一套政策決定。",
+          "occurrenceIds": [
+            "read09-w266",
+            "read09-w267",
+            "read09-w268",
+            "read09-w269",
+            "read09-w270",
+            "read09-w271",
+            "read09-w272",
+            "read09-w273",
+            "read09-w274",
+            "read09-w275",
+            "read09-w276",
+            "read09-f277",
+            "read09-f278",
+            "read09-f279"
+          ]
+        },
+        {
+          "id": "read09-s21",
+          "paragraphId": "p5",
+          "start": 322,
+          "end": 410,
+          "text": "A backup serves a different purpose, especially if the storage device itself is damaged.",
+          "translation": "備份則有不同用途，尤其是在儲存裝置本身損壞的情況下。",
+          "occurrenceIds": [
+            "read09-w280",
+            "read09-w281",
+            "read09-w282",
+            "read09-w283",
+            "read09-w284",
+            "read09-w285",
+            "read09-w286",
+            "read09-w287",
+            "read09-w288",
+            "read09-w289",
+            "read09-w290",
+            "read09-w291",
+            "read09-w292",
+            "read09-w293"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "text": "For the director, real-time reporting still depends on the entire path from the store to the dashboard. If the only connection runs at night, that schedule remains the constraint.",
+      "occurrences": [
+        {
+          "id": "read09-w294",
+          "word": "for",
+          "start": 0,
+          "end": 3,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read09-w295",
+          "word": "the",
+          "start": 4,
+          "end": 7,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w296",
+          "word": "director",
+          "start": 8,
+          "end": 16,
+          "lemma": "director",
+          "pos": "名詞",
+          "meaning": "主管",
+          "sense": "director.名詞.02"
+        },
+        {
+          "id": "read09-w297",
+          "word": "real-time",
+          "start": 18,
+          "end": 27,
+          "lemma": "real-time",
+          "pos": "形容詞",
+          "meaning": "即時的",
+          "sense": "real-time.形容詞.即時的"
+        },
+        {
+          "id": "read09-w298",
+          "word": "reporting",
+          "start": 28,
+          "end": 37,
+          "lemma": "reporting",
+          "pos": "名詞",
+          "meaning": "報表作業",
+          "sense": "reporting.名詞.02"
+        },
+        {
+          "id": "read09-w299",
+          "word": "still",
+          "start": 38,
+          "end": 43,
+          "lemma": "still",
+          "pos": "副詞",
+          "meaning": "仍然",
+          "sense": "still.副詞.02"
+        },
+        {
+          "id": "read09-w300",
+          "word": "depends",
+          "start": 44,
+          "end": 51,
+          "lemma": "depend",
+          "pos": "動詞",
+          "meaning": "取決於",
+          "sense": "depend.動詞.02"
+        },
+        {
+          "id": "read09-w301",
+          "word": "on",
+          "start": 52,
+          "end": 54,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read09-w302",
+          "word": "the",
+          "start": 55,
+          "end": 58,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w303",
+          "word": "entire",
+          "start": 59,
+          "end": 65,
+          "lemma": "entire",
+          "pos": "形容詞",
+          "meaning": "整個的",
+          "sense": "entire.形容詞.02"
+        },
+        {
+          "id": "read09-w304",
+          "word": "path",
+          "start": 66,
+          "end": 70,
+          "lemma": "path",
+          "pos": "名詞",
+          "meaning": "路徑",
+          "sense": "path.名詞.02"
+        },
+        {
+          "id": "read09-w305",
+          "word": "from",
+          "start": 71,
+          "end": 75,
+          "lemma": "from",
+          "pos": "介系詞",
+          "meaning": "從",
+          "sense": "from.介系詞.02"
+        },
+        {
+          "id": "read09-w306",
+          "word": "the",
+          "start": 76,
+          "end": 79,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w307",
+          "word": "store",
+          "start": 80,
+          "end": 85,
+          "lemma": "store",
+          "pos": "名詞",
+          "meaning": "門市",
+          "sense": "store.名詞.門市"
+        },
+        {
+          "id": "read09-w308",
+          "word": "to",
+          "start": 86,
+          "end": 88,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read09-w309",
+          "word": "the",
+          "start": 89,
+          "end": 92,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w310",
+          "word": "dashboard",
+          "start": 93,
+          "end": 102,
+          "lemma": "dashboard",
+          "pos": "名詞",
+          "meaning": "儀表板",
+          "sense": "dashboard.名詞.02"
+        },
+        {
+          "id": "read09-f311",
+          "word": "real-time reporting",
+          "start": 18,
+          "end": 37,
+          "lemma": "real-time reporting",
+          "pos": "片語",
+          "meaning": "即時報表",
+          "sense": "phrase:real-time reporting"
+        },
+        {
+          "id": "read09-f312",
+          "word": "depends on",
+          "start": 44,
+          "end": 54,
+          "lemma": "depend on",
+          "pos": "片語",
+          "meaning": "取決於",
+          "sense": "phrase:depend on"
+        },
+        {
+          "id": "read09-w313",
+          "word": "if",
+          "start": 104,
+          "end": 106,
+          "lemma": "if",
+          "pos": "連接詞",
+          "meaning": "如果",
+          "sense": "if.連接詞.02"
+        },
+        {
+          "id": "read09-w314",
+          "word": "the",
+          "start": 107,
+          "end": 110,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w315",
+          "word": "only",
+          "start": 111,
+          "end": 115,
+          "lemma": "only",
+          "pos": "副詞",
+          "meaning": "只有",
+          "sense": "only.副詞.02"
+        },
+        {
+          "id": "read09-w316",
+          "word": "connection",
+          "start": 116,
+          "end": 126,
+          "lemma": "connection",
+          "pos": "名詞",
+          "meaning": "資料串接",
+          "sense": "connection.名詞.資料串接"
+        },
+        {
+          "id": "read09-w317",
+          "word": "runs",
+          "start": 127,
+          "end": 131,
+          "lemma": "run",
+          "pos": "動詞",
+          "meaning": "執行",
+          "sense": "run.動詞.執行"
+        },
+        {
+          "id": "read09-w318",
+          "word": "at",
+          "start": 132,
+          "end": 134,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read09-w319",
+          "word": "night",
+          "start": 135,
+          "end": 140,
+          "lemma": "night",
+          "pos": "名詞",
+          "meaning": "夜間",
+          "sense": "night.名詞.02"
+        },
+        {
+          "id": "read09-w320",
+          "word": "that",
+          "start": 142,
+          "end": 146,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read09-w321",
+          "word": "schedule",
+          "start": 147,
+          "end": 155,
+          "lemma": "schedule",
+          "pos": "名詞",
+          "meaning": "時程",
+          "sense": "schedule.名詞.02"
+        },
+        {
+          "id": "read09-w322",
+          "word": "remains",
+          "start": 156,
+          "end": 163,
+          "lemma": "remain",
+          "pos": "動詞",
+          "meaning": "仍然是",
+          "sense": "remain.動詞.02"
+        },
+        {
+          "id": "read09-w323",
+          "word": "the",
+          "start": 164,
+          "end": 167,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read09-w324",
+          "word": "constraint",
+          "start": 168,
+          "end": 178,
+          "lemma": "constraint",
+          "pos": "名詞",
+          "meaning": "限制",
+          "sense": "constraint.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read09-s22",
+          "paragraphId": "p6",
+          "start": 0,
+          "end": 103,
+          "text": "For the director, real-time reporting still depends on the entire path from the store to the dashboard.",
+          "translation": "對那位主管而言，即時報表仍取決於從門市到儀表板的整條資料路徑。",
+          "occurrenceIds": [
+            "read09-w294",
+            "read09-w295",
+            "read09-w296",
+            "read09-w297",
+            "read09-w298",
+            "read09-w299",
+            "read09-w300",
+            "read09-w301",
+            "read09-w302",
+            "read09-w303",
+            "read09-w304",
+            "read09-w305",
+            "read09-w306",
+            "read09-w307",
+            "read09-w308",
+            "read09-w309",
+            "read09-w310",
+            "read09-f311",
+            "read09-f312"
+          ]
+        },
+        {
+          "id": "read09-s23",
+          "paragraphId": "p6",
+          "start": 104,
+          "end": 179,
+          "text": "If the only connection runs at night, that schedule remains the constraint.",
+          "translation": "如果唯一的資料串接只在夜間執行，限制仍在排程。",
+          "occurrenceIds": [
+            "read09-w313",
+            "read09-w314",
+            "read09-w315",
+            "read09-w316",
+            "read09-w317",
+            "read09-w318",
+            "read09-w319",
+            "read09-w320",
+            "read09-w321",
+            "read09-w322",
+            "read09-w323",
+            "read09-w324"
+          ]
+        }
+      ]
+    }
+  ]
+}

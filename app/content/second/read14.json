@@ -1,0 +1,3158 @@
+{
+  "schemaVersion": 2,
+  "id": "read14",
+  "revision": 1,
+  "title": "How Aging Changes the Flavor of Cheese",
+  "titleZh": "起司熟成後，風味為什麼會改變？",
+  "category": "美食科學",
+  "collection": "興趣閱讀",
+  "level": "B1",
+  "wordCount": 255,
+  "estimatedMinutes": 3,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "Introduction to Cheese Chemistry",
+      "url": "https://books.rsc.org/books/edited-volume/2085/chapter/7622562/Introduction-to-Cheese-Chemistry"
+    },
+    {
+      "title": "Biochemistry of cheese ripening",
+      "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1471-0307.2004.00147.x"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "At a cheese counter, you taste two pieces of cheddar from the same dairy. One bends before it breaks. The other falls into small pieces and leaves a sharp taste that lasts long after you swallow. The label gives you a clue about the difference. One cheese has spent much longer in the aging room.",
+      "occurrences": [
+        {
+          "id": "read14-w1",
+          "word": "at",
+          "start": 0,
+          "end": 2,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read14-w2",
+          "word": "a",
+          "start": 3,
+          "end": 4,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read14-w3",
+          "word": "cheese",
+          "start": 5,
+          "end": 11,
+          "lemma": "cheese",
+          "pos": "名詞",
+          "meaning": "起司",
+          "sense": "cheese.名詞.02"
+        },
+        {
+          "id": "read14-w4",
+          "word": "counter",
+          "start": 12,
+          "end": 19,
+          "lemma": "counter",
+          "pos": "名詞",
+          "meaning": "專櫃",
+          "sense": "counter.名詞.02"
+        },
+        {
+          "id": "read14-w5",
+          "word": "you",
+          "start": 21,
+          "end": 24,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read14-w6",
+          "word": "taste",
+          "start": 25,
+          "end": 30,
+          "lemma": "taste",
+          "pos": "動詞",
+          "meaning": "品嚐",
+          "sense": "taste.動詞.02"
+        },
+        {
+          "id": "read14-w7",
+          "word": "two",
+          "start": 31,
+          "end": 34,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read14-w8",
+          "word": "pieces",
+          "start": 35,
+          "end": 41,
+          "lemma": "piece",
+          "pos": "名詞",
+          "meaning": "小塊",
+          "sense": "piece.名詞.02"
+        },
+        {
+          "id": "read14-w9",
+          "word": "of",
+          "start": 42,
+          "end": 44,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read14-w10",
+          "word": "cheddar",
+          "start": 45,
+          "end": 52,
+          "lemma": "cheddar",
+          "pos": "名詞",
+          "meaning": "切達起司",
+          "sense": "cheddar.名詞.02"
+        },
+        {
+          "id": "read14-w11",
+          "word": "from",
+          "start": 53,
+          "end": 57,
+          "lemma": "from",
+          "pos": "介系詞",
+          "meaning": "從",
+          "sense": "from.介系詞.02"
+        },
+        {
+          "id": "read14-w12",
+          "word": "the",
+          "start": 58,
+          "end": 61,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w13",
+          "word": "same",
+          "start": 62,
+          "end": 66,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read14-w14",
+          "word": "dairy",
+          "start": 67,
+          "end": 72,
+          "lemma": "dairy",
+          "pos": "名詞",
+          "meaning": "乳品廠",
+          "sense": "dairy.名詞.02"
+        },
+        {
+          "id": "read14-w15",
+          "word": "one",
+          "start": 74,
+          "end": 77,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read14-w16",
+          "word": "bends",
+          "start": 78,
+          "end": 83,
+          "lemma": "bend",
+          "pos": "動詞",
+          "meaning": "彎曲",
+          "sense": "bend.動詞.02"
+        },
+        {
+          "id": "read14-w17",
+          "word": "before",
+          "start": 84,
+          "end": 90,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read14-w18",
+          "word": "it",
+          "start": 91,
+          "end": 93,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read14-w19",
+          "word": "breaks",
+          "start": 94,
+          "end": 100,
+          "lemma": "break",
+          "pos": "動詞",
+          "meaning": "斷裂",
+          "sense": "break.動詞.02"
+        },
+        {
+          "id": "read14-w20",
+          "word": "the",
+          "start": 102,
+          "end": 105,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w21",
+          "word": "other",
+          "start": 106,
+          "end": 111,
+          "lemma": "other",
+          "pos": "形容詞",
+          "meaning": "其他的",
+          "sense": "other.形容詞.02"
+        },
+        {
+          "id": "read14-w22",
+          "word": "falls",
+          "start": 112,
+          "end": 117,
+          "lemma": "fall",
+          "pos": "動詞",
+          "meaning": "碎成",
+          "sense": "fall.動詞.碎成"
+        },
+        {
+          "id": "read14-w23",
+          "word": "into",
+          "start": 118,
+          "end": 122,
+          "lemma": "into",
+          "pos": "介系詞",
+          "meaning": "進入",
+          "sense": "into.介系詞.02"
+        },
+        {
+          "id": "read14-w24",
+          "word": "small",
+          "start": 123,
+          "end": 128,
+          "lemma": "small",
+          "pos": "形容詞",
+          "meaning": "小的",
+          "sense": "small.形容詞.02"
+        },
+        {
+          "id": "read14-w25",
+          "word": "pieces",
+          "start": 129,
+          "end": 135,
+          "lemma": "piece",
+          "pos": "名詞",
+          "meaning": "小塊",
+          "sense": "piece.名詞.02"
+        },
+        {
+          "id": "read14-w26",
+          "word": "and",
+          "start": 136,
+          "end": 139,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read14-w27",
+          "word": "leaves",
+          "start": 140,
+          "end": 146,
+          "lemma": "leave",
+          "pos": "動詞",
+          "meaning": "留下",
+          "sense": "leave.動詞.留下"
+        },
+        {
+          "id": "read14-w28",
+          "word": "a",
+          "start": 147,
+          "end": 148,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read14-w29",
+          "word": "sharp",
+          "start": 149,
+          "end": 154,
+          "lemma": "sharp",
+          "pos": "形容詞",
+          "meaning": "濃烈的",
+          "sense": "sharp.形容詞.濃烈的"
+        },
+        {
+          "id": "read14-w30",
+          "word": "taste",
+          "start": 155,
+          "end": 160,
+          "lemma": "taste",
+          "pos": "名詞",
+          "meaning": "味道",
+          "sense": "taste.名詞.02"
+        },
+        {
+          "id": "read14-w31",
+          "word": "that",
+          "start": 161,
+          "end": 165,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read14-w32",
+          "word": "lasts",
+          "start": 166,
+          "end": 171,
+          "lemma": "last",
+          "pos": "動詞",
+          "meaning": "持續",
+          "sense": "last.動詞.02"
+        },
+        {
+          "id": "read14-w33",
+          "word": "long",
+          "start": 172,
+          "end": 176,
+          "lemma": "long",
+          "pos": "副詞",
+          "meaning": "長久",
+          "sense": "long.副詞.02"
+        },
+        {
+          "id": "read14-w34",
+          "word": "after",
+          "start": 177,
+          "end": 182,
+          "lemma": "after",
+          "pos": "介系詞",
+          "meaning": "在…之後",
+          "sense": "after.介系詞.02"
+        },
+        {
+          "id": "read14-w35",
+          "word": "you",
+          "start": 183,
+          "end": 186,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read14-w36",
+          "word": "swallow",
+          "start": 187,
+          "end": 194,
+          "lemma": "swallow",
+          "pos": "動詞",
+          "meaning": "吞嚥",
+          "sense": "swallow.動詞.02"
+        },
+        {
+          "id": "read14-f37",
+          "word": "falls into",
+          "start": 112,
+          "end": 122,
+          "lemma": "fall into",
+          "pos": "片語",
+          "meaning": "碎成",
+          "sense": "phrase:fall into"
+        },
+        {
+          "id": "read14-w38",
+          "word": "the",
+          "start": 196,
+          "end": 199,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w39",
+          "word": "label",
+          "start": 200,
+          "end": 205,
+          "lemma": "label",
+          "pos": "名詞",
+          "meaning": "標籤",
+          "sense": "label.名詞.02"
+        },
+        {
+          "id": "read14-w40",
+          "word": "gives",
+          "start": 206,
+          "end": 211,
+          "lemma": "give",
+          "pos": "動詞",
+          "meaning": "提供",
+          "sense": "give.動詞.02"
+        },
+        {
+          "id": "read14-w41",
+          "word": "you",
+          "start": 212,
+          "end": 215,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read14-w42",
+          "word": "a",
+          "start": 216,
+          "end": 217,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read14-w43",
+          "word": "clue",
+          "start": 218,
+          "end": 222,
+          "lemma": "clue",
+          "pos": "名詞",
+          "meaning": "線索",
+          "sense": "clue.名詞.01"
+        },
+        {
+          "id": "read14-w44",
+          "word": "about",
+          "start": 223,
+          "end": 228,
+          "lemma": "about",
+          "pos": "介系詞",
+          "meaning": "關於",
+          "sense": "about.介系詞.02"
+        },
+        {
+          "id": "read14-w45",
+          "word": "the",
+          "start": 229,
+          "end": 232,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w46",
+          "word": "difference",
+          "start": 233,
+          "end": 243,
+          "lemma": "difference",
+          "pos": "名詞",
+          "meaning": "差異",
+          "sense": "difference.名詞.02"
+        },
+        {
+          "id": "read14-w47",
+          "word": "one",
+          "start": 245,
+          "end": 248,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read14-w48",
+          "word": "cheese",
+          "start": 249,
+          "end": 255,
+          "lemma": "cheese",
+          "pos": "名詞",
+          "meaning": "起司",
+          "sense": "cheese.名詞.02"
+        },
+        {
+          "id": "read14-w49",
+          "word": "has",
+          "start": 256,
+          "end": 259,
+          "lemma": "have",
+          "pos": "助動詞",
+          "meaning": "表示已經完成",
+          "sense": "have.助動詞.perfect"
+        },
+        {
+          "id": "read14-w50",
+          "word": "spent",
+          "start": 260,
+          "end": 265,
+          "lemma": "spend",
+          "pos": "動詞",
+          "meaning": "花費",
+          "sense": "spend.動詞.02"
+        },
+        {
+          "id": "read14-w51",
+          "word": "much",
+          "start": 266,
+          "end": 270,
+          "lemma": "much",
+          "pos": "限定詞",
+          "meaning": "許多",
+          "sense": "much.限定詞.02"
+        },
+        {
+          "id": "read14-w52",
+          "word": "longer",
+          "start": 271,
+          "end": 277,
+          "lemma": "long",
+          "pos": "形容詞",
+          "meaning": "長的",
+          "sense": "long.形容詞.02"
+        },
+        {
+          "id": "read14-w53",
+          "word": "in",
+          "start": 278,
+          "end": 280,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read14-w54",
+          "word": "the",
+          "start": 281,
+          "end": 284,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w55",
+          "word": "aging",
+          "start": 285,
+          "end": 290,
+          "lemma": "aging",
+          "pos": "名詞",
+          "meaning": "熟成",
+          "sense": "aging.名詞.熟成"
+        },
+        {
+          "id": "read14-w56",
+          "word": "room",
+          "start": 291,
+          "end": 295,
+          "lemma": "room",
+          "pos": "名詞",
+          "meaning": "房間",
+          "sense": "room.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read14-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 73,
+          "text": "At a cheese counter, you taste two pieces of cheddar from the same dairy.",
+          "translation": "在起司專櫃，你試吃了兩塊來自同一家乳品廠的切達起司。",
+          "occurrenceIds": [
+            "read14-w1",
+            "read14-w2",
+            "read14-w3",
+            "read14-w4",
+            "read14-w5",
+            "read14-w6",
+            "read14-w7",
+            "read14-w8",
+            "read14-w9",
+            "read14-w10",
+            "read14-w11",
+            "read14-w12",
+            "read14-w13",
+            "read14-w14"
+          ]
+        },
+        {
+          "id": "read14-s2",
+          "paragraphId": "p1",
+          "start": 74,
+          "end": 101,
+          "text": "One bends before it breaks.",
+          "translation": "一塊折斷前會先彎曲。",
+          "occurrenceIds": [
+            "read14-w15",
+            "read14-w16",
+            "read14-w17",
+            "read14-w18",
+            "read14-w19"
+          ]
+        },
+        {
+          "id": "read14-s3",
+          "paragraphId": "p1",
+          "start": 102,
+          "end": 195,
+          "text": "The other falls into small pieces and leaves a sharp taste that lasts long after you swallow.",
+          "translation": "另一塊一掰就碎，吞下去很久後，嘴裡還留著一股強烈的辛香。",
+          "occurrenceIds": [
+            "read14-w20",
+            "read14-w21",
+            "read14-w22",
+            "read14-w23",
+            "read14-w24",
+            "read14-w25",
+            "read14-w26",
+            "read14-w27",
+            "read14-w28",
+            "read14-w29",
+            "read14-w30",
+            "read14-w31",
+            "read14-w32",
+            "read14-w33",
+            "read14-w34",
+            "read14-w35",
+            "read14-w36",
+            "read14-f37"
+          ]
+        },
+        {
+          "id": "read14-s4",
+          "paragraphId": "p1",
+          "start": 196,
+          "end": 244,
+          "text": "The label gives you a clue about the difference.",
+          "translation": "標籤提供了一條解釋差異的線索。",
+          "occurrenceIds": [
+            "read14-w38",
+            "read14-w39",
+            "read14-w40",
+            "read14-w41",
+            "read14-w42",
+            "read14-w43",
+            "read14-w44",
+            "read14-w45",
+            "read14-w46"
+          ]
+        },
+        {
+          "id": "read14-s5",
+          "paragraphId": "p1",
+          "start": 245,
+          "end": 296,
+          "text": "One cheese has spent much longer in the aging room.",
+          "translation": "其中一塊在熟成室裡待得久得多。",
+          "occurrenceIds": [
+            "read14-w47",
+            "read14-w48",
+            "read14-w49",
+            "read14-w50",
+            "read14-w51",
+            "read14-w52",
+            "read14-w53",
+            "read14-w54",
+            "read14-w55",
+            "read14-w56"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "A young cheese contains a network of milk proteins that holds water and fat in place. During the aging process, enzymes gradually break down the proteins into smaller pieces called peptides. Other enzymes can break these down further into amino acids. As the network changes, the texture of the cheese changes with it.",
+      "occurrences": [
+        {
+          "id": "read14-w57",
+          "word": "a",
+          "start": 0,
+          "end": 1,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read14-w58",
+          "word": "young",
+          "start": 2,
+          "end": 7,
+          "lemma": "young",
+          "pos": "形容詞",
+          "meaning": "年輕的",
+          "sense": "young.形容詞.02"
+        },
+        {
+          "id": "read14-w59",
+          "word": "cheese",
+          "start": 8,
+          "end": 14,
+          "lemma": "cheese",
+          "pos": "名詞",
+          "meaning": "起司",
+          "sense": "cheese.名詞.02"
+        },
+        {
+          "id": "read14-w60",
+          "word": "contains",
+          "start": 15,
+          "end": 23,
+          "lemma": "contain",
+          "pos": "動詞",
+          "meaning": "包含",
+          "sense": "contain.動詞.02"
+        },
+        {
+          "id": "read14-w61",
+          "word": "a",
+          "start": 24,
+          "end": 25,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read14-w62",
+          "word": "network",
+          "start": 26,
+          "end": 33,
+          "lemma": "network",
+          "pos": "名詞",
+          "meaning": "網狀結構",
+          "sense": "network.名詞.01"
+        },
+        {
+          "id": "read14-w63",
+          "word": "of",
+          "start": 34,
+          "end": 36,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read14-w64",
+          "word": "milk",
+          "start": 37,
+          "end": 41,
+          "lemma": "milk",
+          "pos": "名詞",
+          "meaning": "牛奶",
+          "sense": "milk.名詞.02"
+        },
+        {
+          "id": "read14-w65",
+          "word": "proteins",
+          "start": 42,
+          "end": 50,
+          "lemma": "protein",
+          "pos": "名詞",
+          "meaning": "蛋白質",
+          "sense": "protein.名詞.01"
+        },
+        {
+          "id": "read14-w66",
+          "word": "that",
+          "start": 51,
+          "end": 55,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read14-w67",
+          "word": "holds",
+          "start": 56,
+          "end": 61,
+          "lemma": "hold",
+          "pos": "動詞",
+          "meaning": "固定住",
+          "sense": "hold.動詞.固定住"
+        },
+        {
+          "id": "read14-w68",
+          "word": "water",
+          "start": 62,
+          "end": 67,
+          "lemma": "water",
+          "pos": "名詞",
+          "meaning": "水分",
+          "sense": "water.名詞.水分"
+        },
+        {
+          "id": "read14-w69",
+          "word": "and",
+          "start": 68,
+          "end": 71,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read14-w70",
+          "word": "fat",
+          "start": 72,
+          "end": 75,
+          "lemma": "fat",
+          "pos": "名詞",
+          "meaning": "脂肪",
+          "sense": "fat.名詞.02"
+        },
+        {
+          "id": "read14-w71",
+          "word": "in",
+          "start": 76,
+          "end": 78,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read14-w72",
+          "word": "place",
+          "start": 79,
+          "end": 84,
+          "lemma": "place",
+          "pos": "名詞",
+          "meaning": "地方",
+          "sense": "place.名詞.02"
+        },
+        {
+          "id": "read14-w73",
+          "word": "during",
+          "start": 86,
+          "end": 92,
+          "lemma": "during",
+          "pos": "介系詞",
+          "meaning": "在…期間",
+          "sense": "during.介系詞.02"
+        },
+        {
+          "id": "read14-w74",
+          "word": "the",
+          "start": 93,
+          "end": 96,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w75",
+          "word": "aging",
+          "start": 97,
+          "end": 102,
+          "lemma": "aging",
+          "pos": "名詞",
+          "meaning": "熟成",
+          "sense": "aging.名詞.熟成"
+        },
+        {
+          "id": "read14-w76",
+          "word": "process",
+          "start": 103,
+          "end": 110,
+          "lemma": "process",
+          "pos": "名詞",
+          "meaning": "流程",
+          "sense": "process.名詞.02"
+        },
+        {
+          "id": "read14-w77",
+          "word": "enzymes",
+          "start": 112,
+          "end": 119,
+          "lemma": "enzyme",
+          "pos": "名詞",
+          "meaning": "酵素",
+          "sense": "enzyme.名詞.02"
+        },
+        {
+          "id": "read14-w78",
+          "word": "gradually",
+          "start": 120,
+          "end": 129,
+          "lemma": "gradually",
+          "pos": "副詞",
+          "meaning": "逐漸",
+          "sense": "gradually.副詞.02"
+        },
+        {
+          "id": "read14-w79",
+          "word": "break",
+          "start": 130,
+          "end": 135,
+          "lemma": "break",
+          "pos": "動詞",
+          "meaning": "分解",
+          "sense": "break.動詞.分解"
+        },
+        {
+          "id": "read14-w80",
+          "word": "down",
+          "start": 136,
+          "end": 140,
+          "lemma": "down",
+          "pos": "副詞",
+          "meaning": "與前詞連用表示分解",
+          "sense": "down.副詞.02"
+        },
+        {
+          "id": "read14-w81",
+          "word": "the",
+          "start": 141,
+          "end": 144,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w82",
+          "word": "proteins",
+          "start": 145,
+          "end": 153,
+          "lemma": "protein",
+          "pos": "名詞",
+          "meaning": "蛋白質",
+          "sense": "protein.名詞.01"
+        },
+        {
+          "id": "read14-w83",
+          "word": "into",
+          "start": 154,
+          "end": 158,
+          "lemma": "into",
+          "pos": "介系詞",
+          "meaning": "進入",
+          "sense": "into.介系詞.02"
+        },
+        {
+          "id": "read14-w84",
+          "word": "smaller",
+          "start": 159,
+          "end": 166,
+          "lemma": "small",
+          "pos": "形容詞",
+          "meaning": "小的",
+          "sense": "small.形容詞.02"
+        },
+        {
+          "id": "read14-w85",
+          "word": "pieces",
+          "start": 167,
+          "end": 173,
+          "lemma": "piece",
+          "pos": "名詞",
+          "meaning": "小塊",
+          "sense": "piece.名詞.02"
+        },
+        {
+          "id": "read14-w86",
+          "word": "called",
+          "start": 174,
+          "end": 180,
+          "lemma": "call",
+          "pos": "動詞",
+          "meaning": "稱為",
+          "sense": "call.動詞.稱為"
+        },
+        {
+          "id": "read14-w87",
+          "word": "peptides",
+          "start": 181,
+          "end": 189,
+          "lemma": "peptide",
+          "pos": "名詞",
+          "meaning": "胜肽",
+          "sense": "peptide.名詞.02"
+        },
+        {
+          "id": "read14-f88",
+          "word": "break down",
+          "start": 130,
+          "end": 140,
+          "lemma": "break down",
+          "pos": "片語",
+          "meaning": "分解",
+          "sense": "phrase:break down"
+        },
+        {
+          "id": "read14-w89",
+          "word": "other",
+          "start": 191,
+          "end": 196,
+          "lemma": "other",
+          "pos": "形容詞",
+          "meaning": "其他的",
+          "sense": "other.形容詞.02"
+        },
+        {
+          "id": "read14-w90",
+          "word": "enzymes",
+          "start": 197,
+          "end": 204,
+          "lemma": "enzyme",
+          "pos": "名詞",
+          "meaning": "酵素",
+          "sense": "enzyme.名詞.02"
+        },
+        {
+          "id": "read14-w91",
+          "word": "can",
+          "start": 205,
+          "end": 208,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read14-w92",
+          "word": "break",
+          "start": 209,
+          "end": 214,
+          "lemma": "break",
+          "pos": "動詞",
+          "meaning": "分解",
+          "sense": "break.動詞.分解"
+        },
+        {
+          "id": "read14-w93",
+          "word": "these",
+          "start": 215,
+          "end": 220,
+          "lemma": "these",
+          "pos": "限定詞",
+          "meaning": "這些",
+          "sense": "these.限定詞.02"
+        },
+        {
+          "id": "read14-w94",
+          "word": "down",
+          "start": 221,
+          "end": 225,
+          "lemma": "down",
+          "pos": "副詞",
+          "meaning": "向下",
+          "sense": "down.副詞.02"
+        },
+        {
+          "id": "read14-w95",
+          "word": "further",
+          "start": 226,
+          "end": 233,
+          "lemma": "further",
+          "pos": "副詞",
+          "meaning": "進一步",
+          "sense": "further.副詞.02"
+        },
+        {
+          "id": "read14-w96",
+          "word": "into",
+          "start": 234,
+          "end": 238,
+          "lemma": "into",
+          "pos": "介系詞",
+          "meaning": "進入",
+          "sense": "into.介系詞.02"
+        },
+        {
+          "id": "read14-w97",
+          "word": "amino",
+          "start": 239,
+          "end": 244,
+          "lemma": "amino",
+          "pos": "形容詞",
+          "meaning": "胺基的",
+          "sense": "amino.形容詞.02"
+        },
+        {
+          "id": "read14-w98",
+          "word": "acids",
+          "start": 245,
+          "end": 250,
+          "lemma": "acid",
+          "pos": "名詞",
+          "meaning": "酸",
+          "sense": "acid.名詞.02"
+        },
+        {
+          "id": "read14-f99",
+          "word": "amino acids",
+          "start": 239,
+          "end": 250,
+          "lemma": "amino acids",
+          "pos": "片語",
+          "meaning": "胺基酸",
+          "sense": "phrase:amino acids"
+        },
+        {
+          "id": "read14-w100",
+          "word": "as",
+          "start": 252,
+          "end": 254,
+          "lemma": "as",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "as.連接詞.02"
+        },
+        {
+          "id": "read14-w101",
+          "word": "the",
+          "start": 255,
+          "end": 258,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w102",
+          "word": "network",
+          "start": 259,
+          "end": 266,
+          "lemma": "network",
+          "pos": "名詞",
+          "meaning": "網狀結構",
+          "sense": "network.名詞.01"
+        },
+        {
+          "id": "read14-w103",
+          "word": "changes",
+          "start": 267,
+          "end": 274,
+          "lemma": "change",
+          "pos": "動詞",
+          "meaning": "改變",
+          "sense": "change.動詞.02"
+        },
+        {
+          "id": "read14-w104",
+          "word": "the",
+          "start": 276,
+          "end": 279,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w105",
+          "word": "texture",
+          "start": 280,
+          "end": 287,
+          "lemma": "texture",
+          "pos": "名詞",
+          "meaning": "質地",
+          "sense": "texture.名詞.02"
+        },
+        {
+          "id": "read14-w106",
+          "word": "of",
+          "start": 288,
+          "end": 290,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read14-w107",
+          "word": "the",
+          "start": 291,
+          "end": 294,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w108",
+          "word": "cheese",
+          "start": 295,
+          "end": 301,
+          "lemma": "cheese",
+          "pos": "名詞",
+          "meaning": "起司",
+          "sense": "cheese.名詞.02"
+        },
+        {
+          "id": "read14-w109",
+          "word": "changes",
+          "start": 302,
+          "end": 309,
+          "lemma": "change",
+          "pos": "動詞",
+          "meaning": "改變",
+          "sense": "change.動詞.02"
+        },
+        {
+          "id": "read14-w110",
+          "word": "with",
+          "start": 310,
+          "end": 314,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read14-w111",
+          "word": "it",
+          "start": 315,
+          "end": 317,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read14-s6",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 85,
+          "text": "A young cheese contains a network of milk proteins that holds water and fat in place.",
+          "translation": "年輕的起司裡有一張由乳蛋白構成的網，把水分和脂肪固定在其中。",
+          "occurrenceIds": [
+            "read14-w57",
+            "read14-w58",
+            "read14-w59",
+            "read14-w60",
+            "read14-w61",
+            "read14-w62",
+            "read14-w63",
+            "read14-w64",
+            "read14-w65",
+            "read14-w66",
+            "read14-w67",
+            "read14-w68",
+            "read14-w69",
+            "read14-w70",
+            "read14-w71",
+            "read14-w72"
+          ]
+        },
+        {
+          "id": "read14-s7",
+          "paragraphId": "p2",
+          "start": 86,
+          "end": 190,
+          "text": "During the aging process, enzymes gradually break down the proteins into smaller pieces called peptides.",
+          "translation": "熟成過程中，酵素逐漸將蛋白質分解成稱為胜肽的小片段。",
+          "occurrenceIds": [
+            "read14-w73",
+            "read14-w74",
+            "read14-w75",
+            "read14-w76",
+            "read14-w77",
+            "read14-w78",
+            "read14-w79",
+            "read14-w80",
+            "read14-w81",
+            "read14-w82",
+            "read14-w83",
+            "read14-w84",
+            "read14-w85",
+            "read14-w86",
+            "read14-w87",
+            "read14-f88"
+          ]
+        },
+        {
+          "id": "read14-s8",
+          "paragraphId": "p2",
+          "start": 191,
+          "end": 251,
+          "text": "Other enzymes can break these down further into amino acids.",
+          "translation": "其他酵素還能把這些片段進一步分解成胺基酸。",
+          "occurrenceIds": [
+            "read14-w89",
+            "read14-w90",
+            "read14-w91",
+            "read14-w92",
+            "read14-w93",
+            "read14-w94",
+            "read14-w95",
+            "read14-w96",
+            "read14-w97",
+            "read14-w98",
+            "read14-f99"
+          ]
+        },
+        {
+          "id": "read14-s9",
+          "paragraphId": "p2",
+          "start": 252,
+          "end": 318,
+          "text": "As the network changes, the texture of the cheese changes with it.",
+          "translation": "隨著網狀結構改變，起司的質地也跟著變化。",
+          "occurrenceIds": [
+            "read14-w100",
+            "read14-w101",
+            "read14-w102",
+            "read14-w103",
+            "read14-w104",
+            "read14-w105",
+            "read14-w106",
+            "read14-w107",
+            "read14-w108",
+            "read14-w109",
+            "read14-w110",
+            "read14-w111"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Some of those small pieces have a taste of their own. Microbes can also turn amino acids into compounds that give cheese part of its smell. Try to distinguish between the taste on your tongue and the smell that reaches your nose as you chew. Both help create the flavor you remember.",
+      "occurrences": [
+        {
+          "id": "read14-w112",
+          "word": "some",
+          "start": 0,
+          "end": 4,
+          "lemma": "some",
+          "pos": "限定詞",
+          "meaning": "一些",
+          "sense": "some.限定詞.02"
+        },
+        {
+          "id": "read14-w113",
+          "word": "of",
+          "start": 5,
+          "end": 7,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read14-w114",
+          "word": "those",
+          "start": 8,
+          "end": 13,
+          "lemma": "those",
+          "pos": "限定詞",
+          "meaning": "那些",
+          "sense": "those.限定詞.02"
+        },
+        {
+          "id": "read14-w115",
+          "word": "small",
+          "start": 14,
+          "end": 19,
+          "lemma": "small",
+          "pos": "形容詞",
+          "meaning": "小的",
+          "sense": "small.形容詞.02"
+        },
+        {
+          "id": "read14-w116",
+          "word": "pieces",
+          "start": 20,
+          "end": 26,
+          "lemma": "piece",
+          "pos": "名詞",
+          "meaning": "小塊",
+          "sense": "piece.名詞.02"
+        },
+        {
+          "id": "read14-w117",
+          "word": "have",
+          "start": 27,
+          "end": 31,
+          "lemma": "have",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "have.動詞.02"
+        },
+        {
+          "id": "read14-w118",
+          "word": "a",
+          "start": 32,
+          "end": 33,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read14-w119",
+          "word": "taste",
+          "start": 34,
+          "end": 39,
+          "lemma": "taste",
+          "pos": "名詞",
+          "meaning": "滋味",
+          "sense": "taste.名詞.02"
+        },
+        {
+          "id": "read14-w120",
+          "word": "of",
+          "start": 40,
+          "end": 42,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read14-w121",
+          "word": "their",
+          "start": 43,
+          "end": 48,
+          "lemma": "their",
+          "pos": "限定詞",
+          "meaning": "他們的",
+          "sense": "their.限定詞.02"
+        },
+        {
+          "id": "read14-w122",
+          "word": "own",
+          "start": 49,
+          "end": 52,
+          "lemma": "own",
+          "pos": "形容詞",
+          "meaning": "自己的",
+          "sense": "own.形容詞.自己的"
+        },
+        {
+          "id": "read14-w123",
+          "word": "microbes",
+          "start": 54,
+          "end": 62,
+          "lemma": "microbe",
+          "pos": "名詞",
+          "meaning": "微生物",
+          "sense": "microbe.名詞.02"
+        },
+        {
+          "id": "read14-w124",
+          "word": "can",
+          "start": 63,
+          "end": 66,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read14-w125",
+          "word": "also",
+          "start": 67,
+          "end": 71,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read14-w126",
+          "word": "turn",
+          "start": 72,
+          "end": 76,
+          "lemma": "turn",
+          "pos": "動詞",
+          "meaning": "轉化",
+          "sense": "turn.動詞.轉化"
+        },
+        {
+          "id": "read14-w127",
+          "word": "amino",
+          "start": 77,
+          "end": 82,
+          "lemma": "amino",
+          "pos": "形容詞",
+          "meaning": "胺基的",
+          "sense": "amino.形容詞.02"
+        },
+        {
+          "id": "read14-w128",
+          "word": "acids",
+          "start": 83,
+          "end": 88,
+          "lemma": "acid",
+          "pos": "名詞",
+          "meaning": "酸",
+          "sense": "acid.名詞.02"
+        },
+        {
+          "id": "read14-w129",
+          "word": "into",
+          "start": 89,
+          "end": 93,
+          "lemma": "into",
+          "pos": "介系詞",
+          "meaning": "進入",
+          "sense": "into.介系詞.02"
+        },
+        {
+          "id": "read14-w130",
+          "word": "compounds",
+          "start": 94,
+          "end": 103,
+          "lemma": "compound",
+          "pos": "名詞",
+          "meaning": "化合物",
+          "sense": "compound.名詞.02"
+        },
+        {
+          "id": "read14-w131",
+          "word": "that",
+          "start": 104,
+          "end": 108,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read14-w132",
+          "word": "give",
+          "start": 109,
+          "end": 113,
+          "lemma": "give",
+          "pos": "動詞",
+          "meaning": "提供",
+          "sense": "give.動詞.02"
+        },
+        {
+          "id": "read14-w133",
+          "word": "cheese",
+          "start": 114,
+          "end": 120,
+          "lemma": "cheese",
+          "pos": "名詞",
+          "meaning": "起司",
+          "sense": "cheese.名詞.02"
+        },
+        {
+          "id": "read14-w134",
+          "word": "part",
+          "start": 121,
+          "end": 125,
+          "lemma": "part",
+          "pos": "名詞",
+          "meaning": "部分",
+          "sense": "part.名詞.02"
+        },
+        {
+          "id": "read14-w135",
+          "word": "of",
+          "start": 126,
+          "end": 128,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read14-w136",
+          "word": "its",
+          "start": 129,
+          "end": 132,
+          "lemma": "its",
+          "pos": "限定詞",
+          "meaning": "它的",
+          "sense": "its.限定詞.02"
+        },
+        {
+          "id": "read14-w137",
+          "word": "smell",
+          "start": 133,
+          "end": 138,
+          "lemma": "smell",
+          "pos": "名詞",
+          "meaning": "氣味",
+          "sense": "smell.名詞.02"
+        },
+        {
+          "id": "read14-f138",
+          "word": "amino acids",
+          "start": 77,
+          "end": 88,
+          "lemma": "amino acids",
+          "pos": "片語",
+          "meaning": "胺基酸",
+          "sense": "phrase:amino acids"
+        },
+        {
+          "id": "read14-w139",
+          "word": "try",
+          "start": 140,
+          "end": 143,
+          "lemma": "try",
+          "pos": "動詞",
+          "meaning": "嘗試",
+          "sense": "try.動詞.02"
+        },
+        {
+          "id": "read14-w140",
+          "word": "to",
+          "start": 144,
+          "end": 146,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read14-w141",
+          "word": "distinguish",
+          "start": 147,
+          "end": 158,
+          "lemma": "distinguish",
+          "pos": "動詞",
+          "meaning": "區分",
+          "sense": "distinguish.動詞.02"
+        },
+        {
+          "id": "read14-w142",
+          "word": "between",
+          "start": 159,
+          "end": 166,
+          "lemma": "between",
+          "pos": "介系詞",
+          "meaning": "在…之間",
+          "sense": "between.介系詞.02"
+        },
+        {
+          "id": "read14-w143",
+          "word": "the",
+          "start": 167,
+          "end": 170,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w144",
+          "word": "taste",
+          "start": 171,
+          "end": 176,
+          "lemma": "taste",
+          "pos": "名詞",
+          "meaning": "味道",
+          "sense": "taste.名詞.02"
+        },
+        {
+          "id": "read14-w145",
+          "word": "on",
+          "start": 177,
+          "end": 179,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read14-w146",
+          "word": "your",
+          "start": 180,
+          "end": 184,
+          "lemma": "your",
+          "pos": "限定詞",
+          "meaning": "你的",
+          "sense": "your.限定詞.02"
+        },
+        {
+          "id": "read14-w147",
+          "word": "tongue",
+          "start": 185,
+          "end": 191,
+          "lemma": "tongue",
+          "pos": "名詞",
+          "meaning": "舌頭",
+          "sense": "tongue.名詞.02"
+        },
+        {
+          "id": "read14-w148",
+          "word": "and",
+          "start": 192,
+          "end": 195,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read14-w149",
+          "word": "the",
+          "start": 196,
+          "end": 199,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w150",
+          "word": "smell",
+          "start": 200,
+          "end": 205,
+          "lemma": "smell",
+          "pos": "名詞",
+          "meaning": "氣味",
+          "sense": "smell.名詞.02"
+        },
+        {
+          "id": "read14-w151",
+          "word": "that",
+          "start": 206,
+          "end": 210,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read14-w152",
+          "word": "reaches",
+          "start": 211,
+          "end": 218,
+          "lemma": "reach",
+          "pos": "動詞",
+          "meaning": "抵達",
+          "sense": "reach.動詞.02"
+        },
+        {
+          "id": "read14-w153",
+          "word": "your",
+          "start": 219,
+          "end": 223,
+          "lemma": "your",
+          "pos": "限定詞",
+          "meaning": "你的",
+          "sense": "your.限定詞.02"
+        },
+        {
+          "id": "read14-w154",
+          "word": "nose",
+          "start": 224,
+          "end": 228,
+          "lemma": "nose",
+          "pos": "名詞",
+          "meaning": "鼻子",
+          "sense": "nose.名詞.02"
+        },
+        {
+          "id": "read14-w155",
+          "word": "as",
+          "start": 229,
+          "end": 231,
+          "lemma": "as",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "as.連接詞.02"
+        },
+        {
+          "id": "read14-w156",
+          "word": "you",
+          "start": 232,
+          "end": 235,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read14-w157",
+          "word": "chew",
+          "start": 236,
+          "end": 240,
+          "lemma": "chew",
+          "pos": "動詞",
+          "meaning": "咀嚼",
+          "sense": "chew.動詞.02"
+        },
+        {
+          "id": "read14-f158",
+          "word": "distinguish between",
+          "start": 147,
+          "end": 166,
+          "lemma": "distinguish between",
+          "pos": "片語",
+          "meaning": "區分",
+          "sense": "phrase:distinguish between"
+        },
+        {
+          "id": "read14-w159",
+          "word": "both",
+          "start": 242,
+          "end": 246,
+          "lemma": "both",
+          "pos": "限定詞",
+          "meaning": "兩者",
+          "sense": "both.限定詞.02"
+        },
+        {
+          "id": "read14-w160",
+          "word": "help",
+          "start": 247,
+          "end": 251,
+          "lemma": "help",
+          "pos": "動詞",
+          "meaning": "協助",
+          "sense": "help.動詞.02"
+        },
+        {
+          "id": "read14-w161",
+          "word": "create",
+          "start": 252,
+          "end": 258,
+          "lemma": "create",
+          "pos": "動詞",
+          "meaning": "建立",
+          "sense": "create.動詞.02"
+        },
+        {
+          "id": "read14-w162",
+          "word": "the",
+          "start": 259,
+          "end": 262,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w163",
+          "word": "flavor",
+          "start": 263,
+          "end": 269,
+          "lemma": "flavor",
+          "pos": "名詞",
+          "meaning": "風味",
+          "sense": "flavor.名詞.02"
+        },
+        {
+          "id": "read14-w164",
+          "word": "you",
+          "start": 270,
+          "end": 273,
+          "lemma": "you",
+          "pos": "代名詞",
+          "meaning": "你",
+          "sense": "you.代名詞.02"
+        },
+        {
+          "id": "read14-w165",
+          "word": "remember",
+          "start": 274,
+          "end": 282,
+          "lemma": "remember",
+          "pos": "動詞",
+          "meaning": "記得",
+          "sense": "remember.動詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read14-s10",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 53,
+          "text": "Some of those small pieces have a taste of their own.",
+          "translation": "有些小片段本身就有味道。",
+          "occurrenceIds": [
+            "read14-w112",
+            "read14-w113",
+            "read14-w114",
+            "read14-w115",
+            "read14-w116",
+            "read14-w117",
+            "read14-w118",
+            "read14-w119",
+            "read14-w120",
+            "read14-w121",
+            "read14-w122"
+          ]
+        },
+        {
+          "id": "read14-s11",
+          "paragraphId": "p3",
+          "start": 54,
+          "end": 139,
+          "text": "Microbes can also turn amino acids into compounds that give cheese part of its smell.",
+          "translation": "微生物也能把胺基酸轉化成化合物，形成起司的部分氣味。",
+          "occurrenceIds": [
+            "read14-w123",
+            "read14-w124",
+            "read14-w125",
+            "read14-w126",
+            "read14-w127",
+            "read14-w128",
+            "read14-w129",
+            "read14-w130",
+            "read14-w131",
+            "read14-w132",
+            "read14-w133",
+            "read14-w134",
+            "read14-w135",
+            "read14-w136",
+            "read14-w137",
+            "read14-f138"
+          ]
+        },
+        {
+          "id": "read14-s12",
+          "paragraphId": "p3",
+          "start": 140,
+          "end": 241,
+          "text": "Try to distinguish between the taste on your tongue and the smell that reaches your nose as you chew.",
+          "translation": "咀嚼時，試著分辨舌頭嚐到的味道和傳到鼻腔的氣味。",
+          "occurrenceIds": [
+            "read14-w139",
+            "read14-w140",
+            "read14-w141",
+            "read14-w142",
+            "read14-w143",
+            "read14-w144",
+            "read14-w145",
+            "read14-w146",
+            "read14-w147",
+            "read14-w148",
+            "read14-w149",
+            "read14-w150",
+            "read14-w151",
+            "read14-w152",
+            "read14-w153",
+            "read14-w154",
+            "read14-w155",
+            "read14-w156",
+            "read14-w157",
+            "read14-f158"
+          ]
+        },
+        {
+          "id": "read14-s13",
+          "paragraphId": "p3",
+          "start": 242,
+          "end": 283,
+          "text": "Both help create the flavor you remember.",
+          "translation": "兩者共同塑造了你記得的風味。",
+          "occurrenceIds": [
+            "read14-w159",
+            "read14-w160",
+            "read14-w161",
+            "read14-w162",
+            "read14-w163",
+            "read14-w164",
+            "read14-w165"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Time alone cannot explain every difference. Cheesemakers maintain different conditions for different styles of cheese. Temperature affects how quickly enzymes work, and the amount of salt affects which microbes can grow. How much moisture the cheese can retain also matters. A piece near the surface may lose more water than a piece from the center, even in the same wheel of cheese.",
+      "occurrences": [
+        {
+          "id": "read14-w166",
+          "word": "time",
+          "start": 0,
+          "end": 4,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read14-w167",
+          "word": "alone",
+          "start": 5,
+          "end": 10,
+          "lemma": "alone",
+          "pos": "副詞",
+          "meaning": "單獨",
+          "sense": "alone.副詞.02"
+        },
+        {
+          "id": "read14-w168",
+          "word": "cannot",
+          "start": 11,
+          "end": 17,
+          "lemma": "cannot",
+          "pos": "助動詞",
+          "meaning": "無法",
+          "sense": "cannot.助動詞.02"
+        },
+        {
+          "id": "read14-w169",
+          "word": "explain",
+          "start": 18,
+          "end": 25,
+          "lemma": "explain",
+          "pos": "動詞",
+          "meaning": "說明",
+          "sense": "explain.動詞.02"
+        },
+        {
+          "id": "read14-w170",
+          "word": "every",
+          "start": 26,
+          "end": 31,
+          "lemma": "every",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "every.限定詞.02"
+        },
+        {
+          "id": "read14-w171",
+          "word": "difference",
+          "start": 32,
+          "end": 42,
+          "lemma": "difference",
+          "pos": "名詞",
+          "meaning": "差異",
+          "sense": "difference.名詞.02"
+        },
+        {
+          "id": "read14-w172",
+          "word": "cheesemakers",
+          "start": 44,
+          "end": 56,
+          "lemma": "cheesemaker",
+          "pos": "名詞",
+          "meaning": "製酪師",
+          "sense": "cheesemaker.名詞.02"
+        },
+        {
+          "id": "read14-w173",
+          "word": "maintain",
+          "start": 57,
+          "end": 65,
+          "lemma": "maintain",
+          "pos": "動詞",
+          "meaning": "維持",
+          "sense": "maintain.動詞.keep"
+        },
+        {
+          "id": "read14-w174",
+          "word": "different",
+          "start": 66,
+          "end": 75,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read14-w175",
+          "word": "conditions",
+          "start": 76,
+          "end": 86,
+          "lemma": "condition",
+          "pos": "名詞",
+          "meaning": "條件",
+          "sense": "condition.名詞.02"
+        },
+        {
+          "id": "read14-w176",
+          "word": "for",
+          "start": 87,
+          "end": 90,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read14-w177",
+          "word": "different",
+          "start": 91,
+          "end": 100,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read14-w178",
+          "word": "styles",
+          "start": 101,
+          "end": 107,
+          "lemma": "style",
+          "pos": "名詞",
+          "meaning": "種類",
+          "sense": "style.名詞.02"
+        },
+        {
+          "id": "read14-w179",
+          "word": "of",
+          "start": 108,
+          "end": 110,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read14-w180",
+          "word": "cheese",
+          "start": 111,
+          "end": 117,
+          "lemma": "cheese",
+          "pos": "名詞",
+          "meaning": "起司",
+          "sense": "cheese.名詞.02"
+        },
+        {
+          "id": "read14-w181",
+          "word": "temperature",
+          "start": 119,
+          "end": 130,
+          "lemma": "temperature",
+          "pos": "名詞",
+          "meaning": "溫度",
+          "sense": "temperature.名詞.02"
+        },
+        {
+          "id": "read14-w182",
+          "word": "affects",
+          "start": 131,
+          "end": 138,
+          "lemma": "affect",
+          "pos": "動詞",
+          "meaning": "影響",
+          "sense": "affect.動詞.02"
+        },
+        {
+          "id": "read14-w183",
+          "word": "how",
+          "start": 139,
+          "end": 142,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read14-w184",
+          "word": "quickly",
+          "start": 143,
+          "end": 150,
+          "lemma": "quickly",
+          "pos": "副詞",
+          "meaning": "迅速地",
+          "sense": "quickly.副詞.02"
+        },
+        {
+          "id": "read14-w185",
+          "word": "enzymes",
+          "start": 151,
+          "end": 158,
+          "lemma": "enzyme",
+          "pos": "名詞",
+          "meaning": "酵素",
+          "sense": "enzyme.名詞.02"
+        },
+        {
+          "id": "read14-w186",
+          "word": "work",
+          "start": 159,
+          "end": 163,
+          "lemma": "work",
+          "pos": "動詞",
+          "meaning": "發揮作用",
+          "sense": "work.動詞.發揮作用"
+        },
+        {
+          "id": "read14-w187",
+          "word": "and",
+          "start": 165,
+          "end": 168,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read14-w188",
+          "word": "the",
+          "start": 169,
+          "end": 172,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w189",
+          "word": "amount",
+          "start": 173,
+          "end": 179,
+          "lemma": "amount",
+          "pos": "名詞",
+          "meaning": "數量",
+          "sense": "amount.名詞.02"
+        },
+        {
+          "id": "read14-w190",
+          "word": "of",
+          "start": 180,
+          "end": 182,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read14-w191",
+          "word": "salt",
+          "start": 183,
+          "end": 187,
+          "lemma": "salt",
+          "pos": "名詞",
+          "meaning": "鹽分",
+          "sense": "salt.名詞.02"
+        },
+        {
+          "id": "read14-w192",
+          "word": "affects",
+          "start": 188,
+          "end": 195,
+          "lemma": "affect",
+          "pos": "動詞",
+          "meaning": "影響",
+          "sense": "affect.動詞.02"
+        },
+        {
+          "id": "read14-w193",
+          "word": "which",
+          "start": 196,
+          "end": 201,
+          "lemma": "which",
+          "pos": "代名詞",
+          "meaning": "哪一個；引導關係子句時指前述事物",
+          "sense": "which.代名詞.02"
+        },
+        {
+          "id": "read14-w194",
+          "word": "microbes",
+          "start": 202,
+          "end": 210,
+          "lemma": "microbe",
+          "pos": "名詞",
+          "meaning": "微生物",
+          "sense": "microbe.名詞.02"
+        },
+        {
+          "id": "read14-w195",
+          "word": "can",
+          "start": 211,
+          "end": 214,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read14-w196",
+          "word": "grow",
+          "start": 215,
+          "end": 219,
+          "lemma": "grow",
+          "pos": "動詞",
+          "meaning": "生長",
+          "sense": "grow.動詞.02"
+        },
+        {
+          "id": "read14-f197",
+          "word": "how quickly",
+          "start": 139,
+          "end": 150,
+          "lemma": "how quickly",
+          "pos": "片語",
+          "meaning": "多快",
+          "sense": "phrase:how quickly"
+        },
+        {
+          "id": "read14-w198",
+          "word": "how",
+          "start": 221,
+          "end": 224,
+          "lemma": "how",
+          "pos": "代名詞",
+          "meaning": "如何",
+          "sense": "how.代名詞.02"
+        },
+        {
+          "id": "read14-w199",
+          "word": "much",
+          "start": 225,
+          "end": 229,
+          "lemma": "much",
+          "pos": "限定詞",
+          "meaning": "許多",
+          "sense": "much.限定詞.02"
+        },
+        {
+          "id": "read14-w200",
+          "word": "moisture",
+          "start": 230,
+          "end": 238,
+          "lemma": "moisture",
+          "pos": "名詞",
+          "meaning": "水分",
+          "sense": "moisture.名詞.02"
+        },
+        {
+          "id": "read14-w201",
+          "word": "the",
+          "start": 239,
+          "end": 242,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w202",
+          "word": "cheese",
+          "start": 243,
+          "end": 249,
+          "lemma": "cheese",
+          "pos": "名詞",
+          "meaning": "起司",
+          "sense": "cheese.名詞.02"
+        },
+        {
+          "id": "read14-w203",
+          "word": "can",
+          "start": 250,
+          "end": 253,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read14-w204",
+          "word": "retain",
+          "start": 254,
+          "end": 260,
+          "lemma": "retain",
+          "pos": "動詞",
+          "meaning": "留住",
+          "sense": "retain.動詞.moisture"
+        },
+        {
+          "id": "read14-w205",
+          "word": "also",
+          "start": 261,
+          "end": 265,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read14-w206",
+          "word": "matters",
+          "start": 266,
+          "end": 273,
+          "lemma": "matter",
+          "pos": "動詞",
+          "meaning": "很重要",
+          "sense": "matter.動詞.02"
+        },
+        {
+          "id": "read14-w207",
+          "word": "a",
+          "start": 275,
+          "end": 276,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read14-w208",
+          "word": "piece",
+          "start": 277,
+          "end": 282,
+          "lemma": "piece",
+          "pos": "名詞",
+          "meaning": "一塊",
+          "sense": "piece.名詞.02"
+        },
+        {
+          "id": "read14-w209",
+          "word": "near",
+          "start": 283,
+          "end": 287,
+          "lemma": "near",
+          "pos": "介系詞",
+          "meaning": "靠近",
+          "sense": "near.介系詞.02"
+        },
+        {
+          "id": "read14-w210",
+          "word": "the",
+          "start": 288,
+          "end": 291,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w211",
+          "word": "surface",
+          "start": 292,
+          "end": 299,
+          "lemma": "surface",
+          "pos": "名詞",
+          "meaning": "表面",
+          "sense": "surface.名詞.02"
+        },
+        {
+          "id": "read14-w212",
+          "word": "may",
+          "start": 300,
+          "end": 303,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read14-w213",
+          "word": "lose",
+          "start": 304,
+          "end": 308,
+          "lemma": "lose",
+          "pos": "動詞",
+          "meaning": "失去",
+          "sense": "lose.動詞.02"
+        },
+        {
+          "id": "read14-w214",
+          "word": "more",
+          "start": 309,
+          "end": 313,
+          "lemma": "more",
+          "pos": "副詞",
+          "meaning": "更多",
+          "sense": "more.副詞.02"
+        },
+        {
+          "id": "read14-w215",
+          "word": "water",
+          "start": 314,
+          "end": 319,
+          "lemma": "water",
+          "pos": "名詞",
+          "meaning": "水分",
+          "sense": "water.名詞.水分"
+        },
+        {
+          "id": "read14-w216",
+          "word": "than",
+          "start": 320,
+          "end": 324,
+          "lemma": "than",
+          "pos": "介系詞",
+          "meaning": "比",
+          "sense": "than.介系詞.02"
+        },
+        {
+          "id": "read14-w217",
+          "word": "a",
+          "start": 325,
+          "end": 326,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read14-w218",
+          "word": "piece",
+          "start": 327,
+          "end": 332,
+          "lemma": "piece",
+          "pos": "名詞",
+          "meaning": "一塊",
+          "sense": "piece.名詞.02"
+        },
+        {
+          "id": "read14-w219",
+          "word": "from",
+          "start": 333,
+          "end": 337,
+          "lemma": "from",
+          "pos": "介系詞",
+          "meaning": "從",
+          "sense": "from.介系詞.02"
+        },
+        {
+          "id": "read14-w220",
+          "word": "the",
+          "start": 338,
+          "end": 341,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w221",
+          "word": "center",
+          "start": 342,
+          "end": 348,
+          "lemma": "center",
+          "pos": "名詞",
+          "meaning": "中心",
+          "sense": "center.名詞.02"
+        },
+        {
+          "id": "read14-w222",
+          "word": "even",
+          "start": 350,
+          "end": 354,
+          "lemma": "even",
+          "pos": "副詞",
+          "meaning": "甚至",
+          "sense": "even.副詞.02"
+        },
+        {
+          "id": "read14-w223",
+          "word": "in",
+          "start": 355,
+          "end": 357,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read14-w224",
+          "word": "the",
+          "start": 358,
+          "end": 361,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w225",
+          "word": "same",
+          "start": 362,
+          "end": 366,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read14-w226",
+          "word": "wheel",
+          "start": 367,
+          "end": 372,
+          "lemma": "wheel",
+          "pos": "名詞",
+          "meaning": "整輪起司",
+          "sense": "wheel.名詞.02"
+        },
+        {
+          "id": "read14-w227",
+          "word": "of",
+          "start": 373,
+          "end": 375,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read14-w228",
+          "word": "cheese",
+          "start": 376,
+          "end": 382,
+          "lemma": "cheese",
+          "pos": "名詞",
+          "meaning": "起司",
+          "sense": "cheese.名詞.02"
+        },
+        {
+          "id": "read14-f229",
+          "word": "in the same wheel",
+          "start": 355,
+          "end": 372,
+          "lemma": "in the same wheel",
+          "pos": "片語",
+          "meaning": "在同一輪起司中",
+          "sense": "phrase:in the same wheel"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read14-s14",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 43,
+          "text": "Time alone cannot explain every difference.",
+          "translation": "光靠時間無法解釋所有差異。",
+          "occurrenceIds": [
+            "read14-w166",
+            "read14-w167",
+            "read14-w168",
+            "read14-w169",
+            "read14-w170",
+            "read14-w171"
+          ]
+        },
+        {
+          "id": "read14-s15",
+          "paragraphId": "p4",
+          "start": 44,
+          "end": 118,
+          "text": "Cheesemakers maintain different conditions for different styles of cheese.",
+          "translation": "製酪師會依起司種類維持不同的熟成條件。",
+          "occurrenceIds": [
+            "read14-w172",
+            "read14-w173",
+            "read14-w174",
+            "read14-w175",
+            "read14-w176",
+            "read14-w177",
+            "read14-w178",
+            "read14-w179",
+            "read14-w180"
+          ]
+        },
+        {
+          "id": "read14-s16",
+          "paragraphId": "p4",
+          "start": 119,
+          "end": 220,
+          "text": "Temperature affects how quickly enzymes work, and the amount of salt affects which microbes can grow.",
+          "translation": "溫度影響酵素作用的速度，鹽分則影響哪些微生物能生長。",
+          "occurrenceIds": [
+            "read14-w181",
+            "read14-w182",
+            "read14-w183",
+            "read14-w184",
+            "read14-w185",
+            "read14-w186",
+            "read14-w187",
+            "read14-w188",
+            "read14-w189",
+            "read14-w190",
+            "read14-w191",
+            "read14-w192",
+            "read14-w193",
+            "read14-w194",
+            "read14-w195",
+            "read14-w196",
+            "read14-f197"
+          ]
+        },
+        {
+          "id": "read14-s17",
+          "paragraphId": "p4",
+          "start": 221,
+          "end": 274,
+          "text": "How much moisture the cheese can retain also matters.",
+          "translation": "起司能保留多少水分也很重要。",
+          "occurrenceIds": [
+            "read14-w198",
+            "read14-w199",
+            "read14-w200",
+            "read14-w201",
+            "read14-w202",
+            "read14-w203",
+            "read14-w204",
+            "read14-w205",
+            "read14-w206"
+          ]
+        },
+        {
+          "id": "read14-s18",
+          "paragraphId": "p4",
+          "start": 275,
+          "end": 383,
+          "text": "A piece near the surface may lose more water than a piece from the center, even in the same wheel of cheese.",
+          "translation": "即使來自同一輪起司，靠近表面的那塊也可能比中心的那塊流失更多水分。",
+          "occurrenceIds": [
+            "read14-w207",
+            "read14-w208",
+            "read14-w209",
+            "read14-w210",
+            "read14-w211",
+            "read14-w212",
+            "read14-w213",
+            "read14-w214",
+            "read14-w215",
+            "read14-w216",
+            "read14-w217",
+            "read14-w218",
+            "read14-w219",
+            "read14-w220",
+            "read14-w221",
+            "read14-w222",
+            "read14-w223",
+            "read14-w224",
+            "read14-w225",
+            "read14-w226",
+            "read14-w227",
+            "read14-w228",
+            "read14-f229"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "That is why two cheeses of the same age may develop very different flavors. To compare the effect of time, start with pieces from the same batch and taste them at different stages.",
+      "occurrences": [
+        {
+          "id": "read14-w230",
+          "word": "that",
+          "start": 0,
+          "end": 4,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read14-w231",
+          "word": "is",
+          "start": 5,
+          "end": 7,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read14-w232",
+          "word": "why",
+          "start": 8,
+          "end": 11,
+          "lemma": "why",
+          "pos": "副詞",
+          "meaning": "為什麼",
+          "sense": "why.副詞.02"
+        },
+        {
+          "id": "read14-w233",
+          "word": "two",
+          "start": 12,
+          "end": 15,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read14-w234",
+          "word": "cheeses",
+          "start": 16,
+          "end": 23,
+          "lemma": "cheese",
+          "pos": "名詞",
+          "meaning": "起司",
+          "sense": "cheese.名詞.02"
+        },
+        {
+          "id": "read14-w235",
+          "word": "of",
+          "start": 24,
+          "end": 26,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read14-w236",
+          "word": "the",
+          "start": 27,
+          "end": 30,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w237",
+          "word": "same",
+          "start": 31,
+          "end": 35,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read14-w238",
+          "word": "age",
+          "start": 36,
+          "end": 39,
+          "lemma": "age",
+          "pos": "名詞",
+          "meaning": "熟成時間",
+          "sense": "age.名詞.熟成時間"
+        },
+        {
+          "id": "read14-w239",
+          "word": "may",
+          "start": 40,
+          "end": 43,
+          "lemma": "may",
+          "pos": "助動詞",
+          "meaning": "可能",
+          "sense": "may.助動詞.02"
+        },
+        {
+          "id": "read14-w240",
+          "word": "develop",
+          "start": 44,
+          "end": 51,
+          "lemma": "develop",
+          "pos": "動詞",
+          "meaning": "發展出",
+          "sense": "develop.動詞.02"
+        },
+        {
+          "id": "read14-w241",
+          "word": "very",
+          "start": 52,
+          "end": 56,
+          "lemma": "very",
+          "pos": "副詞",
+          "meaning": "很",
+          "sense": "very.副詞.02"
+        },
+        {
+          "id": "read14-w242",
+          "word": "different",
+          "start": 57,
+          "end": 66,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read14-w243",
+          "word": "flavors",
+          "start": 67,
+          "end": 74,
+          "lemma": "flavor",
+          "pos": "名詞",
+          "meaning": "風味",
+          "sense": "flavor.名詞.02"
+        },
+        {
+          "id": "read14-w244",
+          "word": "to",
+          "start": 76,
+          "end": 78,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read14-w245",
+          "word": "compare",
+          "start": 79,
+          "end": 86,
+          "lemma": "compare",
+          "pos": "動詞",
+          "meaning": "比對",
+          "sense": "compare.動詞.02"
+        },
+        {
+          "id": "read14-w246",
+          "word": "the",
+          "start": 87,
+          "end": 90,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w247",
+          "word": "effect",
+          "start": 91,
+          "end": 97,
+          "lemma": "effect",
+          "pos": "名詞",
+          "meaning": "影響",
+          "sense": "effect.名詞.02"
+        },
+        {
+          "id": "read14-w248",
+          "word": "of",
+          "start": 98,
+          "end": 100,
+          "lemma": "of",
+          "pos": "介系詞",
+          "meaning": "…的",
+          "sense": "of.介系詞.01"
+        },
+        {
+          "id": "read14-w249",
+          "word": "time",
+          "start": 101,
+          "end": 105,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read14-w250",
+          "word": "start",
+          "start": 107,
+          "end": 112,
+          "lemma": "start",
+          "pos": "動詞",
+          "meaning": "開始",
+          "sense": "start.動詞.02"
+        },
+        {
+          "id": "read14-w251",
+          "word": "with",
+          "start": 113,
+          "end": 117,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read14-w252",
+          "word": "pieces",
+          "start": 118,
+          "end": 124,
+          "lemma": "piece",
+          "pos": "名詞",
+          "meaning": "小塊",
+          "sense": "piece.名詞.02"
+        },
+        {
+          "id": "read14-w253",
+          "word": "from",
+          "start": 125,
+          "end": 129,
+          "lemma": "from",
+          "pos": "介系詞",
+          "meaning": "從",
+          "sense": "from.介系詞.02"
+        },
+        {
+          "id": "read14-w254",
+          "word": "the",
+          "start": 130,
+          "end": 133,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read14-w255",
+          "word": "same",
+          "start": 134,
+          "end": 138,
+          "lemma": "same",
+          "pos": "形容詞",
+          "meaning": "相同的",
+          "sense": "same.形容詞.02"
+        },
+        {
+          "id": "read14-w256",
+          "word": "batch",
+          "start": 139,
+          "end": 144,
+          "lemma": "batch",
+          "pos": "名詞",
+          "meaning": "批次",
+          "sense": "batch.名詞.02"
+        },
+        {
+          "id": "read14-w257",
+          "word": "and",
+          "start": 145,
+          "end": 148,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read14-w258",
+          "word": "taste",
+          "start": 149,
+          "end": 154,
+          "lemma": "taste",
+          "pos": "動詞",
+          "meaning": "品嚐",
+          "sense": "taste.動詞.02"
+        },
+        {
+          "id": "read14-w259",
+          "word": "them",
+          "start": 155,
+          "end": 159,
+          "lemma": "them",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "them.代名詞.02"
+        },
+        {
+          "id": "read14-w260",
+          "word": "at",
+          "start": 160,
+          "end": 162,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read14-w261",
+          "word": "different",
+          "start": 163,
+          "end": 172,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read14-w262",
+          "word": "stages",
+          "start": 173,
+          "end": 179,
+          "lemma": "stage",
+          "pos": "名詞",
+          "meaning": "階段",
+          "sense": "stage.名詞.02"
+        },
+        {
+          "id": "read14-f263",
+          "word": "different stages",
+          "start": 163,
+          "end": 179,
+          "lemma": "different stages",
+          "pos": "片語",
+          "meaning": "不同階段",
+          "sense": "phrase:different stages"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read14-s19",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 75,
+          "text": "That is why two cheeses of the same age may develop very different flavors.",
+          "translation": "所以，熟成時間相同的兩塊起司也可能發展出截然不同的風味。",
+          "occurrenceIds": [
+            "read14-w230",
+            "read14-w231",
+            "read14-w232",
+            "read14-w233",
+            "read14-w234",
+            "read14-w235",
+            "read14-w236",
+            "read14-w237",
+            "read14-w238",
+            "read14-w239",
+            "read14-w240",
+            "read14-w241",
+            "read14-w242",
+            "read14-w243"
+          ]
+        },
+        {
+          "id": "read14-s20",
+          "paragraphId": "p5",
+          "start": 76,
+          "end": 180,
+          "text": "To compare the effect of time, start with pieces from the same batch and taste them at different stages.",
+          "translation": "想比較時間的影響，可以從同一批起司取樣，在不同熟成階段品嚐。",
+          "occurrenceIds": [
+            "read14-w244",
+            "read14-w245",
+            "read14-w246",
+            "read14-w247",
+            "read14-w248",
+            "read14-w249",
+            "read14-w250",
+            "read14-w251",
+            "read14-w252",
+            "read14-w253",
+            "read14-w254",
+            "read14-w255",
+            "read14-w256",
+            "read14-w257",
+            "read14-w258",
+            "read14-w259",
+            "read14-w260",
+            "read14-w261",
+            "read14-w262",
+            "read14-f263"
+          ]
+        }
+      ]
+    }
+  ]
+}

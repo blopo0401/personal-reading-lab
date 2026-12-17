@@ -1,0 +1,2012 @@
+{
+  "what": {
+    "id": "what.代名詞.01",
+    "lemma": "what",
+    "pos": "代名詞",
+    "meaning": "什麼"
+  },
+  "do": {
+    "id": "do.動詞.01",
+    "lemma": "do",
+    "pos": "動詞",
+    "meaning": "助動詞，用來提問"
+  },
+  "you": {
+    "id": "you.代名詞.01",
+    "lemma": "you",
+    "pos": "代名詞",
+    "meaning": "你"
+  },
+  "keep": {
+    "id": "keep.動詞.01",
+    "lemma": "keep",
+    "pos": "動詞",
+    "meaning": "保留；維持"
+  },
+  "in": {
+    "id": "in.介系詞.01",
+    "lemma": "in",
+    "pos": "介系詞",
+    "meaning": "在…裡"
+  },
+  "your": {
+    "id": "your.限定詞.01",
+    "lemma": "your",
+    "pos": "限定詞",
+    "meaning": "你的"
+  },
+  "pockets": {
+    "id": "pocket.名詞.01",
+    "lemma": "pocket",
+    "pos": "名詞",
+    "meaning": "口袋"
+  },
+  "a": {
+    "id": "a.限定詞.01",
+    "lemma": "a",
+    "pos": "限定詞",
+    "meaning": "一個"
+  },
+  "key": {
+    "id": "key.名詞.01",
+    "lemma": "key",
+    "pos": "名詞",
+    "meaning": "鑰匙"
+  },
+  "bus": {
+    "id": "bus.名詞.01",
+    "lemma": "bus",
+    "pos": "名詞",
+    "meaning": "公車"
+  },
+  "ticket": {
+    "id": "ticket.名詞.01",
+    "lemma": "ticket",
+    "pos": "名詞",
+    "meaning": "票"
+  },
+  "or": {
+    "id": "or.連接詞.01",
+    "lemma": "or",
+    "pos": "連接詞",
+    "meaning": "或"
+  },
+  "little": {
+    "id": "little.形容詞.01",
+    "lemma": "little",
+    "pos": "形容詞",
+    "meaning": "少量的"
+  },
+  "money": {
+    "id": "money.名詞.01",
+    "lemma": "money",
+    "pos": "名詞",
+    "meaning": "錢"
+  },
+  "sea": {
+    "id": "sea.名詞.01",
+    "lemma": "sea",
+    "pos": "名詞",
+    "meaning": "海"
+  },
+  "otter": {
+    "id": "otter.名詞.01",
+    "lemma": "otter",
+    "pos": "名詞",
+    "meaning": "水獺"
+  },
+  "can": {
+    "id": "can.動詞.01",
+    "lemma": "can",
+    "pos": "動詞",
+    "meaning": "能夠"
+  },
+  "rock": {
+    "id": "rock.名詞.01",
+    "lemma": "rock",
+    "pos": "名詞",
+    "meaning": "石頭"
+  },
+  "its": {
+    "id": "its.限定詞.01",
+    "lemma": "its",
+    "pos": "限定詞",
+    "meaning": "牠的；它的"
+  },
+  "pocket": {
+    "id": "pocket.名詞.01",
+    "lemma": "pocket",
+    "pos": "名詞",
+    "meaning": "口袋"
+  },
+  "yes": {
+    "id": "yes.副詞.01",
+    "lemma": "yes",
+    "pos": "副詞",
+    "meaning": "是的"
+  },
+  "real": {
+    "id": "real.形容詞.01",
+    "lemma": "real",
+    "pos": "形容詞",
+    "meaning": "真正的"
+  },
+  "look": {
+    "id": "look.動詞.01",
+    "lemma": "look",
+    "pos": "動詞",
+    "meaning": "看"
+  },
+  "at": {
+    "id": "at.介系詞.01",
+    "lemma": "at",
+    "pos": "介系詞",
+    "meaning": "朝；在"
+  },
+  "the": {
+    "id": "the.限定詞.01",
+    "lemma": "the",
+    "pos": "限定詞",
+    "meaning": "這個；該"
+  },
+  "brown": {
+    "id": "brown.形容詞.01",
+    "lemma": "brown",
+    "pos": "形容詞",
+    "meaning": "棕色的"
+  },
+  "animal": {
+    "id": "animal.名詞.01",
+    "lemma": "animal",
+    "pos": "名詞",
+    "meaning": "動物"
+  },
+  "water": {
+    "id": "water.名詞.01",
+    "lemma": "water",
+    "pos": "名詞",
+    "meaning": "水"
+  },
+  "it": {
+    "id": "it.代名詞.01",
+    "lemma": "it",
+    "pos": "代名詞",
+    "meaning": "牠；它"
+  },
+  "is": {
+    "id": "be.動詞.01",
+    "lemma": "be",
+    "pos": "動詞",
+    "meaning": "是；正在"
+  },
+  "floating": {
+    "id": "float.動詞.01",
+    "lemma": "float",
+    "pos": "動詞",
+    "meaning": "漂浮"
+  },
+  "on": {
+    "id": "on.介系詞.01",
+    "lemma": "on",
+    "pos": "介系詞",
+    "meaning": "在…上"
+  },
+  "back": {
+    "id": "back.名詞.01",
+    "lemma": "back",
+    "pos": "名詞",
+    "meaning": "背部"
+  },
+  "there": {
+    "id": "there.副詞.01",
+    "lemma": "there",
+    "pos": "副詞",
+    "meaning": "那裡；有"
+  },
+  "small": {
+    "id": "small.形容詞.01",
+    "lemma": "small",
+    "pos": "形容詞",
+    "meaning": "小的"
+  },
+  "shell": {
+    "id": "shell.名詞.01",
+    "lemma": "shell",
+    "pos": "名詞",
+    "meaning": "貝殼"
+  },
+  "chest": {
+    "id": "chest.名詞.01",
+    "lemma": "chest",
+    "pos": "名詞",
+    "meaning": "胸口"
+  },
+  "lifts": {
+    "id": "lift.動詞.01",
+    "lemma": "lift",
+    "pos": "動詞",
+    "meaning": "舉起"
+  },
+  "with": {
+    "id": "with.介系詞.01",
+    "lemma": "with",
+    "pos": "介系詞",
+    "meaning": "用；和"
+  },
+  "front": {
+    "id": "front.名詞.01",
+    "lemma": "front",
+    "pos": "名詞",
+    "meaning": "前面的"
+  },
+  "paws": {
+    "id": "paw.名詞.01",
+    "lemma": "paw",
+    "pos": "名詞",
+    "meaning": "爪子"
+  },
+  "tap": {
+    "id": "tap.擬聲詞.01",
+    "lemma": "tap",
+    "pos": "擬聲詞",
+    "meaning": "敲擊聲"
+  },
+  "breaks": {
+    "id": "break.動詞.01",
+    "lemma": "break",
+    "pos": "動詞",
+    "meaning": "裂開"
+  },
+  "open": {
+    "id": "open.形容詞.01",
+    "lemma": "open",
+    "pos": "形容詞",
+    "meaning": "打開"
+  },
+  "now": {
+    "id": "now.副詞.01",
+    "lemma": "now",
+    "pos": "副詞",
+    "meaning": "現在"
+  },
+  "eat": {
+    "id": "eat.動詞.01",
+    "lemma": "eat",
+    "pos": "動詞",
+    "meaning": "吃"
+  },
+  "soft": {
+    "id": "soft.形容詞.01",
+    "lemma": "soft",
+    "pos": "形容詞",
+    "meaning": "柔軟的"
+  },
+  "food": {
+    "id": "food.名詞.01",
+    "lemma": "food",
+    "pos": "名詞",
+    "meaning": "食物"
+  },
+  "inside": {
+    "id": "inside.副詞.01",
+    "lemma": "inside",
+    "pos": "副詞",
+    "meaning": "裡面"
+  },
+  "but": {
+    "id": "but.連接詞.01",
+    "lemma": "but",
+    "pos": "連接詞",
+    "meaning": "但是"
+  },
+  "where": {
+    "id": "where.副詞.01",
+    "lemma": "where",
+    "pos": "副詞",
+    "meaning": "哪裡"
+  },
+  "does": {
+    "id": "do.動詞.01",
+    "lemma": "do",
+    "pos": "動詞",
+    "meaning": "助動詞，用來提問"
+  },
+  "go": {
+    "id": "go.動詞.01",
+    "lemma": "go",
+    "pos": "動詞",
+    "meaning": "去"
+  },
+  "after": {
+    "id": "after.介系詞.01",
+    "lemma": "after",
+    "pos": "介系詞",
+    "meaning": "在…之後"
+  },
+  "lunch": {
+    "id": "lunch.名詞.01",
+    "lemma": "lunch",
+    "pos": "名詞",
+    "meaning": "午餐"
+  },
+  "has": {
+    "id": "have.動詞.01",
+    "lemma": "have",
+    "pos": "動詞",
+    "meaning": "有"
+  },
+  "fold": {
+    "id": "fold.名詞.01",
+    "lemma": "fold",
+    "pos": "名詞",
+    "meaning": "皺褶"
+  },
+  "of": {
+    "id": "of.介系詞.01",
+    "lemma": "of",
+    "pos": "介系詞",
+    "meaning": "…的"
+  },
+  "skin": {
+    "id": "skin.名詞.01",
+    "lemma": "skin",
+    "pos": "名詞",
+    "meaning": "皮膚"
+  },
+  "under": {
+    "id": "under.介系詞.01",
+    "lemma": "under",
+    "pos": "介系詞",
+    "meaning": "在…下方"
+  },
+  "each": {
+    "id": "each.限定詞.01",
+    "lemma": "each",
+    "pos": "限定詞",
+    "meaning": "每一"
+  },
+  "leg": {
+    "id": "leg.名詞.01",
+    "lemma": "leg",
+    "pos": "名詞",
+    "meaning": "腿"
+  },
+  "works": {
+    "id": "work.動詞.01",
+    "lemma": "work",
+    "pos": "動詞",
+    "meaning": "運作；起作用"
+  },
+  "like": {
+    "id": "like.介系詞.01",
+    "lemma": "like",
+    "pos": "介系詞",
+    "meaning": "像"
+  },
+  "bag": {
+    "id": "bag.名詞.01",
+    "lemma": "bag",
+    "pos": "名詞",
+    "meaning": "袋子"
+  },
+  "put": {
+    "id": "put.動詞.01",
+    "lemma": "put",
+    "pos": "動詞",
+    "meaning": "放置"
+  },
+  "too": {
+    "id": "too.副詞.01",
+    "lemma": "too",
+    "pos": "副詞",
+    "meaning": "也"
+  },
+  "this": {
+    "id": "this.限定詞.01",
+    "lemma": "this",
+    "pos": "限定詞",
+    "meaning": "這個"
+  },
+  "way": {
+    "id": "way.名詞.01",
+    "lemma": "way",
+    "pos": "名詞",
+    "meaning": "方式"
+  },
+  "carry": {
+    "id": "carry.動詞.01",
+    "lemma": "carry",
+    "pos": "動詞",
+    "meaning": "攜帶"
+  },
+  "more": {
+    "id": "more.限定詞.01",
+    "lemma": "more",
+    "pos": "限定詞",
+    "meaning": "更多"
+  },
+  "than": {
+    "id": "than.介系詞.01",
+    "lemma": "than",
+    "pos": "介系詞",
+    "meaning": "比"
+  },
+  "one": {
+    "id": "one.代名詞.01",
+    "lemma": "one",
+    "pos": "代名詞",
+    "meaning": "一個"
+  },
+  "thing": {
+    "id": "thing.名詞.01",
+    "lemma": "thing",
+    "pos": "名詞",
+    "meaning": "東西"
+  },
+  "up": {
+    "id": "up.副詞.01",
+    "lemma": "up",
+    "pos": "副詞",
+    "meaning": "向上"
+  },
+  "to": {
+    "id": "to.介系詞.01",
+    "lemma": "to",
+    "pos": "介系詞",
+    "meaning": "往；用來"
+  },
+  "top": {
+    "id": "top.名詞.01",
+    "lemma": "top",
+    "pos": "名詞",
+    "meaning": "頂端"
+  },
+  "good": {
+    "id": "good.形容詞.01",
+    "lemma": "good",
+    "pos": "形容詞",
+    "meaning": "好的"
+  },
+  "hard": {
+    "id": "hard.形容詞.01",
+    "lemma": "hard",
+    "pos": "形容詞",
+    "meaning": "困難的"
+  },
+  "find": {
+    "id": "find.動詞.01",
+    "lemma": "find",
+    "pos": "動詞",
+    "meaning": "找到"
+  },
+  "some": {
+    "id": "some.限定詞.01",
+    "lemma": "some",
+    "pos": "限定詞",
+    "meaning": "有些"
+  },
+  "otters": {
+    "id": "otter.名詞.01",
+    "lemma": "otter",
+    "pos": "名詞",
+    "meaning": "水獺"
+  },
+  "use": {
+    "id": "use.動詞.01",
+    "lemma": "use",
+    "pos": "動詞",
+    "meaning": "使用"
+  },
+  "same": {
+    "id": "same.限定詞.01",
+    "lemma": "same",
+    "pos": "限定詞",
+    "meaning": "相同的"
+  },
+  "again": {
+    "id": "again.副詞.01",
+    "lemma": "again",
+    "pos": "副詞",
+    "meaning": "再次"
+  },
+  "and": {
+    "id": "and.連接詞.01",
+    "lemma": "and",
+    "pos": "連接詞",
+    "meaning": "和"
+  },
+  "others": {
+    "id": "others.代名詞.01",
+    "lemma": "others",
+    "pos": "代名詞",
+    "meaning": "其他的"
+  },
+  "hit": {
+    "id": "hit.動詞.01",
+    "lemma": "hit",
+    "pos": "動詞",
+    "meaning": "敲打"
+  },
+  "against": {
+    "id": "against.介系詞.01",
+    "lemma": "against",
+    "pos": "介系詞",
+    "meaning": "撞向"
+  },
+  "big": {
+    "id": "big.形容詞.01",
+    "lemma": "big",
+    "pos": "形容詞",
+    "meaning": "大的"
+  },
+  "near": {
+    "id": "near.介系詞.01",
+    "lemma": "near",
+    "pos": "介系詞",
+    "meaning": "靠近"
+  },
+  "even": {
+    "id": "even.副詞.01",
+    "lemma": "even",
+    "pos": "副詞",
+    "meaning": "甚至"
+  },
+  "young": {
+    "id": "young.形容詞.01",
+    "lemma": "young",
+    "pos": "形容詞",
+    "meaning": "年幼的"
+  },
+  "learn": {
+    "id": "learn.動詞.01",
+    "lemma": "learn",
+    "pos": "動詞",
+    "meaning": "學習"
+  },
+  "tools": {
+    "id": "tool.名詞.01",
+    "lemma": "tool",
+    "pos": "名詞",
+    "meaning": "工具"
+  },
+  "by": {
+    "id": "by.介系詞.01",
+    "lemma": "by",
+    "pos": "介系詞",
+    "meaning": "藉由"
+  },
+  "watching": {
+    "id": "watch.動詞.01",
+    "lemma": "watch",
+    "pos": "動詞",
+    "meaning": "觀察"
+  },
+  "mother": {
+    "id": "mother.名詞.01",
+    "lemma": "mother",
+    "pos": "名詞",
+    "meaning": "母親"
+  },
+  "next": {
+    "id": "next.形容詞.01",
+    "lemma": "next",
+    "pos": "形容詞",
+    "meaning": "下一次的"
+  },
+  "time": {
+    "id": "time.名詞.01",
+    "lemma": "time",
+    "pos": "名詞",
+    "meaning": "時間；次"
+  },
+  "see": {
+    "id": "see.動詞.01",
+    "lemma": "see",
+    "pos": "動詞",
+    "meaning": "看見"
+  },
+  "picture": {
+    "id": "picture.名詞.01",
+    "lemma": "picture",
+    "pos": "名詞",
+    "meaning": "圖片"
+  },
+  "take": {
+    "id": "take.動詞.01",
+    "lemma": "take",
+    "pos": "動詞",
+    "meaning": "採取"
+  },
+  "feet": {
+    "id": "foot.名詞.01",
+    "lemma": "foot",
+    "pos": "名詞",
+    "meaning": "腳"
+  },
+  "then": {
+    "id": "then.副詞.01",
+    "lemma": "then",
+    "pos": "副詞",
+    "meaning": "接著"
+  },
+  "arms": {
+    "id": "arm.名詞.01",
+    "lemma": "arm",
+    "pos": "名詞",
+    "meaning": "手臂"
+  },
+  "may": {
+    "id": "may.動詞.01",
+    "lemma": "may",
+    "pos": "動詞",
+    "meaning": "可能"
+  },
+  "nothing": {
+    "id": "nothing.代名詞.01",
+    "lemma": "nothing",
+    "pos": "代名詞",
+    "meaning": "什麼也沒有"
+  },
+  "all": {
+    "id": "all.副詞.01",
+    "lemma": "all",
+    "pos": "副詞",
+    "meaning": "全部"
+  },
+  "could": {
+    "id": "could.動詞.01",
+    "lemma": "could",
+    "pos": "動詞",
+    "meaning": "可能；能夠"
+  },
+  "be": {
+    "id": "be.動詞.01",
+    "lemma": "be",
+    "pos": "動詞",
+    "meaning": "是；存在"
+  },
+  "kitchen": {
+    "id": "kitchen.名詞.01",
+    "lemma": "kitchen",
+    "pos": "名詞",
+    "meaning": "廚房"
+  },
+  "that": {
+    "id": "that.限定詞.01",
+    "lemma": "that",
+    "pos": "限定詞",
+    "meaning": "那個；用來引導子句"
+  },
+  "warm": {
+    "id": "warm.形容詞.01",
+    "lemma": "warm",
+    "pos": "形容詞",
+    "meaning": "溫暖的"
+  },
+  "coat": {
+    "id": "coat.名詞.01",
+    "lemma": "coat",
+    "pos": "名詞",
+    "meaning": "毛皮"
+  },
+  "two": {
+    "id": "two.數詞.01",
+    "lemma": "two",
+    "pos": "數詞",
+    "meaning": "兩"
+  },
+  "bowls": {
+    "id": "bowl.名詞.01",
+    "lemma": "bowl",
+    "pos": "名詞",
+    "meaning": "碗"
+  },
+  "noodles": {
+    "id": "noodle.名詞.01",
+    "lemma": "noodle",
+    "pos": "名詞",
+    "meaning": "麵條"
+  },
+  "sit": {
+    "id": "sit.動詞.01",
+    "lemma": "sit",
+    "pos": "動詞",
+    "meaning": "擺放著"
+  },
+  "table": {
+    "id": "table.名詞.01",
+    "lemma": "table",
+    "pos": "名詞",
+    "meaning": "桌子"
+  },
+  "both": {
+    "id": "both.代名詞.01",
+    "lemma": "both",
+    "pos": "代名詞",
+    "meaning": "兩者都"
+  },
+  "contain": {
+    "id": "contain.動詞.01",
+    "lemma": "contain",
+    "pos": "動詞",
+    "meaning": "含有"
+  },
+  "flour": {
+    "id": "flour.名詞.01",
+    "lemma": "flour",
+    "pos": "名詞",
+    "meaning": "麵粉"
+  },
+  "yet": {
+    "id": "yet.連接詞.01",
+    "lemma": "yet",
+    "pos": "連接詞",
+    "meaning": "然而"
+  },
+  "noodle": {
+    "id": "noodle.名詞.01",
+    "lemma": "noodle",
+    "pos": "名詞",
+    "meaning": "麵條"
+  },
+  "hangs": {
+    "id": "hang.動詞.01",
+    "lemma": "hang",
+    "pos": "動詞",
+    "meaning": "垂掛"
+  },
+  "from": {
+    "id": "from.介系詞.01",
+    "lemma": "from",
+    "pos": "介系詞",
+    "meaning": "從"
+  },
+  "chopsticks": {
+    "id": "chopsticks.名詞.01",
+    "lemma": "chopsticks",
+    "pos": "名詞",
+    "meaning": "筷子"
+  },
+  "wet": {
+    "id": "wet.形容詞.01",
+    "lemma": "wet",
+    "pos": "形容詞",
+    "meaning": "濕的"
+  },
+  "string": {
+    "id": "string.名詞.01",
+    "lemma": "string",
+    "pos": "名詞",
+    "meaning": "細繩"
+  },
+  "while": {
+    "id": "while.連接詞.01",
+    "lemma": "while",
+    "pos": "連接詞",
+    "meaning": "而"
+  },
+  "other": {
+    "id": "other.形容詞.01",
+    "lemma": "other",
+    "pos": "形容詞",
+    "meaning": "另一個"
+  },
+  "seems": {
+    "id": "seem.動詞.01",
+    "lemma": "seem",
+    "pos": "動詞",
+    "meaning": "似乎"
+  },
+  "spring": {
+    "id": "spring.動詞.01",
+    "lemma": "spring",
+    "pos": "動詞",
+    "meaning": "彈起"
+  },
+  "life": {
+    "id": "life.名詞.01",
+    "lemma": "life",
+    "pos": "名詞",
+    "meaning": "生命"
+  },
+  "makes": {
+    "id": "make.動詞.01",
+    "lemma": "make",
+    "pos": "動詞",
+    "meaning": "使"
+  },
+  "second": {
+    "id": "second.形容詞.01",
+    "lemma": "second",
+    "pos": "形容詞",
+    "meaning": "第二"
+  },
+  "so": {
+    "id": "so.副詞.01",
+    "lemma": "so",
+    "pos": "副詞",
+    "meaning": "如此"
+  },
+  "lively": {
+    "id": "lively.形容詞.01",
+    "lemma": "lively",
+    "pos": "形容詞",
+    "meaning": "有活力的"
+  },
+  "answer": {
+    "id": "answer.名詞.01",
+    "lemma": "answer",
+    "pos": "名詞",
+    "meaning": "答案"
+  },
+  "hiding": {
+    "id": "hide.動詞.01",
+    "lemma": "hide",
+    "pos": "動詞",
+    "meaning": "藏著"
+  },
+  "many": {
+    "id": "many.限定詞.01",
+    "lemma": "many",
+    "pos": "限定詞",
+    "meaning": "許多"
+  },
+  "ramen": {
+    "id": "ramen.名詞.01",
+    "lemma": "ramen",
+    "pos": "名詞",
+    "meaning": "拉麵"
+  },
+  "makers": {
+    "id": "maker.名詞.01",
+    "lemma": "maker",
+    "pos": "名詞",
+    "meaning": "製作者"
+  },
+  "special": {
+    "id": "special.形容詞.01",
+    "lemma": "special",
+    "pos": "形容詞",
+    "meaning": "特殊的"
+  },
+  "type": {
+    "id": "type.名詞.01",
+    "lemma": "type",
+    "pos": "名詞",
+    "meaning": "種類"
+  },
+  "called": {
+    "id": "call.動詞.01",
+    "lemma": "call",
+    "pos": "動詞",
+    "meaning": "稱為"
+  },
+  "kansui": {
+    "id": "kansui.名詞.01",
+    "lemma": "kansui",
+    "pos": "名詞",
+    "meaning": "鹼水"
+  },
+  "contains": {
+    "id": "contain.動詞.01",
+    "lemma": "contain",
+    "pos": "動詞",
+    "meaning": "含有"
+  },
+  "salts": {
+    "id": "salt.名詞.01",
+    "lemma": "salt",
+    "pos": "名詞",
+    "meaning": "鹽類"
+  },
+  "make": {
+    "id": "make.動詞.01",
+    "lemma": "make",
+    "pos": "動詞",
+    "meaning": "使"
+  },
+  "alkaline": {
+    "id": "alkaline.形容詞.01",
+    "lemma": "alkaline",
+    "pos": "形容詞",
+    "meaning": "鹼性的"
+  },
+  "think": {
+    "id": "think.動詞.01",
+    "lemma": "think",
+    "pos": "動詞",
+    "meaning": "想"
+  },
+  "as": {
+    "id": "as.介系詞.01",
+    "lemma": "as",
+    "pos": "介系詞",
+    "meaning": "作為"
+  },
+  "opposite": {
+    "id": "opposite.名詞.01",
+    "lemma": "opposite",
+    "pos": "名詞",
+    "meaning": "相反的事物"
+  },
+  "adding": {
+    "id": "add.動詞.01",
+    "lemma": "add",
+    "pos": "動詞",
+    "meaning": "加入"
+  },
+  "lemon": {
+    "id": "lemon.名詞.01",
+    "lemma": "lemon",
+    "pos": "名詞",
+    "meaning": "檸檬"
+  },
+  "juice": {
+    "id": "juice.名詞.01",
+    "lemma": "juice",
+    "pos": "名詞",
+    "meaning": "汁液"
+  },
+  "which": {
+    "id": "which.代名詞.01",
+    "lemma": "which",
+    "pos": "代名詞",
+    "meaning": "指前述事物"
+  },
+  "acidic": {
+    "id": "acidic.形容詞.01",
+    "lemma": "acidic",
+    "pos": "形容詞",
+    "meaning": "酸性的"
+  },
+  "when": {
+    "id": "when.連接詞.01",
+    "lemma": "when",
+    "pos": "連接詞",
+    "meaning": "當…時"
+  },
+  "mix": {
+    "id": "mix.動詞.01",
+    "lemma": "mix",
+    "pos": "動詞",
+    "meaning": "混合"
+  },
+  "proteins": {
+    "id": "protein.名詞.01",
+    "lemma": "protein",
+    "pos": "名詞",
+    "meaning": "蛋白質"
+  },
+  "form": {
+    "id": "form.動詞.01",
+    "lemma": "form",
+    "pos": "動詞",
+    "meaning": "形成"
+  },
+  "network": {
+    "id": "network.名詞.01",
+    "lemma": "network",
+    "pos": "名詞",
+    "meaning": "網狀結構"
+  },
+  "gluten": {
+    "id": "gluten.名詞.01",
+    "lemma": "gluten",
+    "pos": "名詞",
+    "meaning": "麩質；麵筋"
+  },
+  "imagine": {
+    "id": "imagine.動詞.01",
+    "lemma": "imagine",
+    "pos": "動詞",
+    "meaning": "想像"
+  },
+  "tiny": {
+    "id": "tiny.形容詞.01",
+    "lemma": "tiny",
+    "pos": "形容詞",
+    "meaning": "極小的"
+  },
+  "net": {
+    "id": "net.名詞.01",
+    "lemma": "net",
+    "pos": "名詞",
+    "meaning": "網"
+  },
+  "stretch": {
+    "id": "stretch.動詞.01",
+    "lemma": "stretch",
+    "pos": "動詞",
+    "meaning": "伸展"
+  },
+  "without": {
+    "id": "without.介系詞.01",
+    "lemma": "without",
+    "pos": "介系詞",
+    "meaning": "沒有；無須"
+  },
+  "falling": {
+    "id": "fall.動詞.01",
+    "lemma": "fall",
+    "pos": "動詞",
+    "meaning": "掉落"
+  },
+  "apart": {
+    "id": "apart.副詞.01",
+    "lemma": "apart",
+    "pos": "副詞",
+    "meaning": "分開"
+  },
+  "change": {
+    "id": "change.動詞.01",
+    "lemma": "change",
+    "pos": "動詞",
+    "meaning": "改變"
+  },
+  "how": {
+    "id": "how.副詞.01",
+    "lemma": "how",
+    "pos": "副詞",
+    "meaning": "如何"
+  },
+  "those": {
+    "id": "those.限定詞.01",
+    "lemma": "those",
+    "pos": "限定詞",
+    "meaning": "那些"
+  },
+  "work": {
+    "id": "work.動詞.01",
+    "lemma": "work",
+    "pos": "動詞",
+    "meaning": "運作"
+  },
+  "together": {
+    "id": "together.副詞.01",
+    "lemma": "together",
+    "pos": "副詞",
+    "meaning": "一起"
+  },
+  "result": {
+    "id": "result.名詞.01",
+    "lemma": "result",
+    "pos": "名詞",
+    "meaning": "結果"
+  },
+  "firmer": {
+    "id": "firm.形容詞.01",
+    "lemma": "firm",
+    "pos": "形容詞",
+    "meaning": "更有嚼勁的"
+  },
+  "shape": {
+    "id": "shape.名詞.01",
+    "lemma": "shape",
+    "pos": "名詞",
+    "meaning": "形狀"
+  },
+  "hot": {
+    "id": "hot.形容詞.01",
+    "lemma": "hot",
+    "pos": "形容詞",
+    "meaning": "熱的"
+  },
+  "soup": {
+    "id": "soup.名詞.01",
+    "lemma": "soup",
+    "pos": "名詞",
+    "meaning": "湯"
+  },
+  "another": {
+    "id": "another.限定詞.01",
+    "lemma": "another",
+    "pos": "限定詞",
+    "meaning": "另一個"
+  },
+  "surprise": {
+    "id": "surprise.名詞.01",
+    "lemma": "surprise",
+    "pos": "名詞",
+    "meaning": "意外之處"
+  },
+  "light": {
+    "id": "light.形容詞.01",
+    "lemma": "light",
+    "pos": "形容詞",
+    "meaning": "淺色的"
+  },
+  "yellow": {
+    "id": "yellow.形容詞.01",
+    "lemma": "yellow",
+    "pos": "形容詞",
+    "meaning": "黃色的"
+  },
+  "color": {
+    "id": "color.名詞.01",
+    "lemma": "color",
+    "pos": "名詞",
+    "meaning": "顏色"
+  },
+  "fresh": {
+    "id": "fresh.形容詞.01",
+    "lemma": "fresh",
+    "pos": "形容詞",
+    "meaning": "新鮮的"
+  },
+  "might": {
+    "id": "might.動詞.01",
+    "lemma": "might",
+    "pos": "動詞",
+    "meaning": "可能"
+  },
+  "comes": {
+    "id": "come.動詞.01",
+    "lemma": "come",
+    "pos": "動詞",
+    "meaning": "來自"
+  },
+  "eggs": {
+    "id": "egg.名詞.01",
+    "lemma": "egg",
+    "pos": "名詞",
+    "meaning": "雞蛋"
+  },
+  "fact": {
+    "id": "fact.名詞.01",
+    "lemma": "fact",
+    "pos": "名詞",
+    "meaning": "事實"
+  },
+  "natural": {
+    "id": "natural.形容詞.01",
+    "lemma": "natural",
+    "pos": "形容詞",
+    "meaning": "天然的"
+  },
+  "colors": {
+    "id": "color.名詞.01",
+    "lemma": "color",
+    "pos": "名詞",
+    "meaning": "色素"
+  },
+  "wheat": {
+    "id": "wheat.名詞.01",
+    "lemma": "wheat",
+    "pos": "名詞",
+    "meaning": "小麥"
+  },
+  "turn": {
+    "id": "turn.動詞.01",
+    "lemma": "turn",
+    "pos": "動詞",
+    "meaning": "變成"
+  },
+  "rich": {
+    "id": "rich.形容詞.01",
+    "lemma": "rich",
+    "pos": "形容詞",
+    "meaning": "濃郁的"
+  },
+  "golden": {
+    "id": "golden.形容詞.01",
+    "lemma": "golden",
+    "pos": "形容詞",
+    "meaning": "金黃色的"
+  },
+  "single": {
+    "id": "single.形容詞.01",
+    "lemma": "single",
+    "pos": "形容詞",
+    "meaning": "單一的"
+  },
+  "egg": {
+    "id": "egg.名詞.01",
+    "lemma": "egg",
+    "pos": "名詞",
+    "meaning": "雞蛋"
+  },
+  "dough": {
+    "id": "dough.名詞.01",
+    "lemma": "dough",
+    "pos": "名詞",
+    "meaning": "麵糰"
+  },
+  "lift": {
+    "id": "lift.動詞.01",
+    "lemma": "lift",
+    "pos": "動詞",
+    "meaning": "提起"
+  },
+  "few": {
+    "id": "few.形容詞.01",
+    "lemma": "few",
+    "pos": "形容詞",
+    "meaning": "幾個"
+  },
+  "out": {
+    "id": "out.副詞.01",
+    "lemma": "out",
+    "pos": "副詞",
+    "meaning": "向外"
+  },
+  "bowl": {
+    "id": "bowl.名詞.01",
+    "lemma": "bowl",
+    "pos": "名詞",
+    "meaning": "碗"
+  },
+  "pause": {
+    "id": "pause.動詞.01",
+    "lemma": "pause",
+    "pos": "動詞",
+    "meaning": "暫停"
+  },
+  "for": {
+    "id": "for.介系詞.01",
+    "lemma": "for",
+    "pos": "介系詞",
+    "meaning": "持續；為了"
+  },
+  "moment": {
+    "id": "moment.名詞.01",
+    "lemma": "moment",
+    "pos": "名詞",
+    "meaning": "片刻"
+  },
+  "before": {
+    "id": "before.介系詞.01",
+    "lemma": "before",
+    "pos": "介系詞",
+    "meaning": "在…之前"
+  },
+  "taste": {
+    "id": "taste.動詞.01",
+    "lemma": "taste",
+    "pos": "動詞",
+    "meaning": "品嚐"
+  },
+  "fingers": {
+    "id": "finger.名詞.01",
+    "lemma": "finger",
+    "pos": "名詞",
+    "meaning": "手指"
+  },
+  "already": {
+    "id": "already.副詞.01",
+    "lemma": "already",
+    "pos": "副詞",
+    "meaning": "已經"
+  },
+  "feel": {
+    "id": "feel.動詞.01",
+    "lemma": "feel",
+    "pos": "動詞",
+    "meaning": "感覺到"
+  },
+  "first": {
+    "id": "first.形容詞.01",
+    "lemma": "first",
+    "pos": "形容詞",
+    "meaning": "第一個"
+  },
+  "clue": {
+    "id": "clue.名詞.01",
+    "lemma": "clue",
+    "pos": "名詞",
+    "meaning": "線索"
+  },
+  "recipe": {
+    "id": "recipe.名詞.01",
+    "lemma": "recipe",
+    "pos": "名詞",
+    "meaning": "食譜"
+  },
+  "paying": {
+    "id": "pay.動詞.01",
+    "lemma": "pay",
+    "pos": "動詞",
+    "meaning": "付費"
+  },
+  "crew": {
+    "id": "crew.名詞.01",
+    "lemma": "crew",
+    "pos": "名詞",
+    "meaning": "工作團隊"
+  },
+  "unpack": {
+    "id": "unpack.動詞.01",
+    "lemma": "unpack",
+    "pos": "動詞",
+    "meaning": "打開並取出行李"
+  },
+  "suitcase": {
+    "id": "suitcase.名詞.01",
+    "lemma": "suitcase",
+    "pos": "名詞",
+    "meaning": "行李箱"
+  },
+  "every": {
+    "id": "every.限定詞.01",
+    "lemma": "every",
+    "pos": "限定詞",
+    "meaning": "每一"
+  },
+  "train": {
+    "id": "train.名詞.01",
+    "lemma": "train",
+    "pos": "名詞",
+    "meaning": "火車"
+  },
+  "station": {
+    "id": "station.名詞.01",
+    "lemma": "station",
+    "pos": "名詞",
+    "meaning": "車站"
+  },
+  "shirt": {
+    "id": "shirt.名詞.01",
+    "lemma": "shirt",
+    "pos": "名詞",
+    "meaning": "襯衫"
+  },
+  "across": {
+    "id": "across.介系詞.01",
+    "lemma": "across",
+    "pos": "介系詞",
+    "meaning": "穿過"
+  },
+  "platform": {
+    "id": "platform.名詞.01",
+    "lemma": "platform",
+    "pos": "名詞",
+    "meaning": "月台"
+  },
+  "pack": {
+    "id": "pack.動詞.01",
+    "lemma": "pack",
+    "pos": "動詞",
+    "meaning": "裝箱"
+  },
+  "everything": {
+    "id": "everything.代名詞.01",
+    "lemma": "everything",
+    "pos": "代名詞",
+    "meaning": "一切"
+  },
+  "much": {
+    "id": "much.限定詞.01",
+    "lemma": "much",
+    "pos": "限定詞",
+    "meaning": "大部分"
+  },
+  "history": {
+    "id": "history.名詞.01",
+    "lemma": "history",
+    "pos": "名詞",
+    "meaning": "歷史"
+  },
+  "international": {
+    "id": "international.形容詞.01",
+    "lemma": "international",
+    "pos": "形容詞",
+    "meaning": "國際的"
+  },
+  "trade": {
+    "id": "trade.名詞.01",
+    "lemma": "trade",
+    "pos": "名詞",
+    "meaning": "貿易"
+  },
+  "worked": {
+    "id": "work.動詞.01",
+    "lemma": "work",
+    "pos": "動詞",
+    "meaning": "運作"
+  },
+  "along": {
+    "id": "along.介系詞.01",
+    "lemma": "along",
+    "pos": "介系詞",
+    "meaning": "沿著"
+  },
+  "similar": {
+    "id": "similar.形容詞.01",
+    "lemma": "similar",
+    "pos": "形容詞",
+    "meaning": "相似的"
+  },
+  "lines": {
+    "id": "line.名詞.01",
+    "lemma": "line",
+    "pos": "名詞",
+    "meaning": "方式"
+  },
+  "bank": {
+    "id": "bank.名詞.01",
+    "lemma": "bank",
+    "pos": "名詞",
+    "meaning": "河岸"
+  },
+  "busy": {
+    "id": "busy.形容詞.01",
+    "lemma": "busy",
+    "pos": "形容詞",
+    "meaning": "繁忙的"
+  },
+  "river": {
+    "id": "river.名詞.01",
+    "lemma": "river",
+    "pos": "名詞",
+    "meaning": "河流"
+  },
+  "workers": {
+    "id": "worker.名詞.01",
+    "lemma": "worker",
+    "pos": "名詞",
+    "meaning": "工人"
+  },
+  "lifted": {
+    "id": "lift.動詞.01",
+    "lemma": "lift",
+    "pos": "動詞",
+    "meaning": "抬起"
+  },
+  "sacks": {
+    "id": "sack.名詞.01",
+    "lemma": "sack",
+    "pos": "名詞",
+    "meaning": "大袋"
+  },
+  "coffee": {
+    "id": "coffee.名詞.01",
+    "lemma": "coffee",
+    "pos": "名詞",
+    "meaning": "咖啡"
+  },
+  "wooden": {
+    "id": "wooden.形容詞.01",
+    "lemma": "wooden",
+    "pos": "形容詞",
+    "meaning": "木製的"
+  },
+  "cases": {
+    "id": "case.名詞.01",
+    "lemma": "case",
+    "pos": "名詞",
+    "meaning": "箱子"
+  },
+  "into": {
+    "id": "into.介系詞.01",
+    "lemma": "into",
+    "pos": "介系詞",
+    "meaning": "進入"
+  },
+  "hold": {
+    "id": "hold.名詞.01",
+    "lemma": "hold",
+    "pos": "名詞",
+    "meaning": "貨艙"
+  },
+  "ship": {
+    "id": "ship.名詞.01",
+    "lemma": "ship",
+    "pos": "名詞",
+    "meaning": "船舶"
+  },
+  "item": {
+    "id": "item.名詞.01",
+    "lemma": "item",
+    "pos": "名詞",
+    "meaning": "物品"
+  },
+  "demanded": {
+    "id": "demand.動詞.01",
+    "lemma": "demand",
+    "pos": "動詞",
+    "meaning": "需要"
+  },
+  "separate": {
+    "id": "separate.形容詞.01",
+    "lemma": "separate",
+    "pos": "形容詞",
+    "meaning": "個別的"
+  },
+  "decision": {
+    "id": "decision.名詞.01",
+    "lemma": "decision",
+    "pos": "名詞",
+    "meaning": "決定"
+  },
+  "heavy": {
+    "id": "heavy.形容詞.01",
+    "lemma": "heavy",
+    "pos": "形容詞",
+    "meaning": "沉重的"
+  },
+  "case": {
+    "id": "case.名詞.01",
+    "lemma": "case",
+    "pos": "名詞",
+    "meaning": "箱子"
+  },
+  "crush": {
+    "id": "crush.動詞.01",
+    "lemma": "crush",
+    "pos": "動詞",
+    "meaning": "壓壞"
+  },
+  "lighter": {
+    "id": "light.形容詞.weight",
+    "lemma": "light",
+    "pos": "形容詞",
+    "meaning": "較輕的"
+  },
+  "would": {
+    "id": "would.助動詞.01",
+    "lemma": "would",
+    "pos": "助動詞",
+    "meaning": "會不會"
+  },
+  "leaking": {
+    "id": "leak.動詞.01",
+    "lemma": "leak",
+    "pos": "動詞",
+    "meaning": "滲漏的"
+  },
+  "barrel": {
+    "id": "barrel.名詞.01",
+    "lemma": "barrel",
+    "pos": "名詞",
+    "meaning": "桶"
+  },
+  "ruin": {
+    "id": "ruin.動詞.01",
+    "lemma": "ruin",
+    "pos": "動詞",
+    "meaning": "毀壞"
+  },
+  "spend": {
+    "id": "spend.動詞.01",
+    "lemma": "spend",
+    "pos": "動詞",
+    "meaning": "花費"
+  },
+  "port": {
+    "id": "port.名詞.01",
+    "lemma": "port",
+    "pos": "名詞",
+    "meaning": "港口"
+  },
+  "shipping": {
+    "id": "shipping.名詞.01",
+    "lemma": "shipping",
+    "pos": "名詞",
+    "meaning": "海運"
+  },
+  "container": {
+    "id": "container.名詞.01",
+    "lemma": "container",
+    "pos": "名詞",
+    "meaning": "貨櫃"
+  },
+  "offered": {
+    "id": "offer.動詞.01",
+    "lemma": "offer",
+    "pos": "動詞",
+    "meaning": "提供"
+  },
+  "surprisingly": {
+    "id": "surprisingly.副詞.01",
+    "lemma": "surprisingly",
+    "pos": "副詞",
+    "meaning": "出乎意料地"
+  },
+  "simple": {
+    "id": "simple.形容詞.01",
+    "lemma": "simple",
+    "pos": "形容詞",
+    "meaning": "簡單的"
+  },
+  "solution": {
+    "id": "solution.名詞.01",
+    "lemma": "solution",
+    "pos": "名詞",
+    "meaning": "解決方法"
+  },
+  "instead": {
+    "id": "instead.副詞.01",
+    "lemma": "instead",
+    "pos": "副詞",
+    "meaning": "取而代之"
+  },
+  "handling": {
+    "id": "handle.動詞.01",
+    "lemma": "handle",
+    "pos": "動詞",
+    "meaning": "搬運"
+  },
+  "individual": {
+    "id": "individual.形容詞.01",
+    "lemma": "individual",
+    "pos": "形容詞",
+    "meaning": "個別的"
+  },
+  "goods": {
+    "id": "goods.名詞.01",
+    "lemma": "goods",
+    "pos": "名詞",
+    "meaning": "貨物"
+  },
+  "move": {
+    "id": "move.動詞.01",
+    "lemma": "move",
+    "pos": "動詞",
+    "meaning": "搬運"
+  },
+  "an": {
+    "id": "an.限定詞.01",
+    "lemma": "an",
+    "pos": "限定詞",
+    "meaning": "一個"
+  },
+  "entire": {
+    "id": "entire.形容詞.01",
+    "lemma": "entire",
+    "pos": "形容詞",
+    "meaning": "整個的"
+  },
+  "steel": {
+    "id": "steel.名詞.01",
+    "lemma": "steel",
+    "pos": "名詞",
+    "meaning": "鋼製的"
+  },
+  "box": {
+    "id": "box.名詞.01",
+    "lemma": "box",
+    "pos": "名詞",
+    "meaning": "箱子"
+  },
+  "truck": {
+    "id": "truck.名詞.01",
+    "lemma": "truck",
+    "pos": "名詞",
+    "meaning": "卡車"
+  },
+  "onto": {
+    "id": "onto.介系詞.01",
+    "lemma": "onto",
+    "pos": "介系詞",
+    "meaning": "到…上"
+  },
+  "breakthrough": {
+    "id": "breakthrough.名詞.01",
+    "lemma": "breakthrough",
+    "pos": "名詞",
+    "meaning": "突破"
+  },
+  "however": {
+    "id": "however.副詞.01",
+    "lemma": "however",
+    "pos": "副詞",
+    "meaning": "然而"
+  },
+  "was": {
+    "id": "be.動詞.01",
+    "lemma": "be",
+    "pos": "動詞",
+    "meaning": "是（過去式）"
+  },
+  "getting": {
+    "id": "get.動詞.01",
+    "lemma": "get",
+    "pos": "動詞",
+    "meaning": "促使"
+  },
+  "competitors": {
+    "id": "competitor.名詞.01",
+    "lemma": "competitor",
+    "pos": "名詞",
+    "meaning": "競爭對手"
+  },
+  "agree": {
+    "id": "agree.動詞.01",
+    "lemma": "agree",
+    "pos": "動詞",
+    "meaning": "達成共識"
+  },
+  "dimensions": {
+    "id": "dimension.名詞.01",
+    "lemma": "dimension",
+    "pos": "名詞",
+    "meaning": "尺寸"
+  },
+  "precise": {
+    "id": "precise.形容詞.01",
+    "lemma": "precise",
+    "pos": "形容詞",
+    "meaning": "精確的"
+  },
+  "location": {
+    "id": "location.名詞.01",
+    "lemma": "location",
+    "pos": "名詞",
+    "meaning": "位置"
+  },
+  "corner": {
+    "id": "corner.名詞.01",
+    "lemma": "corner",
+    "pos": "名詞",
+    "meaning": "角落"
+  },
+  "fittings": {
+    "id": "fitting.名詞.01",
+    "lemma": "fitting",
+    "pos": "名詞",
+    "meaning": "配件"
+  },
+  "once": {
+    "id": "once.連接詞.01",
+    "lemma": "once",
+    "pos": "連接詞",
+    "meaning": "一旦"
+  },
+  "details": {
+    "id": "detail.名詞.01",
+    "lemma": "detail",
+    "pos": "名詞",
+    "meaning": "細節"
+  },
+  "became": {
+    "id": "become.動詞.01",
+    "lemma": "become",
+    "pos": "動詞",
+    "meaning": "變得"
+  },
+  "predictable": {
+    "id": "predictable.形容詞.01",
+    "lemma": "predictable",
+    "pos": "形容詞",
+    "meaning": "可預測的"
+  },
+  "crane": {
+    "id": "crane.名詞.01",
+    "lemma": "crane",
+    "pos": "名詞",
+    "meaning": "起重機"
+  },
+  "operator": {
+    "id": "operator.名詞.01",
+    "lemma": "operator",
+    "pos": "名詞",
+    "meaning": "操作員"
+  },
+  "sealed": {
+    "id": "seal.形容詞.01",
+    "lemma": "seal",
+    "pos": "形容詞",
+    "meaning": "密封的"
+  },
+  "knowing": {
+    "id": "know.動詞.01",
+    "lemma": "know",
+    "pos": "動詞",
+    "meaning": "知道"
+  },
+  "whether": {
+    "id": "whether.連接詞.01",
+    "lemma": "whether",
+    "pos": "連接詞",
+    "meaning": "是否"
+  },
+  "held": {
+    "id": "hold.動詞.01",
+    "lemma": "hold",
+    "pos": "動詞",
+    "meaning": "裝有"
+  },
+  "shoes": {
+    "id": "shoe.名詞.01",
+    "lemma": "shoe",
+    "pos": "名詞",
+    "meaning": "鞋子"
+  },
+  "machine": {
+    "id": "machine.名詞.01",
+    "lemma": "machine",
+    "pos": "名詞",
+    "meaning": "機器"
+  },
+  "parts": {
+    "id": "part.名詞.01",
+    "lemma": "part",
+    "pos": "名詞",
+    "meaning": "零件"
+  },
+  "factory": {
+    "id": "factory.名詞.01",
+    "lemma": "factory",
+    "pos": "名詞",
+    "meaning": "工廠"
+  },
+  "hundreds": {
+    "id": "hundred.名詞.01",
+    "lemma": "hundred",
+    "pos": "名詞",
+    "meaning": "數百"
+  },
+  "miles": {
+    "id": "mile.名詞.01",
+    "lemma": "mile",
+    "pos": "名詞",
+    "meaning": "英里"
+  },
+  "coast": {
+    "id": "coast.名詞.01",
+    "lemma": "coast",
+    "pos": "名詞",
+    "meaning": "海岸"
+  },
+  "effect": {
+    "id": "effect.名詞.01",
+    "lemma": "effect",
+    "pos": "名詞",
+    "meaning": "效果"
+  },
+  "had": {
+    "id": "have.動詞.01",
+    "lemma": "have",
+    "pos": "動詞",
+    "meaning": "已經"
+  },
+  "moved": {
+    "id": "move.動詞.01",
+    "lemma": "move",
+    "pos": "動詞",
+    "meaning": "移動"
+  },
+  "inland": {
+    "id": "inland.副詞.01",
+    "lemma": "inland",
+    "pos": "副詞",
+    "meaning": "往內陸"
+  },
+  "efficiency": {
+    "id": "efficiency.名詞.01",
+    "lemma": "efficiency",
+    "pos": "名詞",
+    "meaning": "效率"
+  },
+  "came": {
+    "id": "come.動詞.01",
+    "lemma": "come",
+    "pos": "動詞",
+    "meaning": "來到"
+  },
+  "price": {
+    "id": "price.名詞.01",
+    "lemma": "price",
+    "pos": "名詞",
+    "meaning": "代價"
+  },
+  "new": {
+    "id": "new.形容詞.01",
+    "lemma": "new",
+    "pos": "形容詞",
+    "meaning": "新的"
+  },
+  "terminals": {
+    "id": "terminal.名詞.01",
+    "lemma": "terminal",
+    "pos": "名詞",
+    "meaning": "貨櫃碼頭"
+  },
+  "opened": {
+    "id": "open.動詞.01",
+    "lemma": "open",
+    "pos": "動詞",
+    "meaning": "啟用"
+  },
+  "cheaper": {
+    "id": "cheap.形容詞.01",
+    "lemma": "cheap",
+    "pos": "形容詞",
+    "meaning": "較便宜的"
+  },
+  "land": {
+    "id": "land.名詞.01",
+    "lemma": "land",
+    "pos": "名詞",
+    "meaning": "土地"
+  },
+  "older": {
+    "id": "old.形容詞.01",
+    "lemma": "old",
+    "pos": "形容詞",
+    "meaning": "較舊的"
+  },
+  "waterfront": {
+    "id": "waterfront.名詞.01",
+    "lemma": "waterfront",
+    "pos": "名詞",
+    "meaning": "濱水區"
+  },
+  "districts": {
+    "id": "district.名詞.01",
+    "lemma": "district",
+    "pos": "名詞",
+    "meaning": "地區"
+  },
+  "lost": {
+    "id": "lose.動詞.01",
+    "lemma": "lose",
+    "pos": "動詞",
+    "meaning": "失去"
+  },
+  "jobs": {
+    "id": "job.名詞.01",
+    "lemma": "job",
+    "pos": "名詞",
+    "meaning": "工作機會"
+  },
+  "today": {
+    "id": "today.副詞.01",
+    "lemma": "today",
+    "pos": "副詞",
+    "meaning": "如今"
+  },
+  "quiet": {
+    "id": "quiet.形容詞.01",
+    "lemma": "quiet",
+    "pos": "形容詞",
+    "meaning": "安靜的"
+  },
+  "park": {
+    "id": "park.名詞.01",
+    "lemma": "park",
+    "pos": "名詞",
+    "meaning": "公園"
+  },
+  "beside": {
+    "id": "beside.介系詞.01",
+    "lemma": "beside",
+    "pos": "介系詞",
+    "meaning": "在…旁"
+  },
+  "only": {
+    "id": "only.限定詞.01",
+    "lemma": "only",
+    "pos": "限定詞",
+    "meaning": "唯一的"
+  },
+  "visible": {
+    "id": "visible.形容詞.01",
+    "lemma": "visible",
+    "pos": "形容詞",
+    "meaning": "看得見的"
+  },
+  "neighborhood": {
+    "id": "neighborhood.名詞.01",
+    "lemma": "neighborhood",
+    "pos": "名詞",
+    "meaning": "街區"
+  },
+  "helped": {
+    "id": "help.動詞.01",
+    "lemma": "help",
+    "pos": "動詞",
+    "meaning": "協助"
+  },
+  "around": {
+    "id": "around.介系詞.01",
+    "lemma": "around",
+    "pos": "介系詞",
+    "meaning": "遍及"
+  },
+  "world": {
+    "id": "world.名詞.01",
+    "lemma": "world",
+    "pos": "名詞",
+    "meaning": "世界"
+  }
+}

@@ -1,0 +1,3284 @@
+{
+  "schemaVersion": 2,
+  "id": "read06",
+  "revision": 1,
+  "title": "Why Systems Fail After Passing Tests",
+  "titleZh": "為什麼測試通過，上線後還是出問題？",
+  "category": "職場",
+  "collection": "工作專業英文",
+  "level": "B1",
+  "wordCount": 257,
+  "estimatedMinutes": 3,
+  "origin": "原創教材，案例為教學情境",
+  "references": [
+    {
+      "title": "Types of tests that implementation projects use - Dynamics 365 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/testing-strategy-test-types"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "At midnight, a printer in a busy warehouse produces two labels for a single parcel. Both labels look correct. The problem is that each one has a different tracking number. By morning, the customer expects two deliveries.",
+      "occurrences": [
+        {
+          "id": "read06-w1",
+          "word": "at",
+          "start": 0,
+          "end": 2,
+          "lemma": "at",
+          "pos": "介系詞",
+          "meaning": "在",
+          "sense": "at.介系詞.02"
+        },
+        {
+          "id": "read06-w2",
+          "word": "midnight",
+          "start": 3,
+          "end": 11,
+          "lemma": "midnight",
+          "pos": "名詞",
+          "meaning": "午夜",
+          "sense": "midnight.名詞.02"
+        },
+        {
+          "id": "read06-w3",
+          "word": "a",
+          "start": 13,
+          "end": 14,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w4",
+          "word": "printer",
+          "start": 15,
+          "end": 22,
+          "lemma": "printer",
+          "pos": "名詞",
+          "meaning": "印表機",
+          "sense": "printer.名詞.02"
+        },
+        {
+          "id": "read06-w5",
+          "word": "in",
+          "start": 23,
+          "end": 25,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read06-w6",
+          "word": "a",
+          "start": 26,
+          "end": 27,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w7",
+          "word": "busy",
+          "start": 28,
+          "end": 32,
+          "lemma": "busy",
+          "pos": "形容詞",
+          "meaning": "繁忙的",
+          "sense": "busy.形容詞.02"
+        },
+        {
+          "id": "read06-w8",
+          "word": "warehouse",
+          "start": 33,
+          "end": 42,
+          "lemma": "warehouse",
+          "pos": "名詞",
+          "meaning": "倉庫",
+          "sense": "warehouse.名詞.02"
+        },
+        {
+          "id": "read06-w9",
+          "word": "produces",
+          "start": 43,
+          "end": 51,
+          "lemma": "produce",
+          "pos": "動詞",
+          "meaning": "產生",
+          "sense": "produce.動詞.02"
+        },
+        {
+          "id": "read06-w10",
+          "word": "two",
+          "start": 52,
+          "end": 55,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read06-w11",
+          "word": "labels",
+          "start": 56,
+          "end": 62,
+          "lemma": "label",
+          "pos": "名詞",
+          "meaning": "標籤",
+          "sense": "label.名詞.02"
+        },
+        {
+          "id": "read06-w12",
+          "word": "for",
+          "start": 63,
+          "end": 66,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read06-w13",
+          "word": "a",
+          "start": 67,
+          "end": 68,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w14",
+          "word": "single",
+          "start": 69,
+          "end": 75,
+          "lemma": "single",
+          "pos": "形容詞",
+          "meaning": "單一的",
+          "sense": "single.形容詞.02"
+        },
+        {
+          "id": "read06-w15",
+          "word": "parcel",
+          "start": 76,
+          "end": 82,
+          "lemma": "parcel",
+          "pos": "名詞",
+          "meaning": "包裹",
+          "sense": "parcel.名詞.02"
+        },
+        {
+          "id": "read06-f16",
+          "word": "a single",
+          "start": 67,
+          "end": 75,
+          "lemma": "a single",
+          "pos": "片語",
+          "meaning": "單一的",
+          "sense": "phrase:a single"
+        },
+        {
+          "id": "read06-w17",
+          "word": "both",
+          "start": 84,
+          "end": 88,
+          "lemma": "both",
+          "pos": "限定詞",
+          "meaning": "兩者",
+          "sense": "both.限定詞.02"
+        },
+        {
+          "id": "read06-w18",
+          "word": "labels",
+          "start": 89,
+          "end": 95,
+          "lemma": "label",
+          "pos": "名詞",
+          "meaning": "標籤",
+          "sense": "label.名詞.02"
+        },
+        {
+          "id": "read06-w19",
+          "word": "look",
+          "start": 96,
+          "end": 100,
+          "lemma": "look",
+          "pos": "動詞",
+          "meaning": "看起來",
+          "sense": "look.動詞.02"
+        },
+        {
+          "id": "read06-w20",
+          "word": "correct",
+          "start": 101,
+          "end": 108,
+          "lemma": "correct",
+          "pos": "形容詞",
+          "meaning": "正確的",
+          "sense": "correct.形容詞.02"
+        },
+        {
+          "id": "read06-w21",
+          "word": "the",
+          "start": 110,
+          "end": 113,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w22",
+          "word": "problem",
+          "start": 114,
+          "end": 121,
+          "lemma": "problem",
+          "pos": "名詞",
+          "meaning": "問題",
+          "sense": "problem.名詞.02"
+        },
+        {
+          "id": "read06-w23",
+          "word": "is",
+          "start": 122,
+          "end": 124,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read06-w24",
+          "word": "that",
+          "start": 125,
+          "end": 129,
+          "lemma": "that",
+          "pos": "限定詞",
+          "meaning": "那個",
+          "sense": "that.限定詞.02"
+        },
+        {
+          "id": "read06-w25",
+          "word": "each",
+          "start": 130,
+          "end": 134,
+          "lemma": "each",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "each.限定詞.02"
+        },
+        {
+          "id": "read06-w26",
+          "word": "one",
+          "start": 135,
+          "end": 138,
+          "lemma": "one",
+          "pos": "數詞",
+          "meaning": "一",
+          "sense": "one.數詞.02"
+        },
+        {
+          "id": "read06-w27",
+          "word": "has",
+          "start": 139,
+          "end": 142,
+          "lemma": "have",
+          "pos": "動詞",
+          "meaning": "擁有",
+          "sense": "have.動詞.02"
+        },
+        {
+          "id": "read06-w28",
+          "word": "a",
+          "start": 143,
+          "end": 144,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w29",
+          "word": "different",
+          "start": 145,
+          "end": 154,
+          "lemma": "different",
+          "pos": "形容詞",
+          "meaning": "不同的",
+          "sense": "different.形容詞.02"
+        },
+        {
+          "id": "read06-w30",
+          "word": "tracking",
+          "start": 155,
+          "end": 163,
+          "lemma": "tracking",
+          "pos": "名詞",
+          "meaning": "追蹤",
+          "sense": "tracking.名詞.02"
+        },
+        {
+          "id": "read06-w31",
+          "word": "number",
+          "start": 164,
+          "end": 170,
+          "lemma": "number",
+          "pos": "名詞",
+          "meaning": "數字",
+          "sense": "number.名詞.02"
+        },
+        {
+          "id": "read06-f32",
+          "word": "tracking number",
+          "start": 155,
+          "end": 170,
+          "lemma": "tracking number",
+          "pos": "片語",
+          "meaning": "追蹤號碼",
+          "sense": "phrase:tracking number"
+        },
+        {
+          "id": "read06-w33",
+          "word": "by",
+          "start": 172,
+          "end": 174,
+          "lemma": "by",
+          "pos": "介系詞",
+          "meaning": "由",
+          "sense": "by.介系詞.02"
+        },
+        {
+          "id": "read06-w34",
+          "word": "morning",
+          "start": 175,
+          "end": 182,
+          "lemma": "morning",
+          "pos": "名詞",
+          "meaning": "早上",
+          "sense": "morning.名詞.02"
+        },
+        {
+          "id": "read06-w35",
+          "word": "the",
+          "start": 184,
+          "end": 187,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w36",
+          "word": "customer",
+          "start": 188,
+          "end": 196,
+          "lemma": "customer",
+          "pos": "名詞",
+          "meaning": "顧客",
+          "sense": "customer.名詞.02"
+        },
+        {
+          "id": "read06-w37",
+          "word": "expects",
+          "start": 197,
+          "end": 204,
+          "lemma": "expect",
+          "pos": "動詞",
+          "meaning": "預期",
+          "sense": "expect.動詞.02"
+        },
+        {
+          "id": "read06-w38",
+          "word": "two",
+          "start": 205,
+          "end": 208,
+          "lemma": "two",
+          "pos": "數詞",
+          "meaning": "二",
+          "sense": "two.數詞.02"
+        },
+        {
+          "id": "read06-w39",
+          "word": "deliveries",
+          "start": 209,
+          "end": 219,
+          "lemma": "delivery",
+          "pos": "名詞",
+          "meaning": "交貨",
+          "sense": "delivery.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read06-s1",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 83,
+          "text": "At midnight, a printer in a busy warehouse produces two labels for a single parcel.",
+          "translation": "午夜時，繁忙的倉庫裡有台印表機替同一個包裹印了兩張標籤。",
+          "occurrenceIds": [
+            "read06-w1",
+            "read06-w2",
+            "read06-w3",
+            "read06-w4",
+            "read06-w5",
+            "read06-w6",
+            "read06-w7",
+            "read06-w8",
+            "read06-w9",
+            "read06-w10",
+            "read06-w11",
+            "read06-w12",
+            "read06-w13",
+            "read06-w14",
+            "read06-w15",
+            "read06-f16"
+          ]
+        },
+        {
+          "id": "read06-s2",
+          "paragraphId": "p1",
+          "start": 84,
+          "end": 109,
+          "text": "Both labels look correct.",
+          "translation": "兩張標籤看起來都沒問題。",
+          "occurrenceIds": [
+            "read06-w17",
+            "read06-w18",
+            "read06-w19",
+            "read06-w20"
+          ]
+        },
+        {
+          "id": "read06-s3",
+          "paragraphId": "p1",
+          "start": 110,
+          "end": 171,
+          "text": "The problem is that each one has a different tracking number.",
+          "translation": "問題是兩張的追蹤號碼不同。",
+          "occurrenceIds": [
+            "read06-w21",
+            "read06-w22",
+            "read06-w23",
+            "read06-w24",
+            "read06-w25",
+            "read06-w26",
+            "read06-w27",
+            "read06-w28",
+            "read06-w29",
+            "read06-w30",
+            "read06-w31",
+            "read06-f32"
+          ]
+        },
+        {
+          "id": "read06-s4",
+          "paragraphId": "p1",
+          "start": 172,
+          "end": 220,
+          "text": "By morning, the customer expects two deliveries.",
+          "translation": "早上顧客已經以為會收到兩件貨。",
+          "occurrenceIds": [
+            "read06-w33",
+            "read06-w34",
+            "read06-w35",
+            "read06-w36",
+            "read06-w37",
+            "read06-w38",
+            "read06-w39"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "During user acceptance testing, or UAT, the team had checked the entire shipping process. In every scenario, the actual result matched the expected result. The team even tested a printer failure. What nobody tried was a successful print followed by a lost reply.",
+      "occurrences": [
+        {
+          "id": "read06-w40",
+          "word": "during",
+          "start": 0,
+          "end": 6,
+          "lemma": "during",
+          "pos": "介系詞",
+          "meaning": "在…期間",
+          "sense": "during.介系詞.02"
+        },
+        {
+          "id": "read06-w41",
+          "word": "user",
+          "start": 7,
+          "end": 11,
+          "lemma": "user",
+          "pos": "名詞",
+          "meaning": "使用者",
+          "sense": "user.名詞.02"
+        },
+        {
+          "id": "read06-w42",
+          "word": "acceptance",
+          "start": 12,
+          "end": 22,
+          "lemma": "acceptance",
+          "pos": "名詞",
+          "meaning": "驗收",
+          "sense": "acceptance.名詞.02"
+        },
+        {
+          "id": "read06-w43",
+          "word": "testing",
+          "start": 23,
+          "end": 30,
+          "lemma": "testing",
+          "pos": "名詞",
+          "meaning": "測試",
+          "sense": "testing.名詞.02"
+        },
+        {
+          "id": "read06-w44",
+          "word": "or",
+          "start": 32,
+          "end": 34,
+          "lemma": "or",
+          "pos": "連接詞",
+          "meaning": "或",
+          "sense": "or.連接詞.02"
+        },
+        {
+          "id": "read06-w45",
+          "word": "uat",
+          "start": 35,
+          "end": 38,
+          "lemma": "UAT",
+          "pos": "名詞",
+          "meaning": "使用者驗收測試",
+          "sense": "UAT.名詞.使用者驗收測試"
+        },
+        {
+          "id": "read06-w46",
+          "word": "the",
+          "start": 40,
+          "end": 43,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w47",
+          "word": "team",
+          "start": 44,
+          "end": 48,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read06-w48",
+          "word": "had",
+          "start": 49,
+          "end": 52,
+          "lemma": "have",
+          "pos": "助動詞",
+          "meaning": "表示過去已完成",
+          "sense": "have.助動詞.perfect"
+        },
+        {
+          "id": "read06-w49",
+          "word": "checked",
+          "start": 53,
+          "end": 60,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read06-w50",
+          "word": "the",
+          "start": 61,
+          "end": 64,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w51",
+          "word": "entire",
+          "start": 65,
+          "end": 71,
+          "lemma": "entire",
+          "pos": "形容詞",
+          "meaning": "整個的",
+          "sense": "entire.形容詞.02"
+        },
+        {
+          "id": "read06-w52",
+          "word": "shipping",
+          "start": 72,
+          "end": 80,
+          "lemma": "shipping",
+          "pos": "名詞",
+          "meaning": "出貨",
+          "sense": "shipping.名詞.02"
+        },
+        {
+          "id": "read06-w53",
+          "word": "process",
+          "start": 81,
+          "end": 88,
+          "lemma": "process",
+          "pos": "名詞",
+          "meaning": "流程",
+          "sense": "process.名詞.02"
+        },
+        {
+          "id": "read06-f54",
+          "word": "user acceptance testing",
+          "start": 7,
+          "end": 30,
+          "lemma": "user acceptance testing",
+          "pos": "片語",
+          "meaning": "使用者驗收測試",
+          "sense": "phrase:user acceptance testing"
+        },
+        {
+          "id": "read06-w55",
+          "word": "in",
+          "start": 90,
+          "end": 92,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read06-w56",
+          "word": "every",
+          "start": 93,
+          "end": 98,
+          "lemma": "every",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "every.限定詞.02"
+        },
+        {
+          "id": "read06-w57",
+          "word": "scenario",
+          "start": 99,
+          "end": 107,
+          "lemma": "scenario",
+          "pos": "名詞",
+          "meaning": "情境",
+          "sense": "scenario.名詞.02"
+        },
+        {
+          "id": "read06-w58",
+          "word": "the",
+          "start": 109,
+          "end": 112,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w59",
+          "word": "actual",
+          "start": 113,
+          "end": 119,
+          "lemma": "actual",
+          "pos": "形容詞",
+          "meaning": "實際的",
+          "sense": "actual.形容詞.02"
+        },
+        {
+          "id": "read06-w60",
+          "word": "result",
+          "start": 120,
+          "end": 126,
+          "lemma": "result",
+          "pos": "名詞",
+          "meaning": "結果",
+          "sense": "result.名詞.02"
+        },
+        {
+          "id": "read06-w61",
+          "word": "matched",
+          "start": 127,
+          "end": 134,
+          "lemma": "match",
+          "pos": "動詞",
+          "meaning": "相符",
+          "sense": "match.動詞.02"
+        },
+        {
+          "id": "read06-w62",
+          "word": "the",
+          "start": 135,
+          "end": 138,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w63",
+          "word": "expected",
+          "start": 139,
+          "end": 147,
+          "lemma": "expected",
+          "pos": "形容詞",
+          "meaning": "預期的",
+          "sense": "expected.形容詞.02"
+        },
+        {
+          "id": "read06-w64",
+          "word": "result",
+          "start": 148,
+          "end": 154,
+          "lemma": "result",
+          "pos": "名詞",
+          "meaning": "結果",
+          "sense": "result.名詞.02"
+        },
+        {
+          "id": "read06-w65",
+          "word": "the",
+          "start": 156,
+          "end": 159,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w66",
+          "word": "team",
+          "start": 160,
+          "end": 164,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read06-w67",
+          "word": "even",
+          "start": 165,
+          "end": 169,
+          "lemma": "even",
+          "pos": "副詞",
+          "meaning": "甚至",
+          "sense": "even.副詞.02"
+        },
+        {
+          "id": "read06-w68",
+          "word": "tested",
+          "start": 170,
+          "end": 176,
+          "lemma": "test",
+          "pos": "動詞",
+          "meaning": "測試",
+          "sense": "test.動詞.測試"
+        },
+        {
+          "id": "read06-w69",
+          "word": "a",
+          "start": 177,
+          "end": 178,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w70",
+          "word": "printer",
+          "start": 179,
+          "end": 186,
+          "lemma": "printer",
+          "pos": "名詞",
+          "meaning": "印表機",
+          "sense": "printer.名詞.02"
+        },
+        {
+          "id": "read06-w71",
+          "word": "failure",
+          "start": 187,
+          "end": 194,
+          "lemma": "failure",
+          "pos": "名詞",
+          "meaning": "故障",
+          "sense": "failure.名詞.02"
+        },
+        {
+          "id": "read06-w72",
+          "word": "what",
+          "start": 196,
+          "end": 200,
+          "lemma": "what",
+          "pos": "代名詞",
+          "meaning": "什麼",
+          "sense": "what.代名詞.02"
+        },
+        {
+          "id": "read06-w73",
+          "word": "nobody",
+          "start": 201,
+          "end": 207,
+          "lemma": "nobody",
+          "pos": "代名詞",
+          "meaning": "沒有人",
+          "sense": "nobody.代名詞.02"
+        },
+        {
+          "id": "read06-w74",
+          "word": "tried",
+          "start": 208,
+          "end": 213,
+          "lemma": "try",
+          "pos": "動詞",
+          "meaning": "嘗試",
+          "sense": "try.動詞.02"
+        },
+        {
+          "id": "read06-w75",
+          "word": "was",
+          "start": 214,
+          "end": 217,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read06-w76",
+          "word": "a",
+          "start": 218,
+          "end": 219,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w77",
+          "word": "successful",
+          "start": 220,
+          "end": 230,
+          "lemma": "successful",
+          "pos": "形容詞",
+          "meaning": "成功的",
+          "sense": "successful.形容詞.02"
+        },
+        {
+          "id": "read06-w78",
+          "word": "print",
+          "start": 231,
+          "end": 236,
+          "lemma": "print",
+          "pos": "名詞",
+          "meaning": "列印",
+          "sense": "print.名詞.列印"
+        },
+        {
+          "id": "read06-w79",
+          "word": "followed",
+          "start": 237,
+          "end": 245,
+          "lemma": "follow",
+          "pos": "動詞",
+          "meaning": "接著發生",
+          "sense": "follow.動詞.接著發生"
+        },
+        {
+          "id": "read06-w80",
+          "word": "by",
+          "start": 246,
+          "end": 248,
+          "lemma": "by",
+          "pos": "介系詞",
+          "meaning": "由",
+          "sense": "by.介系詞.02"
+        },
+        {
+          "id": "read06-w81",
+          "word": "a",
+          "start": 249,
+          "end": 250,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w82",
+          "word": "lost",
+          "start": 251,
+          "end": 255,
+          "lemma": "lost",
+          "pos": "形容詞",
+          "meaning": "遺失的",
+          "sense": "lost.形容詞.02"
+        },
+        {
+          "id": "read06-w83",
+          "word": "reply",
+          "start": 256,
+          "end": 261,
+          "lemma": "reply",
+          "pos": "名詞",
+          "meaning": "回覆",
+          "sense": "reply.名詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read06-s5",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 89,
+          "text": "During user acceptance testing, or UAT, the team had checked the entire shipping process.",
+          "translation": "進行使用者驗收測試，也就是 UAT 時，團隊曾檢查整個出貨流程。",
+          "occurrenceIds": [
+            "read06-w40",
+            "read06-w41",
+            "read06-w42",
+            "read06-w43",
+            "read06-w44",
+            "read06-w45",
+            "read06-w46",
+            "read06-w47",
+            "read06-w48",
+            "read06-w49",
+            "read06-w50",
+            "read06-w51",
+            "read06-w52",
+            "read06-w53",
+            "read06-f54"
+          ]
+        },
+        {
+          "id": "read06-s6",
+          "paragraphId": "p2",
+          "start": 90,
+          "end": 155,
+          "text": "In every scenario, the actual result matched the expected result.",
+          "translation": "每個情境的實際結果都符合預期。",
+          "occurrenceIds": [
+            "read06-w55",
+            "read06-w56",
+            "read06-w57",
+            "read06-w58",
+            "read06-w59",
+            "read06-w60",
+            "read06-w61",
+            "read06-w62",
+            "read06-w63",
+            "read06-w64"
+          ]
+        },
+        {
+          "id": "read06-s7",
+          "paragraphId": "p2",
+          "start": 156,
+          "end": 195,
+          "text": "The team even tested a printer failure.",
+          "translation": "團隊甚至測過印表機故障。",
+          "occurrenceIds": [
+            "read06-w65",
+            "read06-w66",
+            "read06-w67",
+            "read06-w68",
+            "read06-w69",
+            "read06-w70",
+            "read06-w71"
+          ]
+        },
+        {
+          "id": "read06-s8",
+          "paragraphId": "p2",
+          "start": 196,
+          "end": 262,
+          "text": "What nobody tried was a successful print followed by a lost reply.",
+          "translation": "唯獨沒人試過列印成功、回覆訊息卻遺失的情況。",
+          "occurrenceIds": [
+            "read06-w72",
+            "read06-w73",
+            "read06-w74",
+            "read06-w75",
+            "read06-w76",
+            "read06-w77",
+            "read06-w78",
+            "read06-w79",
+            "read06-w80",
+            "read06-w81",
+            "read06-w82",
+            "read06-w83"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "The analyst asks an operator to repeat the steps from the night shift. When the screen stays blank, the operator presses the print button again. An underlying configuration error makes the screen stop waiting for a reply too soon. The second request creates a new shipment. The defect becomes visible only when the reply takes longer than the system allows.",
+      "occurrences": [
+        {
+          "id": "read06-w84",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w85",
+          "word": "analyst",
+          "start": 4,
+          "end": 11,
+          "lemma": "analyst",
+          "pos": "名詞",
+          "meaning": "分析師",
+          "sense": "analyst.名詞.02"
+        },
+        {
+          "id": "read06-w86",
+          "word": "asks",
+          "start": 12,
+          "end": 16,
+          "lemma": "ask",
+          "pos": "動詞",
+          "meaning": "請求",
+          "sense": "ask.動詞.請求"
+        },
+        {
+          "id": "read06-w87",
+          "word": "an",
+          "start": 17,
+          "end": 19,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read06-w88",
+          "word": "operator",
+          "start": 20,
+          "end": 28,
+          "lemma": "operator",
+          "pos": "名詞",
+          "meaning": "作業員",
+          "sense": "operator.名詞.02"
+        },
+        {
+          "id": "read06-w89",
+          "word": "to",
+          "start": 29,
+          "end": 31,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read06-w90",
+          "word": "repeat",
+          "start": 32,
+          "end": 38,
+          "lemma": "repeat",
+          "pos": "動詞",
+          "meaning": "重做",
+          "sense": "repeat.動詞.02"
+        },
+        {
+          "id": "read06-w91",
+          "word": "the",
+          "start": 39,
+          "end": 42,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w92",
+          "word": "steps",
+          "start": 43,
+          "end": 48,
+          "lemma": "step",
+          "pos": "名詞",
+          "meaning": "步驟",
+          "sense": "step.名詞.02"
+        },
+        {
+          "id": "read06-w93",
+          "word": "from",
+          "start": 49,
+          "end": 53,
+          "lemma": "from",
+          "pos": "介系詞",
+          "meaning": "從",
+          "sense": "from.介系詞.02"
+        },
+        {
+          "id": "read06-w94",
+          "word": "the",
+          "start": 54,
+          "end": 57,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w95",
+          "word": "night",
+          "start": 58,
+          "end": 63,
+          "lemma": "night",
+          "pos": "名詞",
+          "meaning": "夜間",
+          "sense": "night.名詞.02"
+        },
+        {
+          "id": "read06-w96",
+          "word": "shift",
+          "start": 64,
+          "end": 69,
+          "lemma": "shift",
+          "pos": "名詞",
+          "meaning": "班次",
+          "sense": "shift.名詞.02"
+        },
+        {
+          "id": "read06-f97",
+          "word": "night shift",
+          "start": 58,
+          "end": 69,
+          "lemma": "night shift",
+          "pos": "片語",
+          "meaning": "夜班",
+          "sense": "phrase:night shift"
+        },
+        {
+          "id": "read06-w98",
+          "word": "when",
+          "start": 71,
+          "end": 75,
+          "lemma": "when",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "when.連接詞.02"
+        },
+        {
+          "id": "read06-w99",
+          "word": "the",
+          "start": 76,
+          "end": 79,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w100",
+          "word": "screen",
+          "start": 80,
+          "end": 86,
+          "lemma": "screen",
+          "pos": "名詞",
+          "meaning": "畫面",
+          "sense": "screen.名詞.02"
+        },
+        {
+          "id": "read06-w101",
+          "word": "stays",
+          "start": 87,
+          "end": 92,
+          "lemma": "stay",
+          "pos": "動詞",
+          "meaning": "保持",
+          "sense": "stay.動詞.02"
+        },
+        {
+          "id": "read06-w102",
+          "word": "blank",
+          "start": 93,
+          "end": 98,
+          "lemma": "blank",
+          "pos": "形容詞",
+          "meaning": "空白的",
+          "sense": "blank.形容詞.02"
+        },
+        {
+          "id": "read06-w103",
+          "word": "the",
+          "start": 100,
+          "end": 103,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w104",
+          "word": "operator",
+          "start": 104,
+          "end": 112,
+          "lemma": "operator",
+          "pos": "名詞",
+          "meaning": "作業員",
+          "sense": "operator.名詞.02"
+        },
+        {
+          "id": "read06-w105",
+          "word": "presses",
+          "start": 113,
+          "end": 120,
+          "lemma": "press",
+          "pos": "動詞",
+          "meaning": "按下",
+          "sense": "press.動詞.按下"
+        },
+        {
+          "id": "read06-w106",
+          "word": "the",
+          "start": 121,
+          "end": 124,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w107",
+          "word": "print",
+          "start": 125,
+          "end": 130,
+          "lemma": "print",
+          "pos": "名詞",
+          "meaning": "列印",
+          "sense": "print.名詞.列印"
+        },
+        {
+          "id": "read06-w108",
+          "word": "button",
+          "start": 131,
+          "end": 137,
+          "lemma": "button",
+          "pos": "名詞",
+          "meaning": "按鈕",
+          "sense": "button.名詞.02"
+        },
+        {
+          "id": "read06-w109",
+          "word": "again",
+          "start": 138,
+          "end": 143,
+          "lemma": "again",
+          "pos": "副詞",
+          "meaning": "再一次",
+          "sense": "again.副詞.02"
+        },
+        {
+          "id": "read06-w110",
+          "word": "an",
+          "start": 145,
+          "end": 147,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read06-w111",
+          "word": "underlying",
+          "start": 148,
+          "end": 158,
+          "lemma": "underlying",
+          "pos": "形容詞",
+          "meaning": "背後的",
+          "sense": "underlying.形容詞.02"
+        },
+        {
+          "id": "read06-w112",
+          "word": "configuration",
+          "start": 159,
+          "end": 172,
+          "lemma": "configuration",
+          "pos": "名詞",
+          "meaning": "系統設定",
+          "sense": "configuration.名詞.02"
+        },
+        {
+          "id": "read06-w113",
+          "word": "error",
+          "start": 173,
+          "end": 178,
+          "lemma": "error",
+          "pos": "名詞",
+          "meaning": "錯誤",
+          "sense": "error.名詞.02"
+        },
+        {
+          "id": "read06-w114",
+          "word": "makes",
+          "start": 179,
+          "end": 184,
+          "lemma": "make",
+          "pos": "動詞",
+          "meaning": "造成",
+          "sense": "make.動詞.02"
+        },
+        {
+          "id": "read06-w115",
+          "word": "the",
+          "start": 185,
+          "end": 188,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w116",
+          "word": "screen",
+          "start": 189,
+          "end": 195,
+          "lemma": "screen",
+          "pos": "名詞",
+          "meaning": "畫面",
+          "sense": "screen.名詞.02"
+        },
+        {
+          "id": "read06-w117",
+          "word": "stop",
+          "start": 196,
+          "end": 200,
+          "lemma": "stop",
+          "pos": "動詞",
+          "meaning": "停止",
+          "sense": "stop.動詞.02"
+        },
+        {
+          "id": "read06-w118",
+          "word": "waiting",
+          "start": 201,
+          "end": 208,
+          "lemma": "wait",
+          "pos": "動詞",
+          "meaning": "等候",
+          "sense": "wait.動詞.02"
+        },
+        {
+          "id": "read06-w119",
+          "word": "for",
+          "start": 209,
+          "end": 212,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read06-w120",
+          "word": "a",
+          "start": 213,
+          "end": 214,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w121",
+          "word": "reply",
+          "start": 215,
+          "end": 220,
+          "lemma": "reply",
+          "pos": "名詞",
+          "meaning": "回覆",
+          "sense": "reply.名詞.02"
+        },
+        {
+          "id": "read06-w122",
+          "word": "too",
+          "start": 221,
+          "end": 224,
+          "lemma": "too",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "too.副詞.02"
+        },
+        {
+          "id": "read06-w123",
+          "word": "soon",
+          "start": 225,
+          "end": 229,
+          "lemma": "soon",
+          "pos": "副詞",
+          "meaning": "很快",
+          "sense": "soon.副詞.02"
+        },
+        {
+          "id": "read06-f124",
+          "word": "underlying configuration error",
+          "start": 148,
+          "end": 178,
+          "lemma": "underlying configuration error",
+          "pos": "片語",
+          "meaning": "潛在的設定錯誤",
+          "sense": "phrase:underlying configuration error"
+        },
+        {
+          "id": "read06-w125",
+          "word": "the",
+          "start": 231,
+          "end": 234,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w126",
+          "word": "second",
+          "start": 235,
+          "end": 241,
+          "lemma": "second",
+          "pos": "數詞",
+          "meaning": "第二",
+          "sense": "second.數詞.第二"
+        },
+        {
+          "id": "read06-w127",
+          "word": "request",
+          "start": 242,
+          "end": 249,
+          "lemma": "request",
+          "pos": "名詞",
+          "meaning": "請求",
+          "sense": "request.名詞.02"
+        },
+        {
+          "id": "read06-w128",
+          "word": "creates",
+          "start": 250,
+          "end": 257,
+          "lemma": "create",
+          "pos": "動詞",
+          "meaning": "建立",
+          "sense": "create.動詞.02"
+        },
+        {
+          "id": "read06-w129",
+          "word": "a",
+          "start": 258,
+          "end": 259,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w130",
+          "word": "new",
+          "start": 260,
+          "end": 263,
+          "lemma": "new",
+          "pos": "形容詞",
+          "meaning": "新的",
+          "sense": "new.形容詞.02"
+        },
+        {
+          "id": "read06-w131",
+          "word": "shipment",
+          "start": 264,
+          "end": 272,
+          "lemma": "shipment",
+          "pos": "名詞",
+          "meaning": "出貨",
+          "sense": "shipment.名詞.02"
+        },
+        {
+          "id": "read06-w132",
+          "word": "the",
+          "start": 274,
+          "end": 277,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w133",
+          "word": "defect",
+          "start": 278,
+          "end": 284,
+          "lemma": "defect",
+          "pos": "名詞",
+          "meaning": "缺陷",
+          "sense": "defect.名詞.02"
+        },
+        {
+          "id": "read06-w134",
+          "word": "becomes",
+          "start": 285,
+          "end": 292,
+          "lemma": "become",
+          "pos": "動詞",
+          "meaning": "變成",
+          "sense": "become.動詞.02"
+        },
+        {
+          "id": "read06-w135",
+          "word": "visible",
+          "start": 293,
+          "end": 300,
+          "lemma": "visible",
+          "pos": "形容詞",
+          "meaning": "看得見的",
+          "sense": "visible.形容詞.02"
+        },
+        {
+          "id": "read06-w136",
+          "word": "only",
+          "start": 301,
+          "end": 305,
+          "lemma": "only",
+          "pos": "副詞",
+          "meaning": "只有",
+          "sense": "only.副詞.02"
+        },
+        {
+          "id": "read06-w137",
+          "word": "when",
+          "start": 306,
+          "end": 310,
+          "lemma": "when",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "when.連接詞.02"
+        },
+        {
+          "id": "read06-w138",
+          "word": "the",
+          "start": 311,
+          "end": 314,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w139",
+          "word": "reply",
+          "start": 315,
+          "end": 320,
+          "lemma": "reply",
+          "pos": "名詞",
+          "meaning": "回覆",
+          "sense": "reply.名詞.02"
+        },
+        {
+          "id": "read06-w140",
+          "word": "takes",
+          "start": 321,
+          "end": 326,
+          "lemma": "take",
+          "pos": "動詞",
+          "meaning": "耗時",
+          "sense": "take.動詞.耗時"
+        },
+        {
+          "id": "read06-w141",
+          "word": "longer",
+          "start": 327,
+          "end": 333,
+          "lemma": "long",
+          "pos": "形容詞",
+          "meaning": "長的",
+          "sense": "long.形容詞.02"
+        },
+        {
+          "id": "read06-w142",
+          "word": "than",
+          "start": 334,
+          "end": 338,
+          "lemma": "than",
+          "pos": "介系詞",
+          "meaning": "比",
+          "sense": "than.介系詞.02"
+        },
+        {
+          "id": "read06-w143",
+          "word": "the",
+          "start": 339,
+          "end": 342,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w144",
+          "word": "system",
+          "start": 343,
+          "end": 349,
+          "lemma": "system",
+          "pos": "名詞",
+          "meaning": "系統",
+          "sense": "system.名詞.02"
+        },
+        {
+          "id": "read06-w145",
+          "word": "allows",
+          "start": 350,
+          "end": 356,
+          "lemma": "allow",
+          "pos": "動詞",
+          "meaning": "允許",
+          "sense": "allow.動詞.02"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read06-s9",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 70,
+          "text": "The analyst asks an operator to repeat the steps from the night shift.",
+          "translation": "分析師請作業員重做夜班當時的步驟。",
+          "occurrenceIds": [
+            "read06-w84",
+            "read06-w85",
+            "read06-w86",
+            "read06-w87",
+            "read06-w88",
+            "read06-w89",
+            "read06-w90",
+            "read06-w91",
+            "read06-w92",
+            "read06-w93",
+            "read06-w94",
+            "read06-w95",
+            "read06-w96",
+            "read06-f97"
+          ]
+        },
+        {
+          "id": "read06-s10",
+          "paragraphId": "p3",
+          "start": 71,
+          "end": 144,
+          "text": "When the screen stays blank, the operator presses the print button again.",
+          "translation": "畫面一直空白，作業員便又按了一次列印鍵。",
+          "occurrenceIds": [
+            "read06-w98",
+            "read06-w99",
+            "read06-w100",
+            "read06-w101",
+            "read06-w102",
+            "read06-w103",
+            "read06-w104",
+            "read06-w105",
+            "read06-w106",
+            "read06-w107",
+            "read06-w108",
+            "read06-w109"
+          ]
+        },
+        {
+          "id": "read06-s11",
+          "paragraphId": "p3",
+          "start": 145,
+          "end": 230,
+          "text": "An underlying configuration error makes the screen stop waiting for a reply too soon.",
+          "translation": "背後有個設定錯誤，讓畫面太早停止等候回覆。",
+          "occurrenceIds": [
+            "read06-w110",
+            "read06-w111",
+            "read06-w112",
+            "read06-w113",
+            "read06-w114",
+            "read06-w115",
+            "read06-w116",
+            "read06-w117",
+            "read06-w118",
+            "read06-w119",
+            "read06-w120",
+            "read06-w121",
+            "read06-w122",
+            "read06-w123",
+            "read06-f124"
+          ]
+        },
+        {
+          "id": "read06-s12",
+          "paragraphId": "p3",
+          "start": 231,
+          "end": 273,
+          "text": "The second request creates a new shipment.",
+          "translation": "第二次請求又建立了一筆出貨。",
+          "occurrenceIds": [
+            "read06-w125",
+            "read06-w126",
+            "read06-w127",
+            "read06-w128",
+            "read06-w129",
+            "read06-w130",
+            "read06-w131"
+          ]
+        },
+        {
+          "id": "read06-s13",
+          "paragraphId": "p3",
+          "start": 274,
+          "end": 357,
+          "text": "The defect becomes visible only when the reply takes longer than the system allows.",
+          "translation": "只有回覆時間超過系統容許的上限，這個缺陷才會顯現。",
+          "occurrenceIds": [
+            "read06-w132",
+            "read06-w133",
+            "read06-w134",
+            "read06-w135",
+            "read06-w136",
+            "read06-w137",
+            "read06-w138",
+            "read06-w139",
+            "read06-w140",
+            "read06-w141",
+            "read06-w142",
+            "read06-w143",
+            "read06-w144",
+            "read06-w145"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "The team can implement a workaround before the next shift. Operators will check the shipping record before trying again. This extra step is prone to human error, especially when orders pile up. A permanent fix must also avoid unintended consequences. Blocking every second request would prevent staff from replacing a damaged label. The team adds an exception to the proposed rule and asks the night shift to test it with a real parcel before deployment. They also agree on who will resolve any outstanding issue during the first night.",
+      "occurrences": [
+        {
+          "id": "read06-w146",
+          "word": "the",
+          "start": 0,
+          "end": 3,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w147",
+          "word": "team",
+          "start": 4,
+          "end": 8,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read06-w148",
+          "word": "can",
+          "start": 9,
+          "end": 12,
+          "lemma": "can",
+          "pos": "助動詞",
+          "meaning": "能夠",
+          "sense": "can.助動詞.02"
+        },
+        {
+          "id": "read06-w149",
+          "word": "implement",
+          "start": 13,
+          "end": 22,
+          "lemma": "implement",
+          "pos": "動詞",
+          "meaning": "實施",
+          "sense": "implement.動詞.02"
+        },
+        {
+          "id": "read06-w150",
+          "word": "a",
+          "start": 23,
+          "end": 24,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w151",
+          "word": "workaround",
+          "start": 25,
+          "end": 35,
+          "lemma": "workaround",
+          "pos": "名詞",
+          "meaning": "暫時替代方案",
+          "sense": "workaround.名詞.02"
+        },
+        {
+          "id": "read06-w152",
+          "word": "before",
+          "start": 36,
+          "end": 42,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read06-w153",
+          "word": "the",
+          "start": 43,
+          "end": 46,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w154",
+          "word": "next",
+          "start": 47,
+          "end": 51,
+          "lemma": "next",
+          "pos": "形容詞",
+          "meaning": "下一個的",
+          "sense": "next.形容詞.02"
+        },
+        {
+          "id": "read06-w155",
+          "word": "shift",
+          "start": 52,
+          "end": 57,
+          "lemma": "shift",
+          "pos": "名詞",
+          "meaning": "班次",
+          "sense": "shift.名詞.02"
+        },
+        {
+          "id": "read06-f156",
+          "word": "implement a workaround",
+          "start": 13,
+          "end": 35,
+          "lemma": "implement a workaround",
+          "pos": "片語",
+          "meaning": "實施暫時替代方案",
+          "sense": "phrase:implement a workaround"
+        },
+        {
+          "id": "read06-w157",
+          "word": "operators",
+          "start": 59,
+          "end": 68,
+          "lemma": "operator",
+          "pos": "名詞",
+          "meaning": "作業員",
+          "sense": "operator.名詞.02"
+        },
+        {
+          "id": "read06-w158",
+          "word": "will",
+          "start": 69,
+          "end": 73,
+          "lemma": "will",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "will.助動詞.02"
+        },
+        {
+          "id": "read06-w159",
+          "word": "check",
+          "start": 74,
+          "end": 79,
+          "lemma": "check",
+          "pos": "動詞",
+          "meaning": "核對",
+          "sense": "check.動詞.verify"
+        },
+        {
+          "id": "read06-w160",
+          "word": "the",
+          "start": 80,
+          "end": 83,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w161",
+          "word": "shipping",
+          "start": 84,
+          "end": 92,
+          "lemma": "shipping",
+          "pos": "名詞",
+          "meaning": "出貨",
+          "sense": "shipping.名詞.02"
+        },
+        {
+          "id": "read06-w162",
+          "word": "record",
+          "start": 93,
+          "end": 99,
+          "lemma": "record",
+          "pos": "名詞",
+          "meaning": "紀錄",
+          "sense": "record.名詞.紀錄"
+        },
+        {
+          "id": "read06-w163",
+          "word": "before",
+          "start": 100,
+          "end": 106,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read06-w164",
+          "word": "trying",
+          "start": 107,
+          "end": 113,
+          "lemma": "try",
+          "pos": "動詞",
+          "meaning": "嘗試",
+          "sense": "try.動詞.02"
+        },
+        {
+          "id": "read06-w165",
+          "word": "again",
+          "start": 114,
+          "end": 119,
+          "lemma": "again",
+          "pos": "副詞",
+          "meaning": "再一次",
+          "sense": "again.副詞.02"
+        },
+        {
+          "id": "read06-f166",
+          "word": "shipping record",
+          "start": 84,
+          "end": 99,
+          "lemma": "shipping record",
+          "pos": "片語",
+          "meaning": "出貨紀錄",
+          "sense": "phrase:shipping record"
+        },
+        {
+          "id": "read06-w167",
+          "word": "this",
+          "start": 121,
+          "end": 125,
+          "lemma": "this",
+          "pos": "限定詞",
+          "meaning": "這個",
+          "sense": "this.限定詞.02"
+        },
+        {
+          "id": "read06-w168",
+          "word": "extra",
+          "start": 126,
+          "end": 131,
+          "lemma": "extra",
+          "pos": "形容詞",
+          "meaning": "額外的",
+          "sense": "extra.形容詞.02"
+        },
+        {
+          "id": "read06-w169",
+          "word": "step",
+          "start": 132,
+          "end": 136,
+          "lemma": "step",
+          "pos": "名詞",
+          "meaning": "步驟",
+          "sense": "step.名詞.02"
+        },
+        {
+          "id": "read06-w170",
+          "word": "is",
+          "start": 137,
+          "end": 139,
+          "lemma": "be",
+          "pos": "助動詞",
+          "meaning": "是",
+          "sense": "be.助動詞.02"
+        },
+        {
+          "id": "read06-w171",
+          "word": "prone",
+          "start": 140,
+          "end": 145,
+          "lemma": "prone",
+          "pos": "形容詞",
+          "meaning": "容易遭遇的",
+          "sense": "prone.形容詞.02"
+        },
+        {
+          "id": "read06-w172",
+          "word": "to",
+          "start": 146,
+          "end": 148,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "引出容易遇到的情況",
+          "sense": "to.介系詞.引出容易遇到的情況"
+        },
+        {
+          "id": "read06-w173",
+          "word": "human",
+          "start": 149,
+          "end": 154,
+          "lemma": "human",
+          "pos": "形容詞",
+          "meaning": "人為的",
+          "sense": "human.形容詞.02"
+        },
+        {
+          "id": "read06-w174",
+          "word": "error",
+          "start": 155,
+          "end": 160,
+          "lemma": "error",
+          "pos": "名詞",
+          "meaning": "錯誤",
+          "sense": "error.名詞.02"
+        },
+        {
+          "id": "read06-w175",
+          "word": "especially",
+          "start": 162,
+          "end": 172,
+          "lemma": "especially",
+          "pos": "副詞",
+          "meaning": "尤其",
+          "sense": "especially.副詞.02"
+        },
+        {
+          "id": "read06-w176",
+          "word": "when",
+          "start": 173,
+          "end": 177,
+          "lemma": "when",
+          "pos": "連接詞",
+          "meaning": "當…時",
+          "sense": "when.連接詞.02"
+        },
+        {
+          "id": "read06-w177",
+          "word": "orders",
+          "start": 178,
+          "end": 184,
+          "lemma": "order",
+          "pos": "名詞",
+          "meaning": "訂單",
+          "sense": "order.名詞.訂單"
+        },
+        {
+          "id": "read06-w178",
+          "word": "pile",
+          "start": 185,
+          "end": 189,
+          "lemma": "pile",
+          "pos": "動詞",
+          "meaning": "堆積",
+          "sense": "pile.動詞.堆積"
+        },
+        {
+          "id": "read06-w179",
+          "word": "up",
+          "start": 190,
+          "end": 192,
+          "lemma": "up",
+          "pos": "副詞",
+          "meaning": "向上",
+          "sense": "up.副詞.02"
+        },
+        {
+          "id": "read06-f180",
+          "word": "prone to",
+          "start": 140,
+          "end": 148,
+          "lemma": "prone to",
+          "pos": "片語",
+          "meaning": "容易發生；易受…影響",
+          "sense": "phrase:prone to"
+        },
+        {
+          "id": "read06-f181",
+          "word": "prone to human error",
+          "start": 140,
+          "end": 160,
+          "lemma": "prone to human error",
+          "pos": "片語",
+          "meaning": "容易出現人為錯誤",
+          "sense": "phrase:prone to human error"
+        },
+        {
+          "id": "read06-f182",
+          "word": "pile up",
+          "start": 185,
+          "end": 192,
+          "lemma": "pile up",
+          "pos": "片語",
+          "meaning": "堆積",
+          "sense": "phrase:pile up"
+        },
+        {
+          "id": "read06-w183",
+          "word": "a",
+          "start": 194,
+          "end": 195,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w184",
+          "word": "permanent",
+          "start": 196,
+          "end": 205,
+          "lemma": "permanent",
+          "pos": "形容詞",
+          "meaning": "永久的",
+          "sense": "permanent.形容詞.02"
+        },
+        {
+          "id": "read06-w185",
+          "word": "fix",
+          "start": 206,
+          "end": 209,
+          "lemma": "fix",
+          "pos": "名詞",
+          "meaning": "修正方案",
+          "sense": "fix.名詞.02"
+        },
+        {
+          "id": "read06-w186",
+          "word": "must",
+          "start": 210,
+          "end": 214,
+          "lemma": "must",
+          "pos": "助動詞",
+          "meaning": "必須",
+          "sense": "must.助動詞.02"
+        },
+        {
+          "id": "read06-w187",
+          "word": "also",
+          "start": 215,
+          "end": 219,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read06-w188",
+          "word": "avoid",
+          "start": 220,
+          "end": 225,
+          "lemma": "avoid",
+          "pos": "動詞",
+          "meaning": "避免",
+          "sense": "avoid.動詞.02"
+        },
+        {
+          "id": "read06-w189",
+          "word": "unintended",
+          "start": 226,
+          "end": 236,
+          "lemma": "unintended",
+          "pos": "形容詞",
+          "meaning": "非預期的",
+          "sense": "unintended.形容詞.02"
+        },
+        {
+          "id": "read06-w190",
+          "word": "consequences",
+          "start": 237,
+          "end": 249,
+          "lemma": "consequence",
+          "pos": "名詞",
+          "meaning": "後果",
+          "sense": "consequence.名詞.02"
+        },
+        {
+          "id": "read06-f191",
+          "word": "unintended consequences",
+          "start": 226,
+          "end": 249,
+          "lemma": "unintended consequences",
+          "pos": "片語",
+          "meaning": "非預期後果",
+          "sense": "phrase:unintended consequences"
+        },
+        {
+          "id": "read06-w192",
+          "word": "blocking",
+          "start": 251,
+          "end": 259,
+          "lemma": "block",
+          "pos": "動詞",
+          "meaning": "阻擋",
+          "sense": "block.動詞.02"
+        },
+        {
+          "id": "read06-w193",
+          "word": "every",
+          "start": 260,
+          "end": 265,
+          "lemma": "every",
+          "pos": "限定詞",
+          "meaning": "每個",
+          "sense": "every.限定詞.02"
+        },
+        {
+          "id": "read06-w194",
+          "word": "second",
+          "start": 266,
+          "end": 272,
+          "lemma": "second",
+          "pos": "數詞",
+          "meaning": "第二",
+          "sense": "second.數詞.第二"
+        },
+        {
+          "id": "read06-w195",
+          "word": "request",
+          "start": 273,
+          "end": 280,
+          "lemma": "request",
+          "pos": "名詞",
+          "meaning": "請求",
+          "sense": "request.名詞.02"
+        },
+        {
+          "id": "read06-w196",
+          "word": "would",
+          "start": 281,
+          "end": 286,
+          "lemma": "would",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "would.助動詞.02"
+        },
+        {
+          "id": "read06-w197",
+          "word": "prevent",
+          "start": 287,
+          "end": 294,
+          "lemma": "prevent",
+          "pos": "動詞",
+          "meaning": "避免",
+          "sense": "prevent.動詞.02"
+        },
+        {
+          "id": "read06-w198",
+          "word": "staff",
+          "start": 295,
+          "end": 300,
+          "lemma": "staff",
+          "pos": "名詞",
+          "meaning": "員工",
+          "sense": "staff.名詞.02"
+        },
+        {
+          "id": "read06-w199",
+          "word": "from",
+          "start": 301,
+          "end": 305,
+          "lemma": "from",
+          "pos": "介系詞",
+          "meaning": "從",
+          "sense": "from.介系詞.02"
+        },
+        {
+          "id": "read06-w200",
+          "word": "replacing",
+          "start": 306,
+          "end": 315,
+          "lemma": "replace",
+          "pos": "動詞",
+          "meaning": "更換",
+          "sense": "replace.動詞.02"
+        },
+        {
+          "id": "read06-w201",
+          "word": "a",
+          "start": 316,
+          "end": 317,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w202",
+          "word": "damaged",
+          "start": 318,
+          "end": 325,
+          "lemma": "damaged",
+          "pos": "形容詞",
+          "meaning": "損壞的",
+          "sense": "damaged.形容詞.02"
+        },
+        {
+          "id": "read06-w203",
+          "word": "label",
+          "start": 326,
+          "end": 331,
+          "lemma": "label",
+          "pos": "名詞",
+          "meaning": "標籤",
+          "sense": "label.名詞.02"
+        },
+        {
+          "id": "read06-w204",
+          "word": "the",
+          "start": 333,
+          "end": 336,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w205",
+          "word": "team",
+          "start": 337,
+          "end": 341,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read06-w206",
+          "word": "adds",
+          "start": 342,
+          "end": 346,
+          "lemma": "add",
+          "pos": "動詞",
+          "meaning": "加入",
+          "sense": "add.動詞.02"
+        },
+        {
+          "id": "read06-w207",
+          "word": "an",
+          "start": 347,
+          "end": 349,
+          "lemma": "an",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "an.限定詞.02"
+        },
+        {
+          "id": "read06-w208",
+          "word": "exception",
+          "start": 350,
+          "end": 359,
+          "lemma": "exception",
+          "pos": "名詞",
+          "meaning": "例外",
+          "sense": "exception.名詞.02"
+        },
+        {
+          "id": "read06-w209",
+          "word": "to",
+          "start": 360,
+          "end": 362,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read06-w210",
+          "word": "the",
+          "start": 363,
+          "end": 366,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w211",
+          "word": "proposed",
+          "start": 367,
+          "end": 375,
+          "lemma": "proposed",
+          "pos": "形容詞",
+          "meaning": "提議的",
+          "sense": "proposed.形容詞.02"
+        },
+        {
+          "id": "read06-w212",
+          "word": "rule",
+          "start": 376,
+          "end": 380,
+          "lemma": "rule",
+          "pos": "名詞",
+          "meaning": "規則",
+          "sense": "rule.名詞.02"
+        },
+        {
+          "id": "read06-w213",
+          "word": "and",
+          "start": 381,
+          "end": 384,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read06-w214",
+          "word": "asks",
+          "start": 385,
+          "end": 389,
+          "lemma": "ask",
+          "pos": "動詞",
+          "meaning": "請求",
+          "sense": "ask.動詞.請求"
+        },
+        {
+          "id": "read06-w215",
+          "word": "the",
+          "start": 390,
+          "end": 393,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w216",
+          "word": "night",
+          "start": 394,
+          "end": 399,
+          "lemma": "night",
+          "pos": "名詞",
+          "meaning": "夜間",
+          "sense": "night.名詞.02"
+        },
+        {
+          "id": "read06-w217",
+          "word": "shift",
+          "start": 400,
+          "end": 405,
+          "lemma": "shift",
+          "pos": "名詞",
+          "meaning": "班次",
+          "sense": "shift.名詞.02"
+        },
+        {
+          "id": "read06-w218",
+          "word": "to",
+          "start": 406,
+          "end": 408,
+          "lemma": "to",
+          "pos": "介系詞",
+          "meaning": "向",
+          "sense": "to.介系詞.02"
+        },
+        {
+          "id": "read06-w219",
+          "word": "test",
+          "start": 409,
+          "end": 413,
+          "lemma": "test",
+          "pos": "名詞",
+          "meaning": "測試",
+          "sense": "test.名詞.測試"
+        },
+        {
+          "id": "read06-w220",
+          "word": "it",
+          "start": 414,
+          "end": 416,
+          "lemma": "it",
+          "pos": "代名詞",
+          "meaning": "它",
+          "sense": "it.代名詞.02"
+        },
+        {
+          "id": "read06-w221",
+          "word": "with",
+          "start": 417,
+          "end": 421,
+          "lemma": "with",
+          "pos": "介系詞",
+          "meaning": "與",
+          "sense": "with.介系詞.02"
+        },
+        {
+          "id": "read06-w222",
+          "word": "a",
+          "start": 422,
+          "end": 423,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w223",
+          "word": "real",
+          "start": 424,
+          "end": 428,
+          "lemma": "real",
+          "pos": "形容詞",
+          "meaning": "實際的",
+          "sense": "real.形容詞.02"
+        },
+        {
+          "id": "read06-w224",
+          "word": "parcel",
+          "start": 429,
+          "end": 435,
+          "lemma": "parcel",
+          "pos": "名詞",
+          "meaning": "包裹",
+          "sense": "parcel.名詞.02"
+        },
+        {
+          "id": "read06-w225",
+          "word": "before",
+          "start": 436,
+          "end": 442,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read06-w226",
+          "word": "deployment",
+          "start": 443,
+          "end": 453,
+          "lemma": "deployment",
+          "pos": "名詞",
+          "meaning": "部署",
+          "sense": "deployment.名詞.02"
+        },
+        {
+          "id": "read06-f227",
+          "word": "night shift",
+          "start": 394,
+          "end": 405,
+          "lemma": "night shift",
+          "pos": "片語",
+          "meaning": "夜班",
+          "sense": "phrase:night shift"
+        },
+        {
+          "id": "read06-w228",
+          "word": "they",
+          "start": 455,
+          "end": 459,
+          "lemma": "they",
+          "pos": "代名詞",
+          "meaning": "他們",
+          "sense": "they.代名詞.02"
+        },
+        {
+          "id": "read06-w229",
+          "word": "also",
+          "start": 460,
+          "end": 464,
+          "lemma": "also",
+          "pos": "副詞",
+          "meaning": "也",
+          "sense": "also.副詞.02"
+        },
+        {
+          "id": "read06-w230",
+          "word": "agree",
+          "start": 465,
+          "end": 470,
+          "lemma": "agree",
+          "pos": "動詞",
+          "meaning": "同意",
+          "sense": "agree.動詞.02"
+        },
+        {
+          "id": "read06-w231",
+          "word": "on",
+          "start": 471,
+          "end": 473,
+          "lemma": "on",
+          "pos": "介系詞",
+          "meaning": "在…上",
+          "sense": "on.介系詞.02"
+        },
+        {
+          "id": "read06-w232",
+          "word": "who",
+          "start": 474,
+          "end": 477,
+          "lemma": "who",
+          "pos": "代名詞",
+          "meaning": "誰",
+          "sense": "who.代名詞.02"
+        },
+        {
+          "id": "read06-w233",
+          "word": "will",
+          "start": 478,
+          "end": 482,
+          "lemma": "will",
+          "pos": "助動詞",
+          "meaning": "將會",
+          "sense": "will.助動詞.02"
+        },
+        {
+          "id": "read06-w234",
+          "word": "resolve",
+          "start": 483,
+          "end": 490,
+          "lemma": "resolve",
+          "pos": "動詞",
+          "meaning": "解決",
+          "sense": "resolve.動詞.02"
+        },
+        {
+          "id": "read06-w235",
+          "word": "any",
+          "start": 491,
+          "end": 494,
+          "lemma": "any",
+          "pos": "限定詞",
+          "meaning": "任何",
+          "sense": "any.限定詞.02"
+        },
+        {
+          "id": "read06-w236",
+          "word": "outstanding",
+          "start": 495,
+          "end": 506,
+          "lemma": "outstanding",
+          "pos": "形容詞",
+          "meaning": "尚未解決的",
+          "sense": "outstanding.形容詞.pending"
+        },
+        {
+          "id": "read06-w237",
+          "word": "issue",
+          "start": 507,
+          "end": 512,
+          "lemma": "issue",
+          "pos": "名詞",
+          "meaning": "問題",
+          "sense": "issue.名詞.問題"
+        },
+        {
+          "id": "read06-w238",
+          "word": "during",
+          "start": 513,
+          "end": 519,
+          "lemma": "during",
+          "pos": "介系詞",
+          "meaning": "在…期間",
+          "sense": "during.介系詞.02"
+        },
+        {
+          "id": "read06-w239",
+          "word": "the",
+          "start": 520,
+          "end": 523,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w240",
+          "word": "first",
+          "start": 524,
+          "end": 529,
+          "lemma": "first",
+          "pos": "數詞",
+          "meaning": "第一",
+          "sense": "first.數詞.02"
+        },
+        {
+          "id": "read06-w241",
+          "word": "night",
+          "start": 530,
+          "end": 535,
+          "lemma": "night",
+          "pos": "名詞",
+          "meaning": "夜間",
+          "sense": "night.名詞.02"
+        },
+        {
+          "id": "read06-f242",
+          "word": "outstanding issue",
+          "start": 495,
+          "end": 512,
+          "lemma": "outstanding issue",
+          "pos": "片語",
+          "meaning": "尚未解決的問題",
+          "sense": "phrase:outstanding issue"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read06-s14",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 58,
+          "text": "The team can implement a workaround before the next shift.",
+          "translation": "團隊可以在下一班開始前實施暫時的替代方案。",
+          "occurrenceIds": [
+            "read06-w146",
+            "read06-w147",
+            "read06-w148",
+            "read06-w149",
+            "read06-w150",
+            "read06-w151",
+            "read06-w152",
+            "read06-w153",
+            "read06-w154",
+            "read06-w155",
+            "read06-f156"
+          ]
+        },
+        {
+          "id": "read06-s15",
+          "paragraphId": "p4",
+          "start": 59,
+          "end": 120,
+          "text": "Operators will check the shipping record before trying again.",
+          "translation": "作業員重試前要先查出貨紀錄。",
+          "occurrenceIds": [
+            "read06-w157",
+            "read06-w158",
+            "read06-w159",
+            "read06-w160",
+            "read06-w161",
+            "read06-w162",
+            "read06-w163",
+            "read06-w164",
+            "read06-w165",
+            "read06-f166"
+          ]
+        },
+        {
+          "id": "read06-s16",
+          "paragraphId": "p4",
+          "start": 121,
+          "end": 193,
+          "text": "This extra step is prone to human error, especially when orders pile up.",
+          "translation": "這個額外步驟容易出現人為錯誤，訂單堆積時尤其如此。",
+          "occurrenceIds": [
+            "read06-w167",
+            "read06-w168",
+            "read06-w169",
+            "read06-w170",
+            "read06-w171",
+            "read06-w172",
+            "read06-w173",
+            "read06-w174",
+            "read06-w175",
+            "read06-w176",
+            "read06-w177",
+            "read06-w178",
+            "read06-w179",
+            "read06-f180",
+            "read06-f181",
+            "read06-f182"
+          ]
+        },
+        {
+          "id": "read06-s17",
+          "paragraphId": "p4",
+          "start": 194,
+          "end": 250,
+          "text": "A permanent fix must also avoid unintended consequences.",
+          "translation": "永久性的修正也得避免造成非預期後果。",
+          "occurrenceIds": [
+            "read06-w183",
+            "read06-w184",
+            "read06-w185",
+            "read06-w186",
+            "read06-w187",
+            "read06-w188",
+            "read06-w189",
+            "read06-w190",
+            "read06-f191"
+          ]
+        },
+        {
+          "id": "read06-s18",
+          "paragraphId": "p4",
+          "start": 251,
+          "end": 332,
+          "text": "Blocking every second request would prevent staff from replacing a damaged label.",
+          "translation": "如果一律擋下第二次請求，員工就沒辦法補印損壞的標籤。",
+          "occurrenceIds": [
+            "read06-w192",
+            "read06-w193",
+            "read06-w194",
+            "read06-w195",
+            "read06-w196",
+            "read06-w197",
+            "read06-w198",
+            "read06-w199",
+            "read06-w200",
+            "read06-w201",
+            "read06-w202",
+            "read06-w203"
+          ]
+        },
+        {
+          "id": "read06-s19",
+          "paragraphId": "p4",
+          "start": 333,
+          "end": 454,
+          "text": "The team adds an exception to the proposed rule and asks the night shift to test it with a real parcel before deployment.",
+          "translation": "團隊在擬議的規則中加入例外，並請夜班人員在部署前拿實際包裹測試。",
+          "occurrenceIds": [
+            "read06-w204",
+            "read06-w205",
+            "read06-w206",
+            "read06-w207",
+            "read06-w208",
+            "read06-w209",
+            "read06-w210",
+            "read06-w211",
+            "read06-w212",
+            "read06-w213",
+            "read06-w214",
+            "read06-w215",
+            "read06-w216",
+            "read06-w217",
+            "read06-w218",
+            "read06-w219",
+            "read06-w220",
+            "read06-w221",
+            "read06-w222",
+            "read06-w223",
+            "read06-w224",
+            "read06-w225",
+            "read06-w226",
+            "read06-f227"
+          ]
+        },
+        {
+          "id": "read06-s20",
+          "paragraphId": "p4",
+          "start": 455,
+          "end": 536,
+          "text": "They also agree on who will resolve any outstanding issue during the first night.",
+          "translation": "他們也談妥了第一晚由誰處理尚未解決的問題。",
+          "occurrenceIds": [
+            "read06-w228",
+            "read06-w229",
+            "read06-w230",
+            "read06-w231",
+            "read06-w232",
+            "read06-w233",
+            "read06-w234",
+            "read06-w235",
+            "read06-w236",
+            "read06-w237",
+            "read06-w238",
+            "read06-w239",
+            "read06-w240",
+            "read06-w241",
+            "read06-f242"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "For the next test, the team sends replies just before and just after the time limit. In both cases, a replacement label should carry the original tracking number.",
+      "occurrences": [
+        {
+          "id": "read06-w243",
+          "word": "for",
+          "start": 0,
+          "end": 3,
+          "lemma": "for",
+          "pos": "介系詞",
+          "meaning": "為了",
+          "sense": "for.介系詞.02"
+        },
+        {
+          "id": "read06-w244",
+          "word": "the",
+          "start": 4,
+          "end": 7,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w245",
+          "word": "next",
+          "start": 8,
+          "end": 12,
+          "lemma": "next",
+          "pos": "形容詞",
+          "meaning": "下一個的",
+          "sense": "next.形容詞.02"
+        },
+        {
+          "id": "read06-w246",
+          "word": "test",
+          "start": 13,
+          "end": 17,
+          "lemma": "test",
+          "pos": "名詞",
+          "meaning": "測試",
+          "sense": "test.名詞.測試"
+        },
+        {
+          "id": "read06-w247",
+          "word": "the",
+          "start": 19,
+          "end": 22,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w248",
+          "word": "team",
+          "start": 23,
+          "end": 27,
+          "lemma": "team",
+          "pos": "名詞",
+          "meaning": "團隊",
+          "sense": "team.名詞.02"
+        },
+        {
+          "id": "read06-w249",
+          "word": "sends",
+          "start": 28,
+          "end": 33,
+          "lemma": "send",
+          "pos": "動詞",
+          "meaning": "傳送",
+          "sense": "send.動詞.02"
+        },
+        {
+          "id": "read06-w250",
+          "word": "replies",
+          "start": 34,
+          "end": 41,
+          "lemma": "reply",
+          "pos": "名詞",
+          "meaning": "回覆",
+          "sense": "reply.名詞.02"
+        },
+        {
+          "id": "read06-w251",
+          "word": "just",
+          "start": 42,
+          "end": 46,
+          "lemma": "just",
+          "pos": "副詞",
+          "meaning": "正好",
+          "sense": "just.副詞.02"
+        },
+        {
+          "id": "read06-w252",
+          "word": "before",
+          "start": 47,
+          "end": 53,
+          "lemma": "before",
+          "pos": "介系詞",
+          "meaning": "在…之前",
+          "sense": "before.介系詞.02"
+        },
+        {
+          "id": "read06-w253",
+          "word": "and",
+          "start": 54,
+          "end": 57,
+          "lemma": "and",
+          "pos": "連接詞",
+          "meaning": "和",
+          "sense": "and.連接詞.02"
+        },
+        {
+          "id": "read06-w254",
+          "word": "just",
+          "start": 58,
+          "end": 62,
+          "lemma": "just",
+          "pos": "副詞",
+          "meaning": "正好",
+          "sense": "just.副詞.02"
+        },
+        {
+          "id": "read06-w255",
+          "word": "after",
+          "start": 63,
+          "end": 68,
+          "lemma": "after",
+          "pos": "介系詞",
+          "meaning": "在…之後",
+          "sense": "after.介系詞.02"
+        },
+        {
+          "id": "read06-w256",
+          "word": "the",
+          "start": 69,
+          "end": 72,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w257",
+          "word": "time",
+          "start": 73,
+          "end": 77,
+          "lemma": "time",
+          "pos": "名詞",
+          "meaning": "時間",
+          "sense": "time.名詞.時間"
+        },
+        {
+          "id": "read06-w258",
+          "word": "limit",
+          "start": 78,
+          "end": 83,
+          "lemma": "limit",
+          "pos": "名詞",
+          "meaning": "上限",
+          "sense": "limit.名詞.02"
+        },
+        {
+          "id": "read06-f259",
+          "word": "time limit",
+          "start": 73,
+          "end": 83,
+          "lemma": "time limit",
+          "pos": "片語",
+          "meaning": "時間限制",
+          "sense": "phrase:time limit"
+        },
+        {
+          "id": "read06-w260",
+          "word": "in",
+          "start": 85,
+          "end": 87,
+          "lemma": "in",
+          "pos": "介系詞",
+          "meaning": "在…裡",
+          "sense": "in.介系詞.02"
+        },
+        {
+          "id": "read06-w261",
+          "word": "both",
+          "start": 88,
+          "end": 92,
+          "lemma": "both",
+          "pos": "限定詞",
+          "meaning": "兩者",
+          "sense": "both.限定詞.02"
+        },
+        {
+          "id": "read06-w262",
+          "word": "cases",
+          "start": 93,
+          "end": 98,
+          "lemma": "case",
+          "pos": "名詞",
+          "meaning": "情況",
+          "sense": "case.名詞.02"
+        },
+        {
+          "id": "read06-w263",
+          "word": "a",
+          "start": 100,
+          "end": 101,
+          "lemma": "a",
+          "pos": "限定詞",
+          "meaning": "一個",
+          "sense": "a.限定詞.02"
+        },
+        {
+          "id": "read06-w264",
+          "word": "replacement",
+          "start": 102,
+          "end": 113,
+          "lemma": "replacement",
+          "pos": "名詞",
+          "meaning": "替換用的物品",
+          "sense": "replacement.名詞.02"
+        },
+        {
+          "id": "read06-w265",
+          "word": "label",
+          "start": 114,
+          "end": 119,
+          "lemma": "label",
+          "pos": "名詞",
+          "meaning": "標籤",
+          "sense": "label.名詞.02"
+        },
+        {
+          "id": "read06-w266",
+          "word": "should",
+          "start": 120,
+          "end": 126,
+          "lemma": "should",
+          "pos": "助動詞",
+          "meaning": "應該",
+          "sense": "should.助動詞.02"
+        },
+        {
+          "id": "read06-w267",
+          "word": "carry",
+          "start": 127,
+          "end": 132,
+          "lemma": "carry",
+          "pos": "動詞",
+          "meaning": "載有",
+          "sense": "carry.動詞.載有"
+        },
+        {
+          "id": "read06-w268",
+          "word": "the",
+          "start": 133,
+          "end": 136,
+          "lemma": "the",
+          "pos": "限定詞",
+          "meaning": "該",
+          "sense": "the.限定詞.02"
+        },
+        {
+          "id": "read06-w269",
+          "word": "original",
+          "start": 137,
+          "end": 145,
+          "lemma": "original",
+          "pos": "形容詞",
+          "meaning": "原本的",
+          "sense": "original.形容詞.原本的"
+        },
+        {
+          "id": "read06-w270",
+          "word": "tracking",
+          "start": 146,
+          "end": 154,
+          "lemma": "tracking",
+          "pos": "名詞",
+          "meaning": "追蹤",
+          "sense": "tracking.名詞.02"
+        },
+        {
+          "id": "read06-w271",
+          "word": "number",
+          "start": 155,
+          "end": 161,
+          "lemma": "number",
+          "pos": "名詞",
+          "meaning": "數字",
+          "sense": "number.名詞.02"
+        },
+        {
+          "id": "read06-f272",
+          "word": "tracking number",
+          "start": 146,
+          "end": 161,
+          "lemma": "tracking number",
+          "pos": "片語",
+          "meaning": "追蹤號碼",
+          "sense": "phrase:tracking number"
+        },
+        {
+          "id": "read06-f273",
+          "word": "in both cases",
+          "start": 85,
+          "end": 98,
+          "lemma": "in both cases",
+          "pos": "片語",
+          "meaning": "在兩種情況下",
+          "sense": "phrase:in both cases"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "read06-s21",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 84,
+          "text": "For the next test, the team sends replies just before and just after the time limit.",
+          "translation": "下次測試時，團隊分別在即將逾時和剛逾時的瞬間送出回覆。",
+          "occurrenceIds": [
+            "read06-w243",
+            "read06-w244",
+            "read06-w245",
+            "read06-w246",
+            "read06-w247",
+            "read06-w248",
+            "read06-w249",
+            "read06-w250",
+            "read06-w251",
+            "read06-w252",
+            "read06-w253",
+            "read06-w254",
+            "read06-w255",
+            "read06-w256",
+            "read06-w257",
+            "read06-w258",
+            "read06-f259"
+          ]
+        },
+        {
+          "id": "read06-s22",
+          "paragraphId": "p5",
+          "start": 85,
+          "end": 162,
+          "text": "In both cases, a replacement label should carry the original tracking number.",
+          "translation": "兩種情況下，補印的標籤都應沿用原本的追蹤號碼。",
+          "occurrenceIds": [
+            "read06-w260",
+            "read06-w261",
+            "read06-w262",
+            "read06-w263",
+            "read06-w264",
+            "read06-w265",
+            "read06-w266",
+            "read06-w267",
+            "read06-w268",
+            "read06-w269",
+            "read06-w270",
+            "read06-w271",
+            "read06-f272",
+            "read06-f273"
+          ]
+        }
+      ]
+    }
+  ]
+}

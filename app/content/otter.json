@@ -1,0 +1,1818 @@
+{
+  "id": "otter",
+  "level": "A2",
+  "category": "動物",
+  "title": "A Sea Otter’s Pocket",
+  "titleZh": "海獺的秘密口袋",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "text": "What do you keep in your pockets? A key, a bus ticket, or a little money? A sea otter can keep a rock in its pocket. Yes, a real rock!",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 4,
+          "word": "what",
+          "id": "otter-p1-w1"
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "word": "do",
+          "id": "otter-p1-w2"
+        },
+        {
+          "start": 8,
+          "end": 11,
+          "word": "you",
+          "id": "otter-p1-w3"
+        },
+        {
+          "start": 12,
+          "end": 16,
+          "word": "keep",
+          "meaning": "放在口袋裡",
+          "id": "otter-p1-w4"
+        },
+        {
+          "start": 17,
+          "end": 19,
+          "word": "in",
+          "id": "otter-p1-w5"
+        },
+        {
+          "start": 20,
+          "end": 24,
+          "word": "your",
+          "id": "otter-p1-w6"
+        },
+        {
+          "start": 25,
+          "end": 32,
+          "word": "pockets",
+          "meaning": "衣服的口袋",
+          "id": "otter-p1-w7"
+        },
+        {
+          "start": 34,
+          "end": 35,
+          "word": "a",
+          "id": "otter-p1-w8"
+        },
+        {
+          "start": 36,
+          "end": 39,
+          "word": "key",
+          "id": "otter-p1-w9"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "word": "a",
+          "id": "otter-p1-w10"
+        },
+        {
+          "start": 43,
+          "end": 46,
+          "word": "bus",
+          "id": "otter-p1-w11"
+        },
+        {
+          "start": 47,
+          "end": 53,
+          "word": "ticket",
+          "id": "otter-p1-w12"
+        },
+        {
+          "start": 55,
+          "end": 57,
+          "word": "or",
+          "id": "otter-p1-w13"
+        },
+        {
+          "start": 58,
+          "end": 59,
+          "word": "a",
+          "id": "otter-p1-w14"
+        },
+        {
+          "start": 60,
+          "end": 66,
+          "word": "little",
+          "id": "otter-p1-w15"
+        },
+        {
+          "start": 67,
+          "end": 72,
+          "word": "money",
+          "id": "otter-p1-w16"
+        },
+        {
+          "start": 74,
+          "end": 75,
+          "word": "a",
+          "id": "otter-p1-w17"
+        },
+        {
+          "start": 76,
+          "end": 79,
+          "word": "sea",
+          "id": "otter-p1-w18"
+        },
+        {
+          "start": 80,
+          "end": 85,
+          "word": "otter",
+          "id": "otter-p1-w19"
+        },
+        {
+          "start": 86,
+          "end": 89,
+          "word": "can",
+          "id": "otter-p1-w20"
+        },
+        {
+          "start": 90,
+          "end": 94,
+          "word": "keep",
+          "meaning": "隨身帶著",
+          "id": "otter-p1-w21"
+        },
+        {
+          "start": 95,
+          "end": 96,
+          "word": "a",
+          "id": "otter-p1-w22"
+        },
+        {
+          "start": 97,
+          "end": 101,
+          "word": "rock",
+          "id": "otter-p1-w23"
+        },
+        {
+          "start": 102,
+          "end": 104,
+          "word": "in",
+          "id": "otter-p1-w24"
+        },
+        {
+          "start": 105,
+          "end": 108,
+          "word": "its",
+          "id": "otter-p1-w25"
+        },
+        {
+          "start": 109,
+          "end": 115,
+          "word": "pocket",
+          "id": "otter-p1-w26"
+        },
+        {
+          "start": 117,
+          "end": 120,
+          "word": "yes",
+          "id": "otter-p1-w27"
+        },
+        {
+          "start": 122,
+          "end": 123,
+          "word": "a",
+          "id": "otter-p1-w28"
+        },
+        {
+          "start": 124,
+          "end": 128,
+          "word": "real",
+          "id": "otter-p1-w29"
+        },
+        {
+          "start": 129,
+          "end": 133,
+          "word": "rock",
+          "id": "otter-p1-w30"
+        },
+        {
+          "start": 76,
+          "end": 85,
+          "word": "sea otter",
+          "meaning": "海獺",
+          "id": "otter-p1-w31"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "otter-s001",
+          "paragraphId": "p1",
+          "start": 0,
+          "end": 33,
+          "text": "What do you keep in your pockets?",
+          "translation": "你的口袋裡都裝些什麼？",
+          "occurrenceIds": [
+            "otter-p1-w1",
+            "otter-p1-w2",
+            "otter-p1-w3",
+            "otter-p1-w4",
+            "otter-p1-w5",
+            "otter-p1-w6",
+            "otter-p1-w7"
+          ]
+        },
+        {
+          "id": "otter-s002",
+          "paragraphId": "p1",
+          "start": 34,
+          "end": 73,
+          "text": "A key, a bus ticket, or a little money?",
+          "translation": "一把鑰匙、一張公車票，還是一點零錢？",
+          "occurrenceIds": [
+            "otter-p1-w8",
+            "otter-p1-w9",
+            "otter-p1-w10",
+            "otter-p1-w11",
+            "otter-p1-w12",
+            "otter-p1-w13",
+            "otter-p1-w14",
+            "otter-p1-w15",
+            "otter-p1-w16"
+          ]
+        },
+        {
+          "id": "otter-s003",
+          "paragraphId": "p1",
+          "start": 74,
+          "end": 116,
+          "text": "A sea otter can keep a rock in its pocket.",
+          "translation": "海獺可以在口袋裡放一顆石頭。",
+          "occurrenceIds": [
+            "otter-p1-w17",
+            "otter-p1-w18",
+            "otter-p1-w19",
+            "otter-p1-w20",
+            "otter-p1-w21",
+            "otter-p1-w22",
+            "otter-p1-w23",
+            "otter-p1-w24",
+            "otter-p1-w25",
+            "otter-p1-w26",
+            "otter-p1-w31"
+          ]
+        },
+        {
+          "id": "otter-s004",
+          "paragraphId": "p1",
+          "start": 117,
+          "end": 134,
+          "text": "Yes, a real rock!",
+          "translation": "沒錯，真的是石頭！",
+          "occurrenceIds": [
+            "otter-p1-w27",
+            "otter-p1-w28",
+            "otter-p1-w29",
+            "otter-p1-w30"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Look at the brown animal in the water. It is floating on its back. There is a small shell on its chest. The otter lifts a rock with its front paws. Tap, tap, tap! The shell breaks open. Now the otter can eat the soft food inside.",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 4,
+          "word": "look",
+          "id": "otter-p2-w1"
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "word": "at",
+          "id": "otter-p2-w2"
+        },
+        {
+          "start": 8,
+          "end": 11,
+          "word": "the",
+          "id": "otter-p2-w3"
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "word": "brown",
+          "id": "otter-p2-w4"
+        },
+        {
+          "start": 18,
+          "end": 24,
+          "word": "animal",
+          "id": "otter-p2-w5"
+        },
+        {
+          "start": 25,
+          "end": 27,
+          "word": "in",
+          "id": "otter-p2-w6"
+        },
+        {
+          "start": 28,
+          "end": 31,
+          "word": "the",
+          "id": "otter-p2-w7"
+        },
+        {
+          "start": 32,
+          "end": 37,
+          "word": "water",
+          "id": "otter-p2-w8"
+        },
+        {
+          "start": 39,
+          "end": 41,
+          "word": "it",
+          "id": "otter-p2-w9"
+        },
+        {
+          "start": 42,
+          "end": 44,
+          "word": "is",
+          "id": "otter-p2-w10"
+        },
+        {
+          "start": 45,
+          "end": 53,
+          "word": "floating",
+          "id": "otter-p2-w11"
+        },
+        {
+          "start": 54,
+          "end": 56,
+          "word": "on",
+          "id": "otter-p2-w12"
+        },
+        {
+          "start": 57,
+          "end": 60,
+          "word": "its",
+          "id": "otter-p2-w13"
+        },
+        {
+          "start": 61,
+          "end": 65,
+          "word": "back",
+          "id": "otter-p2-w14"
+        },
+        {
+          "start": 67,
+          "end": 72,
+          "word": "there",
+          "meaning": "有（用來表示存在）",
+          "id": "otter-p2-w15"
+        },
+        {
+          "start": 73,
+          "end": 75,
+          "word": "is",
+          "id": "otter-p2-w16"
+        },
+        {
+          "start": 76,
+          "end": 77,
+          "word": "a",
+          "id": "otter-p2-w17"
+        },
+        {
+          "start": 78,
+          "end": 83,
+          "word": "small",
+          "id": "otter-p2-w18"
+        },
+        {
+          "start": 84,
+          "end": 89,
+          "word": "shell",
+          "id": "otter-p2-w19"
+        },
+        {
+          "start": 90,
+          "end": 92,
+          "word": "on",
+          "id": "otter-p2-w20"
+        },
+        {
+          "start": 93,
+          "end": 96,
+          "word": "its",
+          "id": "otter-p2-w21"
+        },
+        {
+          "start": 97,
+          "end": 102,
+          "word": "chest",
+          "id": "otter-p2-w22"
+        },
+        {
+          "start": 104,
+          "end": 107,
+          "word": "the",
+          "id": "otter-p2-w23"
+        },
+        {
+          "start": 108,
+          "end": 113,
+          "word": "otter",
+          "id": "otter-p2-w24"
+        },
+        {
+          "start": 114,
+          "end": 119,
+          "word": "lifts",
+          "id": "otter-p2-w25"
+        },
+        {
+          "start": 120,
+          "end": 121,
+          "word": "a",
+          "id": "otter-p2-w26"
+        },
+        {
+          "start": 122,
+          "end": 126,
+          "word": "rock",
+          "id": "otter-p2-w27"
+        },
+        {
+          "start": 127,
+          "end": 131,
+          "word": "with",
+          "id": "otter-p2-w28"
+        },
+        {
+          "start": 132,
+          "end": 135,
+          "word": "its",
+          "id": "otter-p2-w29"
+        },
+        {
+          "start": 136,
+          "end": 141,
+          "word": "front",
+          "id": "otter-p2-w30"
+        },
+        {
+          "start": 142,
+          "end": 146,
+          "word": "paws",
+          "id": "otter-p2-w31"
+        },
+        {
+          "start": 148,
+          "end": 151,
+          "word": "tap",
+          "id": "otter-p2-w32"
+        },
+        {
+          "start": 153,
+          "end": 156,
+          "word": "tap",
+          "id": "otter-p2-w33"
+        },
+        {
+          "start": 158,
+          "end": 161,
+          "word": "tap",
+          "id": "otter-p2-w34"
+        },
+        {
+          "start": 163,
+          "end": 166,
+          "word": "the",
+          "id": "otter-p2-w35"
+        },
+        {
+          "start": 167,
+          "end": 172,
+          "word": "shell",
+          "id": "otter-p2-w36"
+        },
+        {
+          "start": 173,
+          "end": 179,
+          "word": "breaks",
+          "id": "otter-p2-w37"
+        },
+        {
+          "start": 180,
+          "end": 184,
+          "word": "open",
+          "id": "otter-p2-w38"
+        },
+        {
+          "start": 186,
+          "end": 189,
+          "word": "now",
+          "id": "otter-p2-w39"
+        },
+        {
+          "start": 190,
+          "end": 193,
+          "word": "the",
+          "id": "otter-p2-w40"
+        },
+        {
+          "start": 194,
+          "end": 199,
+          "word": "otter",
+          "id": "otter-p2-w41"
+        },
+        {
+          "start": 200,
+          "end": 203,
+          "word": "can",
+          "id": "otter-p2-w42"
+        },
+        {
+          "start": 204,
+          "end": 207,
+          "word": "eat",
+          "id": "otter-p2-w43"
+        },
+        {
+          "start": 208,
+          "end": 211,
+          "word": "the",
+          "id": "otter-p2-w44"
+        },
+        {
+          "start": 212,
+          "end": 216,
+          "word": "soft",
+          "id": "otter-p2-w45"
+        },
+        {
+          "start": 217,
+          "end": 221,
+          "word": "food",
+          "id": "otter-p2-w46"
+        },
+        {
+          "start": 222,
+          "end": 228,
+          "word": "inside",
+          "id": "otter-p2-w47"
+        },
+        {
+          "start": 0,
+          "end": 7,
+          "word": "look at",
+          "meaning": "看著",
+          "id": "otter-p2-w48"
+        },
+        {
+          "start": 54,
+          "end": 65,
+          "word": "on its back",
+          "meaning": "仰躺著",
+          "id": "otter-p2-w49"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "otter-s005",
+          "paragraphId": "p2",
+          "start": 0,
+          "end": 38,
+          "text": "Look at the brown animal in the water.",
+          "translation": "看看水裡那隻棕色的動物。",
+          "occurrenceIds": [
+            "otter-p2-w1",
+            "otter-p2-w2",
+            "otter-p2-w3",
+            "otter-p2-w4",
+            "otter-p2-w5",
+            "otter-p2-w6",
+            "otter-p2-w7",
+            "otter-p2-w8",
+            "otter-p2-w48"
+          ]
+        },
+        {
+          "id": "otter-s006",
+          "paragraphId": "p2",
+          "start": 39,
+          "end": 66,
+          "text": "It is floating on its back.",
+          "translation": "牠正仰躺著漂在水面上。",
+          "occurrenceIds": [
+            "otter-p2-w9",
+            "otter-p2-w10",
+            "otter-p2-w11",
+            "otter-p2-w12",
+            "otter-p2-w13",
+            "otter-p2-w14",
+            "otter-p2-w49"
+          ]
+        },
+        {
+          "id": "otter-s007",
+          "paragraphId": "p2",
+          "start": 67,
+          "end": 103,
+          "text": "There is a small shell on its chest.",
+          "translation": "牠胸前擺著一個小貝殼。",
+          "occurrenceIds": [
+            "otter-p2-w15",
+            "otter-p2-w16",
+            "otter-p2-w17",
+            "otter-p2-w18",
+            "otter-p2-w19",
+            "otter-p2-w20",
+            "otter-p2-w21",
+            "otter-p2-w22"
+          ]
+        },
+        {
+          "id": "otter-s008",
+          "paragraphId": "p2",
+          "start": 104,
+          "end": 147,
+          "text": "The otter lifts a rock with its front paws.",
+          "translation": "海獺用前掌舉起一顆石頭。",
+          "occurrenceIds": [
+            "otter-p2-w23",
+            "otter-p2-w24",
+            "otter-p2-w25",
+            "otter-p2-w26",
+            "otter-p2-w27",
+            "otter-p2-w28",
+            "otter-p2-w29",
+            "otter-p2-w30",
+            "otter-p2-w31"
+          ]
+        },
+        {
+          "id": "otter-s009",
+          "paragraphId": "p2",
+          "start": 148,
+          "end": 162,
+          "text": "Tap, tap, tap!",
+          "translation": "叩、叩、叩！",
+          "occurrenceIds": [
+            "otter-p2-w32",
+            "otter-p2-w33",
+            "otter-p2-w34"
+          ]
+        },
+        {
+          "id": "otter-s010",
+          "paragraphId": "p2",
+          "start": 163,
+          "end": 185,
+          "text": "The shell breaks open.",
+          "translation": "貝殼敲開了。",
+          "occurrenceIds": [
+            "otter-p2-w35",
+            "otter-p2-w36",
+            "otter-p2-w37",
+            "otter-p2-w38"
+          ]
+        },
+        {
+          "id": "otter-s011",
+          "paragraphId": "p2",
+          "start": 186,
+          "end": 229,
+          "text": "Now the otter can eat the soft food inside.",
+          "translation": "這下海獺就能吃到裡頭柔軟的貝肉了。",
+          "occurrenceIds": [
+            "otter-p2-w39",
+            "otter-p2-w40",
+            "otter-p2-w41",
+            "otter-p2-w42",
+            "otter-p2-w43",
+            "otter-p2-w44",
+            "otter-p2-w45",
+            "otter-p2-w46",
+            "otter-p2-w47"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "But where does the rock go after lunch? A sea otter has a fold of skin under each front leg. It works like a bag. The otter can put food in there, too. This way, it can carry more than one thing up to the top of the water.",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 3,
+          "word": "but",
+          "id": "otter-p3-w1"
+        },
+        {
+          "start": 4,
+          "end": 9,
+          "word": "where",
+          "id": "otter-p3-w2"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "word": "does",
+          "id": "otter-p3-w3"
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "word": "the",
+          "id": "otter-p3-w4"
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "word": "rock",
+          "id": "otter-p3-w5"
+        },
+        {
+          "start": 24,
+          "end": 26,
+          "word": "go",
+          "id": "otter-p3-w6"
+        },
+        {
+          "start": 27,
+          "end": 32,
+          "word": "after",
+          "id": "otter-p3-w7"
+        },
+        {
+          "start": 33,
+          "end": 38,
+          "word": "lunch",
+          "id": "otter-p3-w8"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "word": "a",
+          "id": "otter-p3-w9"
+        },
+        {
+          "start": 42,
+          "end": 45,
+          "word": "sea",
+          "id": "otter-p3-w10"
+        },
+        {
+          "start": 46,
+          "end": 51,
+          "word": "otter",
+          "id": "otter-p3-w11"
+        },
+        {
+          "start": 52,
+          "end": 55,
+          "word": "has",
+          "id": "otter-p3-w12"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "word": "a",
+          "id": "otter-p3-w13"
+        },
+        {
+          "start": 58,
+          "end": 62,
+          "word": "fold",
+          "id": "otter-p3-w14"
+        },
+        {
+          "start": 63,
+          "end": 65,
+          "word": "of",
+          "id": "otter-p3-w15"
+        },
+        {
+          "start": 66,
+          "end": 70,
+          "word": "skin",
+          "id": "otter-p3-w16"
+        },
+        {
+          "start": 71,
+          "end": 76,
+          "word": "under",
+          "id": "otter-p3-w17"
+        },
+        {
+          "start": 77,
+          "end": 81,
+          "word": "each",
+          "id": "otter-p3-w18"
+        },
+        {
+          "start": 82,
+          "end": 87,
+          "word": "front",
+          "id": "otter-p3-w19"
+        },
+        {
+          "start": 88,
+          "end": 91,
+          "word": "leg",
+          "id": "otter-p3-w20"
+        },
+        {
+          "start": 93,
+          "end": 95,
+          "word": "it",
+          "id": "otter-p3-w21"
+        },
+        {
+          "start": 96,
+          "end": 101,
+          "word": "works",
+          "id": "otter-p3-w22"
+        },
+        {
+          "start": 102,
+          "end": 106,
+          "word": "like",
+          "id": "otter-p3-w23"
+        },
+        {
+          "start": 107,
+          "end": 108,
+          "word": "a",
+          "id": "otter-p3-w24"
+        },
+        {
+          "start": 109,
+          "end": 112,
+          "word": "bag",
+          "id": "otter-p3-w25"
+        },
+        {
+          "start": 114,
+          "end": 117,
+          "word": "the",
+          "id": "otter-p3-w26"
+        },
+        {
+          "start": 118,
+          "end": 123,
+          "word": "otter",
+          "id": "otter-p3-w27"
+        },
+        {
+          "start": 124,
+          "end": 127,
+          "word": "can",
+          "id": "otter-p3-w28"
+        },
+        {
+          "start": 128,
+          "end": 131,
+          "word": "put",
+          "id": "otter-p3-w29"
+        },
+        {
+          "start": 132,
+          "end": 136,
+          "word": "food",
+          "id": "otter-p3-w30"
+        },
+        {
+          "start": 137,
+          "end": 139,
+          "word": "in",
+          "id": "otter-p3-w31"
+        },
+        {
+          "start": 140,
+          "end": 145,
+          "word": "there",
+          "meaning": "那個口袋裡",
+          "sense": "there.副詞.place",
+          "id": "otter-p3-w32"
+        },
+        {
+          "start": 147,
+          "end": 150,
+          "word": "too",
+          "id": "otter-p3-w33"
+        },
+        {
+          "start": 152,
+          "end": 156,
+          "word": "this",
+          "id": "otter-p3-w34"
+        },
+        {
+          "start": 157,
+          "end": 160,
+          "word": "way",
+          "meaning": "做法",
+          "id": "otter-p3-w35"
+        },
+        {
+          "start": 162,
+          "end": 164,
+          "word": "it",
+          "id": "otter-p3-w36"
+        },
+        {
+          "start": 165,
+          "end": 168,
+          "word": "can",
+          "id": "otter-p3-w37"
+        },
+        {
+          "start": 169,
+          "end": 174,
+          "word": "carry",
+          "id": "otter-p3-w38"
+        },
+        {
+          "start": 175,
+          "end": 179,
+          "word": "more",
+          "id": "otter-p3-w39"
+        },
+        {
+          "start": 180,
+          "end": 184,
+          "word": "than",
+          "id": "otter-p3-w40"
+        },
+        {
+          "start": 185,
+          "end": 188,
+          "word": "one",
+          "id": "otter-p3-w41"
+        },
+        {
+          "start": 189,
+          "end": 194,
+          "word": "thing",
+          "id": "otter-p3-w42"
+        },
+        {
+          "start": 195,
+          "end": 197,
+          "word": "up",
+          "id": "otter-p3-w43"
+        },
+        {
+          "start": 198,
+          "end": 200,
+          "word": "to",
+          "id": "otter-p3-w44"
+        },
+        {
+          "start": 201,
+          "end": 204,
+          "word": "the",
+          "id": "otter-p3-w45"
+        },
+        {
+          "start": 205,
+          "end": 208,
+          "word": "top",
+          "meaning": "水面",
+          "id": "otter-p3-w46"
+        },
+        {
+          "start": 209,
+          "end": 211,
+          "word": "of",
+          "id": "otter-p3-w47"
+        },
+        {
+          "start": 212,
+          "end": 215,
+          "word": "the",
+          "id": "otter-p3-w48"
+        },
+        {
+          "start": 216,
+          "end": 221,
+          "word": "water",
+          "id": "otter-p3-w49"
+        },
+        {
+          "start": 42,
+          "end": 51,
+          "word": "sea otter",
+          "meaning": "海獺",
+          "id": "otter-p3-w50"
+        },
+        {
+          "start": 152,
+          "end": 160,
+          "word": "this way",
+          "meaning": "這樣一來",
+          "id": "otter-p3-w51"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "otter-s012",
+          "paragraphId": "p3",
+          "start": 0,
+          "end": 39,
+          "text": "But where does the rock go after lunch?",
+          "translation": "可是，吃完午餐，石頭放哪兒呢？",
+          "occurrenceIds": [
+            "otter-p3-w1",
+            "otter-p3-w2",
+            "otter-p3-w3",
+            "otter-p3-w4",
+            "otter-p3-w5",
+            "otter-p3-w6",
+            "otter-p3-w7",
+            "otter-p3-w8"
+          ]
+        },
+        {
+          "id": "otter-s013",
+          "paragraphId": "p3",
+          "start": 40,
+          "end": 92,
+          "text": "A sea otter has a fold of skin under each front leg.",
+          "translation": "海獺的兩條前腿下方各有一道皮膚皺褶。",
+          "occurrenceIds": [
+            "otter-p3-w9",
+            "otter-p3-w10",
+            "otter-p3-w11",
+            "otter-p3-w12",
+            "otter-p3-w13",
+            "otter-p3-w14",
+            "otter-p3-w15",
+            "otter-p3-w16",
+            "otter-p3-w17",
+            "otter-p3-w18",
+            "otter-p3-w19",
+            "otter-p3-w20",
+            "otter-p3-w50"
+          ]
+        },
+        {
+          "id": "otter-s014",
+          "paragraphId": "p3",
+          "start": 93,
+          "end": 113,
+          "text": "It works like a bag.",
+          "translation": "這道皺褶就像個袋子。",
+          "occurrenceIds": [
+            "otter-p3-w21",
+            "otter-p3-w22",
+            "otter-p3-w23",
+            "otter-p3-w24",
+            "otter-p3-w25"
+          ]
+        },
+        {
+          "id": "otter-s015",
+          "paragraphId": "p3",
+          "start": 114,
+          "end": 151,
+          "text": "The otter can put food in there, too.",
+          "translation": "海獺也能把食物放進去。",
+          "occurrenceIds": [
+            "otter-p3-w26",
+            "otter-p3-w27",
+            "otter-p3-w28",
+            "otter-p3-w29",
+            "otter-p3-w30",
+            "otter-p3-w31",
+            "otter-p3-w32",
+            "otter-p3-w33"
+          ]
+        },
+        {
+          "id": "otter-s016",
+          "paragraphId": "p3",
+          "start": 152,
+          "end": 222,
+          "text": "This way, it can carry more than one thing up to the top of the water.",
+          "translation": "這樣一來，牠一次就能帶好幾樣東西回到水面。",
+          "occurrenceIds": [
+            "otter-p3-w34",
+            "otter-p3-w35",
+            "otter-p3-w36",
+            "otter-p3-w37",
+            "otter-p3-w38",
+            "otter-p3-w39",
+            "otter-p3-w40",
+            "otter-p3-w41",
+            "otter-p3-w42",
+            "otter-p3-w43",
+            "otter-p3-w44",
+            "otter-p3-w45",
+            "otter-p3-w46",
+            "otter-p3-w47",
+            "otter-p3-w48",
+            "otter-p3-w49",
+            "otter-p3-w51"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "A good rock is hard to find. Some otters use the same one again and again. Others hit a shell against a big rock near the sea. Even a young otter can learn to use tools by watching its mother.",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 1,
+          "word": "a",
+          "id": "otter-p4-w1"
+        },
+        {
+          "start": 2,
+          "end": 6,
+          "word": "good",
+          "id": "otter-p4-w2"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "word": "rock",
+          "id": "otter-p4-w3"
+        },
+        {
+          "start": 12,
+          "end": 14,
+          "word": "is",
+          "id": "otter-p4-w4"
+        },
+        {
+          "start": 15,
+          "end": 19,
+          "word": "hard",
+          "meaning": "不容易的",
+          "id": "otter-p4-w5"
+        },
+        {
+          "start": 20,
+          "end": 22,
+          "word": "to",
+          "id": "otter-p4-w6"
+        },
+        {
+          "start": 23,
+          "end": 27,
+          "word": "find",
+          "id": "otter-p4-w7"
+        },
+        {
+          "start": 29,
+          "end": 33,
+          "word": "some",
+          "id": "otter-p4-w8"
+        },
+        {
+          "start": 34,
+          "end": 40,
+          "word": "otters",
+          "id": "otter-p4-w9"
+        },
+        {
+          "start": 41,
+          "end": 44,
+          "word": "use",
+          "id": "otter-p4-w10"
+        },
+        {
+          "start": 45,
+          "end": 48,
+          "word": "the",
+          "id": "otter-p4-w11"
+        },
+        {
+          "start": 49,
+          "end": 53,
+          "word": "same",
+          "id": "otter-p4-w12"
+        },
+        {
+          "start": 54,
+          "end": 57,
+          "word": "one",
+          "id": "otter-p4-w13"
+        },
+        {
+          "start": 58,
+          "end": 63,
+          "word": "again",
+          "id": "otter-p4-w14"
+        },
+        {
+          "start": 64,
+          "end": 67,
+          "word": "and",
+          "id": "otter-p4-w15"
+        },
+        {
+          "start": 68,
+          "end": 73,
+          "word": "again",
+          "id": "otter-p4-w16"
+        },
+        {
+          "start": 75,
+          "end": 81,
+          "word": "others",
+          "id": "otter-p4-w17"
+        },
+        {
+          "start": 82,
+          "end": 85,
+          "word": "hit",
+          "id": "otter-p4-w18"
+        },
+        {
+          "start": 86,
+          "end": 87,
+          "word": "a",
+          "id": "otter-p4-w19"
+        },
+        {
+          "start": 88,
+          "end": 93,
+          "word": "shell",
+          "id": "otter-p4-w20"
+        },
+        {
+          "start": 94,
+          "end": 101,
+          "word": "against",
+          "id": "otter-p4-w21"
+        },
+        {
+          "start": 102,
+          "end": 103,
+          "word": "a",
+          "id": "otter-p4-w22"
+        },
+        {
+          "start": 104,
+          "end": 107,
+          "word": "big",
+          "id": "otter-p4-w23"
+        },
+        {
+          "start": 108,
+          "end": 112,
+          "word": "rock",
+          "id": "otter-p4-w24"
+        },
+        {
+          "start": 113,
+          "end": 117,
+          "word": "near",
+          "id": "otter-p4-w25"
+        },
+        {
+          "start": 118,
+          "end": 121,
+          "word": "the",
+          "id": "otter-p4-w26"
+        },
+        {
+          "start": 122,
+          "end": 125,
+          "word": "sea",
+          "id": "otter-p4-w27"
+        },
+        {
+          "start": 127,
+          "end": 131,
+          "word": "even",
+          "id": "otter-p4-w28"
+        },
+        {
+          "start": 132,
+          "end": 133,
+          "word": "a",
+          "id": "otter-p4-w29"
+        },
+        {
+          "start": 134,
+          "end": 139,
+          "word": "young",
+          "id": "otter-p4-w30"
+        },
+        {
+          "start": 140,
+          "end": 145,
+          "word": "otter",
+          "id": "otter-p4-w31"
+        },
+        {
+          "start": 146,
+          "end": 149,
+          "word": "can",
+          "id": "otter-p4-w32"
+        },
+        {
+          "start": 150,
+          "end": 155,
+          "word": "learn",
+          "id": "otter-p4-w33"
+        },
+        {
+          "start": 156,
+          "end": 158,
+          "word": "to",
+          "id": "otter-p4-w34"
+        },
+        {
+          "start": 159,
+          "end": 162,
+          "word": "use",
+          "id": "otter-p4-w35"
+        },
+        {
+          "start": 163,
+          "end": 168,
+          "word": "tools",
+          "id": "otter-p4-w36"
+        },
+        {
+          "start": 169,
+          "end": 171,
+          "word": "by",
+          "id": "otter-p4-w37"
+        },
+        {
+          "start": 172,
+          "end": 180,
+          "word": "watching",
+          "id": "otter-p4-w38"
+        },
+        {
+          "start": 181,
+          "end": 184,
+          "word": "its",
+          "id": "otter-p4-w39"
+        },
+        {
+          "start": 185,
+          "end": 191,
+          "word": "mother",
+          "id": "otter-p4-w40"
+        },
+        {
+          "start": 58,
+          "end": 73,
+          "word": "again and again",
+          "meaning": "一再地",
+          "id": "otter-p4-w41"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "otter-s017",
+          "paragraphId": "p4",
+          "start": 0,
+          "end": 28,
+          "text": "A good rock is hard to find.",
+          "translation": "好用的石頭可不好找。",
+          "occurrenceIds": [
+            "otter-p4-w1",
+            "otter-p4-w2",
+            "otter-p4-w3",
+            "otter-p4-w4",
+            "otter-p4-w5",
+            "otter-p4-w6",
+            "otter-p4-w7"
+          ]
+        },
+        {
+          "id": "otter-s018",
+          "paragraphId": "p4",
+          "start": 29,
+          "end": 74,
+          "text": "Some otters use the same one again and again.",
+          "translation": "有些海獺會反覆用同一顆石頭。",
+          "occurrenceIds": [
+            "otter-p4-w8",
+            "otter-p4-w9",
+            "otter-p4-w10",
+            "otter-p4-w11",
+            "otter-p4-w12",
+            "otter-p4-w13",
+            "otter-p4-w14",
+            "otter-p4-w15",
+            "otter-p4-w16",
+            "otter-p4-w41"
+          ]
+        },
+        {
+          "id": "otter-s019",
+          "paragraphId": "p4",
+          "start": 75,
+          "end": 126,
+          "text": "Others hit a shell against a big rock near the sea.",
+          "translation": "有些則會拿貝殼去敲海邊的大石頭。",
+          "occurrenceIds": [
+            "otter-p4-w17",
+            "otter-p4-w18",
+            "otter-p4-w19",
+            "otter-p4-w20",
+            "otter-p4-w21",
+            "otter-p4-w22",
+            "otter-p4-w23",
+            "otter-p4-w24",
+            "otter-p4-w25",
+            "otter-p4-w26",
+            "otter-p4-w27"
+          ]
+        },
+        {
+          "id": "otter-s020",
+          "paragraphId": "p4",
+          "start": 127,
+          "end": 192,
+          "text": "Even a young otter can learn to use tools by watching its mother.",
+          "translation": "就連小海獺也能靠觀察媽媽的動作，學會使用工具。",
+          "occurrenceIds": [
+            "otter-p4-w28",
+            "otter-p4-w29",
+            "otter-p4-w30",
+            "otter-p4-w31",
+            "otter-p4-w32",
+            "otter-p4-w33",
+            "otter-p4-w34",
+            "otter-p4-w35",
+            "otter-p4-w36",
+            "otter-p4-w37",
+            "otter-p4-w38",
+            "otter-p4-w39",
+            "otter-p4-w40"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "Next time you see a picture of a sea otter, take a look at its feet. Then look under its arms. You may see nothing at all. But there could be a small kitchen in that warm brown coat.",
+      "occurrences": [
+        {
+          "start": 0,
+          "end": 4,
+          "word": "next",
+          "meaning": "下一次",
+          "id": "otter-p5-w1"
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "word": "time",
+          "id": "otter-p5-w2"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "word": "you",
+          "id": "otter-p5-w3"
+        },
+        {
+          "start": 14,
+          "end": 17,
+          "word": "see",
+          "id": "otter-p5-w4"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "word": "a",
+          "id": "otter-p5-w5"
+        },
+        {
+          "start": 20,
+          "end": 27,
+          "word": "picture",
+          "id": "otter-p5-w6"
+        },
+        {
+          "start": 28,
+          "end": 30,
+          "word": "of",
+          "id": "otter-p5-w7"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "word": "a",
+          "id": "otter-p5-w8"
+        },
+        {
+          "start": 33,
+          "end": 36,
+          "word": "sea",
+          "id": "otter-p5-w9"
+        },
+        {
+          "start": 37,
+          "end": 42,
+          "word": "otter",
+          "id": "otter-p5-w10"
+        },
+        {
+          "start": 44,
+          "end": 48,
+          "word": "take",
+          "id": "otter-p5-w11"
+        },
+        {
+          "start": 49,
+          "end": 50,
+          "word": "a",
+          "id": "otter-p5-w12"
+        },
+        {
+          "start": 51,
+          "end": 55,
+          "word": "look",
+          "id": "otter-p5-w13"
+        },
+        {
+          "start": 56,
+          "end": 58,
+          "word": "at",
+          "id": "otter-p5-w14"
+        },
+        {
+          "start": 59,
+          "end": 62,
+          "word": "its",
+          "id": "otter-p5-w15"
+        },
+        {
+          "start": 63,
+          "end": 67,
+          "word": "feet",
+          "id": "otter-p5-w16"
+        },
+        {
+          "start": 69,
+          "end": 73,
+          "word": "then",
+          "id": "otter-p5-w17"
+        },
+        {
+          "start": 74,
+          "end": 78,
+          "word": "look",
+          "id": "otter-p5-w18"
+        },
+        {
+          "start": 79,
+          "end": 84,
+          "word": "under",
+          "id": "otter-p5-w19"
+        },
+        {
+          "start": 85,
+          "end": 88,
+          "word": "its",
+          "id": "otter-p5-w20"
+        },
+        {
+          "start": 89,
+          "end": 93,
+          "word": "arms",
+          "id": "otter-p5-w21"
+        },
+        {
+          "start": 95,
+          "end": 98,
+          "word": "you",
+          "id": "otter-p5-w22"
+        },
+        {
+          "start": 99,
+          "end": 102,
+          "word": "may",
+          "id": "otter-p5-w23"
+        },
+        {
+          "start": 103,
+          "end": 106,
+          "word": "see",
+          "id": "otter-p5-w24"
+        },
+        {
+          "start": 107,
+          "end": 114,
+          "word": "nothing",
+          "id": "otter-p5-w25"
+        },
+        {
+          "start": 115,
+          "end": 117,
+          "word": "at",
+          "id": "otter-p5-w26"
+        },
+        {
+          "start": 118,
+          "end": 121,
+          "word": "all",
+          "id": "otter-p5-w27"
+        },
+        {
+          "start": 123,
+          "end": 126,
+          "word": "but",
+          "id": "otter-p5-w28"
+        },
+        {
+          "start": 127,
+          "end": 132,
+          "word": "there",
+          "meaning": "有（用來表示存在）",
+          "id": "otter-p5-w29"
+        },
+        {
+          "start": 133,
+          "end": 138,
+          "word": "could",
+          "id": "otter-p5-w30"
+        },
+        {
+          "start": 139,
+          "end": 141,
+          "word": "be",
+          "id": "otter-p5-w31"
+        },
+        {
+          "start": 142,
+          "end": 143,
+          "word": "a",
+          "id": "otter-p5-w32"
+        },
+        {
+          "start": 144,
+          "end": 149,
+          "word": "small",
+          "id": "otter-p5-w33"
+        },
+        {
+          "start": 150,
+          "end": 157,
+          "word": "kitchen",
+          "id": "otter-p5-w34"
+        },
+        {
+          "start": 158,
+          "end": 160,
+          "word": "in",
+          "id": "otter-p5-w35"
+        },
+        {
+          "start": 161,
+          "end": 165,
+          "word": "that",
+          "id": "otter-p5-w36"
+        },
+        {
+          "start": 166,
+          "end": 170,
+          "word": "warm",
+          "id": "otter-p5-w37"
+        },
+        {
+          "start": 171,
+          "end": 176,
+          "word": "brown",
+          "id": "otter-p5-w38"
+        },
+        {
+          "start": 177,
+          "end": 181,
+          "word": "coat",
+          "meaning": "海獺的毛皮",
+          "id": "otter-p5-w39"
+        },
+        {
+          "start": 33,
+          "end": 42,
+          "word": "sea otter",
+          "meaning": "海獺",
+          "id": "otter-p5-w40"
+        },
+        {
+          "start": 51,
+          "end": 58,
+          "word": "look at",
+          "meaning": "看著",
+          "id": "otter-p5-w41"
+        },
+        {
+          "start": 44,
+          "end": 58,
+          "word": "take a look at",
+          "meaning": "看一看",
+          "id": "otter-p5-w42"
+        },
+        {
+          "start": 115,
+          "end": 121,
+          "word": "at all",
+          "meaning": "（用於否定句）一點也",
+          "id": "otter-p5-w43"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "otter-s021",
+          "paragraphId": "p5",
+          "start": 0,
+          "end": 68,
+          "text": "Next time you see a picture of a sea otter, take a look at its feet.",
+          "translation": "下次看到海獺的照片時，先看看牠的腳。",
+          "occurrenceIds": [
+            "otter-p5-w1",
+            "otter-p5-w2",
+            "otter-p5-w3",
+            "otter-p5-w4",
+            "otter-p5-w5",
+            "otter-p5-w6",
+            "otter-p5-w7",
+            "otter-p5-w8",
+            "otter-p5-w9",
+            "otter-p5-w10",
+            "otter-p5-w11",
+            "otter-p5-w12",
+            "otter-p5-w13",
+            "otter-p5-w14",
+            "otter-p5-w15",
+            "otter-p5-w16",
+            "otter-p5-w40",
+            "otter-p5-w41",
+            "otter-p5-w42"
+          ]
+        },
+        {
+          "id": "otter-s022",
+          "paragraphId": "p5",
+          "start": 69,
+          "end": 94,
+          "text": "Then look under its arms.",
+          "translation": "再瞧瞧牠的腋下。",
+          "occurrenceIds": [
+            "otter-p5-w17",
+            "otter-p5-w18",
+            "otter-p5-w19",
+            "otter-p5-w20",
+            "otter-p5-w21"
+          ]
+        },
+        {
+          "id": "otter-s023",
+          "paragraphId": "p5",
+          "start": 95,
+          "end": 122,
+          "text": "You may see nothing at all.",
+          "translation": "你可能什麼也看不到。",
+          "occurrenceIds": [
+            "otter-p5-w22",
+            "otter-p5-w23",
+            "otter-p5-w24",
+            "otter-p5-w25",
+            "otter-p5-w26",
+            "otter-p5-w27",
+            "otter-p5-w43"
+          ]
+        },
+        {
+          "id": "otter-s024",
+          "paragraphId": "p5",
+          "start": 123,
+          "end": 182,
+          "text": "But there could be a small kitchen in that warm brown coat.",
+          "translation": "不過，那身暖呼呼的棕色毛皮裡，說不定藏著一間小廚房。",
+          "occurrenceIds": [
+            "otter-p5-w28",
+            "otter-p5-w29",
+            "otter-p5-w30",
+            "otter-p5-w31",
+            "otter-p5-w32",
+            "otter-p5-w33",
+            "otter-p5-w34",
+            "otter-p5-w35",
+            "otter-p5-w36",
+            "otter-p5-w37",
+            "otter-p5-w38",
+            "otter-p5-w39"
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": 2,
+  "schemaVersion": 2
+}
