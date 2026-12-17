@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "pages": "npm run build && node -e \"require('node:fs').copyFileSync('dist/index.html','../index.html')\""
+    "pages": "npm run build && node -e \"const fs=require('node:fs');for(const name of ['index.html',...fs.readdirSync('public')])fs.copyFileSync('dist/'+name,'../'+name)\""
   },
   "dependencies": {
     "react": "^19.0.0",
